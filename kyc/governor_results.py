@@ -60,8 +60,8 @@ reader can be asked:
 A race that concludes nothing keeps its last read's call (rule 8), said kept
 and from which day. A race whose call this site has not checked against a
 second report of it is never written with its call: a person records the
-check in ``CHECKED_CALLS`` (the day, who called it, the report it was checked
-against, in its own words), and until then the race is held "not checked".
+check in ``overrides.GOVERNOR_CALLS_CHECKED`` (the day, who checked it, the
+report it was checked against, in its own words), and until then the race is held "not checked".
 The refresh publishes without a person; a call nobody has compared with a
 second report waits for one.
 
@@ -94,13 +94,6 @@ CNMI_BY = "Commonwealth Election Commission"
 
 HELD, CALLED, UNCALLED, RUNOFF = "held", "called", "uncalled", "runoff"
 
-# The calls a person has checked against a second report of the result, by
-# race id: ``{"name": the list's name as called, "route": the reader's route,
-# "checked": day, "by": who checked, "against": [{"source", "url", "words"}]}``.
-# A call the reader makes that is not here, or names someone else, is held
-# "not checked" (the task brief of 2026-11-29: a call nobody compared with a
-# second report never reaches the cache a refresh commits).
-CHECKED_CALLS = {}
 
 
 class GovernorResultsError(RuntimeError):
@@ -772,9 +765,13 @@ def fetch_cnmi(url=CNMI_RESULTS, timeout=45):
 
 def checked(rid, call):
     """Whether a person has checked *call* against a second report
-    (:data:`CHECKED_CALLS`): the same person, by the list's name."""
-    entry = CHECKED_CALLS.get(rid)
-    return bool(entry and call and entry.get("name") == call.get("name"))
+    (``overrides.GOVERNOR_CALLS_CHECKED``): the same person, by the list's
+    name, and the same route."""
+    from .overrides import GOVERNOR_CALLS_CHECKED
+
+    entry = GOVERNOR_CALLS_CHECKED.get(rid)
+    return bool(entry and call and entry.get("name") == call.get("name")
+                and entry.get("route") == call.get("route"))
 
 
 def conclude(rid, read, previous, today, page=None, office=None):
@@ -797,9 +794,10 @@ def conclude(rid, read, previous, today, page=None, office=None):
     if call and not checked(rid, call):
         held, call = (f"not checked: the reader calls {call['name']} ({call.get('route')}), "
                       "and no person has compared the call with a second report "
-                      "(governor_results.CHECKED_CALLS)"), None
+                      "(overrides.GOVERNOR_CALLS_CHECKED)"), None
     if call:
-        record.update(result=CALLED, call=call, checked=CHECKED_CALLS[rid])
+        from .overrides import GOVERNOR_CALLS_CHECKED
+        record.update(result=CALLED, call=call, checked=GOVERNOR_CALLS_CHECKED[rid])
     elif runoff:
         record.update(result=RUNOFF, runoff=runoff)
     elif held:

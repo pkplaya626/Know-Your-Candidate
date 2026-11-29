@@ -334,6 +334,9 @@ def _build(args):
     for level, code, message, detail in members_mod.problems(profiles, member_sources):
         issues.append(validate.Issue(level, code, message, detail))
     issues.extend(validate.check_state_terms(args.root))
+    # The governors' results read (rule 107): warnings and info only.
+    from . import governor_results as governor_results_mod
+    issues.extend(validate.check_governor_results(governor_results_mod.load_cache(args.root)))
     departed_rows, departed_problems = _departed(args.root, snapshot, profiles)
     for level, code, message, detail in departed_problems + money_problems:
         issues.append(validate.Issue(level, code, message, detail))

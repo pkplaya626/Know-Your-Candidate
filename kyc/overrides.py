@@ -4324,6 +4324,20 @@ LOCAL_MEASURE_SOURCES = {
 # where only a short form and its full form differ (rule 56: a different
 # first name is never taken on a surname alone). {(state, office, holder as
 # the rosters name them): (the list's name, evidence)}.
+# The calls for governor checked against a second report of the result
+# (kyc/governor_results.py, rule 107), by race id. The reader publishes
+# without a person; a call it makes that is not here, or names someone else
+# or comes by another route, is held "not checked" and keeps the last read
+# (rule 8), and validate names it (governor-call-unchecked). Each entry names
+# the list's name as called, the reader's route ("table", "infobox",
+# "office"), the day and who checked it - this project's reader, an agent,
+# unless a person's name for themselves is given; an entry is "a person's
+# word" only where a person read it (rule 105) - and each report it was
+# checked against: its source, address and the words it gives.
+GOVERNOR_CALLS_CHECKED = {
+}
+
+
 STATEWIDE_NAME_FORMS = {
     ("NV", "governor", "Joe Lombardo"): (
         "Lombardo, Joseph",

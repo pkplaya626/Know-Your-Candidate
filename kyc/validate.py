@@ -2641,6 +2641,82 @@ def check_voting_dates(data):
     return []
 
 
+STALE_GOVERNOR_DAYS = 2
+
+
+def check_governor_results(cache, today=None):
+    """The governors' results read (kyc/governor_results.py, rule 107):
+    warnings and info, never an error (rule 8) - no page shows them yet, and
+    a reader that cannot read a page must not stop the refresh's other data.
+
+    Info: what the cache holds. Warnings: a race held (with why), a race held
+    because nobody has checked its call against a second report, a mark or a
+    row the reader refused (rule 63), a race the last run could not read, a
+    cache not read for STALE_GOVERNOR_DAYS while a race is not settled, a
+    cache missing after Election Day, and an entry in
+    ``overrides.GOVERNOR_CALLS_CHECKED`` no cached call names."""
+    import datetime
+    from . import governor_results, overrides, results as results_mod
+    today = today or datetime.datetime.now(datetime.timezone.utc).date()
+    if not results_mod.general_held(today):
+        return []
+    if not cache:
+        return [Issue("warn", "governor-results-unread",
+                      f"no {governor_results.CACHE_PATH}: the races for governor have not been "
+                      "read; run 'governors'")]
+    races = cache.get("races") or {}
+    out = []
+    counts = governor_results.summary(cache)
+    out.append(Issue("info", "governor-results",
+                     f"{len(races)} race(s) for governor read as of {cache.get('asOf')}: "
+                     + ", ".join(f"{n} {kind}" for kind, n in sorted(counts.items()))))
+    held = [f"{rid}: {r['held']}" for rid, r in sorted(races.items())
+            if r.get("held") and not r["held"].startswith("not checked")]
+    if held:
+        out.append(Issue("warn", "governor-race-held",
+                         f"{len(held)} race(s) for governor the reader concluded nothing for "
+                         "(rule 107): each keeps its last read's call, if any", held))
+    unchecked = [f"{rid}: {r['held']}" for rid, r in sorted(races.items())
+                 if (r.get("held") or "").startswith("not checked")]
+    if unchecked:
+        out.append(Issue("warn", "governor-call-unchecked",
+                         f"{len(unchecked)} call(s) for governor no person has compared with a "
+                         "second report of the result: check each, and record it in "
+                         "overrides.GOVERNOR_CALLS_CHECKED", unchecked))
+    refused = [f"{rid}: {item.get('name')}: {item.get('why')}" for rid, r in sorted(races.items())
+               for key in ("refusedMarks", "refusedRows", "refusedNames")
+               for item in r.get(key) or ()]
+    if refused:
+        out.append(Issue("warn", "governor-mark-refused",
+                         f"{len(refused)} mark(s), row(s) or name(s) refused on the races' pages "
+                         "(rule 63)", refused))
+    unread = [f"{rid}: {why}" for rid, why in sorted((cache.get("unread") or {}).items())]
+    missing = sorted(set(governor_results.odds.governor_ids()) - set(races))
+    unread += [f"{rid}: never read" for rid in missing if rid not in (cache.get("unread") or {})]
+    if unread:
+        out.append(Issue("warn", "governor-results-unread",
+                         f"{len(unread)} race(s) for governor the last run did not read; the last "
+                         "read stands", unread))
+    as_of = cache.get("asOf")
+    unsettled = [rid for rid, r in races.items() if r.get("result") != governor_results.CALLED]
+    if unsettled and as_of:
+        age = (today - datetime.date.fromisoformat(as_of)).days
+        if age > STALE_GOVERNOR_DAYS:
+            out.append(Issue("warn", "governor-results-stale",
+                             f"the races for governor were last read {age} days ago, on {as_of}, "
+                             f"while {len(unsettled)} is not called: is the refresh's step "
+                             "running?", sorted(unsettled)))
+    stale = [f"{rid}: {entry.get('name')}" for rid, entry in sorted(
+             overrides.GOVERNOR_CALLS_CHECKED.items())
+             if (races.get(rid) or {}).get("call", {}).get("name") != entry.get("name")
+             and not ((races.get(rid) or {}).get("held") or "").startswith("not checked")]
+    if stale:
+        out.append(Issue("warn", "stale-governor-check",
+                         f"{len(stale)} checked call(s) in overrides.GOVERNOR_CALLS_CHECKED that "
+                         "no cached call names", stale))
+    return out
+
+
 def check_seating_results(profiles, races, snapshot=None):
     """Congress's record and the results must not disagree about a race's
     term (the January sweep of 2026-11-11; CLAUDE.md's worst failure mode):
