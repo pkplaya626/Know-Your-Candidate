@@ -1866,6 +1866,7 @@ class TestRefreshWorkflow(unittest.TestCase):
             steps[lines.splitlines()[0].split("- name: ", 1)[1]] = lines
         for name in ("Refresh the membership snapshot and apply any drift",
                      "Refresh the candidate field and primary results",
+                     "Read the races for governor",
                      "Fill gaps from candidates' articles and campaign sites",
                      "Rebuild the site data",
                      "Confirm the result is valid and self-consistent",
