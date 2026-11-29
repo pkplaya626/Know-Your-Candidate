@@ -28323,17 +28323,24 @@ if (!only || only === "states") await testCertifiedBallots();
   if (!only || only === "contrast") testContrast();
 
   let failed = 0;
+  const lines = [];
   for (const r of results) {
     if (r.heading) {
-      console.log(`\n${r.heading}`);
+      lines.push(`\n${r.heading}`);
       continue;
     }
     if (!r.ok) failed += 1;
-    console.log(
-      `  ${r.ok ? "PASS" : "FAIL"}  ${r.label}${r.detail ? "  -> " + r.detail : ""}`
-    );
+    lines.push(`  ${r.ok ? "PASS" : "FAIL"}  ${r.label}${r.detail ? "  -> " + r.detail : ""}`);
   }
   const total = results.filter((r) => !r.heading).length;
-  console.log(`\n${total - failed}/${total} checks passed`);
-  process.exit(failed ? 1 : 0);
+  // The failures first, then every result, then the count; and the process
+  // ends only once stdout has taken it all. process.exit() does not wait for
+  // a pipe to drain, and on CI, where stdout is one, PR #287's January
+  // rehearsal printed some 2,000 of its 5,400 lines and exited 1 with the
+  // failing line among those it never wrote.
+  const fails = lines.filter((l) => /^  FAIL  /.test(l));
+  const report = (fails.length ? `\n${fails.length} failing:\n${fails.join("\n")}\n` : "") +
+    lines.join("\n") + `\n\n${total - failed}/${total} checks passed\n`;
+  process.exitCode = failed ? 1 : 0;
+  process.stdout.write(report, () => process.exit(failed ? 1 : 0));
 })();
