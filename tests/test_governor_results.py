@@ -230,6 +230,19 @@ class TestTickets(unittest.TestCase):
         self.assertIsNone(out["call"])
         self.assertIn("'Gwen Graham' is not Byron Donalds's on the list", out["held"])
 
+    def test_an_infobox_pairing_a_nominee_with_another_tickets_running_mate(self):
+        # The infobox's running mate is a field of its own, whose spelling
+        # decides nothing ("Mathew Corey" for the list's "Matt Corey"); but
+        # another ticket's running mate there is a crossed pair.
+        p = page("AZ_ubl_ticket", [("| running_mate1 = '''[[John Giles (American politician)|"
+                                    "John Giles]]'''", "| running_mate1 = [[Sine Kerr]]")])
+        out = read("G-AZ-2026", p, AZ)
+        self.assertIsNone(out["call"])
+        self.assertIn("is Andy Biggs's on the list", out["held"])
+        p = page("AZ_ubl_ticket", [("| running_mate1 = '''[[John Giles (American politician)|"
+                                    "John Giles]]'''", "| running_mate1 = [[Jon Gyles]]")])
+        self.assertEqual(read("G-AZ-2026", p, AZ)["call"]["name"], "Katie Hobbs")
+
     def test_a_loose_fit_stands_only_beside_its_own_running_mate_and_leading_nothing(self):
         out = read("G-VI-2026", page("VI_table"), VI)
         self.assertEqual(out["call"]["name"], "Stacey E. Plaskett")
@@ -323,6 +336,16 @@ class TestMajorityLaws(unittest.TestCase):
         self.assertIn("an infobox alone never meets it", out["held"])
         self.assertNotIn(results.ELECTED, out["status"].values())
 
+    def test_the_adapter_asks_for_a_table_whatever_the_reader_upstream_says(self):
+        # Defence in depth (H1): were the Congress reader to read someone
+        # elected under a majority law with no November table behind it,
+        # this module still calls nobody.
+        elected = {"race": {"status": {"G-VI-2026:3": results.ELECTED}}, "call": "infobox"}
+        with mock.patch.object(results, "read_race", return_value=elected):
+            out = read("G-VI-2026", page("VI_infobox_only"), VI)
+        self.assertIsNone(out["call"])
+        self.assertIn("an infobox alone never meets it", out["held"])
+
     def test_a_runoff_comes_from_a_runoff_table_the_counts_send_them_to(self):
         before = read("G-GA-2026", ga2022(), GA2022, today=datetime.date(2026, 11, 29))
         self.assertIsNone(before["held"])
@@ -407,6 +430,8 @@ class TestTablesThatConcludeNothing(unittest.TestCase):
         self.assertIsNone(out["call"])
         self.assertTrue(out["refusedMarks"] or out["refusedRows"])
         self.assertNotIn(results.ELECTED, out["status"].values())
+        # It concludes nothing, said so: the race keeps its last read.
+        self.assertIn("was refused (rule 63)", out["held"])
 
     def test_a_vandals_nominee_beside_the_tickets_own_running_mate(self):
         p = page("AZ_ubl_ticket", [("{{ubl|[[Katie Hobbs]] (incumbent)|",
