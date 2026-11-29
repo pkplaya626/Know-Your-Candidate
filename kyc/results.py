@@ -363,10 +363,19 @@ def fetch_wikitext_titled(title):
     Columbia", and "2018 ... election in American Samoa" to "2018 American
     Samoan general election": quoted as asked, the seat fold named 21
     articles by titles they do not have. Raises as :func:`fetch_wikitext`."""
+    read = fetch_revision(title)
+    return read["text"], read["title"]
+
+
+def fetch_revision(title):
+    """``{"text", "title", "revid", "timestamp"}``: :func:`fetch_wikitext_titled`
+    with the revision the text is, for a reader whose cache records what each
+    read relied on (kyc/governor_results.py, rule 107). One request, the
+    same as theirs. Raises as :func:`fetch_wikitext`."""
     from .portraits import _get  # the backoff that honours Retry-After
 
     params = {
-        "action": "query", "prop": "revisions", "rvprop": "content",
+        "action": "query", "prop": "revisions", "rvprop": "content|ids|timestamp",
         "rvslots": "main", "titles": title, "redirects": "1",
         "format": "json", "formatversion": "2",
     }
@@ -375,7 +384,9 @@ def fetch_wikitext_titled(title):
     page = (payload.get("query", {}).get("pages") or [{}])[0]
     if page.get("missing") or "revisions" not in page:
         raise PageMissing(title)
-    return page["revisions"][0]["slots"]["main"]["content"], page.get("title") or title
+    revision = page["revisions"][0]
+    return {"text": revision["slots"]["main"]["content"], "title": page.get("title") or title,
+            "revid": revision.get("revid"), "timestamp": revision.get("timestamp")}
 
 
 # ------------------------------------------------------------------- parsing
@@ -2230,7 +2241,7 @@ _COUNTY_CONVENTION = re.compile(r"\bcounty\b.*\bconvention\b", re.I)
 
 def resolve_race(boxes, has_runoff=False, open_primary=False, runoff_held=True,
                  general_held=False, general_runoff=False, general_runoff_held=False,
-                 ranked_choice=False, late=None, called=None):
+                 ranked_choice=False, late=None, called=None, majority=False):
     """Who is still standing, from a race's results tables.
 
     *called* names a November winner a route other than a table's mark gives
@@ -2278,7 +2289,10 @@ def resolve_race(boxes, has_runoff=False, open_primary=False, runoff_held=True,
     the rest are DEFEATED. Where the count is by *ranked_choice* (Maine,
     Alaska), a marked winner is ELECTED only beside a majority of the votes
     in a November table that marks them: first choices are a lead, never a
-    win, until the rounds are tabulated.
+    win, until the rounds are tabulated. Where *majority* alone elects and no
+    runoff follows (Vermont's governor, whom the General Assembly elects where
+    nobody has one: kyc/election_law.py), a mark stands only beside a
+    majority, as under ranked choice.
     """
     if open_primary:
         boxes = _open_rounds(boxes, runoff_held)
@@ -2371,7 +2385,7 @@ def resolve_race(boxes, has_runoff=False, open_primary=False, runoff_held=True,
         # A seat won only by a majority - ranked choice (Maine, Alaska), or a
         # December runoff below one (Georgia) - is not decided by a mark on a
         # leader short of it.
-        needs_majority = ranked_choice or general_runoff
+        needs_majority = ranked_choice or general_runoff or majority
         if not general_tables:
             # The infobox route's call with no November table (infobox_call),
             # once refuse_marks has let it stand.
@@ -5078,20 +5092,24 @@ class RaceLaw:
     """
 
     def __init__(self, open_primary=False, runoff=None, runoff_held=False,
-                 general_runoff=None, general_runoff_held=False, ranked_choice=False):
+                 general_runoff=None, general_runoff_held=False, ranked_choice=False,
+                 majority=False):
         self.open_primary = bool(open_primary)
         self.runoff = runoff or None
         self.runoff_held = bool(runoff_held)
         self.general_runoff = general_runoff or None
         self.general_runoff_held = bool(general_runoff_held)
         self.ranked_choice = bool(ranked_choice)
+        # A majority that elects with no runoff behind it (Vermont's
+        # governor; kyc/election_law.py's MAJORITY_OR_LEGISLATURE).
+        self.majority = bool(majority)
 
     def kinds(self):
         """The keywords :func:`resolve_race` reads."""
         return dict(has_runoff=bool(self.runoff), open_primary=self.open_primary,
                     runoff_held=self.runoff_held, general_runoff=bool(self.general_runoff),
                     general_runoff_held=self.general_runoff_held,
-                    ranked_choice=self.ranked_choice)
+                    ranked_choice=self.ranked_choice, majority=self.majority)
 
     @property
     def late_round(self):
@@ -5111,7 +5129,9 @@ def race_law(state, office, slot, today):
                    runoff_held=bool(runoff) and runoff < today.isoformat(),
                    general_runoff=general[0] if general else None,
                    general_runoff_held=general_runoff_held(state, today, office),
-                   ranked_choice=election_law.ranked_choice(state, office))
+                   ranked_choice=election_law.ranked_choice(state, office),
+                   majority=election_law.elected_by(state, office)
+                   == election_law.MAJORITY_OR_LEGISLATURE)
 
 
 class NationalRoute:
