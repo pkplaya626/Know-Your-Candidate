@@ -616,10 +616,13 @@ def read_page(rid, page, people, today, log=print):
             holds.append(f"{law_name(code)} elects by a majority of every vote counted, and "
                          "no November table on the page gives a count: an infobox alone "
                          "never meets it")
-        elif majority and counts and abs(counts["share"] - 0.5) < results.CLOSE_MARGIN:
+        elif majority and counts and counts["share"] - 0.5 < results.CLOSE_MARGIN:
+            # A majority by less than CLOSE_MARGIN of every vote, or none: the
+            # majority gate's own reading is asked again here, so that no call
+            # under a majority law rests on the gates upstream alone (M6).
             holds.append(f"{person['name']}'s {100 * counts['share']:.2f}% of every vote the "
-                         f"table counts is within {100 * results.CLOSE_MARGIN:g} points of the "
-                         "majority the law asks for")
+                         f"table counts is not a majority by {100 * results.CLOSE_MARGIN:g} "
+                         "points, as the law asks for one")
         if not holds:
             out["call"] = dict({"id": person["id"], "name": person["name"],
                                 "party": person.get("party"), "route": read.get("call")},
@@ -637,23 +640,26 @@ def read_page(rid, page, people, today, log=print):
                              "is not sure")
             else:
                 out["runoff"] = {"ids": runoff, "date": law.general_runoff}
-    marked = [r for _t, table in tables for r in table
+    marked = [r["name"] for _t, table in tables for r in table
               if r.get("won") and not r.get("withdrawn") and not r.get("refused")]
-    if majority and not elected and not runoff and not holds and marked:
-        # A mark the majority gate would not let stand (rule 63's): say so,
-        # and why, rather than read it as a race with no result.
-        counts = _counts(tables, marked[0]["name"])
-        short = (f"{100 * counts['share']:.2f}% of every vote the table counts"
-                 if counts else "no count the table gives")
-        holds.append(f"the page marks {marked[0]['name']}, who holds {short}: "
-                     f"{law_name(code)} elects by a majority of every vote counted"
-                     + (", and the General Assembly elects where nobody has one"
-                        if election_law.elected_by(code, OFFICE)
-                        == election_law.MAJORITY_OR_LEGISLATURE else ""))
-    if majority and not elected and not runoff and not holds and _declares(infobox):
-        holds.append(f"the infobox declares a winner, and {law_name(code)} elects by a "
-                     "majority of every vote counted, which no November table on the page "
-                     "shows: an infobox alone never meets it")
+    declared = _declared(infobox)
+    named = marked[0] if marked else declared
+    if majority and not elected and not runoff and not holds and named:
+        # A mark or a declaration the majority gate would not let stand (rule
+        # 63's): say so, and why, rather than read it as a race with no result.
+        counts = _counts(tables, named)
+        how = "page marks" if marked else "page's infobox declares"
+        if counts:
+            holds.append(f"the {how} {named}, who holds {100 * counts['share']:.2f}% of "
+                         f"every vote the November table counts: {law_name(code)} elects by a "
+                         "majority of every vote counted"
+                         + (", and the General Assembly elects where nobody has one"
+                            if election_law.elected_by(code, OFFICE)
+                            == election_law.MAJORITY_OR_LEGISLATURE else ""))
+        else:
+            holds.append(f"the {how} {named}, and {law_name(code)} elects by a majority "
+                         "of every vote counted, which no November table on the page shows: an "
+                         "infobox alone never meets it")
     if holds:
         out["held"] = "; ".join(dict.fromkeys(holds))
         out["call"] = None
@@ -661,9 +667,12 @@ def read_page(rid, page, people, today, log=print):
     return out
 
 
-def _declares(infobox):
-    found = re.search(r"\|\s*after_election\s*=\s*([^|\n]*)", infobox or "")
-    return bool(found and results.clean_name(found.group(1)))
+def _declared(infobox):
+    """The name the infobox declares (``after_election``'s first line), as
+    written back: the list's name where the list's ticket fits it."""
+    rows = results.infobox_nominees(infobox or "")
+    return next((r["declared"] for r in rows if r.get("declared")
+                 and not results._PLACEHOLDER.match(r["declared"])), None)
 
 
 def _counts(tables, key):
@@ -878,7 +887,7 @@ def save_cache(cache, root="."):
 
 
 def build(root=".", today=None, fetch=None, fetch_office=None, log=print,
-          budget=None, only=None):
+          budget=None, only=None, people=None):
     """Read every race for governor (or *only* those ids) and return the
     cache: ``{"asOf", "races": {rid: record}, "unread": {rid: why}}``. A race
     whose page cannot be read, or that the *budget* (seconds) leaves unread,
@@ -890,7 +899,7 @@ def build(root=".", today=None, fetch=None, fetch_office=None, log=print,
     fetch_office = fetch_office or fetch_cnmi
     previous = load_cache(root) or {}
     last = previous.get("races") or {}
-    people = list_people(root)
+    people = people or list_people(root)
     rids = sorted(people, key=lambda rid: ((last.get(rid) or {}).get("read") or "", rid))
     if only:
         rids = [rid for rid in rids if rid in only]
