@@ -430,7 +430,8 @@ class TestGovernorRaces(unittest.TestCase):
         self.assertTrue(all(r["chamber"] == "Governor" for r in races))
         ga = people["G-GA-2026"]
         self.assertTrue(any(p["name"] == "Keisha Lance Bottoms" and p["party"] == "Democratic" for p in ga))
-        self.assertTrue(all(set(p) <= {"name", "party", "partyKey", "listed", "aliases", "writeIn"}
+        self.assertTrue(all(set(p) <= {"name", "party", "partyKey", "listed", "aliases", "writeIn",
+                                         "runningMate"}
                             for p in ga))
         # Every list's party words key as the list means them: Alaska's
         # "Registered Republican" is a Republican (PR #195 review).
