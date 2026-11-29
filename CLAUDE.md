@@ -31,7 +31,7 @@ congress_snapshot.json      ──┤
 data/fec_field.json         ──┤   (the FEC's 2026 candidate register)
 data/disclosures.json       ──┤
 data/primary_results.json   ──┤
-data/governor_results.json  ──┤   (who was elected governor, as each race's article and the CNMI Commission call it: governors; no page reads it yet)
+data/governor_results.json  ──┤   (who was elected governor, as each race's article and the CNMI Commission call it, each call checked against the office's count: governors; no page reads it yet)
 data/committees.json        ──┤   (committee rosters, with rank and title)
 data/campaigns.json         ──┤
 data/enrichment.json        ──┤
