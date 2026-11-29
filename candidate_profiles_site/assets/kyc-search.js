@@ -103,6 +103,25 @@
 
   function have(key) { return global[FILES[key][1]] !== undefined; }
   function gov() { return (global.kycStateGov || {}).states || {}; }
+  /** A place's record: a state's or a territory's, or the District's, which
+   *  the build keeps apart (kycStateGov.district): its own highest court,
+   *  the District of Columbia Court of Appeals, is there (rule 57). */
+  function placeRecord(code) {
+    var d = global.kycStateGov || {};
+    return (d.states || {})[code] || (d.district || {})[code];
+  }
+  /** The words a reader calls a place's own highest court by, without the
+   *  place: its short name ("tribunal supremo") and its whole name less the
+   *  place's words ("supreme court of the commonwealth"), as a query's rest
+   *  is read (trim), so the two are read alike. */
+  function ownCourtWords(court) {
+    var out = [];
+    if (court.short) out.push(phrase(trim(words(court.short))));
+    var ws = words(court.name);
+    var at = findState(ws, court.name);
+    if (at) out.push(phrase(trim(without(ws, at.at, at.len))));
+    return out.filter(Boolean);
+  }
   function fed() { return global.kycFederal || {}; }
   function index() { return global.kycSearch || {}; }
 
@@ -1245,13 +1264,22 @@
       return out;
     }
 
-    // A state's highest court.
+    // A state's highest court, or the District's or a territory's own
+    // (courts.OWN_COURTS, rule 57): by the words for any such court, by its
+    // own short name or its whole name ("Tribunal Supremo", "Supreme Court
+    // of the Commonwealth of the Northern Mariana Islands"), and with its
+    // chief or its members asked for after it.
     if (ctx.state) {
       var r = phrase(trim(ctx.rest));
+      var asked = r.replace(/ (?:chief justice|chief judge|chief|presiding judge|justices?|judges?|members)$/, "");
       var sc = /^(?:state )?(?:supreme court|high court|highest court|court of last resort|supreme judicial court|court of appeals|supreme court justices?|justices?|chief justice)$/.test(r);
-      if (sc) {
+      var ownAsked = have("stategov") && (placeRecord(ctx.state) || {}).court &&
+        placeRecord(ctx.state).court.own &&
+        (sc || ownCourtWords(placeRecord(ctx.state).court).indexOf(asked) !== -1 ||
+         /^(?:supreme court|high court|highest court|court of appeals)$/.test(asked));
+      if (sc || ownAsked) {
         if (!have("stategov")) { ctx.wants.push("stategov"); return out; }
-        var info = gov()[ctx.state];
+        var info = placeRecord(ctx.state);
         var hc = info && info.court;
         if (!hc || !hc.name) {
           out.push(block("courts", "", [row(link(statePage(ctx.state, "state-government"), KYC.stateName(ctx.state)),
@@ -1261,8 +1289,12 @@
         // What the state page says (kyc-stategov.js courtBlock): a court
         // whose roster could not be read is said so, and nothing about who
         // sits on it or who is chief (rules 19 and 57).
-        var chiefTitle = hc.word === "judges"
-          ? (/Criminal/.test(hc.name) ? "Presiding Judge" : "Chief Judge") : "Chief Justice";
+        // An own court's chief under the title its own roster gives them
+        // ("Jueza Presidenta"), never this site's translation (rule 75).
+        var chiefTitle = hc.own
+          ? ((hc.titles || {})[hc.chief] || hc.chiefTitle || "Chief Justice")
+          : hc.word === "judges"
+            ? (/Criminal/.test(hc.name) ? "Presiding Judge" : "Chief Judge") : "Chief Justice";
         var members = hc.members || [];
         var detail;
         if (hc.unreadable || !members.length) {
@@ -1270,18 +1302,24 @@
             ", so its members are not listed here.";
         } else if (/chief|presiding/.test(r)) {
           detail = hc.chief ? chiefTitle + ": " + hc.chief + ", as the court’s roster names its chief."
-            : "The court’s roster, as read, lists no " + chiefTitle.toLowerCase() + ".";
+            : "The court’s roster, as read, lists no " + (hc.own && hc.chiefTitle ? hc.chiefTitle
+              : chiefTitle).toLowerCase() + ".";
         } else {
           var short = (hc.seats || 0) - members.length;
           detail = plural(members.length, "member", "members") + " listed by the court" +
             (hc.seats ? ", of " + hc.seats + " seats" + (short > 0 ? "; " + short + " with nobody listed" : "") : "") + ".";
         }
         var typedName = r.replace(/^state /, "");
-        var otherName = /^(?:supreme court|court of appeals|supreme judicial court)$/.test(typedName) &&
+        // A state's: a court called what was typed that is not its highest
+        // is a lower one. An own court is asked for by its own words, and is
+        // never a federal court (the federal courts there have pages of
+        // their own).
+        var otherName = !hc.own && /^(?:supreme court|court of appeals|supreme judicial court)$/.test(typedName) &&
           phrase(words(hc.name)) !== typedName;
-        out.push(block("courts", "", [row(link(statePage(ctx.state, "state-government"),
+        out.push(block("courts", "", [row(link(statePage(ctx.state, hc.own ? "highest-court" : "state-government"),
           PlaceOwn(ctx.state) + " highest court, the " + hc.name), esc(detail))],
-          { note: otherName ? esc(PlaceOwn(ctx.state) + " highest court is its " + hc.name + ". A court " +
+          { note: hc.own ? esc("It is " + placeOwn(ctx.state) + " own court, not a federal court.")
+            : otherName ? esc(PlaceOwn(ctx.state) + " highest court is its " + hc.name + ". A court " +
             "called what you typed, if " + placeWords(ctx.state) + " has one, is a lower court this site " +
             "does not cover.") : "" }));
         return out;
@@ -1385,11 +1423,17 @@
         // Virgin Islands and the District the note said "own highest court
         // is on its state page" over a page that names no court, and
         // called each a state (rules 19 and 75).
-        var own = (gov()[ctx.state] || {}).court;
+        var own = (placeRecord(ctx.state) || {}).court;
         out.push(block("courts", "Federal courts for " + placeWords(ctx.state), here.map(courtRow), {
           note: esc("Each court’s page lists its judges. ") + (own && own.name
-            ? esc(PlaceOwn(ctx.state) + " own highest court is on ") +
-              link(statePage(ctx.state, "state-government"), isState(ctx.state) ? "its state page" : "its page") + "."
+            // The District's or a territory's own court is named, and
+            // linked at its block (courts.OWN_COURTS, rule 57); a state's
+            // is on its state page.
+            ? (own.own
+              ? esc(PlaceOwn(ctx.state) + " own highest court, the " + own.name + ", is on ") +
+                link(statePage(ctx.state, "highest-court"), "its page") + "."
+              : esc(PlaceOwn(ctx.state) + " own highest court is on ") +
+                link(statePage(ctx.state, "state-government"), isState(ctx.state) ? "its state page" : "its page") + ".")
             : esc("This site names no members of " + placeOwn(ctx.state) + " own highest court.")) }));
       }
       return out;
