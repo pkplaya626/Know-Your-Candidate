@@ -197,6 +197,22 @@ def _fits_person(name, person):
     return fits(name, person["name"]) or any(fits(name, f) for f in person["forms"])
 
 
+def list_problems(people):
+    """Why a list's own names cannot be told apart by :func:`fits` (rule 25's
+    look-alikes, a race's own): a nominee's name that fits another ticket's
+    nominee or running mate. Any such pair holds the race: the reader could
+    not say which of them a row names."""
+    out = []
+    for person in people:
+        for other in people:
+            if other is person:
+                continue
+            for name in [other["name"]] + ([other["mate"]] if other.get("mate") else []):
+                if fits(person["name"], name) or fits(name, person["name"]):
+                    out.append(f"the list's {person['name']!r} and {name!r} fit each other")
+    return sorted(set(out))
+
+
 class Hold(Exception):
     """A row this module cannot tie to the list, and must not leave to a
     looser test: the race concludes nothing."""
@@ -324,7 +340,11 @@ def general_section(text):
         # A table titled as another race is that race's: on election night
         # Alaska's article held "2026 Alaska's at-large congressional
         # district election" where its own table was to go (rev. 1383728713).
-        if results._stage(title) == "general" and _GOVERNOR_TITLE.search(title):
+        stage = results._stage(title)
+        # The November table, and a general runoff's (a runoff table naming
+        # no party: Georgia's December round, rule 63's way).
+        november = stage == "general" or (stage == "runoff" and results._unpartisan_runoff(title))
+        if november and _GOVERNOR_TITLE.search(title):
             boxes.append(match.group(0))
             first = match.start() if first is None else first
     prose = ""
@@ -547,7 +567,7 @@ def read_page(rid, page, people, today, log=print):
     law = law_of(code, today)
     majority = election_law.needs_majority(code, OFFICE)
     infobox, boxes, prose = general_section(page["text"])
-    holds, rows, written = [], [], []
+    holds, rows, written = list(list_problems(people)), [], []
     for box in boxes:
         box, read, why = read_rows(box, people)
         written.append(box)
@@ -586,7 +606,12 @@ def read_page(rid, page, people, today, log=print):
         holds.append(f"{len(elected)} people read as elected")
     if elected and not holds:
         person = by_id[elected[0]]
-        counts = _counts(tables, person["key"])
+        # The round that decided it: a December runoff's own table where the
+        # runoff decided the race (``decidedIn``), else November's.
+        late = bool((race.get("decidedIn") or {}).get("ids"))
+        ordered = sorted(tables, key=lambda t: (results._stage(results._clean_title(t[0]))
+                                                != ("runoff" if late else "general")))
+        counts = _counts(ordered, person["key"])
         if majority and not counts:
             holds.append(f"{law_name(code)} elects by a majority of every vote counted, and "
                          "no November table on the page gives a count: an infobox alone "
@@ -612,6 +637,19 @@ def read_page(rid, page, people, today, log=print):
                              "is not sure")
             else:
                 out["runoff"] = {"ids": runoff, "date": law.general_runoff}
+    marked = [r for _t, table in tables for r in table
+              if r.get("won") and not r.get("withdrawn") and not r.get("refused")]
+    if majority and not elected and not runoff and not holds and marked:
+        # A mark the majority gate would not let stand (rule 63's): say so,
+        # and why, rather than read it as a race with no result.
+        counts = _counts(tables, marked[0]["name"])
+        short = (f"{100 * counts['share']:.2f}% of every vote the table counts"
+                 if counts else "no count the table gives")
+        holds.append(f"the page marks {marked[0]['name']}, who holds {short}: "
+                     f"{law_name(code)} elects by a majority of every vote counted"
+                     + (", and the General Assembly elects where nobody has one"
+                        if election_law.elected_by(code, OFFICE)
+                        == election_law.MAJORITY_OR_LEGISLATURE else ""))
     if majority and not elected and not runoff and not holds and _declares(infobox):
         holds.append(f"the infobox declares a winner, and {law_name(code)} elects by a "
                      "majority of every vote counted, which no November table on the page "
@@ -666,8 +704,12 @@ def read_cnmi(page, people):
     flat = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)))
     heading = _first(r'<h2[^>]*class="[^"]*er-section-heading[^"]*"[^>]*>(.*?)</h2>', text)
     date = _first(r'<div[^>]*class="[^"]*er-section-heading__date[^"]*"[^>]*>(.*?)</div>', text)
-    banner = _first(r"((?:General|Run-Off) Election (?:results|ballots)[^.<]{0,160}(?:\.|$))",
-                    flat, flags=re.I)
+    # The page's own line on its count: the longest it gives ("Run-Off
+    # Election ballots are currently being counted - Awaiting ABS ballots
+    # due by December 4."), never a guess at it.
+    lines = re.findall(r"((?:General|Run-Off) Election (?:results|ballots)[^.<]{0,160}\.?)",
+                       flat, flags=re.I)
+    banner = max(lines, key=len).strip() if lines else None
     out = {"heading": heading, "date": date, "banner": banner, "counted": None,
            "tickets": [], "call": None, "runoff": None, "held": None}
     start = re.search(r'<h2[^>]*class="er-office__title"[^>]*>\s*Governor/Lt\.? Governor\s*</h2>',
