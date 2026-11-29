@@ -1271,11 +1271,11 @@
     // chief or its members asked for after it.
     if (ctx.state) {
       var r = phrase(trim(ctx.rest));
-      var asked = r.replace(/ (?:chief justice|chief judge|chief|presiding judge|justices?|judges?|members)$/, "");
+      var asked = r.replace(/(?:^| )(?:chief justice|chief judge|chief|presiding judge|justices?|judges?|members)$/, "");
       var sc = /^(?:state )?(?:supreme court|high court|highest court|court of last resort|supreme judicial court|court of appeals|supreme court justices?|justices?|chief justice)$/.test(r);
       var ownAsked = have("stategov") && (placeRecord(ctx.state) || {}).court &&
         placeRecord(ctx.state).court.own &&
-        (sc || ownCourtWords(placeRecord(ctx.state).court).indexOf(asked) !== -1 ||
+        (sc || asked === "" || ownCourtWords(placeRecord(ctx.state).court).indexOf(asked) !== -1 ||
          /^(?:supreme court|high court|highest court|court of appeals)$/.test(asked));
       if (sc || ownAsked) {
         if (!have("stategov")) { ctx.wants.push("stategov"); return out; }
@@ -1314,14 +1314,17 @@
         // is a lower one. An own court is asked for by its own words, and is
         // never a federal court (the federal courts there have pages of
         // their own).
-        var otherName = !hc.own && /^(?:supreme court|court of appeals|supreme judicial court)$/.test(typedName) &&
-          phrase(words(hc.name)) !== typedName;
+        var generic = /^(?:supreme court|court of appeals|supreme judicial court)$/.test(typedName);
+        var otherName = generic && (hc.own ? ownCourtWords(hc).indexOf(typedName) === -1
+          : phrase(words(hc.name)) !== typedName);
+        var lower = otherName ? PlaceOwn(ctx.state) + " highest court is its " + hc.name + ". A court " +
+          "called what you typed, if " + placeWords(ctx.state) + " has one, is a lower court this site " +
+          "does not cover." : "";
         out.push(block("courts", "", [row(link(statePage(ctx.state, hc.own ? "highest-court" : "state-government"),
           PlaceOwn(ctx.state) + " highest court, the " + hc.name), esc(detail))],
-          { note: hc.own ? esc("It is " + placeOwn(ctx.state) + " own court, not a federal court.")
-            : otherName ? esc(PlaceOwn(ctx.state) + " highest court is its " + hc.name + ". A court " +
-            "called what you typed, if " + placeWords(ctx.state) + " has one, is a lower court this site " +
-            "does not cover.") : "" }));
+          { note: hc.own ? esc(lower ? lower + " The " + hc.name + " is " + placeOwn(ctx.state) +
+              " own court, not a federal court." : "It is " + placeOwn(ctx.state) + " own court, not a federal court.")
+            : esc(lower) }));
         return out;
       }
     }

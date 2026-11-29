@@ -544,7 +544,11 @@ class TestCommitted(unittest.TestCase):
 
     def test_every_roster_fits_its_court(self):
         for code, court in courts.load_cache(ROOT)["courts"].items():
-            self.assertLessEqual(court["listed"], court["seats"], code)
+            # A court whose seats no source counts (seats 0: the Northern
+            # Mariana Islands' constitution sets only a minimum) has no count
+            # to exceed.
+            if court["seats"]:
+                self.assertLessEqual(court["listed"], court["seats"], code)
             self.assertEqual(court["listed"], len(court["members"]), code)
             self.assertTrue(not court["chief"] or court["chief"] in court["members"], code)
 
@@ -600,7 +604,8 @@ class TestOwnCourts(unittest.TestCase):
                 self.assertEqual((got["chief"], got["listed"]), (chief, listed))
                 self.assertEqual(got["titles"][chief], chief_title)
                 self.assertEqual({t for n, t in got["titles"].items() if n != chief}, others)
-                self.assertLessEqual(got["listed"], courts.seats_of(code))
+                if courts.seats_of(code):
+                    self.assertLessEqual(got["listed"], courts.seats_of(code))
 
     def test_the_districts_senior_judges_are_not_among_its_nine(self):
         # "The court is assisted by a number of senior judges": their table
@@ -625,6 +630,31 @@ class TestOwnCourts(unittest.TestCase):
                 self.read("GU")
         finally:
             courts.OWN_COURTS["GU"]["seats"] = saved
+
+    def test_a_member_card_in_another_shape_concludes_nothing(self):
+        # Each recipe that can, guards every member's card ("every", rule 57):
+        # read past, one card drawn otherwise left the court "2 of 3 seats;
+        # 1 with nobody listed by the court" (the review of the branch).
+        changed = {
+            "GU": ("<p><em>Chief Justice</em>", "<p><strong>Chief Justice</strong>"),
+            "MP": ("ASSOCIATE JUSTICE", "ASSOCIATE JUSTICE PRO TEMPORE"),
+            "DC": ('">Beckwith, Corinne A.</a>', '"><span>Beckwith, Corinne A.</span></a>'),
+        }
+        for code, (old, new) in changed.items():
+            with self.subTest(code=code):
+                page = self.page(code)
+                self.assertIn(old, page)
+                with self.assertRaisesRegex(courts.CourtsError, "does not read as a name"):
+                    self.read(code, page=page.replace(old, new, 1))
+
+    def test_a_court_no_source_counts_is_read_with_no_count(self):
+        # The Northern Mariana Islands' constitution sets "a chief justice and
+        # at least two associate justices" and lets the Legislature add more:
+        # no count, so none is shown and no number of members is refused.
+        self.assertEqual(courts.seats_of("MP"), 0)
+        self.assertNotIn("seatsFrom", courts.OWN_COURTS["MP"])
+        got = self.read("MP")
+        self.assertEqual((got["listed"], got["seats"]), (3, 0))
 
     def test_no_photograph_is_read_for_them(self):
         pages = {}

@@ -404,6 +404,9 @@ COURTS = {
              "title": "Associate Judge"},
         ],
         "item": r"<td[^>]*\bviews-field-title\b[^>]*>\s*(?:<a[^>]*>)?(?P<name>[^<]+)",
+        # Every name cell must read as a name (the review of the branch: a
+        # cell in another shape read 8 of 9 judges, unremarked).
+        "every": r"<td[^>]*\bviews-field-title\b[^>]*>(?:(?!</td>)[\s\S])*?</td>",
         "titles": r"Chief Judge|Associate Judge",
         "photos": False,
     },
@@ -413,6 +416,9 @@ COURTS = {
         "url": "https://guamcourts.gov/courts-council/supreme-court/justices",
         "section": [r"<h2>\s*Current Justices\s*</h2>", r"<h2>\s*Previous Justices\s*</h2>"],
         "item": r"<h4>\s*<a[^>]*>(?P<name>[^<]+)</a>\s*</h4>\s*<p>\s*<em>(?P<title>[^<]+)</em>",
+        # Every justice's heading, with or without its title as the recipe
+        # reads it (a card whose title is not in <em> read 2 of 3).
+        "every": r"<h4>\s*<a[^>]*>[^<]+</a>\s*</h4>(?:\s*<p>\s*<em>[^<]*</em>)?",
         "titles": r"Chief Justice|Associate Justice",
         "photos": False,
     },
@@ -422,6 +428,10 @@ COURTS = {
         "url": "https://www.nmijudiciary.gov/justices",
         "item": r"<h6[^>]*>\s*(?:<span[^>]*>)?(?P<name>[^<]+?)(?:</span>)?\s*</h6>(?:(?!<h6).)*?"
                 r"<h6[^>]*>\s*(?:<span[^>]*>)?(?P<title>[^<]*JUSTICE)(?:</span>)?\s*</h6>",
+        # Every name heading and the title heading after it that speaks of a
+        # justice ("ASSOCIATE JUSTICE PRO TEMPORE" read 2 of 3).
+        "every": (r"<h6[^>]*>(?:(?!</h6>)[\s\S])*?</h6>(?:(?!<h6)[\s\S])*?"
+                  r"<h6[^>]*>(?:(?!</h6>)[\s\S])*?JUSTICE(?:(?!</h6>)[\s\S])*?</h6>"),
         "titles": r"Chief Justice|Associate Justice",
         "photos": False,
     },
@@ -476,16 +486,14 @@ OWN_COURTS = {
     "MP": {
         "name": "Supreme Court of the Commonwealth of the Northern Mariana Islands",
         "short": "Supreme Court",
-        "word": "justices", "chiefTitle": "Chief Justice", "seats": 3,
-        # The Commonwealth Law Revision Commission's text. "At least two":
-        # the court's roster lists three, and a fourth name would be refused
-        # until a person reads the law that added a seat.
-        "seatsFrom": ("N.M.I. Const. art. IV, § 3",
-                      "https://cnmilaw.gov/constitution",
-                      "The supreme court shall consist of a chief justice and at least two "
-                      "associate justices. The Legislature may increase the number of justices "
-                      "when necessary.",
-                      "2026-11-15"),
+        # No count: the constitution (N.M.I. Const. art. IV, s. 3, at
+        # cnmilaw.gov, read 2026-11-15) says "a chief justice and at least two
+        # associate justices. The Legislature may increase the number of
+        # justices when necessary", a minimum, and no statute that fixes the
+        # number was read here. Shown "3 seats", it gave the page a count the
+        # quote does not (the review of the branch, 2026-11-29): the page
+        # says how many the court lists, until a person reads the law.
+        "word": "justices", "chiefTitle": "Chief Justice", "seats": 0,
     },
     "PR": {
         "name": "Tribunal Supremo de Puerto Rico", "short": "Tribunal Supremo",
@@ -927,7 +935,7 @@ def read_court(code, recipe, seats, page=None, pages=None):
         raise CourtsError(str(exc) if str(exc).startswith(f"{code}:") else f"{code}: {exc}") from exc
     if not members:
         raise CourtsError(f"{code}: no members read from {recipe['url']}")
-    if len(members) > seats:
+    if seats and len(members) > seats:
         raise CourtsError(f"{code}: {len(members)} members read for {seats} seats")
     chiefs = [n for n, chief, _ in members if chief]
     if len(chiefs) > 1:

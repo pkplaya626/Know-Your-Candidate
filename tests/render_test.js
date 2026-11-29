@@ -15017,6 +15017,20 @@ async function testOwnCourts() {
     }
     await ask("DC Circuit");
     const dcCircuit = [text(), hrefs()];
+    // Another court's name typed with the place is a lower court, beside the
+    // place's own (its review: "Puerto Rico court of appeals" named the
+    // Tribunal Supremo alone), and the chief asked for with nothing between
+    // ("DC chief judge" had no answer).
+    const lowerSaid = {}, chiefSaid = {};
+    for (const c of all) {
+      const court = record(window, c).court;
+      if (!/^court of appeals$/i.test(court.short)) {
+        await ask(KYC.matchName(c) + " court of appeals");
+        lowerSaid[c] = text();
+      }
+      await ask(KYC.matchName(c) + " chief " + (court.word === "judges" ? "judge" : "justice"));
+      chiefSaid[c] = text();
+    }
     // Made here: the same places with no court in the record, and with one unread.
     const gone = {};
     const madeUnread = {};
@@ -15075,6 +15089,25 @@ async function testOwnCourts() {
       check("a federal court there, asked for by its own name, is its own page and never the place's own court",
         Object.keys(federal).length > 0 && confused.length === 0,
         confused.map((id) => id + ": " + federal[id][0].slice(0, 120) + " " + federal[id][1].join(" ")).join(" || "));
+      const notLower = Object.keys(lowerSaid).filter((c) => {
+        const court = record(window, c).court;
+        const t = lowerSaid[c];
+        return t.indexOf(KYC.possessive(KYC.placeStart(c), "’") + " highest court is its " + court.name + ".") === -1 ||
+          t.indexOf("is a lower court this site does not cover.") === -1 ||
+          t.indexOf("The " + court.name + " is " + KYC.possessive(KYC.placeWords(c), "’") + " own court, not a federal court.") === -1;
+      });
+      check("another court's name typed with the place is a lower court, beside the place's own court",
+        Object.keys(lowerSaid).length > 0 && notLower.length === 0,
+        notLower.map((c) => c + ": " + lowerSaid[c].slice(0, 200)).join(" || ") || Object.keys(lowerSaid).join(" "));
+      const noChief = Object.keys(chiefSaid).filter((c) => {
+        const court = record(window, c).court;
+        if (court.unreadable || !(court.members || []).length) return chiefSaid[c].indexOf("so its members are not listed here.") === -1;
+        const title = (court.titles || {})[court.chief] || court.chiefTitle;
+        return court.chief ? chiefSaid[c].indexOf(title + ": " + court.chief + ", as the court’s roster names its chief.") === -1
+          : chiefSaid[c].indexOf("lists no " + court.chiefTitle.toLowerCase()) === -1;
+      });
+      check("the chief asked for with the place alone ('DC chief judge') is the court's own chief, in its own title",
+        noChief.length === 0, noChief.map((c) => c + ": " + chiefSaid[c].slice(0, 200)).join(" || "));
       check("'DC Circuit' is the federal court of appeals, never the District of Columbia Court of Appeals",
         dcCircuit[1].indexOf("courts/cadc.html") !== -1 && !dcCircuit[1].some((h) => /states\/dc\.html/.test(h)) &&
         !/District of Columbia Court of Appeals/.test(dcCircuit[0].replace(/U\.S\. Court of Appeals for the District of Columbia Circuit/g, "")),

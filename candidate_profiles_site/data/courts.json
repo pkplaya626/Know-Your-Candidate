@@ -332,7 +332,7 @@
     "Stuart G. Nash",
     "Vijay Shanker"
    ],
-   "read": "2026-11-27",
+   "read": "2026-11-29",
    "seats": 9,
    "titles": {
     "Anna Blackburne-Rigsby": "Chief Judge",
@@ -556,7 +556,7 @@
     "Robert J. Torres Jr.",
     "F. Philip Carbullido"
    ],
-   "read": "2026-11-27",
+   "read": "2026-11-29",
    "seats": 3,
    "titles": {
     "F. Philip Carbullido": "Associate Justice",
@@ -1244,8 +1244,8 @@
     "Alexandro C. Castro",
     "Roberto C. Naraja"
    ],
-   "read": "2026-11-27",
-   "seats": 3,
+   "read": "2026-11-29",
+   "seats": 0,
    "titles": {
     "Alexandro C. Castro": "Chief Justice",
     "John A. Manglona": "Associate Justice",
@@ -2032,7 +2032,7 @@
     "Camille Rivera Pérez",
     "Raúl Arnaldo Candelario López"
    ],
-   "read": "2026-11-27",
+   "read": "2026-11-29",
    "seats": 9,
    "titles": {
     "Camille Rivera Pérez": "Jueza Asociada",
@@ -2625,7 +2625,7 @@
     "Harold W.L. Willocks",
     "Denise M. Francois"
    ],
-   "read": "2026-11-27",
+   "read": "2026-11-29",
    "seats": 5,
    "titles": {
     "Denise M. Francois": "Associate Justice",
@@ -2939,5 +2939,5 @@
    "url": "https://www.wyocourts.gov/supreme-court/"
   }
  },
- "fetched": "2026-11-28T17:59:06+00:00"
+ "fetched": "2026-11-29T10:20:18+00:00"
 }
