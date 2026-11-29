@@ -233,7 +233,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3662 tests, no dependencies
+python -m unittest discover tests             # 3715 tests, no dependencies
 npm install && npm test                       # 5363 real-DOM checks (needs jsdom)
 ```
 
@@ -5014,30 +5014,35 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     failed.
 
 107. **Who was elected governor is read as Congress's results are, against
-    the election office's list, under the office's own law, and a call no
-    one has checked against a second report waits.** From the day after
+    the election office's list, under the office's own law, and a call not
+    checked against the jurisdiction's own count waits.** From the day after
     Election Day every surface said "this site names no state winner" over
     39 races whose results were published, and the owner asked for the
-    governors-elect on the map. Phase 1a reads them, and no page shows them
-    yet: `kyc/governor_results.py` writes `data/governor_results.json` (the
-    page, its revision and timestamp, the rows read, the call and its route
-    or why the race was held, refused marks and rows, the day read), and
-    phase 1b's pages will read that cache alone. It is an adapter onto
-    `results.read_race`, never a second reader (rule 12): every gate of
-    rule 63 stands as it is. What a governor's race needs first:
+    governors-elect on the map. Phase 1a reads them, and no page reads what
+    it reads yet: `kyc/governor_results.py` writes `data/governor_results.json`
+    (each race's article, its revision and timestamp, the rows read, the call
+    and its route or why the race was held, refused marks and rows, the
+    Commission's read for the Northern Mariana Islands, the day read), and
+    phase 1b's pages, cards, overlays, share pages and map are to read that
+    cache alone. It is an adapter onto `results.read_race`, never a second
+    reader (rule 12): every gate of rule 63 stands as it is. What a
+    governor's race needs first:
     - **The office's law, keyed on (state, "G")** (`kyc/election_law.py`),
-      each provision quoted from the jurisdiction's own publication as this
-      project read it on 2026-11-29: Georgia (O.C.G.A. 21-2-501, December
-      1), Guam (48 U.S.C. 1422) and the Virgin Islands (48 U.S.C. 1591,
-      November 17), the Northern Mariana Islands (1 CMC 6509, the
-      Commission's November 20) by a majority or a runoff, each runoff day
-      held to `data/voting_dates.json` (rule 84); Vermont by a majority or
-      else the General Assembly (Vt. Const. ch. II, s. 47; `RaceLaw`'s
-      `majority`); Alaska by ranked choice (AS 15.15.350); Maine's governor
-      by plurality - its ranked choice is Congress's - its provision unopened
-      (its hosts refused the TLS handshake) and so unquoted. Congress's views
-      by state and `runoff_days` stay Congress's: the share pages' status
-      table asks them.
+      each provision quoted as read: Guam (48 U.S.C. 1422) and the Virgin
+      Islands (48 U.S.C. 1591), by a majority or a runoff on November 17,
+      read on uscode.house.gov on 2026-11-29; the Northern Mariana Islands
+      (1 CMC 6509, the Commission's November 20), read on cnmilaw.gov that
+      day; Georgia by the general election statute Congress's entries quote
+      (O.C.G.A. 21-2-501, December 1), its constitution's paragraph for the
+      governor unopened (Cloudflare's challenge), each runoff day held to
+      `data/voting_dates.json` (rule 84); Vermont by a majority or else the
+      General Assembly (Vt. Const. ch. II, s. 47); Alaska by ranked choice
+      (AS 15.15.350), a first-choice majority of every vote counted being a
+      first-round win; Maine's governor by plurality - its ranked choice is
+      Congress's and its primaries' - Me. Const. art. V, pt. 1, s. 3
+      unopened (its hosts refused the TLS handshake) and so unquoted.
+      Congress's views by state and `runoff_days` stay Congress's: the share
+      pages' status table asks them.
     - **The people are the list** (`odds.governor_races`, rule 91), one id
       per ticket (`G-<ST>-2026:<n>`), its running mate apart from its name
       forms (`runningMate`). Nineteen tables write a ticket `{{ubl|...}}`,
@@ -5058,42 +5063,58 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       the Congress reader reads it; a stranger's under its own, so a
       vandal's mark is refused as rule 63 refuses one.
     - **What concludes nothing** (rule 8; the race keeps its last read's
-      call, said kept and from which day): a table read in part (rows with a
-      count outnumber the rows read, M9); printed shares that disagree with
-      the counts over every vote the table counts by more than 0.1 points
-      (New Hampshire's revision of 2026-11-16 put 632,398, the named rows'
-      sum, on its write-in line and halved every share); a table titled as
-      another race (Alaska's article held its at-large House table on
-      election night); under a majority law, a call on an infobox alone
-      (H1: the Virgin Islands' article of 2026-11-06 had no table), a
-      majority by less than `CLOSE_MARGIN` of every vote, a runoff whose
-      leader is within it of half (M6), and a mark or a declaration short of
-      a majority, said with its share; a refused mark or a refused marked
-      row. A runoff is a runoff table the counts send the two to, never
-      inferred from a first round on the page.
+      call, said kept and from which day, only while that call is still
+      checked): a table read in part (rows with a count outnumber the rows
+      read, M9); printed shares that disagree with the counts over every
+      vote the table counts by more than 0.1 points (New Hampshire's
+      revision of 2026-11-16 put 632,398, the named rows' sum, on its
+      write-in line and halved every share); a table titled as another race
+      (Alaska's article held its at-large House table on election night);
+      under a majority law, a call on an infobox alone (H1: the Virgin
+      Islands' article of 2026-11-06 had no table), a majority by less than
+      `CLOSE_MARGIN` of every vote, a runoff whose leader is within it of
+      half (M6), and a mark or a declaration short of a majority, said with
+      its share; a refused mark or a refused marked row; an article that
+      cannot be read (`unread`: Guam's was moved to "2026 Guamanian
+      gubernatorial election" on 2026-11-29 and its old title, the one
+      `odds.governor_page_title` builds, left a redirect to itself). A
+      runoff is a runoff table the counts send the two to, never inferred
+      from a first round on the page.
     - **The Northern Mariana Islands are the Commission's page's alone**
       (H2): a round it calls unofficial, or still being counted, concludes
       nothing, and the Wikipedia table is never taken. On 2026-11-29 it read
       "UNOFFICIAL RUN-OFF ELECTION RESULTS ... Awaiting ABS ballots due by
       December 4", and the race is held.
-    - **A call is written only once checked**: `overrides.GOVERNOR_CALLS_CHECKED`
-      names, for each race, the list's name as called, the route, the day,
-      who checked (an agent's check says so: rule 105) and each second
-      report in its own words; a call it does not hold, of another person or
-      by another route, is held "not checked". On 2026-11-29 the reader
-      called 38 races; 36 were checked against MultiState's state-by-state
-      table (dated November 19, 2026), California's against its Secretary of
-      State's returns too and Kansas's against the AP's call as NPR reported
-      it; Guam's and the Virgin Islands' calls, under majority laws with no
-      second report of the base, are held "not checked".
-    Its own command (`governors`) and refresh step - `continue-on-error`,
-    Python as the step's own process, a budget, in a results-only run too
-    (the critique's M8, rule 78) - never touch `primary_results.json`.
-    `validate` warns of held races, unchecked calls, refused marks, unread
-    and stale reads and a check no call names, never an error. The tests read
-    saved revisions of real races (`tests/fixtures/governors/`, each naming
-    its revision) and make the rest from them; each safeguard was undone in
-    turn and a test failed.
+    - **A call is written only once checked against the jurisdiction's own
+      results**: `overrides.GOVERNOR_CALLS_CHECKED` names, for each race, the
+      list's name as called, the route, the day, who checked (an agent's
+      check says so, rule 105) and each report beside it, of its kind, in
+      its own words. Only an `office` report - the election office's results
+      page, count or certification, opened as this project - checks a call
+      (`governor_results.unchecked_why`): MultiState's state-by-state table
+      is a compilation (rule 50) and a news report a news report (rule 102),
+      each a lead kept beside the check. A call the table does not hold, of
+      another person or by another route, or beside leads alone, is held
+      "not checked". The first draft checked 36 calls against MultiState
+      alone, and Kansas's against a web search's summary of a news report it
+      never opened. On 2026-11-29 the reader called 37 races: 13 are
+      checked against the office's own count (Alaska's official summary,
+      California's returns, Hawaii's summary file, Massachusetts' PD43+,
+      Maryland's, Nebraska's, New Mexico's, Oregon's and South Dakota's
+      results pages, South Carolina's results file and certification,
+      Vermont's canvass, Wyoming's official summary, the Virgin Islands'
+      certification) and written; 24 rest on MultiState alone (Kansas also
+      on NPR's report) and are held "not checked", their offices' pages
+      refusing a script, drawn by one, or not yet found; Guam's official
+      summary is recorded for the day its article is read again.
+    Its own command (`governors`) and refresh step - after Congress's
+    results step, `continue-on-error`, Python as the step's own process, a
+    budget, in a results-only run too (the critique's M8, rule 78) - never
+    touch `primary_results.json`. `validate` warns of held races, unchecked
+    calls, refused marks, unread and stale reads and a check no cached call
+    names, never an error. The tests read saved revisions of real races
+    (`tests/fixtures/governors/`, each naming its revision) and make the rest
+    from them; each safeguard was undone in turn and a test failed.
 
 ## District maps
 
