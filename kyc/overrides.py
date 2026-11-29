@@ -4335,6 +4335,336 @@ LOCAL_MEASURE_SOURCES = {
 # word" only where a person read it (rule 105) - and each report it was
 # checked against: its source, address and the words it gives.
 GOVERNOR_CALLS_CHECKED = {
+    "G-AK-2026": {
+        "name": "Jonathan S. “JKT” Kreiss-Tomkins", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Alaska | Jonathan Kreiss-Tomkins | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-AL-2026": {
+        "name": "Tommy Tuberville", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Alabama | Tommy Tuberville | R | Republican hold"},
+        ],
+    },
+    "G-AR-2026": {
+        "name": "Sarah Huckabee Sanders", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Arkansas | Sarah Huckabee Sanders | R | Republican hold"},
+        ],
+    },
+    "G-AZ-2026": {
+        "name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Arizona | Katie Hobbs | D | Democratic hold"},
+        ],
+    },
+    "G-CA-2026": {
+        "name": "Xavier Becerra", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "California | Xavier Becerra | D | Democratic hold"},
+            {"source": "California Secretary of State, Governor - Statewide Results (its returns API, as its results page reads it), read 2026-11-29 as this project",
+             "url": "https://api.sos.ca.gov/returns/governor",
+             "words": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"; \"Xavier Becerra\", \"Dem\", \"8,740,865\", \"65.7\"; \"Steve Hilton\", \"Rep\", \"4,571,086\", \"34.3\" (unofficial: California counts until it certifies)"},
+        ],
+    },
+    "G-CO-2026": {
+        "name": "Phil Weiser", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Colorado | Phil Weiser | D | Democratic hold"},
+        ],
+    },
+    "G-CT-2026": {
+        "name": "Ned Lamont", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Connecticut | Ned Lamont | D | Democratic hold"},
+        ],
+    },
+    "G-FL-2026": {
+        "name": "Byron Donalds", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Florida | Byron Donalds | R | Republican hold"},
+        ],
+    },
+    "G-GA-2026": {
+        "name": "Keisha Lance Bottoms", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Georgia | Keisha Lance Bottoms | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-HI-2026": {
+        "name": "Josh Green", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Hawaii | Josh Green | D | Democratic hold"},
+        ],
+    },
+    "G-IA-2026": {
+        "name": "Rob Sand", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Iowa | Rob Sand | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-ID-2026": {
+        "name": "Brad Little", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Idaho | Brad Little | R | Republican hold"},
+        ],
+    },
+    "G-IL-2026": {
+        "name": "JB Pritzker", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Illinois | JB Pritzker | D | Democratic hold"},
+        ],
+    },
+    "G-KS-2026": {
+        "name": "Cindy Holscher", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Kansas | Cindy Holscher | D | Democratic hold"},
+            {"source": "OPB (NPR), \"Cindy Holscher wins in Kansas, holding governor's office for Democrats\", November 12, 2026, as a web search gave it on 2026-11-29",
+             "url": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/",
+             "words": "Cindy Holscher wins in Kansas, holding governor's office for Democrats (its title; the search's summary of the reports: the Associated Press called the race on November 13 after the provisional ballots were counted, Masterson conceded, and the state certifies on December 1)"},
+        ],
+    },
+    "G-MA-2026": {
+        "name": "Maura Healey", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Massachusetts | Maura Healey | D | Democratic hold"},
+        ],
+    },
+    "G-MD-2026": {
+        "name": "Wes Moore", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Maryland | Wes Moore | D | Democratic hold"},
+        ],
+    },
+    "G-ME-2026": {
+        "name": "Hannah M. Pingree", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Maine | Hannah Pingree | D | Democratic hold"},
+        ],
+    },
+    "G-MI-2026": {
+        "name": "Jocelyn Benson", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Michigan | Jocelyn Benson | D | Democratic hold"},
+        ],
+    },
+    "G-MN-2026": {
+        "name": "Amy Klobuchar", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Minnesota | Amy Klobuchar | D | Democratic hold"},
+        ],
+    },
+    "G-NE-2026": {
+        "name": "Jim Pillen", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Nebraska | Jim Pillen | R | Republican hold"},
+        ],
+    },
+    "G-NH-2026": {
+        "name": "Kelly Ayotte", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "New Hampshire | Kelly Ayotte | R | Republican hold"},
+        ],
+    },
+    "G-NM-2026": {
+        "name": "Deb Haaland", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "New Mexico | Deb Haaland | D | Democratic hold"},
+        ],
+    },
+    "G-NV-2026": {
+        "name": "Aaron D. Ford", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Nevada | Aaron Ford | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-NY-2026": {
+        "name": "Kathy C. Hochul", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "New York | Kathy Hochul | D | Democratic hold"},
+        ],
+    },
+    "G-OH-2026": {
+        "name": "Amy Acton", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Ohio | Amy Acton | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-OK-2026": {
+        "name": "Mike Mazzei", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Oklahoma | Mike Mazzei | R | Republican hold"},
+        ],
+    },
+    "G-OR-2026": {
+        "name": "Tina Kotek", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Oregon | Tina Kotek | D | Democratic hold"},
+        ],
+    },
+    "G-PA-2026": {
+        "name": "Josh Shapiro", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Pennsylvania | Josh Shapiro | D | Democratic hold"},
+        ],
+    },
+    "G-RI-2026": {
+        "name": "Helena Buonanno Foulkes", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Rhode Island | Helena Foulkes | D | Democratic hold"},
+        ],
+    },
+    "G-SC-2026": {
+        "name": "Alan Wilson", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "South Carolina | Alan Wilson | R | Republican hold"},
+        ],
+    },
+    "G-SD-2026": {
+        "name": "Larry Rhoden", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "South Dakota | Larry Rhoden | R | Republican hold"},
+        ],
+    },
+    "G-TN-2026": {
+        "name": "Marsha Blackburn", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Tennessee | Marsha Blackburn | R | Republican hold"},
+        ],
+    },
+    "G-TX-2026": {
+        "name": "Gina Hinojosa", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Texas | Gina Hinojosa | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-VT-2026": {
+        "name": "Phil Scott", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Vermont | Phil Scott | R | Republican hold"},
+        ],
+    },
+    "G-WI-2026": {
+        "name": "David Crowley", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Wisconsin | David Crowley | D | Democratic hold"},
+        ],
+    },
+    "G-WY-2026": {
+        "name": "Eric Barlow", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+             "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+             "words": "Wyoming | Eric Barlow | R | Republican hold"},
+        ],
+    },
 }
 
 

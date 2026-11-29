@@ -31,6 +31,7 @@ congress_snapshot.json      ──┤
 data/fec_field.json         ──┤   (the FEC's 2026 candidate register)
 data/disclosures.json       ──┤
 data/primary_results.json   ──┤
+data/governor_results.json  ──┤   (who was elected governor, as each race's article and the CNMI Commission call it: governors; no page reads it yet)
 data/committees.json        ──┤   (committee rosters, with rank and title)
 data/campaigns.json         ──┤
 data/enrichment.json        ──┤
@@ -146,6 +147,7 @@ data/partisan_composition.json ┴─> kyc/ ──> candidate_profiles_site/
   `federal_executive.json`, `judiciary.json`, `judicial_vacancies.json`,
   `judge_links.json`, `judge_disclosures.json`, `court_districts.json`,
   `political_history.json`, `oge_disclosures.json`, `tribal_leaders.json`, `local_sites.json`,
+  `governor_results.json`,
   `seat_history.json`, `outside_spending.json`
   and `departed_members.json` are caches, but
   they *are* hand-editable. `stategov.js` is generated from `executives.json`,
@@ -190,6 +192,8 @@ python build_profile_site.py congress         # refresh membership, and who has 
 python build_profile_site.py field --check    # who is running, from the FEC
 python build_profile_site.py disclosures      # House and Senate disclosure links
 python build_profile_site.py results          # who is still in, from Wikipedia (Louisiana's qualified list and its own House results; the states' certified ballots)
+python build_profile_site.py governors        # who was elected governor (each race's article; the CNMI Commission's page); rule 107
+                                              # --max-minutes N: no race begun after N minutes; the rest keep their last read
 gh workflow run refresh.yml -f results_only=true  # the field and the results alone, about 45 minutes to the page: read them often after an election
 python build_profile_site.py record           # the frozen 2026 race record (--freeze writes it; refuses to overwrite)
 python build_profile_site.py campaigns        # campaign websites from FEC committees
@@ -235,7 +239,7 @@ npm install && npm test                       # 5363 real-DOM checks (needs jsdo
 
 Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
 `campaigns`, `enrich`, `odds`, `census`, `statelegs`, `legphotos`, `localgov`, `guidesources`, `executives`,
-`officers`, `courts`, `ballotphotos`, `guidephotos`, `voting`, `federal`, `judiciary`, `vacancies`, `history`, `oge`, `tribes`, `members`, `votes`, `seats`, `outside`, `photocopies` and `congress` touch the network, as do the four `tools/fetch_*_maps.py` scripts and `tools/fetch_court_districts.py`. Run the
+`officers`, `courts`, `ballotphotos`, `guidephotos`, `governors`, `voting`, `federal`, `judiciary`, `vacancies`, `history`, `oge`, `tribes`, `members`, `votes`, `seats`, `outside`, `photocopies` and `congress` touch the network, as do the four `tools/fetch_*_maps.py` scripts and `tools/fetch_court_districts.py`. Run the
 unit tests and `build --check` after touching the pipeline; run `npm test`
 after touching a page or anything in `assets/`. Run `verify` before committing
 generated data.
@@ -5008,6 +5012,88 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     in January, a gap, a roster behind and one recorded caught up - on four
     clocks (`testLegislativeTerms`), and each check was undone in turn and
     failed.
+
+107. **Who was elected governor is read as Congress's results are, against
+    the election office's list, under the office's own law, and a call no
+    one has checked against a second report waits.** From the day after
+    Election Day every surface said "this site names no state winner" over
+    39 races whose results were published, and the owner asked for the
+    governors-elect on the map. Phase 1a reads them, and no page shows them
+    yet: `kyc/governor_results.py` writes `data/governor_results.json` (the
+    page, its revision and timestamp, the rows read, the call and its route
+    or why the race was held, refused marks and rows, the day read), and
+    phase 1b's pages will read that cache alone. It is an adapter onto
+    `results.read_race`, never a second reader (rule 12): every gate of
+    rule 63 stands as it is. What a governor's race needs first:
+    - **The office's law, keyed on (state, "G")** (`kyc/election_law.py`),
+      each provision quoted from the jurisdiction's own publication as this
+      project read it on 2026-11-29: Georgia (O.C.G.A. 21-2-501, December
+      1), Guam (48 U.S.C. 1422) and the Virgin Islands (48 U.S.C. 1591,
+      November 17), the Northern Mariana Islands (1 CMC 6509, the
+      Commission's November 20) by a majority or a runoff, each runoff day
+      held to `data/voting_dates.json` (rule 84); Vermont by a majority or
+      else the General Assembly (Vt. Const. ch. II, s. 47; `RaceLaw`'s
+      `majority`); Alaska by ranked choice (AS 15.15.350); Maine's governor
+      by plurality - its ranked choice is Congress's - its provision unopened
+      (its hosts refused the TLS handshake) and so unquoted. Congress's views
+      by state and `runoff_days` stay Congress's: the share pages' status
+      table asks them.
+    - **The people are the list** (`odds.governor_races`, rule 91), one id
+      per ticket (`G-<ST>-2026:<n>`), its running mate apart from its name
+      forms (`runningMate`). Nineteen tables write a ticket `{{ubl|...}}`,
+      which the Congress reader read as nobody, and three `[[A]]<br>[[B]]`,
+      read as one run-together name: `ticket_parts` splits `{{ubl}}`,
+      `{{unbulleted list}}`, `{{plainlist}}` and `<br>` at depth zero. A row
+      is a ticket only where its nominee fits that ticket's nominee and its
+      running mate that ticket's running mate (`match_ticket`, by `fits`,
+      whose given name never fits a word of another surname: the Congress
+      reader's own test tied Camacho's running mate "Edith DeLeon Guerrero"
+      to Ralph Deleon Guerrero Torres, the critique's H3); a running mate
+      alone names nobody, another ticket's running mate holds the race, a
+      fit only loose (a letter apart) stands only for a row that leads
+      nothing and whose running mate is that ticket's ("Gustav Jame" beside
+      "Randolph Bennett", the Virgin Islands' table of 2026-11-27), and a
+      list whose own names fit each other holds its race (`list_problems`).
+      Each row the list fits is written back under the list's name before
+      the Congress reader reads it; a stranger's under its own, so a
+      vandal's mark is refused as rule 63 refuses one.
+    - **What concludes nothing** (rule 8; the race keeps its last read's
+      call, said kept and from which day): a table read in part (rows with a
+      count outnumber the rows read, M9); printed shares that disagree with
+      the counts over every vote the table counts by more than 0.1 points
+      (New Hampshire's revision of 2026-11-16 put 632,398, the named rows'
+      sum, on its write-in line and halved every share); a table titled as
+      another race (Alaska's article held its at-large House table on
+      election night); under a majority law, a call on an infobox alone
+      (H1: the Virgin Islands' article of 2026-11-06 had no table), a
+      majority by less than `CLOSE_MARGIN` of every vote, a runoff whose
+      leader is within it of half (M6), and a mark or a declaration short of
+      a majority, said with its share; a refused mark or a refused marked
+      row. A runoff is a runoff table the counts send the two to, never
+      inferred from a first round on the page.
+    - **The Northern Mariana Islands are the Commission's page's alone**
+      (H2): a round it calls unofficial, or still being counted, concludes
+      nothing, and the Wikipedia table is never taken. On 2026-11-29 it read
+      "UNOFFICIAL RUN-OFF ELECTION RESULTS ... Awaiting ABS ballots due by
+      December 4", and the race is held.
+    - **A call is written only once checked**: `overrides.GOVERNOR_CALLS_CHECKED`
+      names, for each race, the list's name as called, the route, the day,
+      who checked (an agent's check says so: rule 105) and each second
+      report in its own words; a call it does not hold, of another person or
+      by another route, is held "not checked". On 2026-11-29 the reader
+      called 38 races; 36 were checked against MultiState's state-by-state
+      table (dated November 19, 2026), California's against its Secretary of
+      State's returns too and Kansas's against the AP's call as NPR reported
+      it; Guam's and the Virgin Islands' calls, under majority laws with no
+      second report of the base, are held "not checked".
+    Its own command (`governors`) and refresh step - `continue-on-error`,
+    Python as the step's own process, a budget, in a results-only run too
+    (the critique's M8, rule 78) - never touch `primary_results.json`.
+    `validate` warns of held races, unchecked calls, refused marks, unread
+    and stale reads and a check no call names, never an error. The tests read
+    saved revisions of real races (`tests/fixtures/governors/`, each naming
+    its revision) and make the rest from them; each safeguard was undone in
+    turn and a test failed.
 
 ## District maps
 
