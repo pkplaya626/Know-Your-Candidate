@@ -2663,13 +2663,19 @@ async function testMap() {
         [...panel.querySelectorAll(".person-row")].filter((r) => !r.closest("[hidden]")).length >= 2,
       [...panel.querySelectorAll(".panel-subhead")].map((h) => h.textContent.trim()).join(" | "));
 
-    /* The rows under the race's heading: up to the next heading or block. */
+    /* The rows under the race's heading: up to the next heading or block.
+     * A row with an "Also on this site" line is drawn in a person-cell with
+     * that line, outside the row's button (rule 105, kyc-map.js): Mark
+     * Baisley's, a Colorado state senator, on 2026-11-28, which read as the
+     * end of the list and held that day's refresh. */
     const raceRows = () => {
       const head = panel.querySelector(".panel-subhead.race-people");
       const rows = [];
       for (let el = head && head.nextElementSibling; el; el = el.nextElementSibling) {
-        if (!el.classList.contains("person-row")) break;
-        rows.push(el);
+        const row = el.classList.contains("person-row") ? el
+          : el.classList.contains("person-cell") ? el.querySelector(":scope > .person-row") : null;
+        if (!row) break;
+        rows.push(row);
       }
       return { head, rows };
     };
@@ -2699,6 +2705,23 @@ async function testMap() {
       });
       check("a renominated senator is in the race's list, first, and in its count", failed.length === 0,
         failed.slice(0, 4).join(" | ") || renominated.length + " seats");
+      // Made here: the holder joined to another card ("Also on this site",
+      // rule 105), so their row is drawn in a person-cell with the line.
+      const { race: madeRace, holder: madeHolder } = renominated[0];
+      const keptAlso = madeHolder.also;
+      madeHolder.also = [{ kind: "legislator", id: "ocd-person/made", state: madeRace.state,
+        words: "Member of the Made Senate, district 1", href: "legislature/" +
+          madeRace.state.toLowerCase() + ".html#/?d=1", share: "legislature/" + madeRace.state.toLowerCase() + ".html" }];
+      pick(madeRace.state);
+      const made = raceRows();
+      const madeIds = made.rows.map((r) => r.getAttribute("data-id"));
+      const cell = panel.querySelector('.person-cell > .person-row[data-id="' + madeHolder.id + '"]');
+      check("a holder with an Also line is drawn in a person-cell, still first in the race's list and its count",
+        !!cell && madeIds[0] === madeHolder.id &&
+          parseInt(made.head.querySelector("span").textContent, 10) === madeIds.length +
+            KYC.cards.unprofiledNames(madeRace).none.length + KYC.cards.unprofiledNames(madeRace).maybe.length,
+        made.head && made.head.textContent.trim() + " [" + madeIds.join(",") + "]");
+      madeHolder.also = keptAlso;
       // The heading says what the list holds once the votes are cast (rule 63).
       pick(renominated[0].race.state);
       check("the race's heading is 'Still in the race' before Election Day",
