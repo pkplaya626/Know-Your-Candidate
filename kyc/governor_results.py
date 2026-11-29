@@ -58,12 +58,14 @@ reader can be asked:
   read it) is never taken.
 
 A race that concludes nothing keeps its last read's call (rule 8), said kept
-and from which day. A race whose call this site has not checked against a
-second report of it is never written with its call: a person records the
-check in ``overrides.GOVERNOR_CALLS_CHECKED`` (the day, who checked it, the
-report it was checked against, in its own words), and until then the race is held "not checked".
-The refresh publishes without a person; a call nobody has compared with a
-second report waits for one.
+and from which day. A race whose call this site has not checked against the
+jurisdiction's own results is never written with its call: the check is
+recorded in ``overrides.GOVERNOR_CALLS_CHECKED`` (the day, who checked it -
+this project's reader, an agent, unless a person's name is given - and each
+report it was checked against, of what kind, in its own words), and until
+then the race is held "not checked". A compilation's table or a news report
+is a lead (rules 50 and 102), never the check. The refresh publishes without
+a person; a call not compared with the office's own count waits for one.
 
 Standard library only.
 """
@@ -814,15 +816,42 @@ def fetch_cnmi(url=CNMI_RESULTS, timeout=45):
 
 # ---------------------------------------------------------------- the cache
 
-def checked(rid, call):
-    """Whether a person has checked *call* against a second report
-    (``overrides.GOVERNOR_CALLS_CHECKED``): the same person, by the list's
-    name, and the same route."""
+# The kinds of report a check rests on. Only the jurisdiction's own results
+# - its election office's results page, count or certification, opened as
+# this project - check a call; a compilation's table (MultiState's) or a news
+# report is a lead (rules 50 and 102), recorded beside it and never enough.
+OFFICE_REPORT, COMPILATION, NEWS = "office", "compilation", "news"
+REPORT_KINDS = (OFFICE_REPORT, COMPILATION, NEWS)
+
+
+def unchecked_why(rid, call):
+    """Why *call* is not checked (``overrides.GOVERNOR_CALLS_CHECKED``), or
+    None where it is: an entry for the race of the same person, by the list's
+    name, by the same route, resting on at least one report of the
+    jurisdiction's own (:data:`OFFICE_REPORT`)."""
     from .overrides import GOVERNOR_CALLS_CHECKED
 
+    if not call:
+        return "the reader calls nobody"
+    said = f"the reader calls {call['name']} ({call.get('route')})"
     entry = GOVERNOR_CALLS_CHECKED.get(rid)
-    return bool(entry and call and entry.get("name") == call.get("name")
-                and entry.get("route") == call.get("route"))
+    if not entry:
+        return (f"{said}, and overrides.GOVERNOR_CALLS_CHECKED records no second report of "
+                "the call")
+    if entry.get("name") != call.get("name") or entry.get("route") != call.get("route"):
+        return (f"{said}, and the check recorded is of {entry.get('name')} "
+                f"({entry.get('route')})")
+    if not any(item.get("kind") == OFFICE_REPORT for item in entry.get("against") or ()):
+        kinds = sorted({item.get("kind") or "unstated" for item in entry.get("against") or ()})
+        return (f"{said}, and the reports recorded beside it ({', '.join(kinds) or 'none'}) "
+                "are leads (rule 50): none is the jurisdiction's own results")
+    return None
+
+
+def checked(rid, call):
+    """Whether *call* has been checked against the jurisdiction's own
+    results (:func:`unchecked_why`)."""
+    return unchecked_why(rid, call) is None
 
 
 def conclude(rid, read, previous, today, page=None, office=None):
@@ -842,10 +871,9 @@ def conclude(rid, read, previous, today, page=None, office=None):
     if office:
         record["office"] = office
     call, runoff, held = read.get("call"), read.get("runoff"), read.get("held")
-    if call and not checked(rid, call):
-        held, call = (f"not checked: the reader calls {call['name']} ({call.get('route')}), "
-                      "and no person has compared the call with a second report "
-                      "(overrides.GOVERNOR_CALLS_CHECKED)"), None
+    why = unchecked_why(rid, call) if call else None
+    if why:
+        held, call = f"not checked: {why}", None
     if call:
         from .overrides import GOVERNOR_CALLS_CHECKED
         record.update(result=CALLED, call=call, checked=GOVERNOR_CALLS_CHECKED[rid])
@@ -854,8 +882,11 @@ def conclude(rid, read, previous, today, page=None, office=None):
     elif held:
         record.update(result=HELD, held=held)
         last = previous or {}
-        if last.get("result") in (CALLED, RUNOFF):
-            # A read that concludes nothing keeps the last one's call.
+        if (last.get("result") == RUNOFF
+                or (last.get("result") == CALLED and checked(rid, last.get("call")))):
+            # A read that concludes nothing keeps the last one's call - a
+            # call only while it is still checked as it stands now, so that
+            # every call the cache holds rests on the table's check.
             record.update({k: last[k] for k in ("call", "runoff", "checked") if k in last})
             record["result"] = last["result"]
             record["keptFrom"] = last.get("keptFrom") or last.get("read")

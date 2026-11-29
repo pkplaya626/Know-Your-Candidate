@@ -2650,11 +2650,13 @@ def check_governor_results(cache, today=None):
     a reader that cannot read a page must not stop the refresh's other data.
 
     Info: what the cache holds. Warnings: a race held (with why), a race held
-    because nobody has checked its call against a second report, a mark or a
+    because its call is not checked against the jurisdiction's own results
+    (``governor_results.unchecked_why``), a mark or a
     row the reader refused (rule 63), a race the last run could not read, a
     cache not read for STALE_GOVERNOR_DAYS while a race is not settled, a
     cache missing after Election Day, and an entry in
-    ``overrides.GOVERNOR_CALLS_CHECKED`` no cached call names."""
+    ``overrides.GOVERNOR_CALLS_CHECKED`` no cached call names (a race the
+    cache holds no record of is named as unread instead)."""
     import datetime
     from . import governor_results, overrides, results as results_mod
     today = today or datetime.datetime.now(datetime.timezone.utc).date()
@@ -2680,8 +2682,9 @@ def check_governor_results(cache, today=None):
                  if (r.get("held") or "").startswith("not checked")]
     if unchecked:
         out.append(Issue("warn", "governor-call-unchecked",
-                         f"{len(unchecked)} call(s) for governor no person has compared with a "
-                         "second report of the result: check each, and record it in "
+                         f"{len(unchecked)} call(s) for governor not checked against the "
+                         "jurisdiction's own results (a compilation or a news report is a lead, "
+                         "rule 50): check each against the office's count, and record it in "
                          "overrides.GOVERNOR_CALLS_CHECKED", unchecked))
     refused = [f"{rid}: {item.get('name')}: {item.get('why')}" for rid, r in sorted(races.items())
                for key in ("refusedMarks", "refusedRows", "refusedNames")
@@ -2708,7 +2711,8 @@ def check_governor_results(cache, today=None):
                              "running?", sorted(unsettled)))
     stale = [f"{rid}: {entry.get('name')}" for rid, entry in sorted(
              overrides.GOVERNOR_CALLS_CHECKED.items())
-             if (races.get(rid) or {}).get("call", {}).get("name") != entry.get("name")
+             if rid in races
+             and (races.get(rid) or {}).get("call", {}).get("name") != entry.get("name")
              and not ((races.get(rid) or {}).get("held") or "").startswith("not checked")]
     if stale:
         out.append(Issue("warn", "stale-governor-check",

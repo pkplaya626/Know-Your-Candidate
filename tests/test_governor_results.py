@@ -499,6 +499,14 @@ class TestTheCommissionDecides(unittest.TestCase):
 
 # ------------------------------------------------------------------ the cache
 
+OFFICE_AZ = {"kind": "office", "source": "the office's results, as a test makes them",
+             "url": "https://example.invalid/az", "words": "Katie Hobbs 1,434,824"}
+LEAD_AZ = {"kind": "compilation", "source": "a compilation's table", "url":
+           "https://example.invalid/compiled", "words": "Arizona | Katie Hobbs | D"}
+CHECKED_AZ = {"G-AZ-2026": {"name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
+                            "by": "test", "against": [LEAD_AZ, OFFICE_AZ]}}
+
+
 class TestTheCache(unittest.TestCase):
 
     def build(self, root, fetch, checked=None, today=AFTER):
@@ -516,22 +524,50 @@ class TestTheCache(unittest.TestCase):
         self.assertEqual(record["page"]["revid"], page("AZ_ubl_ticket")["revid"])
 
     def test_a_checked_call_is_written_with_its_check(self):
-        check = {"G-AZ-2026": {"name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
-                               "by": "test", "against": []}}
+        check = CHECKED_AZ
         with tempfile.TemporaryDirectory() as root:
             cache = self.build(root, lambda t: page("AZ_ubl_ticket"), check)
         record = cache["races"]["G-AZ-2026"]
         self.assertEqual((record["result"], record["call"]["name"]), (G.CALLED, "Katie Hobbs"))
         self.assertEqual(record["checked"]["by"], "test")
         # A check of someone else, or by another route, checks nothing.
-        other = {"G-AZ-2026": dict(check["G-AZ-2026"], route="infobox")}
-        with tempfile.TemporaryDirectory() as root:
-            cache = self.build(root, lambda t: page("AZ_ubl_ticket"), other)
-        self.assertEqual(cache["races"]["G-AZ-2026"]["result"], G.HELD)
+        for other in (dict(check["G-AZ-2026"], route="infobox"),
+                      dict(check["G-AZ-2026"], name="Andy Biggs")):
+            with tempfile.TemporaryDirectory() as root:
+                cache = self.build(root, lambda t: page("AZ_ubl_ticket"), {"G-AZ-2026": other})
+            self.assertEqual(cache["races"]["G-AZ-2026"]["result"], G.HELD)
+            self.assertIn("the check recorded is of", cache["races"]["G-AZ-2026"]["held"])
+
+    def test_a_lead_alone_checks_nothing(self):
+        # A compilation's table, or a news report, is a lead (rules 50 and
+        # 102): beside the reader's call it is no check of it.
+        for against in ([LEAD_AZ], [LEAD_AZ, dict(LEAD_AZ, kind="news")], [], [dict(OFFICE_AZ, kind=None)]):
+            lead = {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], against=against)}
+            with tempfile.TemporaryDirectory() as root:
+                cache = self.build(root, lambda t: page("AZ_ubl_ticket"), lead)
+            record = cache["races"]["G-AZ-2026"]
+            self.assertEqual(record["result"], G.HELD, against)
+            self.assertNotIn("call", record)
+            self.assertIn("none is the jurisdiction's own results", record["held"])
+
+    def test_a_kept_call_must_still_be_checked(self):
+        # A read that concludes nothing keeps the last call only while the
+        # table still checks it: an entry withdrawn, or left a lead alone,
+        # takes the kept call with it.
+        vandal = page("AZ_ubl_ticket", [("{{ubl|[[Katie Hobbs]] (incumbent)|",
+                                         "{{ubl|[[Peter Griffin]]|")])
+        for later in ({}, {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], against=[LEAD_AZ])}):
+            with tempfile.TemporaryDirectory() as root:
+                G.save_cache(self.build(root, lambda t: page("AZ_ubl_ticket"), CHECKED_AZ), root)
+                second = self.build(root, lambda t: vandal, later,
+                                    today=datetime.date(2026, 11, 30))
+            record = second["races"]["G-AZ-2026"]
+            self.assertEqual(record["result"], G.HELD, later)
+            self.assertNotIn("call", record)
+            self.assertNotIn("keptFrom", record)
 
     def test_a_read_that_concludes_nothing_keeps_the_last_call(self):
-        check = {"G-AZ-2026": {"name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
-                               "by": "test", "against": []}}
+        check = CHECKED_AZ
         vandal = page("AZ_ubl_ticket", [("{{ubl|[[Katie Hobbs]] (incumbent)|",
                                          "{{ubl|[[Peter Griffin]]|")])
         with tempfile.TemporaryDirectory() as root:
@@ -548,8 +584,7 @@ class TestTheCache(unittest.TestCase):
     def test_a_page_that_cannot_be_read_keeps_the_last_record(self):
         def refuse(title):
             raise OSError("429")
-        check = {"G-AZ-2026": {"name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
-                               "by": "test", "against": []}}
+        check = CHECKED_AZ
         with tempfile.TemporaryDirectory() as root:
             G.save_cache(self.build(root, lambda t: page("AZ_ubl_ticket"), check), root)
             again = self.build(root, refuse, check, today=datetime.date(2026, 11, 30))
@@ -616,6 +651,14 @@ class TestValidate(unittest.TestCase):
                              {"G-AZ-2026": {"name": "Katie Hobbs", "route": "table"}}, clear=True):
             codes = {i.code for i in validate.check_governor_results(cache, AFTER)}
         self.assertIn("stale-governor-check", codes)
+        # A race the cache holds no record of is unread, not stale: Guam's
+        # article was moved on 2026-11-29 and its old title left no redirect.
+        cache = {"asOf": "2026-11-29", "unread": {"G-GU-2026": "no article"}, "races": {}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED,
+                             {"G-GU-2026": {"name": "Vicente A. Ada", "route": "table"}}, clear=True):
+            codes = {i.code for i in validate.check_governor_results(cache, AFTER)}
+        self.assertNotIn("stale-governor-check", codes)
+        self.assertIn("governor-results-unread", codes)
 
 
 class TestTheCommittedCache(unittest.TestCase):
@@ -630,7 +673,8 @@ class TestTheCommittedCache(unittest.TestCase):
                 entry = overrides.GOVERNOR_CALLS_CHECKED.get(rid)
                 self.assertTrue(entry, rid)
                 self.assertEqual(entry["name"], record["call"]["name"], rid)
-                self.assertTrue(entry.get("against"), rid)
+                self.assertTrue(G.checked(rid, record["call"]), rid)
+                self.assertIn(G.OFFICE_REPORT, [r.get("kind") for r in entry["against"]], rid)
 
     def test_every_checked_call_names_a_list_candidate(self):
         people = G.list_people(ROOT)
@@ -638,8 +682,12 @@ class TestTheCommittedCache(unittest.TestCase):
             self.assertIn(entry["name"], {p["name"] for p in people[rid]}, rid)
             self.assertIn(entry["route"], ("table", "infobox", "office"), rid)
             self.assertRegex(entry["checked"], r"^\d{4}-\d\d-\d\d$", rid)
+            self.assertIn("agent", entry["by"], rid)
             for item in entry["against"]:
                 self.assertTrue(item.get("source") and item.get("url") and item.get("words"), rid)
+                self.assertIn(item.get("kind"), G.REPORT_KINDS, rid)
+                # No telephone number a results file prints is copied here.
+                self.assertNotRegex(item["words"], r"\(\d{3}\) \d{3}-\d{4}", rid)
 
     def test_no_list_holds_look_alikes(self):
         # The critique's H3 as a build check: every pair of names in each

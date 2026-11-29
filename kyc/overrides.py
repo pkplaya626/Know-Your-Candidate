@@ -4320,35 +4320,40 @@ LOCAL_MEASURE_SOURCES = {
                           _DOTGOV + "waynecountymi.gov: County, 'Charter County of Wayne', Detroit, MI"),
 }
 
-# A holder whose name the list of candidates prints with another given name,
-# where only a short form and its full form differ (rule 56: a different
-# first name is never taken on a surname alone). {(state, office, holder as
-# the rosters name them): (the list's name, evidence)}.
-# The calls for governor checked against a second report of the result
+# The calls for governor checked against the jurisdiction's own results
 # (kyc/governor_results.py, rule 107), by race id. The reader publishes
-# without a person; a call it makes that is not here, or names someone else
-# or comes by another route, is held "not checked" and keeps the last read
-# (rule 8), and validate names it (governor-call-unchecked). Each entry names
-# the list's name as called, the reader's route ("table", "infobox",
-# "office"), the day and who checked it - this project's reader, an agent,
-# unless a person's name for themselves is given; an entry is "a person's
-# word" only where a person read it (rule 105) - and each report it was
-# checked against: its source, address and the words it gives.
+# without a person; a call it makes that is not here, names someone else,
+# comes by another route, or rests on no report of the jurisdiction's own, is
+# held "not checked" and keeps the last checked read (rule 8), and validate
+# names it (governor-call-unchecked). Each entry names the list's name as
+# called, the reader's route ("table", "infobox", "office"), the day and who
+# checked it - this project's reader, an agent, unless a person's name for
+# themselves is given (rule 105) - and each report it was checked against: its
+# kind, source, address and the words it gives, as read. "office" is the
+# jurisdiction's own election office's results, count or certification,
+# opened as this project (kyc/agent.py); it alone checks a call. MultiState's
+# state-by-state table is a compilation and a news report a news report: each
+# a lead (rules 50 and 102), kept beside the check and never enough for one.
+# No address or telephone number a results file prints beside a name is
+# copied here.
 GOVERNOR_CALLS_CHECKED = {
     "G-AK-2026": {
         "name": "Jonathan S. “JKT” Kreiss-Tomkins", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Alaska | Jonathan Kreiss-Tomkins | D | Democratic flip (R → D)"},
+            {"kind": "office", "source": "Alaska Division of Elections, 2026 General Election, Election Summary Report (its page dated 11/23/2026 10:54:32 AM), linked as \"Summary\" from https://www.elections.alaska.gov/election-results/e/?id=26genr, opened 2026-11-29 as this project",
+             "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+             "words": "2026 GENERAL ELECTION Election Summary Report November 3, 2026 OFFICIAL RESULTS ... Governor / Lieutenant Governor Precincts Reported: 400 of 400 (100.00%) ... Bronson/Church REP 38,785 13.61% Kreiss-Tomkins/Johnson DEM/NON 145,546 51.09% Taylor/English REP 20,383 7.15% Wilson/Shower REP 79,363 27.86% Write-in 828 0.29% Total Votes 284,905 (a first-choice majority of every vote counted, write-ins included: no ranked-choice round is needed)"},
         ],
     },
     "G-AL-2026": {
         "name": "Tommy Tuberville", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Alabama | Tommy Tuberville | R | Republican hold"},
         ],
@@ -4357,7 +4362,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Sarah Huckabee Sanders", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Arkansas | Sarah Huckabee Sanders | R | Republican hold"},
         ],
@@ -4366,7 +4371,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Katie Hobbs", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Arizona | Katie Hobbs | D | Democratic hold"},
         ],
@@ -4375,10 +4380,10 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Xavier Becerra", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "California | Xavier Becerra | D | Democratic hold"},
-            {"source": "California Secretary of State, Governor - Statewide Results (its returns API, as its results page reads it), read 2026-11-29 as this project",
+            {"kind": "office", "source": "California Secretary of State, Governor - Statewide Results (its returns API, as its results page reads it), read 2026-11-29 as this project",
              "url": "https://api.sos.ca.gov/returns/governor",
              "words": "\"Reporting\": \"100% (23,860 of 23,860) precincts reporting\", \"ReportingTime\": \"November 27, 2026, 12:37 p.m.\"; \"Xavier Becerra\", \"Dem\", \"8,740,865\", \"65.7\"; \"Steve Hilton\", \"Rep\", \"4,571,086\", \"34.3\" (unofficial: California counts until it certifies)"},
         ],
@@ -4387,7 +4392,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Phil Weiser", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Colorado | Phil Weiser | D | Democratic hold"},
         ],
@@ -4396,7 +4401,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Ned Lamont", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Connecticut | Ned Lamont | D | Democratic hold"},
         ],
@@ -4405,7 +4410,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Byron Donalds", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Florida | Byron Donalds | R | Republican hold"},
         ],
@@ -4414,25 +4419,37 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Keisha Lance Bottoms", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Georgia | Keisha Lance Bottoms | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-GU-2026": {
+        "name": "Vicente A. Ada", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"kind": "office", "source": "Guam Election Commission, \"2026 General Election Official Results Summary\" (the report's footer reads \"Election Summary - 11/19/2026 12:00AM\"), linked from https://gec.guam.gov/2026-general-election-official-results/ to Google Drive, opened 2026-11-29 as this project",
+             "url": "https://drive.google.com/file/d/11zpfHu5YdG9WMtTiWRTV1cTimD-jQpq-/view",
+             "words": "Summary Results Report OFFICIAL RESULTS 2026 General Election November 3, 2026 GUAM ... Governor & Lieutenant Governor of Guam Vote For 1 TOTAL VOTE % REP ADA/CALVO 16,098 51.48% DEM TERLAJE/PEREZ 15,048 48.12% Write-In Totals 125 0.40% Total Votes Cast 31,271 (a majority of every vote, write-ins included, 1.48 points over half: no runoff under 48 U.S.C. 1422)"},
         ],
     },
     "G-HI-2026": {
         "name": "Josh Green", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Hawaii | Josh Green | D | Democratic hold"},
+            {"kind": "office", "source": "Hawaii Office of Elections, 2026 General Election summary file, linked from https://elections.hawaii.gov/election-results/, opened 2026-11-29 as this project",
+             "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt",
+             "words": "Governor and Lieutenant Governor | Registered Voters 853399 | Total Precincts 494 | Counted Precincts 247 | \"(D) GREEN, JoshFor GOVERNORKAWAKAMI, Derek S.K.For LIEUTENANT GOVERNOR\" Total Votes 279445 | \"(R) CORDERY, GaryFor GOVERNORANTHONY, DanielFor LIEUTENANT GOVERNOR\" Total Votes 105258 (the file says nothing of whether its count is final, and does not say what its \"Counted Precincts\" counts)"},
         ],
     },
     "G-IA-2026": {
         "name": "Rob Sand", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Iowa | Rob Sand | D | Democratic flip (R → D)"},
         ],
@@ -4441,7 +4458,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Brad Little", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Idaho | Brad Little | R | Republican hold"},
         ],
@@ -4450,7 +4467,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "JB Pritzker", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Illinois | JB Pritzker | D | Democratic hold"},
         ],
@@ -4459,37 +4476,43 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Cindy Holscher", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Kansas | Cindy Holscher | D | Democratic hold"},
-            {"source": "OPB (NPR), \"Cindy Holscher wins in Kansas, holding governor's office for Democrats\", November 12, 2026, as a web search gave it on 2026-11-29",
+            {"kind": "news", "source": "OPB, Larry Kaplow (NPR), \"Cindy Holscher wins in Kansas, holding governor's office for Democrats\", Nov. 13, 2026, opened 2026-11-29 as this project",
              "url": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/",
-             "words": "Cindy Holscher wins in Kansas, holding governor's office for Democrats (its title; the search's summary of the reports: the Associated Press called the race on November 13 after the provisional ballots were counted, Masterson conceded, and the state certifies on December 1)"},
+             "words": "State Sen. Cindy Holscher has won the race for Kansas governor, keeping the office for Democrats in a state that leans Republican."},
         ],
     },
     "G-MA-2026": {
         "name": "Maura Healey", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Massachusetts | Maura Healey | D | Democratic hold"},
+            {"kind": "office", "source": "Massachusetts Secretary of the Commonwealth, PD43+ election statistics, a search of 2026 for Governor, opened 2026-11-29 as this project",
+             "url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:3",
+             "words": "2026 Governor Statewide General Election Healey and Driscoll won (62%) against 2 opponents. ... Healey and Driscoll Democratic 1,691,156 62.3% Minogue and Oliver Republican 930,508 34.3% James and Kittredge Independent 89,951 3.3% All Others 2,496 0.1% Blanks 35,498 Total Votes Cast 2,749,609"},
         ],
     },
     "G-MD-2026": {
         "name": "Wes Moore", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Maryland | Wes Moore | D | Democratic hold"},
+            {"kind": "office", "source": "Maryland State Board of Elections, results for Governor / Lt. Governor, opened 2026-11-29 as this project",
+             "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html",
+             "words": "Unofficial 2026 Gubernatorial General Election Results for Governor / Lt. Governor Last refreshed: 11/29/2026 11:38:40 AM ... (1979 of 1979 election day precincts reported) ... Wes Moore and Aruna Miller Democratic 403,895 618,100 381,175 74,711 1,477,881 65.38% Dan Cox and Rob Krop Republican 173,867 410,395 84,060 15,734 684,056 30.26%"},
         ],
     },
     "G-ME-2026": {
         "name": "Hannah M. Pingree", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Maine | Hannah Pingree | D | Democratic hold"},
         ],
@@ -4498,7 +4521,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Jocelyn Benson", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Michigan | Jocelyn Benson | D | Democratic hold"},
         ],
@@ -4507,7 +4530,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Amy Klobuchar", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Minnesota | Amy Klobuchar | D | Democratic hold"},
         ],
@@ -4516,16 +4539,19 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Jim Pillen", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Nebraska | Jim Pillen | R | Republican hold"},
+            {"kind": "office", "source": "Nebraska Secretary of State, election results, statewide races, opened 2026-11-29 as this project",
+             "url": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
+             "words": "For Governor and Lt. Governor ... Precincts Fully: 1322 / 1322 | Partially: 0 / 1322 Jim Pillen and Joe Kelly Republican 385,502 Lynne Walz and Ben Steffen Democratic 328,306 Rick Beard and Keenya Barnes Legal Marijuana Now 20,694 Brett Lindstrom and Michael Picard America First 33,765 total votes 768,267"},
         ],
     },
     "G-NH-2026": {
         "name": "Kelly Ayotte", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "New Hampshire | Kelly Ayotte | R | Republican hold"},
         ],
@@ -4534,16 +4560,19 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Deb Haaland", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "New Mexico | Deb Haaland | D | Democratic hold"},
+            {"kind": "office", "source": "New Mexico Secretary of State, election results, statewide offices, opened 2026-11-29 as this project",
+             "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY",
+             "words": "Governor and Lieutenant Governor ... Precincts Fully: 2204 / 2204 | Partially: 0 / 2204 GREGGORY D HULL AND DAVID M GALLEGOS Republican 309,547 DEB HAALAND AND STEPHANIE GARCIA RICHARD Democrat 416,455 total votes 726,002"},
         ],
     },
     "G-NV-2026": {
         "name": "Aaron D. Ford", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Nevada | Aaron Ford | D | Democratic flip (R → D)"},
         ],
@@ -4552,7 +4581,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Kathy C. Hochul", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "New York | Kathy Hochul | D | Democratic hold"},
         ],
@@ -4561,7 +4590,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Amy Acton", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Ohio | Amy Acton | D | Democratic flip (R → D)"},
         ],
@@ -4570,7 +4599,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Mike Mazzei", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Oklahoma | Mike Mazzei | R | Republican hold"},
         ],
@@ -4579,16 +4608,19 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Tina Kotek", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Oregon | Tina Kotek | D | Democratic hold"},
+            {"kind": "office", "source": "Oregon Secretary of State, election results, state offices, opened 2026-11-29 as this project",
+             "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=SWPAR&map=CTY",
+             "words": "Results last updated: 11/29/2026 | 9:00 AM PT Governor ... 397 out of 1318 Precincts Reported Brett Smith Pacific Green 58,165 Tina Kotek Democrat, Working Families 1,061,773 Christine Drazan Republican, Libertarian 868,479 Write-in 2,406 total votes 1,990,823 (unofficial, and by its own word not every precinct reported: a lead of 193,294 votes)"},
         ],
     },
     "G-PA-2026": {
         "name": "Josh Shapiro", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Pennsylvania | Josh Shapiro | D | Democratic hold"},
         ],
@@ -4597,7 +4629,7 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Helena Buonanno Foulkes", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Rhode Island | Helena Foulkes | D | Democratic hold"},
         ],
@@ -4606,25 +4638,31 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Alan Wilson", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "South Carolina | Alan Wilson | R | Republican hold"},
+            {"kind": "office", "source": "South Carolina Election Commission, election night reporting (its results page, https://scvotes.gov/elections-statistics/election-results/, links https://www.enr-scvotes.org/SC/127300/web.345435/#/summary), the summary file of version 386661, opened 2026-11-29 as this project",
+             "url": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json",
+             "words": "\"C\": \"Governor and Lieutenant Governor\" ... \"CH\": [\"UNC Michael Addison / Candace Brewer\", \"GRN Walid Hakim / Arnold E Karr\", \"REP Alan Wilson / Mike Reichenbach\", \"DEM Jermaine Johnson / Sam Skardon\", \"Write-In\"] ... \"V\": [16125, 9078, 1051334, 960534, 1143] ... \"W\": [0, 0, 1, 0, 0]; and https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/: \"The State Election Commission (SEC) met Wednesday, November 11, to certify the results of the 2026 Statewide General Election.\""},
         ],
     },
     "G-SD-2026": {
         "name": "Larry Rhoden", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "South Dakota | Larry Rhoden | R | Republican hold"},
+            {"kind": "office", "source": "South Dakota Secretary of State, election results, statewide races, opened 2026-11-29 as this project",
+             "url": "https://electionresults.sd.gov/resultsSW.aspx?type=SWR&map=CTY",
+             "words": "Governor and Lieutenant Governor ... Precincts Fully: 671 / 671 | Partially: 0 / 671 Larry Rhoden and Tony Venhuizen Republican 193,335 Dan Ahlers and Steven McCleerey Democratic 111,161 total votes 304,496"},
         ],
     },
     "G-TN-2026": {
         "name": "Marsha Blackburn", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Tennessee | Marsha Blackburn | R | Republican hold"},
         ],
@@ -4633,25 +4671,37 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Gina Hinojosa", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Texas | Gina Hinojosa | D | Democratic flip (R → D)"},
+        ],
+    },
+    "G-VI-2026": {
+        "name": "Stacey E. Plaskett", "route": "table", "checked": "2026-11-29",
+        "by": "this project's reader (an agent), not yet a person",
+        "against": [
+            {"kind": "office", "source": "Elections System of the Virgin Islands, General Election Certification, linked from https://vivote.gov/2026-general-election-certification/, opened 2026-11-29 as this project",
+             "url": "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf",
+             "words": "GENERAL ELECTION CERTIFICATION November 3, 2026 ... Please be advised that the Office of the Supervisor of Elections has completed its duties on the votes cast at the General Election of Nov 3, 2026. All write-ins, absentee and provisional ballots were counted. ... GOVERNOR & LIEUTENANT GOVERNOR 1. Stacey E. Plaskett/Milton E. Potter 7,763 4,102 562 - 12,427 ... 3. Oakland Benta/Merwin Potter 1,195 1,078 95 - 2,368 4. Warren Mossler/Colin Robertson 721 572 61 - 1,354 5. Gustav James/Randolph Bennett 337 300 39 1 677 Write-Ins: 224 92 19 - 335 (with the second ticket's 2,574, 12,427 of 19,735 votes, 62.97%: a majority, so no runoff under 48 U.S.C. 1591)"},
         ],
     },
     "G-VT-2026": {
         "name": "Phil Scott", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Vermont | Phil Scott | R | Republican hold"},
+            {"kind": "office", "source": "Vermont Secretary of State, 2026 General Election official report of the canvassing committee (\"(Winners=Bold*)\"), linked as \"2026 General Election Canvass Report\" from https://sos.vermont.gov/elections/election-info-resources/elections-results-data/, opened 2026-11-29 as this project",
+             "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf",
+             "words": "1,227 141,631 2,614 1,137 162,048 398 324 2,131 311,510 ... JUNE GOODBAND AMANDA JANOO BRIAN JUDD DEAN ROY PHIL SCOTT* WRITE-IN OVERVOTES BLANK VOTES TOTAL VOTES COUNTED ... FOR GOVERNOR (the counts in the columns' order, as the file's text gives them: 162,048 of the 309,055 votes cast for governor, write-ins included, a majority, so the General Assembly does not elect)"},
         ],
     },
     "G-WI-2026": {
         "name": "David Crowley", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Wisconsin | David Crowley | D | Democratic hold"},
         ],
@@ -4660,14 +4710,21 @@ GOVERNOR_CALLS_CHECKED = {
         "name": "Eric Barlow", "route": "table", "checked": "2026-11-29",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
-            {"source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+            {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Wyoming | Eric Barlow | R | Republican hold"},
+            {"kind": "office", "source": "Wyoming Secretary of State, 2026 General Election, Statewide Candidates Official Summary, linked from https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx, opened 2026-11-29 as this project",
+             "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+             "words": "Statewide Candidates Official Summary Wyoming General Election - November 3, 2026 Governor Eric Kenneth R. Rebecca Write-Ins Overvotes Undervotes Barlow (R) Casner (D) Bextel (C) ... Total 128,496 27,472 31,444 1,212 104 2,985"},
         ],
     },
 }
 
 
+# A holder whose name the list of candidates prints with another given name,
+# where only a short form and its full form differ (rule 56: a different
+# first name is never taken on a surname alone). {(state, office, holder as
+# the rosters name them): (the list's name, evidence)}.
 STATEWIDE_NAME_FORMS = {
     ("NV", "governor", "Joe Lombardo"): (
         "Lombardo, Joseph",
