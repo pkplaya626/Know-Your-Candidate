@@ -3313,7 +3313,9 @@ the Supreme Court of Guam, the Supreme Court of the Commonwealth of the
 Northern Mariana Islands, the Tribunal Supremo de Puerto Rico and the
 Supreme Court of the Virgin Islands. Each is shown on the place's page under
 its own name, each member under the title the court gives them, with its
-seats quoted from the law or the court's own words that give them. American
+seats quoted from the law or the court's own words that give them (the
+Northern Mariana Islands' constitution sets only a minimum, so its page says
+how many the court lists and counts no seats). American
 Samoa's High Court publishes no roster of its own and is listed without
 members, with that reason.
 

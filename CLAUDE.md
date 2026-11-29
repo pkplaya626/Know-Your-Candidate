@@ -229,7 +229,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3668 tests, no dependencies
+python -m unittest discover tests             # 3670 tests, no dependencies
 npm install && npm test                       # 5363 real-DOM checks (needs jsdom)
 ```
 
@@ -1402,12 +1402,17 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     the court's own roster gives them ("Jueza Presidenta"), never a
     translation, and no photograph is read. Its seats are its own law's or
     the court's own words, quoted with their address and the day read (D.C.
-    Code 11-702, 7 GCA 3103(a), N.M.I. Const. art. IV, s. 3, the Puerto Rico
-    court's own page, and the Virgin Islands judiciary's account of Act No.
-    7888 of 2016): a compiled copy's host is refused, and a court no source
-    counts says how many it lists and no count. A recipe says which titles
-    it knows, and a member under any other ("Acting Chief Justice") refuses
-    the read. American Samoa's High Court publishes no roster of its own,
+    Code 11-702, 7 GCA 3103(a), the Puerto Rico court's own page, and the
+    Virgin Islands judiciary's account of Act No. 7888 of 2016): a compiled
+    copy's host is refused, and a court no source counts says how many it
+    lists and no count - the Northern Mariana Islands' constitution sets
+    "a chief justice and at least two associate justices" and lets the
+    Legislature add more, a minimum, and shown "3 seats" its page gave a
+    count the quote does not (its review). A recipe says which titles it
+    knows, and a member under any other ("Acting Chief Justice") refuses the
+    read; where its page allows, it guards every member's card (`every`),
+    since a card in another shape dropped read "2 of 3 seats; 1 with nobody
+    listed by the court". American Samoa's High Court publishes no roster of its own,
     and is unread with that reason. The notes say the place's courts other
     than its highest court are not covered, and the search names the court,
     links its block, and gives its chief in the court's own title.
