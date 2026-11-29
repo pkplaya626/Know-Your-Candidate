@@ -14992,7 +14992,15 @@ async function testOwnCourts() {
     const text = () => (box().hidden ? "" : flat(box()));
     const hrefs = () => (box().hidden ? [] : [...box().querySelectorAll("a")].map((a) => a.getAttribute("href")));
     const firstHref = () => (box().hidden ? "" : (box().querySelector(".answer-row a, a") || { getAttribute() { return ""; } }).getAttribute("href"));
-    const ask = async (q) => { typeInto(window, D, ""); typeInto(window, D, q); await settle(200); };
+    // The memo cleared and the empty query let settle before each ask, as
+    // in testTerritoryFollowups.
+    const ask = async (q) => {
+      window.KYC.answers.answer("");
+      typeInto(window, D, "");
+      await settle(160);
+      typeInto(window, D, q);
+      await settle(200);
+    };
     const reload = () => window.eval(fs.readFileSync(path.join(SITE, "data", "stategov.js"), "utf8"));
     const all = places(window).filter((c) => (record(window, c) || {}).court);
     const said = {};
@@ -15134,7 +15142,19 @@ async function testTerritoryFollowups() {
   const hrefs = () => (box().hidden ? [] : [...box().querySelectorAll("a")].map((a) => a.getAttribute("href")));
   const label = () => D.getElementById("resultsLabel").textContent.replace(/\s+/g, " ");
   const shown = () => [...D.querySelectorAll("#results .card[data-id]")].map((c) => c.getAttribute("data-id"));
-  const ask = async (q) => { typeInto(window, D, ""); typeInto(window, D, q); await settle(200); };
+  // Two asks of one query in a row read the first answer again, wherever a
+  // check changed the record between them (PR #287's January rehearsal,
+  // where both made-here cases picked the Northern Mariana Islands): the page
+  // redraws only for a changed query, and the search keeps its last answer
+  // by the query alone, never asked of an empty one. So the memo is cleared
+  // and the empty query let settle before the next is typed.
+  const ask = async (q) => {
+    window.KYC.answers.answer("");
+    typeInto(window, D, "");
+    await settle(160);
+    typeInto(window, D, q);
+    await settle(200);
+  };
   const meta = KYC.meta().states;
   const reload = (file) => window.eval(fs.readFileSync(path.join(SITE, "data", file), "utf8"));
   const notStates = Object.keys(meta).filter((c) => meta[c].territory || c === "DC");
