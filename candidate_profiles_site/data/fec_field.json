@@ -4053,10 +4053,10 @@
   {
    "candidate_id": "H2HI02128",
    "candidate_status": "C",
-   "cash_on_hand_end_period": "449674.45",
-   "coverage_end_date": "2026-10-14",
+   "cash_on_hand_end_period": "403873.52",
+   "coverage_end_date": "2026-11-23",
    "coverage_start_date": "2025-01-01",
-   "disbursements": 1205991.98,
+   "disbursements": 1292885.85,
    "district_number": 1,
    "has_raised_funds": true,
    "incumbent_challenge": "I",
@@ -4065,7 +4065,7 @@
    "office": "H",
    "party": "DEM",
    "party_full": "DEMOCRATIC PARTY",
-   "receipts": 1339008.35,
+   "receipts": 1380101.29,
    "state": "HI"
   },
   {
@@ -18831,10 +18831,10 @@
   {
    "candidate_id": "H6CA19154",
    "candidate_status": "C",
-   "cash_on_hand_end_period": "6821.14",
-   "coverage_end_date": "2026-10-14",
+   "cash_on_hand_end_period": "0.00",
+   "coverage_end_date": "2026-11-28",
    "coverage_start_date": "2025-04-01",
-   "disbursements": 78720.05,
+   "disbursements": 85741.19,
    "district_number": 19,
    "has_raised_funds": true,
    "incumbent_challenge": "C",
@@ -18843,7 +18843,7 @@
    "office": "H",
    "party": "REP",
    "party_full": "REPUBLICAN PARTY",
-   "receipts": 85541.19,
+   "receipts": 85741.19,
    "state": "CA"
   },
   {
@@ -21945,10 +21945,10 @@
   {
    "candidate_id": "H6CA52163",
    "candidate_status": "C",
-   "cash_on_hand_end_period": "81.71",
-   "coverage_end_date": "2026-10-14",
+   "cash_on_hand_end_period": "0.00",
+   "coverage_end_date": "2026-11-23",
    "coverage_start_date": "2026-01-01",
-   "disbursements": 26456.35,
+   "disbursements": 27833.11,
    "district_number": 52,
    "has_raised_funds": true,
    "incumbent_challenge": "C",
@@ -21957,7 +21957,7 @@
    "office": "H",
    "party": "REP",
    "party_full": "REPUBLICAN PARTY",
-   "receipts": 26538.06,
+   "receipts": 27833.11,
    "state": "CA"
   },
   {
@@ -31960,7 +31960,7 @@
    "district_number": 4,
    "has_raised_funds": true,
    "incumbent_challenge": "O",
-   "last_f2_date": "2025-11-04",
+   "last_f2_date": "2026-11-27",
    "name": "GARCIA, PATTY",
    "office": "H",
    "party": "DEM",
@@ -33375,10 +33375,10 @@
   {
    "candidate_id": "H6IL12131",
    "candidate_status": "C",
-   "cash_on_hand_end_period": "33664.35",
-   "coverage_end_date": "2026-10-14",
+   "cash_on_hand_end_period": "8823.82",
+   "coverage_end_date": "2026-11-23",
    "coverage_start_date": "2025-01-01",
-   "disbursements": 127846.39,
+   "disbursements": 172229.32,
    "district_number": 12,
    "has_raised_funds": true,
    "incumbent_challenge": "C",
@@ -33387,7 +33387,7 @@
    "office": "H",
    "party": "DEM",
    "party_full": "DEMOCRATIC PARTY",
-   "receipts": 161510.74,
+   "receipts": 181053.14,
    "state": "IL"
   },
   {
@@ -44182,7 +44182,7 @@
    "district_number": 2,
    "has_raised_funds": true,
    "incumbent_challenge": "C",
-   "last_f2_date": "2026-04-07",
+   "last_f2_date": "2026-11-27",
    "name": "NICHOLSON, DANIEL STEPHEN MR",
    "office": "H",
    "party": "REP",
