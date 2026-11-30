@@ -2179,7 +2179,8 @@ def _localgov(args):
 
 def _courts(args):
     """Every state's court of last resort and who sits on it, read from each
-    court's own roster (kyc/courts.py)."""
+    court's own roster (kyc/courts.py); and the District of Columbia's and
+    the territories' own highest courts (courts.OWN_COURTS)."""
     from . import courts
     from .government_maps import STATES
     if args.check:
@@ -2219,12 +2220,16 @@ def _courts(args):
         print(f"  [error] {problem}", file=sys.stderr)
     problems.extend(courts.curated_stale())
     problems.extend(courts.stale({"courts": read}))
-    missing = [c for c in STATES if c not in read and c not in courts.UNREADABLE and c not in curated]
+    missing = [c for c in list(STATES) + sorted(courts.OWN_COURTS)
+               if c not in read and c not in courts.UNREADABLE and c not in curated]
     for problem in problems:
         print(f"  [warn] {problem}")
     print(f"  {len(read)} courts read; {len(curated)} read by hand from the court's own page "
           f"({', '.join(sorted(curated))}); {len(courts.UNREADABLE)} cannot be read at all"
           + (f"; no recipe or no result for {', '.join(missing)}" if missing else ""))
+    own = sorted(c for c in courts.OWN_COURTS if c in read)
+    print(f"  of those, the District's and the territories' own courts: {', '.join(own) or 'none'} "
+          "(no photograph is read for them)")
     from . import court_photos
     seen = court_photos.counts({"courts": read})
     print(f"  photographs: {seen['shown']} of {seen['members']} justices from their court's own "
@@ -2824,6 +2829,17 @@ def _executives(args):
             # confirmation for anyone still in office.
             kept = executives.carry_over(governors, executives.load_cache(args.root))
             print(f"  [warn] Wikidata could not be reached; kept the last check for {kept}")
+        else:
+            # A state its answer says nothing of today - no term held on the
+            # day - is no finding either: keep the last check for the same
+            # governor there, and say so.
+            previous = executives.load_cache(args.root) or {}
+            silent = sorted(code for code in governors if code not in wikidata
+                            and ((previous.get("governors") or {}).get(code) or {}).get("wikidata"))
+            kept = executives.carry_over(governors, previous, silent)
+            if silent:
+                print(f"  [warn] Wikidata holds no term on today's date for {', '.join(silent)}; "
+                      f"kept the last check for {kept}")
         agree, disagree = executives.cross_check(governors, wikidata)
         print(f"  Wikidata confirms {len(agree)} of {len(governors)}")
         for code, ours, theirs in disagree:

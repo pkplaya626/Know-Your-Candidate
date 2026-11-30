@@ -233,8 +233,8 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3755 tests, no dependencies
-npm install && npm test                       # 5363 real-DOM checks (needs jsdom)
+python -m unittest discover tests             # 3675 tests, no dependencies
+npm install && npm test                       # 5411 real-DOM checks (needs jsdom)
 ```
 
 Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
@@ -1296,6 +1296,19 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     list items, or Alabama's governor gets the leadership page and the logo.
     And the NGA's pages are themselves wrong about two governors' first day
     in office, so a date is shown only where Wikidata records the same one.
+    Wikidata's governor is the term held on the day it is read
+    (`executives.read_wikidata`): from November 2026 its editors entered the
+    governors-elect with their January starts and no end, the latest open
+    term put Jonathan Kreiss-Tomkins in Mike Dunleavy's place and Tommy
+    Tuberville in Kay Ivey's, and the refresh of 2026-11-29 dropped
+    seventeen governors' confirmed first days, dates of birth and offices
+    held as "no Wikidata item". A term begun after the day, or ended by it,
+    is nobody's that day, and a state the answer says nothing of keeps its
+    last check for the same governor (rule 8). Nor is a bare id a name:
+    Sarah Huckabee Sanders's item lost its English label in November 2026,
+    the label service answered "Q27986907", and from November 5 the
+    cross-check called her someone else; an item with no English label is
+    named by its English Wikipedia article's title (`executives._name_of`).
     The legislature pages showed Alaska's seat counts and a red map with no
     word of its coalitions, and split New York's Senate into six "parties"
     by fusion line. They now carry the state page's count, majority and note
@@ -1395,6 +1408,31 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     members is reported (`changed`). Count what a new recipe reads against
     the page: Louisiana's first read five of seven, and Tennessee's missed
     a justice whose card linked his old court.
+
+    The District's and the territories' own highest courts are read the
+    same way (`courts.OWN_COURTS`): the owner asked why the Virgin Islands'
+    judges were missing, and while the federal count was right, the page
+    named no court of the territory's own. Each is shown under its own whole
+    name at `#highest-court` ("District of Columbia Court of Appeals",
+    "Tribunal Supremo de Puerto Rico"), as the place's own court and never a
+    federal one, which are listed after it. Each member is under the title
+    the court's own roster gives them ("Jueza Presidenta"), never a
+    translation, and no photograph is read. Its seats are its own law's or
+    the court's own words, quoted with their address and the day read (D.C.
+    Code 11-702, 7 GCA 3103(a), the Puerto Rico court's own page, and the
+    Virgin Islands judiciary's account of Act No. 7888 of 2016): a compiled
+    copy's host is refused, and a court no source counts says how many it
+    lists and no count - the Northern Mariana Islands' constitution sets
+    "a chief justice and at least two associate justices" and lets the
+    Legislature add more, a minimum, and shown "3 seats" its page gave a
+    count the quote does not (its review). A recipe says which titles it
+    knows, and a member under any other ("Acting Chief Justice") refuses the
+    read; where its page allows, it guards every member's card (`every`),
+    since a card in another shape dropped read "2 of 3 seats; 1 with nobody
+    listed by the court". American Samoa's High Court publishes no roster of its own,
+    and is unread with that reason. The notes say the place's courts other
+    than its highest court are not covered, and the search names the court,
+    links its block, and gives its chief in the court's own title.
 
 58. **A shapefile says its own encoding.** `read_dbf` decoded every layer
     as Latin-1, dBase's default, and the Census writes UTF-8 and says so in

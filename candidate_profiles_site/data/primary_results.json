@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-11-29",
  "calendarNotes": [
   {
    "kind": "open-primary",
@@ -10,7 +10,7 @@
  "certified": {
   "AK": {
    "complete": true,
-   "fetched": "2026-11-28",
+   "fetched": "2026-11-29",
    "races": {
     "H-AK-00-2026": [
      {
@@ -77,7 +77,7 @@
   },
   "AS": {
    "complete": true,
-   "fetched": "2026-11-28",
+   "fetched": "2026-11-29",
    "races": {
     "H-AS-00-2026": [
      {
@@ -112,7 +112,7 @@
   },
   "CO": {
    "complete": true,
-   "fetched": "2026-11-28",
+   "fetched": "2026-11-29",
    "races": {
     "H-CO-01-2026": [
      {
@@ -373,7 +373,7 @@
   },
   "FL": {
    "complete": true,
-   "fetched": "2026-11-28",
+   "fetched": "2026-11-29",
    "races": {
     "H-FL-01-2026": [
      {
@@ -1689,7 +1689,7 @@
   },
   "TX": {
    "complete": true,
-   "fetched": "2026-11-28",
+   "fetched": "2026-11-29",
    "races": {
     "H-TX-01-2026": [
      {
@@ -2609,15 +2609,15 @@
  "fetchFailed": [],
  "missingPages": [],
  "national": {
-  "revid": 1388476639,
+  "revid": 1388694893,
   "title": "2026 United States House of Representatives elections",
-  "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639"
+  "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893"
  },
  "nationalDropped": {},
  "nationalRefused": {
-  "H-FL-27-2026": {
-   "name": "María Elvira Salazar",
-   "why": "their lead on the state's page is 1,090 votes (0.44 points), under 0.5 points of the count"
+  "H-MN-01-2026": {
+   "name": null,
+   "why": "the row marks nobody"
   }
  },
  "nationalWithdrawn": {},
@@ -2633,7 +2633,7 @@
      "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm"
     ],
     "version": "1900-01-01T00:00:00",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    }
   },
   "held": {},
@@ -3013,13 +3013,13 @@
     }
    }
   },
-  "read": "2026-11-28",
+  "read": "2026-11-29",
   "source": "the Louisiana Secretary of State's election results"
  },
  "pending": [],
  "qualified": {
   "election": "11/03/2026",
-  "fetched": "2026-11-28",
+  "fetched": "2026-11-29",
   "races": [
    "H-LA-01-2026",
    "H-LA-02-2026",
@@ -3142,7 +3142,7 @@
    "article": {
     "H0AL01055": "Jerry Carl"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3198,7 +3198,7 @@
     "H4AL02170": "Shomari Figures",
     "H6AL01086": "Rhett Marques"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3248,7 +3248,7 @@
    "article": {
     "H2AL03032": "Mike Rogers (Alabama politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3285,7 +3285,7 @@
    "article": {
     "H6AL04098": "Robert Aderholt"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3327,7 +3327,7 @@
    "article": {
     "H2AL05102": "Dale Strong"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3374,7 +3374,7 @@
    "article": {
     "H4AL06098": "Gary Palmer (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3428,7 +3428,7 @@
    "article": {
     "H0AL07086": "Terri Sewell"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3470,7 +3470,7 @@
    "article": {
     "H0AR01083": "Rick Crawford (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": []
@@ -3507,7 +3507,7 @@
     "H4AR02141": "French Hill (politician)",
     "H6AR02286": "Chris Jones (Arkansas politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3550,7 +3550,7 @@
    "article": {
     "H0AR03055": "Steve Womack"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": []
@@ -3590,7 +3590,7 @@
    "article": {
     "H4AR04048": "Bruce Westerman"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3602,24 +3602,6 @@
     "H4AR04048": "Bruce Westerman",
     "H6AR04084": "James Russell",
     "H6AR04100": "Steven O'Donnell"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Bruce Westerman",
-    "pageCounts": true,
-    "pageLead": 62124,
-    "pageLeader": "Bruce Westerman",
-    "pageMargin": 0.3099,
-    "pageReporting": 99.0,
-    "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Arkansas",
    "party": {
@@ -3650,7 +3632,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "American Samoa Election Office, Candidates for the 2026 Midterm Election",
     "url": "https://www.aselectionoffice.gov/candidates-information/candidates-for-the-2026-midterm-election"
    },
@@ -3716,7 +3698,7 @@
     "H6AZ05190": "Jay Feely",
     "S001183": "David Schweikert"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3791,7 +3773,7 @@
     "H4AZ02184": "Jonathan Nez",
     "H6AZ02221": "Eric Descheenie"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3838,7 +3820,7 @@
    "article": {
     "H4AZ03109": "Yassamin Ansari"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3868,11 +3850,9 @@
     "H6AZ01322": "defeated"
    },
    "unmatched": {
-    "Jacob Parkman": "defeated",
     "Nicholas Glenn": "eliminated"
    },
    "unmatchedParty": {
-    "Jacob Parkman": "Republican",
     "Nicholas Glenn": "Republican"
    },
    "unsure": []
@@ -3888,7 +3868,7 @@
     "H6AZ04250": "Kai Newkirk",
     "H8AZ09040": "Greg Stanton"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3936,7 +3916,7 @@
     "H2AZ06155": "Travis Grantham",
     "H6AZ05265": "Mark Lamb (sheriff)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -3988,7 +3968,7 @@
     "H2AZ02360": "Juan Ciscomani",
     "H6AZ06099": "JoAnna Mendoza"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -4042,7 +4022,7 @@
    "article": {
     "H6AZ07121": "Adelita Grijalva"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -4078,7 +4058,7 @@
    "article": {
     "H4AZ08108": "Abraham Hamadeh"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -4119,7 +4099,7 @@
    "article": {
     "H0AZ01259": "Paul Gosar"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -4482,9 +4462,9 @@
     "pageMargin": 0.1167,
     "pageReporting": 70.0,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -5214,9 +5194,9 @@
     "pageMargin": 0.0165,
     "pageReporting": 98.0,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -6591,7 +6571,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6678,7 +6658,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6740,7 +6720,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6811,7 +6791,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6880,7 +6860,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6956,7 +6936,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -7027,7 +7007,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -7098,7 +7078,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -7490,9 +7470,9 @@
    "article": {
     "H4DE00045": "Sarah McBride"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "republican"
     ]
@@ -7536,10 +7516,10 @@
    "article": {
     "H6FL01390": "Jimmy Patronis"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7603,10 +7583,10 @@
     "H6FL02315": "Evan Power",
     "H6FL02331": "Austin Rogers (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7698,10 +7678,10 @@
     "H0FL03175": "Kat Cammack",
     "H6FL03107": "Independent politician"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7771,10 +7751,10 @@
    "article": {
     "H2FL04211": "Aaron Bean"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7844,10 +7824,10 @@
    "article": {
     "H6FL04105": "John Rutherford (Florida politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7907,8 +7887,7 @@
   "H-FL-06-2026": {
    "about": {
     "H6FL06258": "incumbent U.S. representative",
-    "H6FL06340": "realtor",
-    "H6FL06423": "former public school teacher"
+    "H6FL06340": "realtor"
    },
    "ambiguous": [],
    "article": {
@@ -7916,17 +7895,15 @@
     "H6FL06415": "Dan Bilzerian",
     "H6FL21067": "Men Going Their Own Way"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
    "certifiedHeld": [],
-   "certifiedIds": {
-    "H6FL06423": "unlisted"
-   },
+   "certifiedIds": {},
    "decided": {
     "general": true,
     "parties": [
@@ -7961,7 +7938,6 @@
     "H6FL06381": "Robert David Cooper II",
     "H6FL06407": "Steve Morgan",
     "H6FL06415": "Dan Bilzerian",
-    "H6FL06423": "Michael Gist",
     "H6FL21067": "Amr Metwally"
    },
    "page": "2026 United States House of Representatives elections in Florida",
@@ -7974,8 +7950,7 @@
     "H6FL06357": "republican",
     "H6FL06381": "democratic",
     "H6FL06407": "democratic",
-    "H6FL06415": "republican",
-    "H6FL06423": "independent"
+    "H6FL06415": "republican"
    },
    "site": {},
    "status": {
@@ -7989,7 +7964,6 @@
     "H6FL06381": "eliminated",
     "H6FL06407": "eliminated",
     "H6FL06415": "eliminated",
-    "H6FL06423": "unlisted",
     "H6FL21067": "withdrawn"
    },
    "unmatched": {
@@ -8016,7 +7990,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8092,10 +8066,10 @@
    "article": {
     "H4FL08168": "Mike Haridopolos"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8145,10 +8119,10 @@
    "article": {
     "H6FL09179": "Darren Soto"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8224,7 +8198,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8275,10 +8249,10 @@
     "H6FL11332": "Joe Strada",
     "H6FL11340": "Carey Baker"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8362,10 +8336,10 @@
    "article": {
     "H6FL09070": "Gus Bilirakis"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8426,10 +8400,10 @@
    "article": {
     "H0FL13158": "Anna Paulina Luna"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8504,10 +8478,10 @@
     "H6FL14229": "Kevin Steele (politician)",
     "H6FL14237": "Mike Beltran"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8597,10 +8571,10 @@
    "article": {
     "H2FL15241": "Laurel Lee"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8658,10 +8632,10 @@
    "article": {
     "H6FL16141": "Sydney Gruters"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8743,10 +8717,10 @@
    "article": {
     "H8FL17053": "Greg Steube"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8804,10 +8778,10 @@
    "article": {
     "H0FL15104": "Scott Franklin (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8861,17 +8835,15 @@
     "H6FL19178": "Madison Cawthorn",
     "H6FL19228": "Chris Collins (New York politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
    "certifiedHeld": [],
-   "certifiedIds": {
-    "H6FL19319": "defeated"
-   },
+   "certifiedIds": {},
    "decided": {
     "general": true,
     "parties": [
@@ -8978,7 +8950,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9072,10 +9044,10 @@
    "article": {
     "H6FL18097": "Brian Mast"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9136,10 +9108,10 @@
    "article": {
     "H6FL21059": "Pia Dandiya"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9224,10 +9196,10 @@
    "article": {
     "H2FL14053": "Lois Frankel"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9300,17 +9272,15 @@
     "H6FL24095": "Oliver Gilbert",
     "W000808": "Frederica Wilson"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
    "certifiedHeld": [],
-   "certifiedIds": {
-    "H6FL24061": "unlisted"
-   },
+   "certifiedIds": {},
    "certifiedUnprinted": {
     "H2FL24052": "write-in"
    },
@@ -9340,7 +9310,6 @@
     "H0FL17118": "Rudolph Moise",
     "H2FL24037": "Christine Sanon-Jules",
     "H6FL14203": "Te Mayonna Brown",
-    "H6FL24061": "Andy Daro",
     "H6FL24079": "Jean Monestime",
     "H6FL24087": "Shevrin \"Shev\" Jones",
     "H6FL24095": "Oliver G. Gilbert III",
@@ -9353,7 +9322,6 @@
     "H0FL17092": "democratic",
     "H0FL17118": "democratic",
     "H6FL14203": "republican",
-    "H6FL24061": "independent",
     "H6FL24079": "democratic",
     "H6FL24087": "democratic",
     "H6FL24095": "democratic",
@@ -9366,7 +9334,6 @@
     "H0FL17118": "eliminated",
     "H2FL24037": "withdrawn",
     "H6FL14203": "defeated",
-    "H6FL24061": "unlisted",
     "H6FL24079": "eliminated",
     "H6FL24087": "eliminated",
     "H6FL24095": "elected",
@@ -9390,10 +9357,10 @@
     "H2FL22171": "Jared Moskowitz",
     "H6FL23147": "George Moraitis"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9472,10 +9439,10 @@
    "article": {
     "H2FL25018": "Mario Díaz-Balart"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9595,10 +9562,10 @@
    "article": {
     "H0FL26036": "Carlos A. Giménez"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9654,7 +9621,7 @@
    "article": {
     "H6GA01109": "Jim Kingston (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9727,6 +9694,7 @@
    "article": {
     "H2GA02031": "Sanford Bishop"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9746,8 +9714,8 @@
    },
    "site": {},
    "status": {
-    "H2GA02031": "nominee",
-    "H6GA01182": "nominee"
+    "H2GA02031": "elected",
+    "H6GA01182": "defeated"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -9762,6 +9730,7 @@
    "article": {
     "H4GA03126": "Brian Jack"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9783,8 +9752,8 @@
    },
    "site": {},
    "status": {
-    "H4GA03100": "nominee",
-    "H4GA03126": "nominee",
+    "H4GA03100": "defeated",
+    "H4GA03126": "elected",
     "H6GA03204": "eliminated"
    },
    "unmatched": {},
@@ -9800,6 +9769,7 @@
    "article": {
     "H6GA04129": "Hank Johnson"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9824,9 +9794,9 @@
    "site": {},
    "status": {
     "H4GA04132": "eliminated",
-    "H6GA04129": "nominee",
+    "H6GA04129": "elected",
     "H6GA04160": "eliminated",
-    "H6GA04194": "nominee"
+    "H6GA04194": "defeated"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -9841,6 +9811,7 @@
    "article": {
     "H0GA05301": "Nikema Williams"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9862,8 +9833,8 @@
    },
    "site": {},
    "status": {
-    "H0GA05301": "nominee",
-    "H4GA05063": "nominee",
+    "H0GA05301": "elected",
+    "H4GA05063": "defeated",
     "H6GA05324": "eliminated"
    },
    "unmatched": {},
@@ -9879,6 +9850,7 @@
    "article": {
     "H8GA06393": "Lucy McBath"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9901,8 +9873,8 @@
    "site": {},
    "status": {
     "H6GA06157": "eliminated",
-    "H6GA06181": "nominee",
-    "H8GA06393": "nominee"
+    "H6GA06181": "defeated",
+    "H8GA06393": "elected"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -9917,6 +9889,7 @@
    "article": {
     "H0GA07273": "Rich McCormick"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9943,12 +9916,12 @@
    },
    "site": {},
    "status": {
-    "H0GA07273": "nominee",
+    "H0GA07273": "elected",
     "H6GA07189": "withdrawn",
     "H6GA07197": "eliminated",
     "H6GA07205": "eliminated",
     "H6GA07213": "eliminated",
-    "H6GA07221": "nominee"
+    "H6GA07221": "defeated"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -9963,6 +9936,7 @@
    "article": {
     "H0GA08099": "Austin Scott (politician)"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -9986,8 +9960,8 @@
    },
    "site": {},
    "status": {
-    "H0GA08099": "nominee",
-    "H6GA08138": "nominee",
+    "H0GA08099": "elected",
+    "H6GA08138": "defeated",
     "H6GA08146": "eliminated",
     "H6GA08153": "eliminated"
    },
@@ -10004,7 +9978,7 @@
    "article": {
     "H0GA09246": "Andrew Clyde"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10049,6 +10023,7 @@
    "article": {
     "H6GA10175": "Houston Gaines"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10075,8 +10050,8 @@
    "site": {},
    "status": {
     "H4GA10113": "eliminated",
-    "H6GA10175": "nominee",
-    "H6GA10183": "nominee",
+    "H6GA10175": "elected",
+    "H6GA10183": "defeated",
     "H6GA10191": "eliminated",
     "H6GA10209": "eliminated"
    },
@@ -10099,6 +10074,7 @@
     "H4GA11087": "Tricia Pridemore",
     "H6GA11207": "Tricia Pridemore"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10132,10 +10108,10 @@
    },
    "site": {},
    "status": {
-    "H0GA14048": "nominee",
+    "H0GA14048": "elected",
     "H4GA11087": "eliminated",
     "H6GA03170": "eliminated",
-    "H6GA11116": "nominee",
+    "H6GA11116": "defeated",
     "H6GA11124": "eliminated",
     "H6GA11132": "eliminated",
     "H6GA11181": "eliminated",
@@ -10161,6 +10137,7 @@
    "article": {
     "H2GA12121": "Rick W. Allen"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10190,11 +10167,11 @@
    },
    "site": {},
    "status": {
-    "H2GA12121": "nominee",
+    "H2GA12121": "elected",
     "H6GA12049": "eliminated",
     "H6GA12064": "eliminated",
     "H6GA12072": "eliminated",
-    "H6GA12080": "nominee",
+    "H6GA12080": "defeated",
     "H6GA12098": "eliminated",
     "H6GA12114": "eliminated"
    },
@@ -10214,6 +10191,7 @@
     "H6GA13062": "Everton Blair",
     "H6GA13070": "Jasmine Clark"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10247,13 +10225,13 @@
    "site": {},
    "status": {
     "H2GA03120": "eliminated",
-    "H2GA04201": "nominee",
+    "H2GA04201": "defeated",
     "H2GA13012": "withdrawn",
     "H6GA13039": "eliminated",
     "H6GA13047": "withdrawn",
     "H6GA13054": "withdrawn",
     "H6GA13062": "eliminated",
-    "H6GA13070": "nominee",
+    "H6GA13070": "elected",
     "H6GA13104": "eliminated",
     "H6GA13120": "eliminated"
    },
@@ -10271,6 +10249,7 @@
     "H0GA14030": "Clay Fuller",
     "H6GA14193": "Colton Moore"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10311,9 +10290,9 @@
     "H4GA14057": "https://www.shawnforgeorgia.com/"
    },
    "status": {
-    "H0GA14030": "nominee",
+    "H0GA14030": "elected",
     "H2GA14119": "withdrawn",
-    "H4GA14057": "nominee",
+    "H4GA14057": "defeated",
     "H4GA14099": "withdrawn",
     "H6GA14060": "eliminated",
     "H6GA14078": "withdrawn",
@@ -10386,9 +10365,9 @@
     "H6HI01311": "Jarrett Keohokalole",
     "H6HI01345": "Della Au Belatti"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "green",
@@ -10402,6 +10381,7 @@
     "H6HI01345": "Della Au Belatti",
     "H6HI01352": "Ben Fatula",
     "H6HI01360": "Adriel Lam",
+    "H6HI01386": "Nathan Berning",
     "H6HI01394": "Jordan Conley"
    },
    "page": "2026 United States House of Representatives elections in Hawaii",
@@ -10410,6 +10390,7 @@
     "H6HI01311": "democratic",
     "H6HI01352": "democratic",
     "H6HI01360": "republican",
+    "H6HI01386": "independent",
     "H6HI01394": "green"
    },
    "site": {},
@@ -10419,6 +10400,7 @@
     "H6HI01345": "withdrawn",
     "H6HI01352": "eliminated",
     "H6HI01360": "defeated",
+    "H6HI01386": "defeated",
     "H6HI01394": "defeated"
    },
    "unmatched": {
@@ -10441,9 +10423,9 @@
     "H2HI02581": "Jill Tokuda",
     "H6HI02426": "Brenton Awa"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -10702,7 +10684,7 @@
     "H6IA04175": "Matt Windschitl",
     "H6IA04217": "David Dawson (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "certified": {
     "complete": true,
     "fetched": "2026-10-17",
@@ -10766,6 +10748,7 @@
   "H-ID-01-2026": {
    "about": {
     "H2ID01192": "artisan jeweler and nominee for this district in 2022 and 2024",
+    "H6ID01318": "author and retired U.S. Air Force major general",
     "H8ID01124": "incumbent U.S. representative"
    },
    "ambiguous": [],
@@ -10787,7 +10770,7 @@
     "H2ID01192": "Kaylee Peterson",
     "H4ID01149": "Brendan Gomez",
     "H6ID01292": "Ken Brungardt",
-    "H6ID01318": "Sarah Zabel Peterson",
+    "H6ID01318": "Sarah Zabel",
     "H6ID01326": "Andy Briner",
     "H6ID01334": "Joseph Morrison",
     "H8ID01124": "Russ Fulcher"
@@ -10888,7 +10871,7 @@
    "article": {
     "H2IL01349": "Jonathan Jackson (Illinois politician)"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10901,20 +10884,6 @@
     "H2IL01349": "Jonathan Jackson",
     "H6IL01191": "Christian Maxwell",
     "H8IL02104": "Marcus Lewis"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Jonathan Jackson",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -10935,7 +10904,6 @@
   "H-IL-02-2026": {
    "about": {
     "H6IL02355": "Cook County commissioner from the 6th district (2018–present)",
-    "H6IL02371": "photographer",
     "H6IL02389": "truck driver"
    },
    "ambiguous": [],
@@ -10945,7 +10913,7 @@
     "H6IL02355": "Donna Miller",
     "H6IL02363": "Willie Preston"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -10962,24 +10930,8 @@
     "H6IL02330": "Yumeka Brown",
     "H6IL02355": "Donna Miller",
     "H6IL02363": "Willie Preston",
-    "H6IL02371": "Ashley Banks",
     "H6IL02389": "Michael Noack",
     "H6IL02397": "Patrick Keating"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Donna Miller",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "hold",
-      "Democratic"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -10990,7 +10942,6 @@
     "H6IL02330": "democratic",
     "H6IL02355": "democratic",
     "H6IL02363": "democratic",
-    "H6IL02371": "independent",
     "H6IL02389": "republican",
     "H6IL02397": "democratic"
    },
@@ -11003,7 +10954,6 @@
     "H6IL02330": "eliminated",
     "H6IL02355": "elected",
     "H6IL02363": "eliminated",
-    "H6IL02371": "defeated",
     "H6IL02389": "defeated",
     "H6IL02397": "eliminated"
    },
@@ -11026,7 +10976,7 @@
    "article": {
     "H2IL03162": "Delia Ramirez"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11038,20 +10988,6 @@
    "names": {
     "H2IL03162": "Delia Ramirez",
     "H6IL03163": "Angel Oakley"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Delia Ramirez",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11079,7 +11015,7 @@
     "G000586": "Chuy García",
     "H6IL04153": "Patty Garcia"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11095,7 +11031,6 @@
     "H2IL04178": "Ed Hershey",
     "H4IL04117": "Lupe Castillo",
     "H6IL04153": "Patty Garcia",
-    "H6IL04187": "Lindsay Church",
     "H6IL04195": "Chris Getty"
    },
    "page": "2026 United States House of Representatives elections in Illinois",
@@ -11103,7 +11038,6 @@
     "H2IL04178": "working class party",
     "H4IL04117": "republican",
     "H6IL04153": "democratic",
-    "H6IL04187": "independent",
     "H6IL04195": "independent"
    },
    "site": {},
@@ -11112,7 +11046,6 @@
     "H2IL04178": "defeated",
     "H4IL04117": "defeated",
     "H6IL04153": "elected",
-    "H6IL04187": "defeated",
     "H6IL04195": "defeated"
    },
    "unmatched": {},
@@ -11129,7 +11062,7 @@
    "article": {
     "H0IL05096": "Mike Quigley"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11143,20 +11076,6 @@
     "H4IL05130": "Kimball Ladien",
     "H6IL05200": "Barry Wicker",
     "H6IL05218": "Jonny Bishop"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Mike Quigley",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11197,7 +11116,7 @@
    "article": {
     "H8IL06139": "Sean Casten"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11211,20 +11130,6 @@
     "H6IL06182": "Skylar Duensing",
     "H6IL06190": "Joey Ruzevich",
     "H8IL06139": "Sean Casten"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Sean Casten",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11256,7 +11161,7 @@
     "H6IL07370": "Richard Boykin",
     "H6IL07511": "Kina Collins"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11283,21 +11188,6 @@
     "H6IL07511": "Kina Collins",
     "H6IL07537": "Patricia Easley",
     "H6IL07545": "David Ehrlich"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "La Shawn Ford",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "hold",
-      "Democratic"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11350,7 +11240,7 @@
    "article": {
     "H6IL08329": "Melissa Bean"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11372,21 +11262,6 @@
     "H6IL08311": "Jennifer Davis",
     "H6IL08329": "Melissa Bean",
     "H6IL08337": "Kevin Ake"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Melissa Bean",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "hold",
-      "Democratic"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11439,7 +11314,7 @@
     "H6IL09236": "Bushra Amiwala",
     "H6IL09293": "Mike Simmons"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11468,21 +11343,6 @@
     "H6IL09343": "Sam Polan",
     "H6IL09376": "Jeff Cohen",
     "H6IL09384": "Paul Friedman"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Daniel Biss",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "hold",
-      "Democratic"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11550,7 +11410,7 @@
    "article": {
     "H2IL10068": "Brad Schneider"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11563,20 +11423,6 @@
     "H2IL10068": "Brad Schneider",
     "H6IL10168": "Morgan Coghill",
     "H6IL10176": "Carl Lambrecht"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Brad Schneider",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11605,7 +11451,7 @@
    "article": {
     "H8IL14067": "Bill Foster (politician)"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11620,20 +11466,6 @@
     "H6IL11158": "Tedora Brown",
     "H6IL11166": "Jeff Walter",
     "H8IL14067": "Bill Foster"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Bill Foster",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11664,7 +11496,7 @@
    "article": {
     "H4IL12060": "Mike Bost"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11676,20 +11508,6 @@
    "names": {
     "H4IL12060": "Mike Bost",
     "H6IL12131": "Julie Fortier"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Mike Bost",
-    "pageCounts": false,
-    "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11714,7 +11532,7 @@
    "article": {
     "H2IL13153": "Nikki Budzinski"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11728,20 +11546,6 @@
     "H4IL13241": "Joshua Loyd",
     "H6IL13154": "Jeff Wilson",
     "H6IL13162": "Dylan Blaha"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Nikki Budzinski",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11770,7 +11574,7 @@
    "article": {
     "H8IL14174": "Lauren Underwood"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11783,20 +11587,6 @@
     "H6IL14178": "Gary Vician",
     "H8IL14174": "Lauren Underwood",
     "H8IL16153": "James Marter"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Lauren Underwood",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11823,7 +11613,7 @@
    "article": {
     "H0IL15129": "Mary Miller (politician)"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11838,20 +11628,6 @@
     "H6IL15100": "Paul Davis",
     "H6IL15118": "Judy Bowlby",
     "H6IL15134": "Ryan Tebrugge"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Mary Miller",
-    "pageCounts": false,
-    "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11888,7 +11664,7 @@
    "article": {
     "H6IL18088": "Darin LaHood"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11900,20 +11676,6 @@
    "names": {
     "H6IL16108": "Paul Nolley",
     "H6IL18088": "Darin LaHood"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Darin LaHood",
-    "pageCounts": false,
-    "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11938,7 +11700,7 @@
    "article": {
     "H2IL17147": "Eric Sorensen (politician)"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -11951,20 +11713,6 @@
     "H2IL17147": "Eric Sorensen",
     "H6IL17247": "Dillan Vancil",
     "H6IL17262": "Julie Bickelhaupt"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Eric Sorensen",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Illinois",
    "party": {
@@ -11994,7 +11742,7 @@
    "article": {
     "H0IN01150": "Frank J. Mrvan"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12038,13 +11786,15 @@
     "H2IN02295": "incumbent U.S. representative",
     "H6IN02189": "attorney"
    },
-   "ambiguous": [],
+   "ambiguous": [
+    "William Henry"
+   ],
    "article": {
     "H2IN02295": "Rudy Yakym"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -12068,9 +11818,16 @@
     "H6IN02189": "defeated",
     "H6IN02197": "eliminated"
    },
-   "unmatched": {},
-   "unmatchedParty": {},
-   "unsure": []
+   "unmatched": {
+    "William Henry": "defeated"
+   },
+   "unmatchedParty": {
+    "William Henry": "Libertarian"
+   },
+   "unsure": [
+    "H4IN02200",
+    "H6IN02205"
+   ]
   },
   "H-IN-03-2026": {
    "about": {
@@ -12081,7 +11838,7 @@
    "article": {
     "H0IN03198": "Marlin Stutzman"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12122,7 +11879,7 @@
     "H4IN04248": "Craig Haggard",
     "H8IN04199": "Jim Baird (politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12242,7 +11999,7 @@
    "article": {
     "H4IN06185": "Jefferson Shreve"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12290,7 +12047,7 @@
    "article": {
     "H8IN07184": "André Carson"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12341,7 +12098,7 @@
    "article": {
     "H4IN08249": "Mark Messmer"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12382,14 +12139,13 @@
    "about": {
     "H6IN09143": "incumbent U.S. representative",
     "H6IN09242": "retired civil engineer",
-    "H6IN09283": "cybersecurity professional",
     "H6IN09317": "realtor and former vice-chair of the Libertarian Party of Indiana"
    },
    "ambiguous": [],
    "article": {
     "H6IN09143": "Erin Houchin"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -12403,7 +12159,6 @@
     "H6IN09143": "Erin Houchin",
     "H6IN09226": "James Graham",
     "H6IN09242": "Brad Meyer",
-    "H6IN09283": "Floyd Taylor",
     "H6IN09309": "Keil Roark",
     "H6IN09317": "Tonya Hudson"
    },
@@ -12413,14 +12168,12 @@
     "H6IN09143": "republican",
     "H6IN09226": "democratic",
     "H6IN09242": "democratic",
-    "H6IN09283": "independent",
     "H6IN09309": "democratic",
     "H6IN09317": "libertarian"
    },
    "site": {
     "H6IN09143": "https://www.erinhouchin.com/",
     "H6IN09242": "https://www.bradmeyer.org/",
-    "H6IN09283": "http://www.floyd2026.com/",
     "H6IN09317": "https://tonyaforcongress.com/"
    },
    "status": {
@@ -12428,7 +12181,6 @@
     "H6IN09143": "elected",
     "H6IN09226": "eliminated",
     "H6IN09242": "defeated",
-    "H6IN09283": "defeated",
     "H6IN09309": "eliminated",
     "H6IN09317": "defeated"
    },
@@ -12995,13 +12747,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13035,13 +12787,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13076,13 +12828,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13119,13 +12871,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13160,13 +12912,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13211,13 +12963,13 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-11-28",
+    "read": "2026-11-29",
     "rounds": [
      "2026-11-03"
     ],
     "source": "the Louisiana Secretary of State's official election results",
     "url": "https://voterportal.sos.la.gov/graphical",
-    "written": "2026-11-28T05:00:58.463"
+    "written": "2026-11-29T05:00:59.420"
    },
    "page": "the Louisiana Secretary of State's official election results",
    "party": {
@@ -13259,9 +13011,9 @@
     "H4MA01091": "Nadia Milleron",
     "H8MA02041": "Richard Neal"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic"
     ]
@@ -13271,20 +13023,6 @@
     "H4MA01091": "Nadia Milleron",
     "H6MA01120": "Jeromie Whalen",
     "H8MA02041": "Richard Neal"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Richard Neal",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
@@ -13310,9 +13048,9 @@
    "article": {
     "H4MA03022": "Jim McGovern (American politician)"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic"
     ]
@@ -13342,9 +13080,9 @@
    "article": {
     "H8MA03106": "Lori Trahan"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -13354,20 +13092,6 @@
    "names": {
     "H6MA03100": "Gary Grossi",
     "H8MA03106": "Lori Trahan"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Lori Trahan",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
@@ -13379,8 +13103,12 @@
     "H6MA03100": "defeated",
     "H8MA03106": "elected"
    },
-   "unmatched": {},
-   "unmatchedParty": {},
+   "unmatched": {
+    "Dennis R. Conlon": "defeated"
+   },
+   "unmatchedParty": {
+    "Dennis R. Conlon": "Independent"
+   },
    "unsure": []
   },
   "H-MA-04-2026": {
@@ -13392,9 +13120,9 @@
    "article": {
     "H0MA04192": "Jake Auchincloss"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -13407,20 +13135,6 @@
     "H6MA04124": "Ihssane Leckey",
     "H6MA04132": "Jason Poulos",
     "H6MA04140": "Tom Stalcup"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Jake Auchincloss",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
@@ -13448,9 +13162,9 @@
    "article": {
     "H4MA05084": "Katherine Clark"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic"
     ]
@@ -13488,9 +13202,9 @@
     "H6MA06160": "Tram Nguyen",
     "H8MA03072": "Dan Koh"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -13508,21 +13222,6 @@
     "H6MA06202": "Micah Jones",
     "H6MA06210": "Rachel Creemers",
     "H8MA03072": "Dan Koh"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Dan Koh",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-17",
-    "revid": 1386265913,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1386265913",
-    "words": [
-     [
-      "hold",
-      "Democratic"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
@@ -13559,9 +13258,9 @@
    "article": {
     "H8MA07032": "Ayanna Pressley"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic"
     ]
@@ -13591,9 +13290,9 @@
    "article": {
     "H2MA09072": "Stephen F. Lynch"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -13605,27 +13304,15 @@
     "H2MA09072": "Stephen Lynch",
     "H6MA08307": "Patrick Roath",
     "H6MA08331": "Andrew Zylberfink",
-    "H6MA08364": "Michael Hammond"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Stephen Lynch",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
+    "H6MA08364": "Michael Hammond",
+    "H6MA08372": "Rasheed Nicholas Walters"
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
     "H2MA08090": "republican",
     "H2MA09072": "democratic",
-    "H6MA08307": "democratic"
+    "H6MA08307": "democratic",
+    "H6MA08372": "independent"
    },
    "site": {},
    "status": {
@@ -13633,7 +13320,8 @@
     "H2MA09072": "elected",
     "H6MA08307": "eliminated",
     "H6MA08331": "withdrawn",
-    "H6MA08364": "withdrawn"
+    "H6MA08364": "withdrawn",
+    "H6MA08372": "defeated"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -13648,9 +13336,9 @@
    "article": {
     "H0MA10082": "Bill Keating (politician)"
    },
-   "calledBy": "national",
+   "calledBy": "table",
    "decided": {
-    "general": false,
+    "general": true,
     "parties": [
      "democratic",
      "republican"
@@ -13661,20 +13349,6 @@
     "H0MA10082": "Bill Keating",
     "H6MA09206": "Tyler MacAllister",
     "H6MA09214": "Craig Swallow"
-   },
-   "national": {
-    "ayes": 1,
-    "name": "Bill Keating",
-    "pageCounts": false,
-    "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
-    "words": [
-     [
-      "re-elected"
-     ]
-    ]
    },
    "page": "2026 United States House of Representatives elections in Massachusetts",
    "party": {
@@ -14129,13 +13803,14 @@
   "H-MD-08-2026": {
    "about": {
     "H4MD08213": "public relations consultant and nominee for this district in 2024",
-    "H6MD08457": "incumbent U.S. representative"
+    "H6MD08457": "incumbent U.S. representative",
+    "H6MD08598": "nominee for this district in 2016 and governor in 2022"
    },
    "ambiguous": [],
    "article": {
     "H6MD08457": "Jamie Raskin"
    },
-   "calledBy": "infobox",
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -14147,6 +13822,7 @@
    "names": {
     "H4MD08213": "Cheryl Riley",
     "H6MD08457": "Jamie Raskin",
+    "H6MD08598": "Nancy Wallace",
     "H6MD08622": "Stephen Alan Leon",
     "H6MD08630": "Anita Cox"
    },
@@ -14154,16 +13830,19 @@
    "party": {
     "H4MD08213": "republican",
     "H6MD08457": "democratic",
+    "H6MD08598": "green",
     "H6MD08622": "democratic",
     "H6MD08630": "republican"
    },
    "site": {
     "H4MD08213": "https://www.cheryl4maryland.com/",
-    "H6MD08457": "https://jamieraskin.com/"
+    "H6MD08457": "https://jamieraskin.com/",
+    "H6MD08598": "https://www.nancywallace.us/"
    },
    "status": {
     "H4MD08213": "defeated",
     "H6MD08457": "elected",
+    "H6MD08598": "defeated",
     "H6MD08622": "eliminated",
     "H6MD08630": "eliminated"
    },
@@ -14191,6 +13870,7 @@
    "article": {
     "H8ME01120": "Chellie Pingree"
    },
+   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -14215,12 +13895,12 @@
    },
    "site": {},
    "status": {
-    "H4ME01160": "nominee",
+    "H4ME01160": "defeated",
     "H6ME01256": "withdrawn",
     "H6ME01264": "withdrawn",
     "H6ME01272": "withdrawn",
     "H6ME01298": "eliminated",
-    "H8ME01120": "nominee"
+    "H8ME01120": "elected"
    },
    "unmatched": {},
    "unmatchedParty": {},
@@ -15001,7 +14681,6 @@
     "H2MN01223": "Brad Finstad",
     "H6MN01190": "Jake Johnson (Minnesota politician)"
    },
-   "calledBy": "table",
    "decided": {
     "general": true,
     "parties": [
@@ -15025,8 +14704,8 @@
    },
    "site": {},
    "status": {
-    "H2MN01223": "defeated",
-    "H6MN01190": "elected",
+    "H2MN01223": "nominee",
+    "H6MN01190": "nominee",
     "H6MN01216": "eliminated",
     "H6MN01232": "eliminated"
    },
@@ -16873,7 +16552,7 @@
    "ambiguous": [],
    "article": {
     "H4NC13116": "Brad Knott",
-    "H6NC13228": "Paul Barringer (politician)"
+    "H6NC13228": "Paul Barringer (politician, born 1967)"
    },
    "calledBy": "table",
    "decided": {
@@ -20696,9 +20375,9 @@
     "name": "Suzanne Bonamici",
     "pageCounts": false,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -20759,9 +20438,9 @@
     "name": "Cliff Bentz",
     "pageCounts": false,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -20826,9 +20505,9 @@
     "name": "Maxine Dexter",
     "pageCounts": false,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -20978,9 +20657,9 @@
     "name": "Andrea Salinas",
     "pageCounts": false,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21075,9 +20754,9 @@
     "pageMargin": 0.6174,
     "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21187,9 +20866,9 @@
     "pageMargin": 0.3453,
     "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21241,9 +20920,9 @@
     "pageMargin": 0.4444,
     "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21295,9 +20974,9 @@
     "pageMargin": 0.2897,
     "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21436,9 +21115,9 @@
     "name": "Dan Meuser",
     "pageCounts": false,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21528,9 +21207,9 @@
     "name": "Lloyd Smucker",
     "pageCounts": false,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21580,9 +21259,9 @@
     "name": "Summer Lee",
     "pageCounts": false,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21745,9 +21424,9 @@
     "pageMargin": 0.0766,
     "pageReporting": null,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -21796,9 +21475,9 @@
     "name": "Chris Deluzio",
     "pageCounts": false,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -22335,9 +22014,9 @@
     "name": "Diana Harshbarger",
     "pageCounts": false,
     "party": "Republican",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -22780,7 +22459,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22848,7 +22527,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22913,7 +22592,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22970,7 +22649,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23028,7 +22707,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23088,7 +22767,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23147,7 +22826,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23213,7 +22892,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23286,7 +22965,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23381,7 +23060,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23477,7 +23156,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23532,7 +23211,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23587,7 +23266,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23642,7 +23321,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23707,7 +23386,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23762,7 +23441,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23832,7 +23511,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23894,7 +23573,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23960,7 +23639,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24034,7 +23713,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24092,7 +23771,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24184,7 +23863,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24255,7 +23934,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24335,7 +24014,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24394,7 +24073,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24450,7 +24129,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24514,7 +24193,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24582,7 +24261,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24655,7 +24334,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24715,7 +24394,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24788,7 +24467,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24878,7 +24557,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24964,7 +24643,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25039,7 +24718,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25125,7 +24804,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25216,7 +24895,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25275,7 +24954,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25341,7 +25020,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -25838,9 +25517,9 @@
     "pageMargin": 0.5035,
     "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26449,11 +26128,15 @@
    "national": {
     "ayes": 1,
     "name": "Suzan DelBene",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 104563,
+    "pageLeader": "Suzan DelBene",
+    "pageMargin": 0.3533,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26510,11 +26193,15 @@
    "national": {
     "ayes": 1,
     "name": "Rick Larsen",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 116807,
+    "pageLeader": "Rick Larsen",
+    "pageMargin": 0.3344,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26749,11 +26436,15 @@
    "national": {
     "ayes": 1,
     "name": "Emily Randall",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 90638,
+    "pageLeader": "Emily Randall",
+    "pageMargin": 0.2514,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26804,11 +26495,15 @@
    "national": {
     "ayes": 1,
     "name": "Pramila Jayapal",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 283346,
+    "pageLeader": "Pramila Jayapal",
+    "pageMargin": 0.7561,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26857,11 +26552,15 @@
    "national": {
     "ayes": 1,
     "name": "Kim Schrier",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 49775,
+    "pageLeader": "Kim Schrier",
+    "pageMargin": 0.1456,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26916,11 +26615,15 @@
    "national": {
     "ayes": 1,
     "name": "Adam Smith",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 132398,
+    "pageLeader": "Adam Smith",
+    "pageMargin": 0.522,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -26970,11 +26673,15 @@
    "national": {
     "ayes": 1,
     "name": "Marilyn Strickland",
-    "pageCounts": false,
+    "pageCounts": true,
+    "pageLead": 79951,
+    "pageLeader": "Marilyn Strickland",
+    "pageMargin": 0.2866,
+    "pageReporting": null,
     "party": "Democratic",
-    "read": "2026-11-28",
-    "revid": 1388476639,
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388476639",
+    "read": "2026-11-29",
+    "revid": 1388694893,
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1388694893",
     "words": [
      [
       "re-elected"
@@ -27545,7 +27252,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Alaska Division of Elections, 2026 General Election candidate list",
     "url": "https://www.elections.alaska.gov/candidates/?election=26genr"
    },
@@ -27787,7 +27494,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -27955,7 +27662,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -28105,7 +27812,7 @@
   "S-IA-2026": {
    "about": {
     "S6IA00181": "Greene County District Attorney",
-    "S6IA00298": "state representative from the 20th district (2023–present)",
+    "S6IA00298": "state representative from the 20th district (2023–present) and former wheelchair basketball player and Paralympic gold medalist (2016, 2020)",
     "S6IA00314": "U.S. representative from (2021–2027)"
    },
    "ambiguous": [],
@@ -29983,7 +29690,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -30298,11 +30005,10 @@
     "why": "the infobox declares them and gives no two counts above zero"
    }
   ],
-  "H-MA-06-2026": [
+  "H-FL-27-2026": [
    {
-    "calledBy": "infobox",
-    "name": "Dan Koh",
-    "why": "the infobox declares them and gives no two counts above zero"
+    "name": "Maria Elvira Salazar",
+    "why": "their lead of 1,086 votes (0.44 points) is under 0.5 points of the count, and the page's infobox does not declare them (after_election, not ongoing)"
    }
   ],
   "H-ME-02-2026": [
@@ -30310,12 +30016,6 @@
     "calledBy": "infobox",
     "name": "Paul LePage",
     "why": "the infobox declares them and gives no two counts above zero"
-   }
-  ],
-  "H-MN-01-2026": [
-   {
-    "name": "Jake Johnson",
-    "why": "their lead of 322 votes (0.10 points) is under 0.5 points of the count, and the page's infobox does not declare them (after_election, not ongoing)"
    }
   ],
   "H-TN-04-2026": [
@@ -30350,11 +30050,25 @@
     "why": "a filing of theirs, or an evidenced overrides.RESULT_NAMES entry, gives that row's name"
    }
   ],
+  "H-MA-02-2026": [
+   {
+    "as": "Jim McGovern",
+    "name": "Richard Neal",
+    "why": "the infobox names them for that party with the very count that row carries"
+   }
+  ],
+  "H-MA-06-2026": [
+   {
+    "as": "Micah Jones",
+    "name": "Tom Stalcup",
+    "why": "the infobox names them for that party with the very count that row carries"
+   }
+  ],
   "H-MN-05-2026": [
    {
     "as": "John Nagel",
     "name": "Joe Nagel",
-    "why": "the row is their party's, shares their surname, and no other filer in the race carries it"
+    "why": "the infobox names them for that party with the very count that row carries"
    }
   ],
   "H-OH-11-2026": [

@@ -1260,11 +1260,29 @@
 
   /** A state's court of last resort: who sits on it, as the court lists
    * them, or why its roster could not be read. No party: a justice is not
-   * a party's officeholder. */
-  function courtBlock(court, code) {
+   * a party's officeholder.
+   *
+   * The District's or a territory's own highest court (*court.own*,
+   * courts.OWN_COURTS, rule 57) is headed by its own whole name, at
+   * #highest-court, and said to be the place's own, in the place's own
+   * words (rule 75) - never a federal court, which are listed after it.
+   * Each member is shown under the title the court's own roster gives them
+   * ("Jueza Presidenta"), never this site's translation, and its seats are
+   * quoted from the words that give them, linked (rules 48 and 50). A
+   * court no source gives a count of seats says how many the court lists,
+   * and no count. *hasFederal*: the place's federal courts follow. */
+  function courtBlock(court, code, hasFederal) {
     if (!court) return "";
-    var chiefTitle = court.word === "judges"
+    var own = !!court.own;
+    var chiefTitle = own && court.chiefTitle ? court.chiefTitle : court.word === "judges"
       ? (/Criminal/.test(court.name) ? "Presiding Judge" : "Chief Judge") : "Chief Justice";
+    var titles = (own && court.titles) || {};
+    // The title shown beside a member: the court's own word for each where
+    // its roster gives one; else the chief's alone.
+    var titleOf = function (name) {
+      if (own && titles[name]) return titles[name];
+      return name === court.chief ? chiefTitle : "";
+    };
     var about = court.chosen
       ? '<p class="faint">' + KYC.escapeHtml(court.word.charAt(0).toUpperCase() + court.word.slice(1)) +
         " are " + KYC.escapeHtml(court.chosen) + ". Term: " + KYC.escapeHtml(court.term) + ".</p>" : "";
@@ -1277,7 +1295,7 @@
       var members = court.members.slice().sort(function (a, b) {
         return (b === court.chief) - (a === court.chief);
       });
-      var short = court.seats - members.length;
+      var short = (court.seats || 0) - members.length;
       // A justice's photograph from the court's own pages (court_photos),
       // credited to the court and linked to the page it was read on.
       var photos = court.photos || {};
@@ -1295,14 +1313,17 @@
                 ' alt="" width="32" height="32" loading="lazy" decoding="async">'
               : NO_SMALL_PHOTO) +
             '<span class="gov-court-text"><span class="gov-court-name">' + KYC.escapeHtml(name) +
-            (name === court.chief ? ' <span class="faint">' + chiefTitle + "</span>" : "") + "</span>" +
+            (titleOf(name) ? ' <span class="faint">' + KYC.escapeHtml(titleOf(name)) + "</span>" : "") +
+            "</span>" +
             (shot ? '<span class="gov-photo-credit"' + creditsAttr(shot.photo) + ">" +
               KYC.photoCreditHtml(KYC.copyCredit({ by: whose, page: shot.page }, shot.photo,
                 shot.photoCopy)) + "</span>" : "") +
             "</span></li>";
         }).join("") + "</ul>" +
-        '<p class="faint">' + members.length + " of " + court.seats + " seats" +
-        (short > 0 ? "; " + short + " with nobody listed by the court" : "") +
+        '<p class="faint">' + (court.seats
+          ? members.length + " of " + court.seats + " seats" +
+            (short > 0 ? "; " + short + " with nobody listed by the court" : "")
+          : members.length + " listed by the court") +
         (court.chief ? "" : "; the court lists no " + chiefTitle.toLowerCase()) + ". " +
         // A roster file says so before a tap starts a download.
         "From " + link(court.url, /\.pdf(?:[?#]|$)/i.test(court.url) ? "the court's roster (PDF)" : "the court's roster") +
@@ -1313,7 +1334,19 @@
         (court.readOn ? ", read by hand on " + KYC.escapeHtml(KYC.dayMonthYear(court.readOn)) +
           ": the court's site refuses automated reading" : "") + ".</p>";
     }
-    return '<p class="panel-subhead">' + KYC.escapeHtml(court.name) + "</p>" + about + body +
+    if (!own) {
+      return '<p class="panel-subhead">' + KYC.escapeHtml(court.name) + "</p>" + about + body +
+        (court.note ? '<p class="faint">' + KYC.escapeHtml(court.note) + "</p>" : "");
+    }
+    var seats = court.seats && court.seatsFrom
+      ? '<p class="faint gov-court-seats">' + court.seats + " seats, by " +
+        link(court.seatsFrom.url, court.seatsFrom.by) + ": “" + KYC.escapeHtml(court.seatsFrom.quote) + "”" +
+        (court.seatsFrom.read ? " (read " + KYC.escapeHtml(KYC.dateWords(court.seatsFrom.read)) + ")" : "") +
+        ".</p>" : "";
+    return '<p class="panel-subhead" id="highest-court">' + KYC.escapeHtml(court.name) + "</p>" +
+      '<p class="gov-court-own">' + KYC.escapeHtml(KYC.possessive(KYC.placeStart(code), "’")) +
+      " own highest court" + (hasFederal ? ": it is not one of the federal courts listed below." : ".") +
+      "</p>" + body + seats +
       (court.note ? '<p class="faint">' + KYC.escapeHtml(court.note) + "</p>" : "");
   }
 
@@ -1337,24 +1370,43 @@
    *  words (rule 75): every page named the office among "the District's own
    *  contests ... which this site does not list". */
   function districtRender(code) {
+    var d = district(code) || {};
     var html = '<p class="faint">The District of Columbia has an elected mayor and a council of 13, ' +
       "not a governor and legislature.</p>";
     var listed = ["lt", "ag", "sos"].filter(function (k) {
       var item = ballotItem(code, k);
       return !!(item && item.up && item.candidates);
     });
-    if (!listed.length) return html;
-    return html + '<p class="panel-subhead">District officers</p><ul class="gov-officers">' +
-      listed.map(function (k) {
-        return officerRow(k, null, officeMark(code, k), ballotItem(code, k), "The District",
-          openSeat(code, k), candidatesBlock(code, k), code);
-      }).join("") + "</ul>" +
-      '<p class="gov-note">The District of Columbia’s mayor, council and courts, and the holder of ' +
-      "its office of attorney general, are not covered here: this site lists, for the attorney " +
-      "general, the candidates on the Board of Elections’ list.</p>" +
-      '<p class="gov-sources faint">What is on the Nov 3 ballot: the Board of Elections, linked ' +
+    // Its own highest court, the District of Columbia Court of Appeals
+    // (courts.OWN_COURTS, rule 57), drawn as a state's is (courtBlock, rule
+    // 12), and the federal courts for the District after it: the U.S. Court
+    // of Appeals for the D.C. Circuit is another court.
+    var court = d.court && d.court.own ? d.court : null;
+    if (!listed.length && !court) return html;
+    if (listed.length) {
+      html += '<p class="panel-subhead">District officers</p><ul class="gov-officers">' +
+        listed.map(function (k) {
+          return officerRow(k, null, officeMark(code, k), ballotItem(code, k), "The District",
+            openSeat(code, k), candidatesBlock(code, k), code);
+        }).join("") + "</ul>";
+    }
+    html += '<p class="gov-note">' + (court
+      ? (listed.length
+        ? "The District of Columbia’s mayor and council, its courts other than its highest court, and " +
+          "the holder of its office of attorney general, are not covered here: this site lists, for " +
+          "the attorney general, the candidates on the Board of Elections’ list, and its highest " +
+          "court, below."
+        : "The District of Columbia’s mayor and council, and its courts other than its highest court, " +
+          "are not covered here: this site lists its highest court, below.")
+      : "The District of Columbia’s mayor, council and courts, and the holder of " +
+        "its office of attorney general, are not covered here: this site lists, for the attorney " +
+        "general, the candidates on the Board of Elections’ list.") + "</p>";
+    var hasFederal = !!(d.federalCourts && d.federalCourts.length);
+    if (court) html += courtBlock(court, code, hasFederal) + federalCourtsBlock(d.federalCourts, code);
+    var sources = (listed.length ? "What is on the Nov 3 ballot: the Board of Elections, linked " +
       "from the mark. The candidates for the office on it: the Board’s list, named under the " +
-      "office as the document it is.</p>";
+      "office as the document it is." : "") + courtSource(court);
+    return html + (sources ? '<p class="gov-sources faint">' + sources.replace(/^ /, "") + "</p>" : "");
   }
 
   /** Everything known about who runs one state, as HTML. *opts.links* adds
@@ -1400,16 +1452,28 @@
       // Islands'), whose candidates the election office's list gives and
       // whose holder no roster read here names (kyc/ballot2026.py). The
       // place in its own words (rule 75): "The Northern Mariana Islands'".
+      // Its own highest court, where the record holds one (courts.OWN_COURTS,
+      // rule 57), is said apart from its other courts, which are not covered.
       var whose = KYC.possessive(KYC.placeWords(code));
       whose = whose.charAt(0).toUpperCase() + whose.slice(1);
+      var ownCourt = !!(s.court && s.court.own);
       html += '<p class="gov-note">' + KYC.escapeHtml(whose) + (listedOnly.indexOf("ag") !== -1
-        ? " legislature and courts, and the holder of its office of attorney general, are not covered " +
-          "here: this site lists the governor, the officers the national associations of lieutenant " +
-          "governors and secretaries of state list, and, for the attorney general, the candidates on " +
-          "the election office's list.</p>"
-        : " legislature, attorney general and courts are not covered here: this site lists the " +
-          "governor and the officers the national associations of lieutenant governors and " +
-          "secretaries of state list.</p>");
+        ? (ownCourt
+          ? " legislature, its courts other than its highest court, and the holder of its office of " +
+            "attorney general, are not covered here: this site lists the governor, the officers the " +
+            "national associations of lieutenant governors and secretaries of state list, for the " +
+            "attorney general, the candidates on the election office's list, and its highest court, below.</p>"
+          : " legislature and courts, and the holder of its office of attorney general, are not covered " +
+            "here: this site lists the governor, the officers the national associations of lieutenant " +
+            "governors and secretaries of state list, and, for the attorney general, the candidates on " +
+            "the election office's list.</p>")
+        : (ownCourt
+          ? " legislature, attorney general and courts other than its highest court are not covered " +
+            "here: this site lists the governor, the officers the national associations of lieutenant " +
+            "governors and secretaries of state list, and its highest court, below.</p>"
+          : " legislature, attorney general and courts are not covered here: this site lists the " +
+            "governor and the officers the national associations of lieutenant governors and " +
+            "secretaries of state list.</p>"));
     }
     if (s.upper) {
       html += '<p class="panel-subhead">Legislature</p><ul class="gov-chambers">' +
@@ -1426,7 +1490,9 @@
       html += '<p class="gov-trifecta">' + KYC.escapeHtml(lagging(s) ? upperFirst(withheld("trifecta"))
         : trifectaText(s.trifecta)) + ".</p>";
     }
-    html += courtBlock(s.court, code) + courtBlock(s.criminalCourt, code) + federalCourtsBlock(s.federalCourts, code);
+    var hasFederal = !!(s.federalCourts && s.federalCourts.length);
+    html += courtBlock(s.court, code, hasFederal) + courtBlock(s.criminalCourt, code, hasFederal) +
+      federalCourtsBlock(s.federalCourts, code);
     if (opts && opts.links && s.upper) {
       var lower = code.toLowerCase();
       html += '<p class="gov-pages">' +

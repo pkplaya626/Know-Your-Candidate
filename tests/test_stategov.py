@@ -6,6 +6,8 @@ Chamber control is counted from two independent sources and shown only
 where they agree; a seat with nobody listed counts for no one.
 """
 
+import datetime
+import json
 import os
 import sys
 import unittest
@@ -142,6 +144,95 @@ class TestRoster(unittest.TestCase):
         self.assertEqual(executives.carry_over(now, previous), 1)
         self.assertEqual(now["AL"]["wikidataStarts"], ["2017-04-10"])
         self.assertNotIn("wikidataStarts", now["TX"])
+
+    @staticmethod
+    def _bindings(*rows):
+        """The query's JSON as Wikidata answers it: one binding per row of
+        ``(qid, label, state, start, end or None, anyStart or None)``."""
+        out = []
+        for qid, label, state, start, end, any_start in rows:
+            row = {"person": {"value": f"http://www.wikidata.org/entity/{qid}"},
+                   "personLabel": {"value": label}, "state": {"value": f"US-{state}"},
+                   "start": {"value": f"{start}T00:00:00Z"}}
+            if end:
+                row["end"] = {"value": f"{end}T00:00:00Z"}
+            if any_start:
+                row["anyStart"] = {"value": f"{any_start}T00:00:00Z"}
+            out.append(row)
+        return {"results": {"bindings": out}}
+
+    def test_a_governor_elect_is_not_the_incumbent(self):
+        # The refresh of 2026-11-29: Wikidata's editors had entered the
+        # governors-elect with their January starts and no end, and the
+        # latest open term put Kreiss-Tomkins in Dunleavy's place and
+        # Tuberville in Ivey's; seventeen governors lost their confirmed
+        # first days, dates of birth and offices held.
+        data = self._bindings(
+            ("Q1", "Mike Dunleavy", "AK", "2018-12-03", None, "2018-12-03"),
+            ("Q2", "Jonathan Kreiss-Tomkins", "AK", "2026-12-07", None, "2026-12-07"),
+            ("Q3", "Kay Ivey", "AL", "2017-04-10", None, "2017-04-10"),
+            ("Q4", "Tommy Tuberville", "AL", "2027-01-18", None, "2027-01-18"))
+        now = executives.read_wikidata(data, "2026-11-29")
+        self.assertEqual(now["AK"], ("Mike Dunleavy", "Q1", ["2018-12-03"]))
+        self.assertEqual(now["AL"][:2], ("Kay Ivey", "Q3"))
+        later = executives.read_wikidata(data, "2027-01-18")
+        self.assertEqual(later["AK"][:2], ("Jonathan Kreiss-Tomkins", "Q2"))
+        self.assertEqual(later["AL"][:2], ("Tommy Tuberville", "Q4"))
+        # The query asks for the same: no term begun after today, none ended by it.
+        self.assertIn("FILTER(?start <= NOW())", executives._WIKIDATA_QUERY)
+        self.assertIn("FILTER(!BOUND(?end) || ?end > NOW())", executives._WIKIDATA_QUERY)
+        self.assertNotIn("FILTER NOT EXISTS { ?held pq:P582 ?end }", executives._WIKIDATA_QUERY)
+
+    def test_a_term_whose_end_is_still_ahead_is_held(self):
+        # An outgoing governor's end entered ahead of the day.
+        data = self._bindings(("Q3", "Kay Ivey", "AL", "2017-04-10", "2027-01-18", None),
+                              ("Q9", "Someone Before", "AL", "2011-01-17", "2017-04-10", None))
+        self.assertEqual(executives.read_wikidata(data, "2026-11-29")["AL"][:2],
+                         ("Kay Ivey", "Q3"))
+        self.assertNotIn("AL", executives.read_wikidata(data, "2027-01-18"))
+
+    def test_the_read_asks_wikidata_for_todays_terms(self):
+        data = self._bindings(("Q1", "Mike Dunleavy", "AK", "2018-12-03", None, None),
+                              ("Q2", "Jonathan Kreiss-Tomkins", "AK", "2026-12-07", None, None))
+        asked = []
+
+        def fetch(url, timeout=60):
+            asked.append(url)
+            return json.dumps(data)
+
+        out = executives.wikidata_governors(datetime.date(2026, 11, 29), fetch=fetch)
+        self.assertEqual(out["AK"][:2], ("Mike Dunleavy", "Q1"))
+        self.assertTrue(asked and asked[0].startswith(executives.WIKIDATA_URL))
+
+    def test_an_item_with_no_english_label_is_named_by_its_article(self):
+        # Sarah Huckabee Sanders's item lost its English label in November
+        # 2026: the label service answered with the bare id, and the
+        # cross-check called the governor of Arkansas someone else.
+        data = self._bindings(("Q27986907", "Q27986907", "AR", "2023-01-10", None, "2023-01-10"))
+        data["results"]["bindings"][0]["article"] = {
+            "value": "https://en.wikipedia.org/wiki/Sarah_Huckabee_Sanders"}
+        now = executives.read_wikidata(data, "2026-11-30")
+        self.assertEqual(now["AR"][:2], ("Sarah Huckabee Sanders", "Q27986907"))
+        agree, disagree = executives.cross_check({"AR": {"name": "Sarah Huckabee Sanders"}}, now)
+        self.assertEqual((agree, disagree), (["AR"], []))
+        # With no article either, the id is no name: it confirms nobody.
+        bare = self._bindings(("Q27986907", "Q27986907", "AR", "2023-01-10", None, None))
+        agree, disagree = executives.cross_check({"AR": {"name": "Sarah Huckabee Sanders"}},
+                                                 executives.read_wikidata(bare, "2026-11-30"))
+        self.assertEqual(agree, [])
+        self.assertIn("schema:about ?person", executives._WIKIDATA_QUERY)
+
+    def test_a_state_wikidata_says_nothing_of_keeps_its_last_check(self):
+        # Rule 8: an answer silent on a state is no finding about it; only
+        # those states keep the last check, and only for the same governor.
+        previous = {"governors": {"AL": {"name": "Kay Ivey", "wikidata": "Q1",
+                                         "wikidataStarts": ["2017-04-10"]},
+                                  "TX": {"name": "Greg Abbott", "wikidata": "Q2",
+                                         "wikidataStarts": ["2015-01-20"]}}}
+        now = {"AL": {"name": "Kay Ivey"}, "TX": {"name": "Greg Abbott"}}
+        self.assertEqual(executives.carry_over(now, previous, ["AL"]), 1)
+        self.assertEqual(now["AL"]["wikidata"], "Q1")
+        self.assertNotIn("wikidata", now["TX"])
 
     def test_a_cross_check_never_overwrites_the_roster(self):
         governors = {"AK": {"name": "Mike Dunleavy"}, "TX": {"name": "Greg Abbott"}}
