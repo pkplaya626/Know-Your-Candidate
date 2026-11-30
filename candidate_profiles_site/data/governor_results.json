@@ -42,39 +42,39 @@
    "rows": [
     {
      "id": "G-AK-2026:2",
+     "marked": true,
      "mate": "Zac Johnson",
      "name": "Jonathan Kreiss-Tomkins",
      "party": "Democratic Party",
      "share": 51.09,
-     "votes": 145546,
-     "won": true
+     "votes": 145546
     },
     {
      "id": "G-AK-2026:4",
+     "marked": false,
      "mate": "Mike Shower",
      "name": "Bernadette Wilson",
      "party": "Republican Party",
      "share": 27.86,
-     "votes": 79363,
-     "won": false
+     "votes": 79363
     },
     {
      "id": "G-AK-2026:1",
+     "marked": false,
      "mate": "Josh Church",
      "name": "Dave Bronson",
      "party": "Republican Party",
      "share": 13.61,
-     "votes": 38785,
-     "won": false
+     "votes": 38785
     },
     {
      "id": "G-AK-2026:3",
+     "marked": false,
      "mate": "Candice English",
      "name": "Treg Taylor",
      "party": "Republican Party",
      "share": 7.15,
-     "votes": 20383,
-     "won": false
+     "votes": 20383
     }
    ],
    "status": {
@@ -97,27 +97,23 @@
    "rows": [
     {
      "id": "G-AL-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Tommy Tuberville",
      "party": "Alabama Republican Party",
      "share": 51.78,
-     "votes": 872910,
-     "won": true
+     "votes": 872910
     },
     {
      "id": "G-AL-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Doug Jones",
      "party": "Alabama Democratic Party",
      "share": 47.87,
-     "votes": 806868,
-     "won": false
+     "votes": 806868
     }
-   ],
-   "status": {
-    "G-AL-2026:1": "defeated",
-    "G-AL-2026:2": "elected"
-   }
+   ]
   },
   "G-AR-2026": {
    "held": "not checked: the reader calls Sarah Huckabee Sanders (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -132,37 +128,32 @@
    "rows": [
     {
      "id": "G-AR-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Sarah Huckabee Sanders",
      "party": "Republican Party",
      "share": 53.82,
-     "votes": 477996,
-     "won": true
+     "votes": 477996
     },
     {
      "id": "G-AR-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Fredrick Love",
      "party": "Democratic Party",
      "share": 38.63,
-     "votes": 343057,
-     "won": false
+     "votes": 343057
     },
     {
      "id": "G-AR-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Colt Shelby",
      "party": "Libertarian Party",
      "share": 7.55,
-     "votes": 67025,
-     "won": false
+     "votes": 67025
     }
-   ],
-   "status": {
-    "G-AR-2026:1": "elected",
-    "G-AR-2026:2": "defeated",
-    "G-AR-2026:3": "defeated"
-   }
+   ]
   },
   "G-AZ-2026": {
    "held": "not checked: the reader calls Katie Hobbs (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -177,47 +168,41 @@
    "rows": [
     {
      "id": "G-AZ-2026:2",
+     "marked": true,
      "mate": "John Giles",
      "name": "Katie Hobbs",
      "party": "Democratic Party",
      "share": 55.63,
-     "votes": 1434824,
-     "won": true
+     "votes": 1434824
     },
     {
      "id": "G-AZ-2026:1",
+     "marked": false,
      "mate": "Sine Kerr",
      "name": "Andy Biggs",
      "party": "Republican Party",
      "share": 42.43,
-     "votes": 1094393,
-     "won": false
+     "votes": 1094393
     },
     {
      "id": "G-AZ-2026:4",
+     "marked": false,
      "mate": "Lisa Castillo",
      "name": "Risa Lombardo",
      "party": "Arizona Green Party",
      "share": 0.96,
-     "votes": 24644,
-     "won": false
+     "votes": 24644
     },
     {
      "id": "G-AZ-2026:3",
+     "marked": false,
      "mate": "Angela Harrolle Mohan",
      "name": "Teri Ann Hourihan",
      "party": "No Labels Party",
      "share": 0.91,
-     "votes": 23520,
-     "won": false
+     "votes": 23520
     }
-   ],
-   "status": {
-    "G-AZ-2026:1": "defeated",
-    "G-AZ-2026:2": "elected",
-    "G-AZ-2026:3": "defeated",
-    "G-AZ-2026:4": "defeated"
-   }
+   ]
   },
   "G-CA-2026": {
    "call": {
@@ -260,21 +245,21 @@
    "rows": [
     {
      "id": "G-CA-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Xavier Becerra",
      "party": "California Democratic Party",
      "share": 65.66,
-     "votes": 8740865,
-     "won": true
+     "votes": 8740865
     },
     {
      "id": "G-CA-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Steve Hilton",
      "party": "California Republican Party",
      "share": 34.34,
-     "votes": 4571086,
-     "won": false
+     "votes": 4571086
     }
    ],
    "status": {
@@ -295,77 +280,68 @@
    "rows": [
     {
      "id": "G-CO-2026:2",
+     "marked": true,
      "mate": "Lesley Dahlkemper",
      "name": "Phil Weiser",
      "party": "Democratic Party",
      "share": 61.13,
-     "votes": 1639208,
-     "won": true
+     "votes": 1639208
     },
     {
      "id": "G-CO-2026:1",
+     "marked": false,
      "mate": "George Washington Markert",
      "name": "Victor Marx",
      "party": "Republican Party",
      "share": 33.21,
-     "votes": 890538,
-     "won": false
+     "votes": 890538
     },
     {
      "id": "G-CO-2026:7",
+     "marked": false,
      "mate": "Taralyn Romero",
      "name": "Greg Lopez",
      "party": "Independent politician",
      "share": 2.76,
-     "votes": 74140,
-     "won": false
+     "votes": 74140
     },
     {
      "id": "G-CO-2026:4",
+     "marked": false,
      "mate": "Wayne Harlos",
      "name": "Erik Mulder",
      "party": "Libertarian Party of Colorado",
      "share": 1.67,
-     "votes": 44651,
-     "won": false
+     "votes": 44651
     },
     {
      "id": "G-CO-2026:3",
+     "marked": false,
      "mate": "James K. Treibert",
      "name": "Stephen T. Hamilton",
      "party": "American Constitution Party",
      "share": 0.65,
-     "votes": 17344,
-     "won": false
+     "votes": 17344
     },
     {
      "id": "G-CO-2026:6",
+     "marked": false,
      "mate": "Frank Atwood",
      "name": "Erik Underwood",
      "party": "Approval Voting Party",
      "share": 0.36,
-     "votes": 9533,
-     "won": false
+     "votes": 9533
     },
     {
      "id": "G-CO-2026:5",
+     "marked": false,
      "mate": "T.J. Cole",
      "name": "Jeff Peckman",
      "party": "Unity Party of America",
      "share": 0.22,
-     "votes": 6013,
-     "won": false
+     "votes": 6013
     }
-   ],
-   "status": {
-    "G-CO-2026:1": "defeated",
-    "G-CO-2026:2": "elected",
-    "G-CO-2026:3": "defeated",
-    "G-CO-2026:4": "defeated",
-    "G-CO-2026:5": "defeated",
-    "G-CO-2026:6": "defeated",
-    "G-CO-2026:7": "defeated"
-   }
+   ]
   },
   "G-CT-2026": {
    "held": "not checked: the reader calls Ned Lamont (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -380,63 +356,59 @@
    "rows": [
     {
      "id": "G-CT-2026:1",
+     "marked": false,
      "mate": "Susan Bysiewicz",
      "name": "Ned Lamont",
      "party": "Democratic Party",
      "share": 57.26,
-     "votes": 742429,
-     "won": false
+     "votes": 742429
     },
     {
      "id": "G-CT-2026:1",
+     "marked": false,
      "mate": "Susan Bysiewicz",
      "name": "Ned Lamont",
      "party": "Connecticut Working Families Party",
      "share": 2.3,
-     "votes": 29820,
-     "won": false
+     "votes": 29820
     },
     {
      "id": "G-CT-2026:1",
+     "marked": true,
      "mate": "Susan Bysiewicz",
      "name": "Ned Lamont",
      "party": "Total",
      "share": 59.56,
-     "votes": 772249,
-     "won": true
+     "votes": 772249
     },
     {
      "id": "G-CT-2026:2",
+     "marked": false,
      "mate": "Matt Corey",
      "name": "Ryan Fazio",
      "party": "Republican Party",
      "share": 38.29,
-     "votes": 496466,
-     "won": false
+     "votes": 496466
     },
     {
      "id": "G-CT-2026:2",
+     "marked": false,
      "mate": "Matt Corey",
      "name": "Ryan Fazio",
      "party": "Independent Party of Connecticut",
      "share": 2.14,
-     "votes": 27767,
-     "won": false
+     "votes": 27767
     },
     {
      "id": "G-CT-2026:2",
+     "marked": false,
      "mate": "Matt Corey",
      "name": "Ryan Fazio",
      "party": "Total",
      "share": 40.43,
-     "votes": 524233,
-     "won": false
+     "votes": 524233
     }
-   ],
-   "status": {
-    "G-CT-2026:1": "elected",
-    "G-CT-2026:2": "defeated"
-   }
+   ]
   },
   "G-FL-2026": {
    "held": "not checked: the reader calls Byron Donalds (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -451,87 +423,77 @@
    "rows": [
     {
      "id": "G-FL-2026:1",
+     "marked": true,
      "mate": "Bryan Avila",
      "name": "Byron Donalds",
      "party": "Republican Party",
      "share": 50.0,
-     "votes": 4135955,
-     "won": true
+     "votes": 4135955
     },
     {
      "id": "G-FL-2026:2",
+     "marked": false,
      "mate": "Gwen Graham",
      "name": "David Jolly",
      "party": "Democratic Party",
      "share": 48.73,
-     "votes": 4030579,
-     "won": false
+     "votes": 4030579
     },
     {
      "id": "G-FL-2026:3",
+     "marked": false,
      "mate": "Nicole Skelly",
      "name": "Scott Eckhard Jewett",
      "party": "Libertarian Party",
      "share": 0.46,
-     "votes": 37951,
-     "won": false
+     "votes": 37951
     },
     {
      "id": "G-FL-2026:5",
+     "marked": false,
      "mate": "Rachel Rodriguez",
      "name": "Frank J. Russo",
      "party": "Independent politician",
      "share": 0.28,
-     "votes": 23244,
-     "won": false
+     "votes": 23244
     },
     {
      "id": "G-FL-2026:4",
+     "marked": false,
      "mate": "Ruben A. Coto",
      "name": "Charles Burkett",
      "party": "Independent politician",
      "share": 0.19,
-     "votes": 15261,
-     "won": false
+     "votes": 15261
     },
     {
      "id": "G-FL-2026:7",
+     "marked": false,
      "mate": "Joe Van Vactor",
      "name": "Dean Ocean Abrams",
      "party": "Independent politician",
      "share": 0.15,
-     "votes": 12568,
-     "won": false
+     "votes": 12568
     },
     {
      "id": "G-FL-2026:8",
+     "marked": false,
      "mate": "Juan Santana",
      "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
      "party": "Independent politician",
      "share": 0.1,
-     "votes": 8331,
-     "won": false
+     "votes": 8331
     },
     {
      "id": "G-FL-2026:6",
+     "marked": false,
      "mate": "Benjiman Rojas",
      "name": "Moliere Dimanche",
      "party": "Independent politician",
      "share": 0.09,
-     "votes": 7609,
-     "won": false
+     "votes": 7609
     }
-   ],
-   "status": {
-    "G-FL-2026:1": "elected",
-    "G-FL-2026:2": "defeated",
-    "G-FL-2026:3": "defeated",
-    "G-FL-2026:4": "defeated",
-    "G-FL-2026:5": "defeated",
-    "G-FL-2026:6": "defeated",
-    "G-FL-2026:7": "defeated",
-    "G-FL-2026:8": "defeated"
-   }
+   ]
   },
   "G-GA-2026": {
    "held": "not checked: the reader calls Keisha Lance Bottoms (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -546,27 +508,23 @@
    "rows": [
     {
      "id": "G-GA-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Keisha Lance Bottoms",
      "party": "Democratic Party",
      "share": 54.33,
-     "votes": 2273918,
-     "won": true
+     "votes": 2273918
     },
     {
      "id": "G-GA-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Rick Jackson",
      "party": "Republican Party",
      "share": 45.65,
-     "votes": 1910926,
-     "won": false
+     "votes": 1910926
     }
-   ],
-   "status": {
-    "G-GA-2026:1": "defeated",
-    "G-GA-2026:2": "elected"
-   }
+   ]
   },
   "G-HI-2026": {
    "call": {
@@ -609,21 +567,21 @@
    "rows": [
     {
      "id": "G-HI-2026:2",
+     "marked": true,
      "mate": "Derek Kawakami",
      "name": "Josh Green",
      "party": "Democratic Party of Hawaii",
      "share": 72.64,
-     "votes": 279445,
-     "won": true
+     "votes": 279445
     },
     {
      "id": "G-HI-2026:1",
+     "marked": false,
      "mate": "Daniel Anthony",
      "name": "Gary Cordery",
      "party": "Hawaii Republican Party",
      "share": 27.36,
-     "votes": 105258,
-     "won": false
+     "votes": 105258
     }
    ],
    "status": {
@@ -644,27 +602,23 @@
    "rows": [
     {
      "id": "G-IA-2026:2",
+     "marked": true,
      "mate": "Dave Muhlbauer",
      "name": "Rob Sand",
      "party": "Democratic Party",
      "share": 55.47,
-     "votes": 759570,
-     "won": true
+     "votes": 759570
     },
     {
      "id": "G-IA-2026:1",
+     "marked": false,
      "mate": "Derek Wulf",
      "name": "Zach Lahn",
      "party": "Republican Party",
      "share": 44.4,
-     "votes": 608025,
-     "won": false
+     "votes": 608025
     }
-   ],
-   "status": {
-    "G-IA-2026:1": "defeated",
-    "G-IA-2026:2": "elected"
-   }
+   ]
   },
   "G-ID-2026": {
    "held": "not checked: the reader calls Brad Little (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -679,56 +633,50 @@
    "rows": [
     {
      "id": "G-ID-2026:5",
+     "marked": true,
      "mate": null,
      "name": "Brad Little",
      "party": "Republican Party",
      "share": 56.92,
-     "votes": 408547,
-     "won": true
+     "votes": 408547
     },
     {
      "id": "G-ID-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Terri Pickens",
      "party": "Democratic Party",
      "share": 32.25,
-     "votes": 231485,
-     "won": false
+     "votes": 231485
     },
     {
      "id": "G-ID-2026:3",
+     "marked": false,
      "mate": null,
      "name": "John Stegner",
      "party": "Independent",
      "share": 7.64,
-     "votes": 54860,
-     "won": false
+     "votes": 54860
     },
     {
      "id": "G-ID-2026:4",
+     "marked": false,
      "mate": null,
      "name": "Paul Sand",
      "party": "Libertarian Party",
      "share": 1.61,
-     "votes": 11568,
-     "won": false
+     "votes": 11568
     },
     {
      "id": "G-ID-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Pro-Life",
      "party": "Constitution Party",
      "share": 1.32,
-     "votes": 9508,
-     "won": false
+     "votes": 9508
     }
-   ],
-   "status": {
-    "G-ID-2026:2": "defeated",
-    "G-ID-2026:3": "defeated",
-    "G-ID-2026:4": "defeated",
-    "G-ID-2026:5": "elected"
-   }
+   ]
   },
   "G-IL-2026": {
    "held": "not checked: the reader calls JB Pritzker (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -743,37 +691,32 @@
    "rows": [
     {
      "id": "G-IL-2026:1",
+     "marked": true,
      "mate": "Christian Mitchell",
      "name": "JB Pritzker",
      "party": "Democratic Party",
      "share": 60.82,
-     "votes": 2574606,
-     "won": true
+     "votes": 2574606
     },
     {
      "id": "G-IL-2026:2",
+     "marked": false,
      "mate": "Aaron Del Mar",
      "name": "Darren Bailey",
      "party": "Republican Party",
      "share": 35.82,
-     "votes": 1516219,
-     "won": false
+     "votes": 1516219
     },
     {
      "id": "G-IL-2026:3",
+     "marked": false,
      "mate": "Carolyn Schofield",
      "name": "Collin Corbett",
      "party": "Independent politician",
      "share": 3.36,
-     "votes": 142368,
-     "won": false
+     "votes": 142368
     }
-   ],
-   "status": {
-    "G-IL-2026:1": "elected",
-    "G-IL-2026:2": "defeated",
-    "G-IL-2026:3": "defeated"
-   }
+   ]
   },
   "G-KS-2026": {
    "held": "not checked: the reader calls Cindy Holscher (table), and the reports recorded beside it (compilation, news) are leads (rule 50): none is the jurisdiction's own results",
@@ -788,27 +731,23 @@
    "rows": [
     {
      "id": "G-KS-2026:1",
+     "marked": true,
      "mate": "KC Ohaebosim",
      "name": "Cindy Holscher",
      "party": "Democratic Party",
      "share": 50.51,
-     "votes": 562012,
-     "won": true
+     "votes": 562012
     },
     {
      "id": "G-KS-2026:2",
+     "marked": false,
      "mate": "Jeff Klemp",
      "name": "Ty Masterson",
      "party": "Republican Party",
      "share": 49.49,
-     "votes": 550643,
-     "won": false
+     "votes": 550643
     }
-   ],
-   "status": {
-    "G-KS-2026:1": "elected",
-    "G-KS-2026:2": "defeated"
-   }
+   ]
   },
   "G-MA-2026": {
    "call": {
@@ -851,34 +790,35 @@
    "rows": [
     {
      "id": "G-MA-2026:1",
+     "marked": true,
      "mate": "Kim Driscoll",
      "name": "Maura Healey",
      "party": "Massachusetts Democratic Party",
      "share": 62.31,
-     "votes": 1691156,
-     "won": true
+     "votes": 1691156
     },
     {
      "id": "G-MA-2026:2",
+     "marked": false,
      "mate": "Shawn Oliver",
      "name": "Michael Minogue",
      "party": "Massachusetts Republican Party",
      "share": 34.28,
-     "votes": 930508,
-     "won": false
+     "votes": 930508
     },
     {
+     "marked": false,
      "mate": "Kayla Kittredge",
      "name": "Andrea C. James",
      "party": "Independent politician",
      "share": 3.32,
-     "votes": 89951,
-     "won": false
+     "votes": 89951
     }
    ],
    "status": {
     "G-MA-2026:1": "elected",
-    "G-MA-2026:2": "defeated"
+    "G-MA-2026:2": "defeated",
+    "G-MA-2026:3": "defeated"
    }
   },
   "G-MD-2026": {
@@ -922,39 +862,39 @@
    "rows": [
     {
      "id": "G-MD-2026:1",
+     "marked": true,
      "mate": "Aruna Miller",
      "name": "Wes Moore",
      "party": "Democratic Party",
      "share": 65.38,
-     "votes": 1477864,
-     "won": true
+     "votes": 1477864
     },
     {
      "id": "G-MD-2026:2",
+     "marked": false,
      "mate": "Robert Krop",
      "name": "Dan Cox",
      "party": "Republican Party",
      "share": 30.26,
-     "votes": 684053,
-     "won": false
+     "votes": 684053
     },
     {
      "id": "G-MD-2026:3",
+     "marked": false,
      "mate": "Owen Silverman Andrews",
      "name": "Andy Ellis",
      "party": "Green Party",
      "share": 2.16,
-     "votes": 48826,
-     "won": false
+     "votes": 48826
     },
     {
      "id": "G-MD-2026:4",
+     "marked": false,
      "mate": "Cathy Permut",
      "name": "Cathy White",
      "party": "Working Class Party",
      "share": 1.94,
-     "votes": 43863,
-     "won": false
+     "votes": 43863
     }
    ],
    "status": {
@@ -977,37 +917,32 @@
    "rows": [
     {
      "id": "G-ME-2026:3",
+     "marked": true,
      "mate": null,
      "name": "Hannah Pingree",
      "party": "Democratic Party",
      "share": 54.17,
-     "votes": 391364,
-     "won": true
+     "votes": 391364
     },
     {
      "id": "G-ME-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Robert B. Charles",
      "party": "Republican Party",
      "share": 37.75,
-     "votes": 272710,
-     "won": false
+     "votes": 272710
     },
     {
      "id": "G-ME-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Rick Bennett",
      "party": "Independent",
      "share": 8.06,
-     "votes": 58241,
-     "won": false
+     "votes": 58241
     }
-   ],
-   "status": {
-    "G-ME-2026:1": "defeated",
-    "G-ME-2026:2": "defeated",
-    "G-ME-2026:3": "elected"
-   }
+   ]
   },
   "G-MI-2026": {
    "held": "not checked: the reader calls Jocelyn Benson (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1022,57 +957,50 @@
    "rows": [
     {
      "id": "G-MI-2026:1",
+     "marked": true,
      "mate": "Winnie Brinks",
      "name": "Jocelyn Benson",
      "party": "Democratic Party",
      "share": 54.57,
-     "votes": 2615251,
-     "won": true
+     "votes": 2615251
     },
     {
      "id": "G-MI-2026:2",
+     "marked": false,
      "mate": "Jay DeBoyer",
      "name": "John James",
      "party": "Republican Party",
      "share": 43.71,
-     "votes": 2094566,
-     "won": false
+     "votes": 2094566
     },
     {
      "id": "G-MI-2026:3",
+     "marked": false,
      "mate": "Beau Parmenter",
      "name": "Anthony Hudson",
      "party": "Libertarian Party of Michigan",
      "share": 0.93,
-     "votes": 44497,
-     "won": false
+     "votes": 44497
     },
     {
      "id": "G-MI-2026:4",
+     "marked": false,
      "mate": "Robert Cowper II",
      "name": "Donna Brandenburg",
      "party": "U.S. Taxpayers",
      "share": 0.42,
-     "votes": 20140,
-     "won": false
+     "votes": 20140
     },
     {
      "id": "G-MI-2026:5",
+     "marked": false,
      "mate": "Bobbie Clay",
      "name": "Douglas Campbell",
      "party": "Green Party of Michigan",
      "share": 0.37,
-     "votes": 17624,
-     "won": false
+     "votes": 17624
     }
-   ],
-   "status": {
-    "G-MI-2026:1": "elected",
-    "G-MI-2026:2": "defeated",
-    "G-MI-2026:3": "defeated",
-    "G-MI-2026:4": "defeated",
-    "G-MI-2026:5": "defeated"
-   }
+   ]
   },
   "G-MN-2026": {
    "held": "not checked: the reader calls Amy Klobuchar (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1087,37 +1015,32 @@
    "rows": [
     {
      "id": "G-MN-2026:1",
+     "marked": true,
      "mate": "Ben Schierer",
      "name": "Amy Klobuchar",
      "party": "Minnesota Democratic–Farmer–Labor Party",
      "share": 55.48,
-     "votes": 1570672,
-     "won": true
+     "votes": 1570672
     },
     {
      "id": "G-MN-2026:2",
+     "marked": false,
      "mate": "Ryan Wilson",
      "name": "Lisa Demuth",
      "party": "Republican Party of Minnesota",
      "share": 42.62,
-     "votes": 1206705,
-     "won": false
+     "votes": 1206705
     },
     {
      "id": "G-MN-2026:3",
+     "marked": false,
      "mate": "Jane Kirby",
      "name": "Steven Young",
      "party": "Green Party of Minnesota",
      "share": 1.82,
-     "votes": 51432,
-     "won": false
+     "votes": 51432
     }
-   ],
-   "status": {
-    "G-MN-2026:1": "elected",
-    "G-MN-2026:2": "defeated",
-    "G-MN-2026:3": "defeated"
-   }
+   ]
   },
   "G-MP-2026": {
    "held": "the Commission's page reads 'UNOFFICIAL RUN-OFF ELECTION RESULTS' (Run-Off Election ballots are currently being counted - Awaiting ABS ballots due by December 4.): unofficial",
@@ -1157,12 +1080,7 @@
    },
    "read": "2026-11-29",
    "result": "held",
-   "rows": [],
-   "status": {
-    "G-MP-2026:1": "nominee",
-    "G-MP-2026:2": "nominee",
-    "G-MP-2026:3": "nominee"
-   }
+   "rows": []
   },
   "G-NE-2026": {
    "call": {
@@ -1205,39 +1123,39 @@
    "rows": [
     {
      "id": "G-NE-2026:1",
+     "marked": true,
      "mate": "Joe Kelly",
      "name": "Jim Pillen",
      "party": "Republican Party",
      "share": 50.18,
-     "votes": 385502,
-     "won": true
+     "votes": 385502
     },
     {
      "id": "G-NE-2026:2",
+     "marked": false,
      "mate": "Ben Steffen",
      "name": "Lynne Walz",
      "party": "Democratic Party",
      "share": 42.73,
-     "votes": 328306,
-     "won": false
+     "votes": 328306
     },
     {
      "id": "G-NE-2026:4",
+     "marked": false,
      "mate": "Mike Picard",
      "name": "Brett Lindstrom",
      "party": "America First Party",
      "share": 4.39,
-     "votes": 33765,
-     "won": false
+     "votes": 33765
     },
     {
      "id": "G-NE-2026:3",
+     "marked": false,
      "mate": "Keenya Barnes",
      "name": "Rick Beard",
      "party": "Nebraska Legal Marijuana NOW Party",
      "share": 2.69,
-     "votes": 20694,
-     "won": false
+     "votes": 20694
     }
    ],
    "status": {
@@ -1260,37 +1178,32 @@
    "rows": [
     {
      "id": "G-NH-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Kelly Ayotte",
      "party": "Republican Party",
      "share": 51.39,
-     "votes": 324734,
-     "won": true
+     "votes": 324734
     },
     {
      "id": "G-NH-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Cinde Warmington",
      "party": "Democratic Party",
      "share": 46.97,
-     "votes": 296834,
-     "won": false
+     "votes": 296834
     },
     {
      "id": "G-NH-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Stephen Villee",
      "party": "Libertarian Party",
      "share": 1.52,
-     "votes": 9630,
-     "won": false
+     "votes": 9630
     }
-   ],
-   "status": {
-    "G-NH-2026:1": "defeated",
-    "G-NH-2026:2": "elected",
-    "G-NH-2026:3": "defeated"
-   }
+   ]
   },
   "G-NM-2026": {
    "call": {
@@ -1333,21 +1246,21 @@
    "rows": [
     {
      "id": "G-NM-2026:2",
+     "marked": true,
      "mate": "Stephanie Garcia Richard",
      "name": "Deb Haaland",
      "party": "Democratic Party",
      "share": 57.36,
-     "votes": 416455,
-     "won": true
+     "votes": 416455
     },
     {
      "id": "G-NM-2026:1",
+     "marked": false,
      "mate": "David Gallegos",
      "name": "Gregg Hull",
      "party": "Republican Party",
      "share": 42.64,
-     "votes": 309547,
-     "won": false
+     "votes": 309547
     }
    ],
    "status": {
@@ -1368,37 +1281,32 @@
    "rows": [
     {
      "id": "G-NV-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Aaron Ford",
      "party": "Democratic Party",
      "share": 51.72,
-     "votes": 568433,
-     "won": true
+     "votes": 568433
     },
     {
      "id": "G-NV-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Joe Lombardo",
      "party": "Republican Party",
      "share": 43.89,
-     "votes": 482325,
-     "won": false
+     "votes": 482325
     },
     {
      "id": "G-NV-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Danielle Ford",
      "party": "Independent politician",
      "share": 2.91,
-     "votes": 32028,
-     "won": false
+     "votes": 32028
     }
-   ],
-   "status": {
-    "G-NV-2026:1": "elected",
-    "G-NV-2026:2": "defeated",
-    "G-NV-2026:3": "defeated"
-   }
+   ]
   },
   "G-NY-2026": {
    "held": "not checked: the reader calls Kathy C. Hochul (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1413,72 +1321,68 @@
    "rows": [
     {
      "id": "G-NY-2026:1",
+     "marked": false,
      "mate": "Adrienne Adams",
      "name": "Kathy Hochul",
      "party": "New York State Democratic Committee",
      "share": null,
-     "votes": null,
-     "won": false
+     "votes": null
     },
     {
      "id": "G-NY-2026:1",
+     "marked": false,
      "mate": "Adrienne Adams",
      "name": "Kathy Hochul",
      "party": "Working Families Party",
      "share": null,
-     "votes": null,
-     "won": false
+     "votes": null
     },
     {
      "id": "G-NY-2026:1",
+     "marked": true,
      "mate": "Adrienne Adams",
      "name": "Kathy Hochul",
      "party": "Total",
      "share": 59.75,
-     "votes": 3659917,
-     "won": true
+     "votes": 3659917
     },
     {
      "id": "G-NY-2026:2",
+     "marked": false,
      "mate": "Todd Hood",
      "name": "Bruce Blakeman",
      "party": "New York Republican State Committee",
      "share": null,
-     "votes": null,
-     "won": false
+     "votes": null
     },
     {
      "id": "G-NY-2026:2",
+     "marked": false,
      "mate": "Todd Hood",
      "name": "Bruce Blakeman",
      "party": "Conservative Party of New York State",
      "share": null,
-     "votes": null,
-     "won": false
+     "votes": null
     },
     {
      "id": "G-NY-2026:2",
+     "marked": false,
      "mate": "Todd Hood",
      "name": "Bruce Blakeman",
      "party": "Vote Affordable",
      "share": null,
-     "votes": null,
-     "won": false
+     "votes": null
     },
     {
      "id": "G-NY-2026:2",
+     "marked": false,
      "mate": "Todd Hood",
      "name": "Bruce Blakeman",
      "party": "Total",
      "share": 40.04,
-     "votes": 2452383,
-     "won": false
+     "votes": 2452383
     }
-   ],
-   "status": {
-    "G-NY-2026:1": "elected",
-    "G-NY-2026:2": "defeated"
-   }
+   ]
   },
   "G-OH-2026": {
    "held": "not checked: the reader calls Amy Acton (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1493,37 +1397,32 @@
    "rows": [
     {
      "id": "G-OH-2026:1",
+     "marked": true,
      "mate": "David Pepper",
      "name": "Amy Acton",
      "party": "Democratic Party",
      "share": 52.48,
-     "votes": 2439487,
-     "won": true
+     "votes": 2439487
     },
     {
      "id": "G-OH-2026:2",
+     "marked": false,
      "mate": "Rob McColley",
      "name": "Vivek Ramaswamy",
      "party": "Republican Party",
      "share": 44.22,
-     "votes": 2055514,
-     "won": false
+     "votes": 2055514
     },
     {
      "id": "G-OH-2026:3",
+     "marked": false,
      "mate": "James L. Mills",
      "name": "Don Kissick",
      "party": "Libertarian Party",
      "share": 3.3,
-     "votes": 153546,
-     "won": false
+     "votes": 153546
     }
-   ],
-   "status": {
-    "G-OH-2026:1": "elected",
-    "G-OH-2026:2": "defeated",
-    "G-OH-2026:3": "defeated"
-   }
+   ]
   },
   "G-OK-2026": {
    "held": "not checked: the reader calls Mike Mazzei (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1538,57 +1437,50 @@
    "rows": [
     {
      "id": "G-OK-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Mike Mazzei",
      "party": "Republican Party",
      "share": 51.92,
-     "votes": 582039,
-     "won": true
+     "votes": 582039
     },
     {
      "id": "G-OK-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Cyndi Munson",
      "party": "Democratic Party",
      "share": 45.92,
-     "votes": 514776,
-     "won": false
+     "votes": 514776
     },
     {
      "id": "G-OK-2026:4",
+     "marked": false,
      "mate": null,
      "name": "Robert E. Brooks Sr.",
      "party": "Independent",
      "share": 1.04,
-     "votes": 11660,
-     "won": false
+     "votes": 11660
     },
     {
      "id": "G-OK-2026:5",
+     "marked": false,
      "mate": null,
      "name": "Jerry Griffin",
      "party": "Independent",
      "share": 0.66,
-     "votes": 7441,
-     "won": false
+     "votes": 7441
     },
     {
      "id": "G-OK-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Orlando Lynn Bush",
      "party": "Independent",
      "share": 0.45,
-     "votes": 5014,
-     "won": false
+     "votes": 5014
     }
-   ],
-   "status": {
-    "G-OK-2026:1": "elected",
-    "G-OK-2026:2": "defeated",
-    "G-OK-2026:3": "defeated",
-    "G-OK-2026:4": "defeated",
-    "G-OK-2026:5": "defeated"
-   }
+   ]
   },
   "G-OR-2026": {
    "call": {
@@ -1631,30 +1523,30 @@
    "rows": [
     {
      "id": "G-OR-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Tina Kotek",
      "party": "Democratic Party",
      "share": 53.33,
-     "votes": 1061773,
-     "won": true
+     "votes": 1061773
     },
     {
      "id": "G-OR-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Christine Drazan",
      "party": "Republican Party",
      "share": 43.62,
-     "votes": 868479,
-     "won": false
+     "votes": 868479
     },
     {
      "id": "G-OR-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Brett Smith",
      "party": "Pacific Green Party",
      "share": 2.92,
-     "votes": 58165,
-     "won": false
+     "votes": 58165
     }
    ],
    "status": {
@@ -1676,37 +1568,32 @@
    "rows": [
     {
      "id": "G-PA-2026:1",
+     "marked": true,
      "mate": "Austin Davis",
      "name": "Josh Shapiro",
      "party": "Democratic Party",
      "share": 60.57,
-     "votes": 3040772,
-     "won": true
+     "votes": 3040772
     },
     {
      "id": "G-PA-2026:2",
+     "marked": false,
      "mate": "Jason Richey",
      "name": "Stacy Garrity",
      "party": "Republican Party",
      "share": 38.14,
-     "votes": 1914618,
-     "won": false
+     "votes": 1914618
     },
     {
      "id": "G-PA-2026:3",
+     "marked": false,
      "mate": "John Thomas",
      "name": "Ken Krawchuk",
      "party": "Libertarian Party of Pennsylvania",
      "share": 1.29,
-     "votes": 65021,
-     "won": false
+     "votes": 65021
     }
-   ],
-   "status": {
-    "G-PA-2026:1": "elected",
-    "G-PA-2026:2": "defeated",
-    "G-PA-2026:3": "defeated"
-   }
+   ]
   },
   "G-RI-2026": {
    "held": "not checked: the reader calls Helena Buonanno Foulkes (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -1721,57 +1608,50 @@
    "rows": [
     {
      "id": "G-RI-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Helena Buonanno Foulkes",
      "party": "Rhode Island Democratic Party",
      "share": 57.71,
-     "votes": 207600,
-     "won": true
+     "votes": 207600
     },
     {
      "id": "G-RI-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Kenneth Block",
      "party": "Independent",
      "share": 27.75,
-     "votes": 99835,
-     "won": false
+     "votes": 99835
     },
     {
      "id": "G-RI-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Aaron C. Guckian",
      "party": "Rhode Island Republican Party",
      "share": 13.18,
-     "votes": 47402,
-     "won": false
+     "votes": 47402
     },
     {
      "id": "G-RI-2026:5",
+     "marked": false,
      "mate": null,
      "name": "C.D. Reynolds",
      "party": "Independent",
      "share": 0.57,
-     "votes": 2050,
-     "won": false
+     "votes": 2050
     },
     {
      "id": "G-RI-2026:4",
+     "marked": false,
      "mate": null,
      "name": "Jasjit S. Gotra",
      "party": "Independent",
      "share": 0.47,
-     "votes": 1674,
-     "won": false
+     "votes": 1674
     }
-   ],
-   "status": {
-    "G-RI-2026:1": "defeated",
-    "G-RI-2026:2": "elected",
-    "G-RI-2026:3": "defeated",
-    "G-RI-2026:4": "defeated",
-    "G-RI-2026:5": "defeated"
-   }
+   ]
   },
   "G-SC-2026": {
    "call": {
@@ -1814,39 +1694,39 @@
    "rows": [
     {
      "id": "G-SC-2026:1",
+     "marked": true,
      "mate": "Mike Reichenbach",
      "name": "Alan Wilson",
      "party": "South Carolina Republican Party",
      "share": 51.58,
-     "votes": 1051334,
-     "won": true
+     "votes": 1051334
     },
     {
      "id": "G-SC-2026:2",
+     "marked": false,
      "mate": "Sam Skardon",
      "name": "Jermaine Johnson",
      "party": "South Carolina Democratic Party",
      "share": 47.13,
-     "votes": 960534,
-     "won": false
+     "votes": 960534
     },
     {
      "id": "G-SC-2026:3",
+     "marked": false,
      "mate": "Candace Brewer",
      "name": "Michael Addison",
      "party": "United Citizens Party",
      "share": 0.79,
-     "votes": 16125,
-     "won": false
+     "votes": 16125
     },
     {
      "id": "G-SC-2026:4",
+     "marked": false,
      "mate": "Arnold E. Karr",
      "name": "Walid Hakim",
      "party": "Green Party",
      "share": 0.45,
-     "votes": 9078,
-     "won": false
+     "votes": 9078
     }
    ],
    "status": {
@@ -1897,21 +1777,21 @@
    "rows": [
     {
      "id": "G-SD-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Larry Rhoden",
      "party": "Republican Party",
      "share": 63.49,
-     "votes": 193335,
-     "won": true
+     "votes": 193335
     },
     {
      "id": "G-SD-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Dan Ahlers",
      "party": "Democratic Party",
      "share": 36.51,
-     "votes": 111161,
-     "won": false
+     "votes": 111161
     }
    ],
    "status": {
@@ -1932,157 +1812,140 @@
    "rows": [
     {
      "id": "G-TN-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Marsha Blackburn",
      "party": "Republican Party",
      "share": 45.52,
-     "votes": 957136,
-     "won": true
+     "votes": 957136
     },
     {
      "id": "G-TN-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Jerri Green",
      "party": "Democratic Party",
      "share": 42.95,
-     "votes": 902953,
-     "won": false
+     "votes": 902953
     },
     {
      "id": "G-TN-2026:6",
+     "marked": false,
      "mate": null,
      "name": "David Hatley",
      "party": "Independent",
      "share": 9.3,
-     "votes": 195564,
-     "won": false
+     "votes": 195564
     },
     {
      "id": "G-TN-2026:10",
+     "marked": false,
      "mate": null,
      "name": "Lauren Pinkston",
      "party": "Independent",
      "share": 1.25,
-     "votes": 26200,
-     "won": false
+     "votes": 26200
     },
     {
      "id": "G-TN-2026:4",
+     "marked": false,
      "mate": null,
      "name": "Dean Brewer",
      "party": "Independent",
      "share": 0.19,
-     "votes": 4098,
-     "won": false
+     "votes": 4098
     },
     {
      "id": "G-TN-2026:5",
+     "marked": false,
      "mate": null,
      "name": "Ray Brown",
      "party": "Independent",
      "share": 0.14,
-     "votes": 2880,
-     "won": false
+     "votes": 2880
     },
     {
      "id": "G-TN-2026:7",
+     "marked": false,
      "mate": null,
      "name": "Wendell Jackson",
      "party": "Independent",
      "share": 0.11,
-     "votes": 2372,
-     "won": false
+     "votes": 2372
     },
     {
      "id": "G-TN-2026:9",
+     "marked": false,
      "mate": null,
      "name": "Eddie Lee Murphy",
      "party": "Independent",
      "share": 0.11,
-     "votes": 2296,
-     "won": false
+     "votes": 2296
     },
     {
      "id": "G-TN-2026:15",
+     "marked": false,
      "mate": null,
      "name": "Robert C. Vick",
      "party": "Independent",
      "share": 0.11,
-     "votes": 2248,
-     "won": false
+     "votes": 2248
     },
     {
      "id": "G-TN-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Misam Abidi",
      "party": "Independent",
      "share": 0.1,
-     "votes": 2110,
-     "won": false
+     "votes": 2110
     },
     {
      "id": "G-TN-2026:8",
+     "marked": false,
      "mate": null,
      "name": "Charles Van Morgan",
      "party": "Independent",
      "share": 0.06,
-     "votes": 1323,
-     "won": false
+     "votes": 1323
     },
     {
      "id": "G-TN-2026:14",
+     "marked": false,
      "mate": null,
      "name": "L. Webb Taylor",
      "party": "Independent",
      "share": 0.05,
-     "votes": 1113,
-     "won": false
+     "votes": 1113
     },
     {
      "id": "G-TN-2026:12",
+     "marked": false,
      "mate": null,
      "name": "Dave Seeman",
      "party": "Independent",
      "share": 0.04,
-     "votes": 870,
-     "won": false
+     "votes": 870
     },
     {
      "id": "G-TN-2026:11",
+     "marked": false,
      "mate": null,
      "name": "Victor L. Scoggin",
      "party": "Independent",
      "share": 0.04,
-     "votes": 817,
-     "won": false
+     "votes": 817
     },
     {
      "id": "G-TN-2026:13",
+     "marked": false,
      "mate": null,
      "name": "Karl Knox Smithson",
      "party": "Independent",
      "share": 0.02,
-     "votes": 494,
-     "won": false
+     "votes": 494
     }
-   ],
-   "status": {
-    "G-TN-2026:1": "elected",
-    "G-TN-2026:10": "defeated",
-    "G-TN-2026:11": "defeated",
-    "G-TN-2026:12": "defeated",
-    "G-TN-2026:13": "defeated",
-    "G-TN-2026:14": "defeated",
-    "G-TN-2026:15": "defeated",
-    "G-TN-2026:2": "defeated",
-    "G-TN-2026:3": "defeated",
-    "G-TN-2026:4": "defeated",
-    "G-TN-2026:5": "defeated",
-    "G-TN-2026:6": "defeated",
-    "G-TN-2026:7": "defeated",
-    "G-TN-2026:8": "defeated",
-    "G-TN-2026:9": "defeated"
-   }
+   ]
   },
   "G-TX-2026": {
    "held": "not checked: the reader calls Gina Hinojosa (table), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
@@ -2097,37 +1960,32 @@
    "rows": [
     {
      "id": "G-TX-2026:2",
+     "marked": true,
      "mate": null,
      "name": "Gina Hinojosa",
      "party": "Democratic Party",
      "share": 52.82,
-     "votes": 5232690,
-     "won": true
+     "votes": 5232690
     },
     {
      "id": "G-TX-2026:1",
+     "marked": false,
      "mate": null,
      "name": "Greg Abbott",
      "party": "Republican Party",
      "share": 45.68,
-     "votes": 4525990,
-     "won": false
+     "votes": 4525990
     },
     {
      "id": "G-TX-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Pat Dixon",
      "party": "Libertarian Party",
      "share": 1.5,
-     "votes": 148140,
-     "won": false
+     "votes": 148140
     }
-   ],
-   "status": {
-    "G-TX-2026:1": "defeated",
-    "G-TX-2026:2": "elected",
-    "G-TX-2026:3": "defeated"
-   }
+   ]
   },
   "G-VI-2026": {
    "call": {
@@ -2164,48 +2022,48 @@
    "rows": [
     {
      "id": "G-VI-2026:3",
+     "marked": true,
      "mate": "Milton E. Potter",
      "name": "Stacey Plaskett",
      "party": "Democratic Party of the Virgin Islands",
      "share": 62.97,
-     "votes": 12427,
-     "won": true
+     "votes": 12427
     },
     {
      "id": "G-VI-2026:1",
+     "marked": false,
      "mate": "Positive Nelson",
      "name": "Adlah Donastorg Jr.",
      "party": "Independent",
      "share": 13.04,
-     "votes": 2574,
-     "won": false
+     "votes": 2574
     },
     {
      "id": "G-VI-2026:4",
+     "marked": false,
      "mate": "Merwin Potter",
      "name": "Oakland Benta",
      "party": "Independent",
      "share": 12.0,
-     "votes": 2368,
-     "won": false
+     "votes": 2368
     },
     {
      "id": "G-VI-2026:2",
+     "marked": false,
      "mate": "Colin Robertson",
      "name": "Warren Mosler",
      "party": "Independent",
      "share": 6.86,
-     "votes": 1354,
-     "won": false
+     "votes": 1354
     },
     {
      "id": "G-VI-2026:5",
+     "marked": false,
      "mate": "Randolph Bennett",
      "name": "Gustav Jame",
      "party": "Independent",
      "share": 3.43,
-     "votes": 677,
-     "won": false
+     "votes": 677
     }
    ],
    "status": {
@@ -2257,48 +2115,48 @@
    "rows": [
     {
      "id": "G-VT-2026:5",
+     "marked": true,
      "mate": null,
      "name": "Phil Scott",
      "party": "Vermont Republican Party",
      "share": 52.43,
-     "votes": 162048,
-     "won": true
+     "votes": 162048
     },
     {
      "id": "G-VT-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Amanda Janoo",
      "party": "Democratic/Progressive",
      "share": 45.83,
-     "votes": 141631,
-     "won": false
+     "votes": 141631
     },
     {
      "id": "G-VT-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Brian Judd",
      "party": "Independent politician",
      "share": 0.84,
-     "votes": 2614,
-     "won": false
+     "votes": 2614
     },
     {
      "id": "G-VT-2026:1",
+     "marked": false,
      "mate": null,
      "name": "June Goodband",
      "party": "Green Mountain Peace and Justice Party",
      "share": 0.4,
-     "votes": 1227,
-     "won": false
+     "votes": 1227
     },
     {
      "id": "G-VT-2026:4",
+     "marked": false,
      "mate": null,
      "name": "Dean Roy",
      "party": "Freedom and Unity",
      "share": 0.37,
-     "votes": 1137,
-     "won": false
+     "votes": 1137
     }
    ],
    "status": {
@@ -2322,27 +2180,23 @@
    "rows": [
     {
      "id": "G-WI-2026:2",
+     "marked": true,
      "mate": "Sarah Godlewski",
      "name": "David Crowley",
      "party": "Democratic Party",
      "share": 54.0,
-     "votes": 1440993,
-     "won": true
+     "votes": 1440993
     },
     {
      "id": "G-WI-2026:1",
+     "marked": false,
      "mate": "David Varnam",
      "name": "Tom Tiffany",
      "party": "Republican Party",
      "share": 46.0,
-     "votes": 1227676,
-     "won": false
+     "votes": 1227676
     }
-   ],
-   "status": {
-    "G-WI-2026:1": "defeated",
-    "G-WI-2026:2": "elected"
-   }
+   ]
   },
   "G-WY-2026": {
    "call": {
@@ -2385,30 +2239,30 @@
    "rows": [
     {
      "id": "G-WY-2026:1",
+     "marked": true,
      "mate": null,
      "name": "Eric Barlow",
      "party": "Republican Party",
      "share": 68.12,
-     "votes": 128496,
-     "won": true
+     "votes": 128496
     },
     {
      "id": "G-WY-2026:3",
+     "marked": false,
      "mate": null,
      "name": "Rebecca Bextel",
      "party": "Constitution Party",
      "share": 16.67,
-     "votes": 31444,
-     "won": false
+     "votes": 31444
     },
     {
      "id": "G-WY-2026:2",
+     "marked": false,
      "mate": null,
      "name": "Kenneth Casner",
      "party": "Democratic Party",
      "share": 14.56,
-     "votes": 27472,
-     "won": false
+     "votes": 27472
     }
    ],
    "status": {

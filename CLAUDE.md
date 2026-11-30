@@ -5107,12 +5107,45 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       on NPR's report) and are held "not checked", their offices' pages
       refusing a script, drawn by one, or not yet found; Guam's official
       summary is recorded for the day its article is read again.
+    - **What its review found, each now refused or said** (2026-11-29, each
+      check made by undoing it). Under a majority law "every vote" took the
+      table's named rows: Vermont's table with three of its five printed
+      candidates and its write-in and total lines taken out called Phil
+      Scott at 50.76% of what was left, 49.83% of every vote on that ballot,
+      where the General Assembly would elect - so a call or a runoff there
+      needs a November table giving a count to everyone the list prints and
+      a total or write-in line for the votes none of them holds
+      (`_short_of_every_vote`). A runoff was written on the page's word
+      alone: it is a verdict on November's count as a call is, written only
+      where an entry's `runoff` names the same two beside an office report
+      (`unchecked_runoff_why`; an entry may hold a December call beside its
+      November runoff), and a runoff whose day has passed with no result
+      read is a warning (`governor-runoff-past`). A read whose page now
+      names someone else as decided - another winner, a runoff beside a
+      call, a third person beside a runoff's two, a mark alone the gates
+      refused (`_named`) - kept the checked call as "called" beside a
+      status naming the new person elected: neither is shown now
+      (`contradicts`, rule 64's way, `governor-call-contradicted`), and the
+      race stays set aside, from the read that found it, until a read
+      writes a checked verdict. A read that called nobody (a blanked table)
+      dropped the checked call: it keeps it, said kept. Twenty-four held
+      records committed a `status` naming the unchecked winner "elected", a
+      field every Congress view reads: a record's `status` now says only
+      what its result does (`status_of`: a call's winner elected and every
+      other printed candidate defeated, a runoff's two in it, a write-in
+      nothing unless elected), held and uncalled records carry none, and a
+      row's page mark is `marked`, never `won`. And `asOf` is the last day
+      a race was read, never the day of a run that read none; one page
+      that surprises the reader makes that race unread and stops no other;
+      validate reads a hand-edited record's null fields as missing, never a
+      crash that stops the build (rule 8).
     Its own command (`governors`) and refresh step - after Congress's
     results step, `continue-on-error`, Python as the step's own process, a
     budget, in a results-only run too (the critique's M8, rule 78) - never
     touch `primary_results.json`. `validate` warns of held races, unchecked
-    calls, refused marks, unread and stale reads and a check no cached call
-    names, never an error. The tests read saved revisions of real races
+    calls and runoffs, contradicted calls, past runoffs, refused marks,
+    unread and stale reads and a check no cached call or runoff names, never
+    an error. The tests read saved revisions of real races
     (`tests/fixtures/governors/`, each naming its revision) and make the rest
     from them; each safeguard was undone in turn and a test failed.
 

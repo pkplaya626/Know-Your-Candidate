@@ -2650,13 +2650,17 @@ def check_governor_results(cache, today=None):
     a reader that cannot read a page must not stop the refresh's other data.
 
     Info: what the cache holds. Warnings: a race held (with why), a race held
-    because its call is not checked against the jurisdiction's own results
-    (``governor_results.unchecked_why``), a mark or a
-    row the reader refused (rule 63), a race the last run could not read, a
-    cache not read for STALE_GOVERNOR_DAYS while a race is not settled, a
-    cache missing after Election Day, and an entry in
-    ``overrides.GOVERNOR_CALLS_CHECKED`` no cached call names (a race the
-    cache holds no record of is named as unread instead)."""
+    because its call or runoff is not checked against the jurisdiction's own
+    results (``governor_results.unchecked_why``), a race whose page now names
+    someone other than its checked verdict (``contradicts``: neither is
+    shown), a runoff whose day has passed with no result of it read, a mark
+    or a row the reader refused (rule 63), a race the last run could not
+    read, a cache not read for STALE_GOVERNOR_DAYS while a race is not
+    settled, a cache missing after Election Day, and an entry in
+    ``overrides.GOVERNOR_CALLS_CHECKED`` no cached call or runoff names (a
+    race the cache holds no record of is named as unread instead). A record
+    is read as the hand-editable cache may hold it: a field set to null is a
+    field missing, never a crash that stops the build (rule 8)."""
     import datetime
     from . import governor_results, overrides, results as results_mod
     today = today or datetime.datetime.now(datetime.timezone.utc).date()
@@ -2666,14 +2670,15 @@ def check_governor_results(cache, today=None):
         return [Issue("warn", "governor-results-unread",
                       f"no {governor_results.CACHE_PATH}: the races for governor have not been "
                       "read; run 'governors'")]
-    races = cache.get("races") or {}
+    races = {rid: r for rid, r in (cache.get("races") or {}).items() if isinstance(r, dict)}
     out = []
-    counts = governor_results.summary(cache)
+    counts = governor_results.summary({"races": races})
     out.append(Issue("info", "governor-results",
                      f"{len(races)} race(s) for governor read as of {cache.get('asOf')}: "
                      + ", ".join(f"{n} {kind}" for kind, n in sorted(counts.items()))))
     held = [f"{rid}: {r['held']}" for rid, r in sorted(races.items())
-            if r.get("held") and not r["held"].startswith("not checked")]
+            if r.get("held") and not r["held"].startswith("not checked")
+            and not r.get("contradicts")]
     if held:
         out.append(Issue("warn", "governor-race-held",
                          f"{len(held)} race(s) for governor the reader concluded nothing for "
@@ -2686,6 +2691,29 @@ def check_governor_results(cache, today=None):
                          "jurisdiction's own results (a compilation or a news report is a lead, "
                          "rule 50): check each against the office's count, and record it in "
                          "overrides.GOVERNOR_CALLS_CHECKED", unchecked))
+    contradicted = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
+                    if r.get("contradicts")]
+    if contradicted:
+        out.append(Issue("warn", "governor-call-contradicted",
+                         f"{len(contradicted)} race(s) for governor whose page now names someone "
+                         "other than the checked verdict (rule 64's way): neither is shown; check "
+                         "the page's against the office's count, and record it in "
+                         "overrides.GOVERNOR_CALLS_CHECKED", contradicted))
+    past = []
+    for rid, r in sorted(races.items()):
+        runoff = r.get("runoff") or {}
+        if r.get("result") == governor_results.RUNOFF and runoff.get("date"):
+            try:
+                day = datetime.date.fromisoformat(runoff["date"])
+            except ValueError:
+                continue
+            if day < today:
+                past.append(f"{rid}: the runoff of {runoff['date']} between "
+                            f"{' and '.join(runoff.get('names') or runoff.get('ids') or ())}")
+    if past:
+        out.append(Issue("warn", "governor-runoff-past",
+                         f"{len(past)} runoff(s) for governor held, and no result of each read "
+                         "yet: the record says only who was in it", past))
     refused = [f"{rid}: {item.get('name')}: {item.get('why')}" for rid, r in sorted(races.items())
                for key in ("refusedMarks", "refusedRows", "refusedNames")
                for item in r.get(key) or ()]
@@ -2702,18 +2730,29 @@ def check_governor_results(cache, today=None):
                          "read stands", unread))
     as_of = cache.get("asOf")
     unsettled = [rid for rid, r in races.items() if r.get("result") != governor_results.CALLED]
-    if unsettled and as_of:
-        age = (today - datetime.date.fromisoformat(as_of)).days
+    try:
+        as_of_day = datetime.date.fromisoformat(as_of) if as_of else None
+    except (TypeError, ValueError):
+        as_of_day = None
+    if unsettled and as_of_day:
+        age = (today - as_of_day).days
         if age > STALE_GOVERNOR_DAYS:
             out.append(Issue("warn", "governor-results-stale",
                              f"the races for governor were last read {age} days ago, on {as_of}, "
                              f"while {len(unsettled)} is not called: is the refresh's step "
                              "running?", sorted(unsettled)))
-    stale = [f"{rid}: {entry.get('name')}" for rid, entry in sorted(
-             overrides.GOVERNOR_CALLS_CHECKED.items())
-             if rid in races
-             and (races.get(rid) or {}).get("call", {}).get("name") != entry.get("name")
-             and not ((races.get(rid) or {}).get("held") or "").startswith("not checked")]
+    def names(record, entry):
+        call = record.get("call") or {}
+        runoff = record.get("runoff") or {}
+        return bool((entry.get("name") and call.get("name") == entry.get("name"))
+                    or (entry.get("runoff")
+                        and sorted(runoff.get("names") or ()) == sorted(entry["runoff"])))
+
+    stale = [f"{rid}: {entry.get('name') or ' and '.join(entry.get('runoff') or ())}"
+             for rid, entry in sorted(overrides.GOVERNOR_CALLS_CHECKED.items())
+             if rid in races and not names(races[rid], entry)
+             and not (races[rid].get("held") or "").startswith("not checked")
+             and not races[rid].get("contradicts")]
     if stale:
         out.append(Issue("warn", "stale-governor-check",
                          f"{len(stale)} checked call(s) in overrides.GOVERNOR_CALLS_CHECKED that "

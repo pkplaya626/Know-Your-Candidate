@@ -2866,7 +2866,8 @@ every gate of rule 63 unchanged, and writes `data/governor_results.json`:
 | The count | The race's own Wikipedia article: its November table, or a December runoff's, read by `results.read_race`; the infobox only where a plurality elects | Held where a table is read in part, its printed shares disagree with its counts, or a mark is refused; the revision read is kept |
 | Who is elected | `kyc/election_law.py`, keyed on (state, "G"): a majority or a runoff in Georgia, Guam, the Virgin Islands and the Northern Mariana Islands, a majority or the General Assembly in Vermont, ranked choice in Alaska, plurality elsewhere (Maine's governor included), each provision quoted as read | Under a majority law a call needs a table and a majority of every vote counted by at least half a point (`results.CLOSE_MARGIN`) |
 | The Northern Mariana Islands | The Commonwealth Election Commission's results page, read as this project | Its word alone: a round it calls unofficial, or still being counted, concludes nothing |
-| Whether a call stands | `overrides.GOVERNOR_CALLS_CHECKED`: the call compared with the jurisdiction's own results page, count or certification, opened as this project, the words quoted, with MultiState's state-by-state table and any news report beside it as leads (rules 50 and 102) | A call the table does not check against the office's own count is held "not checked"; a read that concludes nothing keeps the last checked call (rule 8) |
+| Whether a call stands | `overrides.GOVERNOR_CALLS_CHECKED`: the call, or the two a runoff is between, compared with the jurisdiction's own results page, count or certification, opened as this project, the words quoted, with MultiState's state-by-state table and any news report beside it as leads (rules 50 and 102) | A call or runoff the table does not check against the office's own count is held "not checked"; a read that concludes nothing, or calls nobody, keeps the last checked one (rule 8); a page that now names someone else holds the race and shows neither until a person checks it (rule 64's way) |
+| What a record says | `data/governor_results.json`: each race's result (`called`, `runoff`, `held`, `uncalled`), its call or runoff, and why it was held | A record's `status` says only what its result does - a call's winner elected and every other printed candidate defeated, a runoff's two in it - and a held record carries none; a row's `marked` is the page's own mark, never a verdict |
 
 On 2026-11-29 the reader called 37 races. Thirteen are checked against the
 office's own count and written (Alaska, California, Hawaii, Massachusetts,
@@ -2874,8 +2875,10 @@ Maryland, Nebraska, New Mexico, Oregon, South Carolina, South Dakota, the
 Virgin Islands, Vermont, Wyoming); 24 rest on MultiState alone and are held
 "not checked"; the Northern Mariana Islands are held on the Commission's
 unofficial runoff count; Guam's article could not be read (it was moved that
-morning). The build's warnings name each held, unchecked and unread race
-(`governor-race-held`, `governor-call-unchecked`, `governor-results-unread`).
+morning). The build's warnings name each held, unchecked, contradicted and
+unread race, and a runoff held with no result read (`governor-race-held`,
+`governor-call-unchecked`, `governor-call-contradicted`,
+`governor-results-unread`, `governor-runoff-past`).
 
 ### What else is on the November 3 ballot
 
