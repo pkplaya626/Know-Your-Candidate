@@ -1292,6 +1292,15 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     list items, or Alabama's governor gets the leadership page and the logo.
     And the NGA's pages are themselves wrong about two governors' first day
     in office, so a date is shown only where Wikidata records the same one.
+    Wikidata's governor is the term held on the day it is read
+    (`executives.read_wikidata`): from November 2026 its editors entered the
+    governors-elect with their January starts and no end, the latest open
+    term put Jonathan Kreiss-Tomkins in Mike Dunleavy's place and Tommy
+    Tuberville in Kay Ivey's, and the refresh of 2026-11-29 dropped
+    seventeen governors' confirmed first days, dates of birth and offices
+    held as "no Wikidata item". A term begun after the day, or ended by it,
+    is nobody's that day, and a state the answer says nothing of keeps its
+    last check for the same governor (rule 8).
     The legislature pages showed Alaska's seat counts and a red map with no
     word of its coalitions, and split New York's Senate into six "parties"
     by fusion line. They now carry the state page's count, majority and note
