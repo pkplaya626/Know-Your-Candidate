@@ -3303,8 +3303,21 @@ Until 2026-10-18 ten courts were listed with no members. Now:
   words. The build fails on one that does not fit its seats and chief, as
   a read roster would be refused. The page says "read by hand on" that day.
 - Alabama's site resets every connection, from a browser too. Alabama is
-  the one court left in `courts.UNREADABLE`: its page names the court and
-  says why its members are not listed.
+  the one state's court left in `courts.UNREADABLE`: its page names the
+  court and says why its members are not listed.
+
+The District of Columbia's and the territories' own highest courts
+(`courts.OWN_COURTS`) are read the same way, by a recipe from each court's
+own host: the District of Columbia Court of Appeals (in a headless Chrome),
+the Supreme Court of Guam, the Supreme Court of the Commonwealth of the
+Northern Mariana Islands, the Tribunal Supremo de Puerto Rico and the
+Supreme Court of the Virgin Islands. Each is shown on the place's page under
+its own name, each member under the title the court gives them, with its
+seats quoted from the law or the court's own words that give them (the
+Northern Mariana Islands' constitution sets only a minimum, so its page says
+how many the court lists and counts no seats). American
+Samoa's High Court publishes no roster of its own and is listed without
+members, with that reason.
 
 Each justice's photograph is the court's own (`kyc/court_photos.py`): read
 from the roster the recipe reads, or from the one page that roster links
