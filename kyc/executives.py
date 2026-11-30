@@ -211,17 +211,27 @@ def weigh_headshot(gov, old=None, weigh=None):
 
 # --------------------------------------------------------------- wikidata
 
-# Every open-ended term with a start date. Old records often lack the end
-# date, so a state can have several; the latest start is the incumbent.
+# Every term held today: begun on or before today, and not ended by it. Old
+# records often lack the end date, so a state can have several; the latest
+# start is the incumbent. A term that begins after today is a
+# governor-elect's, never the incumbent's: from November 2026 Wikidata's
+# editors entered the governors-elect with their January starts and no end,
+# and taken for the latest open term they put Jonathan Kreiss-Tomkins in
+# Mike Dunleavy's place, Tommy Tuberville in Kay Ivey's and fifteen more, so
+# the refresh of 2026-11-29 dropped seventeen governors' confirmed first days,
+# dates of birth and offices held. Nor is a term whose end is still to come
+# over (an outgoing governor's end entered ahead of the day).
 # ?anyStart is every start date Wikidata records for that person in that
 # office - one statement for continuous service, or one per term - against
 # which the NGA's first day in office is checked.
 _WIKIDATA_QUERY = """
-SELECT ?person ?personLabel ?state ?start ?anyStart WHERE {
+SELECT ?person ?personLabel ?state ?start ?end ?anyStart WHERE {
   ?office wdt:P31 wd:Q889821 ; wdt:P1001 ?st .
   ?st wdt:P31 wd:Q35657 ; wdt:P300 ?state .
   ?person p:P39 ?held . ?held ps:P39 ?office ; pq:P580 ?start .
-  FILTER NOT EXISTS { ?held pq:P582 ?end }
+  FILTER(?start <= NOW())
+  OPTIONAL { ?held pq:P582 ?end }
+  FILTER(!BOUND(?end) || ?end > NOW())
   OPTIONAL { ?person p:P39 ?other . ?other ps:P39 ?office ; pq:P580 ?anyStart . }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }"""
@@ -239,21 +249,34 @@ def same_person(a, b):
     return bool(x and y) and x[-1] == y[-1] and x[0][:1] == y[0][:1]
 
 
-def wikidata_governors():
+def wikidata_governors(today=None, fetch=None):
     """``{code: (name, qid, starts)}`` from Wikidata, *starts* being every
     first day it records for that person in that office (ISO dates); empty
     if it cannot be reached (a cross-check that cannot run reports nothing,
-    rule 8)."""
+    rule 8). The incumbent is the latest term held on *today* (UTC by
+    default): one begun after it, or ended by it, is nobody's today, as the
+    query asks and as each row is read again here."""
+    today = (today or datetime.datetime.now(datetime.timezone.utc).date()).isoformat()
     url = WIKIDATA_URL + "?" + urllib.parse.urlencode({"query": _WIKIDATA_QUERY,
                                                        "format": "json"})
     try:
-        data = json.loads(_get(url, timeout=120))
+        data = json.loads((fetch or _get)(url, timeout=120))
     except (ExecutivesError, ValueError):
         return {}
+    return read_wikidata(data, today)
+
+
+def read_wikidata(data, today):
+    """:func:`wikidata_governors`' answer from the query's JSON *data*, on
+    *today* (an ISO day): each state's latest term begun on or before it and
+    not ended by it."""
     latest, starts = {}, {}
     for row in data.get("results", {}).get("bindings", []):
         code = row["state"]["value"].split("-")[-1]
         start = row["start"]["value"]
+        end = (row.get("end") or {}).get("value")
+        if start[:10] > today or (end and end[:10] <= today):
+            continue
         qid = row["person"]["value"].rsplit("/", 1)[-1]
         if code not in latest or start > latest[code][0]:
             latest[code] = (start, row["personLabel"]["value"], qid)
@@ -263,12 +286,15 @@ def wikidata_governors():
             for code, (_, name, qid) in latest.items()}
 
 
-def carry_over(governors, previous):
+def carry_over(governors, previous, codes=None):
     """Copy the last run's Wikidata id and start dates onto each governor
-    who is the same person as before; returns how many were kept."""
+    who is the same person as before - of *codes* only, where given (the
+    states Wikidata's answer said nothing of); returns how many were kept."""
     kept = 0
     before = (previous or {}).get("governors", {})
     for code, gov in governors.items():
+        if codes is not None and code not in codes:
+            continue
         old = before.get(code, {})
         if old.get("wikidata") and old.get("name") == gov["name"]:
             gov["wikidata"] = old["wikidata"]

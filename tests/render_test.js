@@ -25994,16 +25994,30 @@ async function testGovernorOverlays() {
       !open() && window.location.hash === startHash && D.activeElement === chevron,
       window.location.hash + " | " + (D.activeElement && D.activeElement.className));
 
-    // Made: a governor without an agreed date of birth and with no record.
-    const savedBorn = gov.born, savedHistory = gov.politicalHistory;
+    // Made: a governor without an agreed date of birth and with no record,
+    // the pipeline giving no reason - and then a reason it records, said in
+    // its own words (rule 19). The reason was the day's data's: on the
+    // refresh of 2026-11-29 Georgia's governor had "no-item", and the check
+    // that cleared the date alone read the reason's words, not the rule's.
+    const savedBorn = gov.born, savedHistory = gov.politicalHistory, savedWhy = gov.bornWhy;
     gov.born = undefined;
+    gov.bornWhy = undefined;
     gov.politicalHistory = undefined;
     chevron.click();
     const born2 = modal().querySelector("#governorModalBody .field-grid .field .field-value");
     check("without an agreement, born is \"Not shown\" and the record \"No linked record\"",
       /Not shown: this site shows a date only where the NGA and Wikidata record the same day/.test(born2.textContent) &&
-      /No linked record of public offices/.test(modal().textContent));
+      /No linked record of public offices/.test(modal().textContent), born2 && born2.textContent);
+    modal().querySelector(".modal-footer [data-close]").click();
+    await until(() => !open() && window.location.hash === startHash, 3000);
+    gov.bornWhy = "disagree";
+    chevron.click();
+    const born3 = modal().querySelector("#governorModalBody .field-grid .field .field-value");
+    check("a reason the pipeline records for no date is said in its words",
+      /^Not shown: the NGA’s date and Wikidata’s do not agree/.test(born3 && born3.textContent),
+      born3 && born3.textContent);
     gov.born = savedBorn;
+    gov.bornWhy = savedWhy;
     gov.politicalHistory = savedHistory;
     modal().querySelector(".modal-footer [data-close]").click();
     await until(() => !open() && window.location.hash === startHash, 3000);
@@ -28323,17 +28337,24 @@ if (!only || only === "states") await testCertifiedBallots();
   if (!only || only === "contrast") testContrast();
 
   let failed = 0;
+  const lines = [];
   for (const r of results) {
     if (r.heading) {
-      console.log(`\n${r.heading}`);
+      lines.push(`\n${r.heading}`);
       continue;
     }
     if (!r.ok) failed += 1;
-    console.log(
-      `  ${r.ok ? "PASS" : "FAIL"}  ${r.label}${r.detail ? "  -> " + r.detail : ""}`
-    );
+    lines.push(`  ${r.ok ? "PASS" : "FAIL"}  ${r.label}${r.detail ? "  -> " + r.detail : ""}`);
   }
   const total = results.filter((r) => !r.heading).length;
-  console.log(`\n${total - failed}/${total} checks passed`);
-  process.exit(failed ? 1 : 0);
+  // The failures first, then every result, then the count; and the process
+  // ends only once stdout has taken it all. process.exit() does not wait for
+  // a pipe to drain, and on CI, where stdout is one, PR #287's January
+  // rehearsal printed some 2,000 of its 5,400 lines and exited 1 with the
+  // failing line among those it never wrote.
+  const fails = lines.filter((l) => /^  FAIL  /.test(l));
+  const report = (fails.length ? `\n${fails.length} failing:\n${fails.join("\n")}\n` : "") +
+    lines.join("\n") + `\n\n${total - failed}/${total} checks passed\n`;
+  process.exitCode = failed ? 1 : 0;
+  process.stdout.write(report, () => process.exit(failed ? 1 : 0));
 })();
