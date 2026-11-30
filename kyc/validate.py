@@ -2684,7 +2684,22 @@ def check_governor_results(cache, today=None, people=None):
     held = [f"{rid}: {r['held']}" for rid, r in sorted(races.items())
             if r.get("result") == governor_results.HELD and r.get("held")
             and not r["held"].startswith("not checked")
-            and not r.get("contradicts") and not r.get("listChanged")]
+            and not r.get("contradicts") and not r.get("listChanged")
+            and not r.get("awaitingPage") and not r.get("entryUnlisted")]
+    waiting = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
+               if r.get("awaitingPage") and not r.get("contradicts")]
+    if waiting:
+        out.append(Issue("warn", "governor-check-unconfirmed",
+                         f"{len(waiting)} race(s) for governor whose check no read of the page "
+                         "has confirmed as the reader reads it (its route, round or names): "
+                         "nothing is shown until one does", waiting))
+    unlisted = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
+                if r.get("entryUnlisted")]
+    if unlisted:
+        out.append(Issue("warn", "governor-check-unlisted",
+                         f"{len(unlisted)} entr(ies) in overrides.GOVERNOR_CALLS_CHECKED naming "
+                         "someone the race's list does not print once: correct the entry, or "
+                         "the list", unlisted))
     if held:
         out.append(Issue("warn", "governor-race-held",
                          f"{len(held)} race(s) for governor the reader concluded nothing for "
@@ -2745,7 +2760,7 @@ def check_governor_results(cache, today=None, people=None):
                 f"{' and '.join(c.get('was') or ['?'])})") if c else ""
 
     changed = [f"{rid}: {r.get('held')}{aside(r)}" for rid, r in sorted(races.items())
-               if r.get("listChanged")]
+               if r.get("listChanged") and not r.get("entryUnlisted")]
     if people is not None:
         for rid, r in sorted(races.items()):
             listed = {p["id"]: p["name"] for p in people.get(rid) or ()}
@@ -2807,7 +2822,10 @@ def check_governor_results(cache, today=None, people=None):
              if rid in races and not names(races[rid], entry)
              and not (races[rid].get("held") or "").startswith("not checked")
              and not races[rid].get("contradicts") and not races[rid].get("listChanged")
-             and not races[rid].get("awaitingPage")]
+             and not races[rid].get("awaitingPage") and not races[rid].get("entryUnlisted")
+             # An entry resting on leads alone is no check (rule 50): it is
+             # named where its race is, never called a checked call.
+             and governor_results._office_backed(entry) is None]
     if stale:
         out.append(Issue("warn", "stale-governor-check",
                          f"{len(stale)} checked call(s) in overrides.GOVERNOR_CALLS_CHECKED that "

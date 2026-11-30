@@ -5127,10 +5127,21 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       found it, its rounds kept, until a read decides the same again
       (`released`) or confirms it; a name the entry gives that the list does
       not give once - the winner's or either of the runoff's two - holds the
-      race (`listChanged`) until it does; a check the page has not confirmed
-      as the reader reads it holds the race and says so (`awaitingPage`);
-      and with no check, or one withdrawn or resting on leads, nothing is
-      shown and nothing is carried. The last record supplies only its
+      race (`listChanged` where a record of the race held the name; where
+      none did, the entry misspells it or names someone the list never
+      printed: `entryUnlisted`, `governor-check-unlisted`, the entry to
+      fix), the read still weighed for an elected person, so a page that
+      decided someone else meanwhile is set aside beside the hold; a check
+      the page has not confirmed as the reader reads it holds the race and
+      says so (`awaitingPage`, `governor-check-unconfirmed`); a December
+      winner is confirmed only by a read of the runoff the check names (its
+      two, as the entry names them now - Warnock beating Walker confirms no
+      check of Warnock beating Oliver), and shown with the check's two; a
+      set-aside whose page decided what a person has since recorded as the
+      check is released, said settled by the check; and with no check, or
+      one withdrawn or resting on leads, nothing is shown and nothing is
+      carried, its confirmation included: a check restored waits for a read
+      that confirms it again. The last record supplies only its
       confirmation and the days it carries: a verdict is never rebuilt from
       names an earlier record stored. Its fourth review found why: a
       December winner whose name a person corrected in the list and the
@@ -5151,18 +5162,23 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       party "Write-in", "(write-in)" in the cell, the list's own declared
       write-in) or a Total above the named rows, each with a count (a blank
       or "TBD" Total counts nothing; a Total that is the named rows' sum
-      counts every vote only where the list declares no write-in, as
-      Georgia's lists, where only a declared write-in's votes count, often
-      do; an undeclared write-in a table leaves out is the office's count's
-      to show, which the check is made against) - and its share is that
+      counts every vote only where the list declares no write-in - Vermont's,
+      the Virgin Islands' and Guam's this year, an undeclared write-in a
+      table leaves out being the office's count's to show, which the check
+      is made against - and Georgia's 2026 list declares seven, so its
+      tables are held without a write-in line) - and its share is that
       table's alone: taken from whichever table came first, a partial one
       put the share on its own count. A December round's winner stands on
       the runoff's own table. Two November tables that give one person two
       counts conclude nothing (Alaska's final-round table before its first
       choices). A hold names a printed candidate's row the reader could not
       tie, and the untied rows. A general runoff's table titled by itself
-      ("Runoff results") is read, and another office's never ("2026 Vermont
-      lieutenant gubernatorial election" read as a second mark). A runoff
+      ("Runoff results") is read where no governor-titled runoff table is on
+      the page and every row it holds is a ticket on the list - Wikipedia
+      titles a party's June primary runoff the same way, and read as the
+      general one it lost Georgia's November runoff and its December winner -
+      and another office's table never ("2026 Vermont lieutenant
+      gubernatorial election" read as a second mark). A runoff
       was written on the page's word alone: it is a verdict as a call is,
       checked only beside an office report (`unchecked_runoff_why`), and no
       verdict of its own once the entry names the December round's winner;
