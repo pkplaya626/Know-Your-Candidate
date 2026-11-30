@@ -233,7 +233,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3715 tests, no dependencies
+python -m unittest discover tests             # 3755 tests, no dependencies
 npm install && npm test                       # 5363 real-DOM checks (needs jsdom)
 ```
 
@@ -5159,7 +5159,21 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       keeps the list's names beside the ids it used). The Northern Mariana
       Islands' Commission is read whatever the article does (missing,
       unread, or a shape that stops the reader: `pageUnread`), and nothing
-      of the page reaches the record. And `asOf` is the last day a race was
+      of the page reaches the record. Its third read found more, each now
+      refused: a call is checked only in the round its entry records - a
+      December winner's where the entry names the runoff it was between,
+      else November's - so a December winner's check is no check of the
+      same person called outright in November, and a call another round
+      decides contradicts a call that stands; a checked runoff never
+      replaces a checked call its own December round made, but is weighed
+      against it as any read is, its pair the entry's names found on
+      today's list (the Commission's December call carries no pair of its
+      own, and a name corrected in the list and the entry broke the old
+      match: the runoff replaced the December winner with no word); a page
+      showing only the runoff releases a set-aside December call no more
+      than silence does; a list's hold keeps its verdict from read to read
+      until the list gives the name again (`released.listChanged`); and a
+      kept verdict keeps no office call it does not stand on. And `asOf` is the last day a race was
       read, never the day of a run that read none; a race is stale by its
       own day; a run that did not try a race keeps its unread line; one page
       that surprises the reader makes that race unread and stops no other;

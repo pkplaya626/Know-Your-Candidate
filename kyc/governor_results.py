@@ -954,16 +954,27 @@ def routes(entry):
     return {route} if route else set()
 
 
+def _round_of(call):
+    """The round a call was made in: "runoff" for a December round's
+    winner, else "general" (a call read before rounds were recorded was
+    November's)."""
+    return (call or {}).get("round") or "general"
+
+
 def unchecked_why(rid, call):
     """Why *call* is not checked (``overrides.GOVERNOR_CALLS_CHECKED``), or
     None where it is: an entry for the race of the same person, by the list's
-    name, by one of its routes, resting on at least one report of the
-    jurisdiction's own (:data:`OFFICE_REPORT`)."""
+    name, by one of its routes, in the round the entry records - a December
+    round's where the entry records the runoff it was between, else
+    November's - resting on at least one report of the jurisdiction's own
+    (:data:`OFFICE_REPORT`). A check of a December winner is no check of the
+    same person called outright in November: the entry itself says there was
+    a runoff (its third review)."""
     from .overrides import GOVERNOR_CALLS_CHECKED
 
     if not call:
         return "the reader calls nobody"
-    said = f"the reader calls {call['name']} ({call.get('route')})"
+    said = f"the reader calls {call['name']} ({call.get('route')}, {_round_of(call)} round)"
     entry = GOVERNOR_CALLS_CHECKED.get(rid)
     if not entry:
         return (f"{said}, and overrides.GOVERNOR_CALLS_CHECKED records no second report of "
@@ -972,6 +983,11 @@ def unchecked_why(rid, call):
         recorded = (f"{entry.get('name')} ({'/'.join(sorted(routes(entry)))})" if entry.get("name")
                     else f"a runoff between {_listed(sorted(entry.get('runoff') or ()))}")
         return f"{said}, and the check recorded is of {recorded}"
+    wanted = "runoff" if entry.get("runoff") else "general"
+    if _round_of(call) != wanted:
+        return (f"{said}, and the check recorded is of the "
+                + ("December round's winner, the runoff it was between named beside it"
+                   if wanted == "runoff" else "November count, with no runoff"))
     why = _office_backed(entry)
     return f"{said}, and {why}" if why else None
 
@@ -1010,16 +1026,18 @@ def checked_runoff(rid, runoff):
 
 
 def _verdict_of(last):
-    """The checked verdict *last* holds - its own, or the one a record set
-    aside keeps (``contradicts.verdict``) - as ``{"result", "call" or
-    "runoff", "checked", "read"}``, or None."""
+    """The checked verdict *last* holds - its own, or the one a held record
+    keeps: set aside (``contradicts.verdict``) or waiting on its list
+    (``listChanged.verdict``) - as ``{"result", "call" or "runoff",
+    "checked", "read"}``, or None."""
     last = last or {}
     if last.get("result") in (CALLED, RUNOFF) and (last.get("call") or last.get("runoff")):
         verdict = {k: last[k] for k in ("result", "call", "runoff", "checked") if k in last}
         verdict["read"] = last.get("keptFrom") or last.get("read")
         return verdict
     if last.get("result") == HELD:
-        return (last.get("contradicts") or {}).get("verdict")
+        return ((last.get("contradicts") or {}).get("verdict")
+                or (last.get("listChanged") or {}).get("verdict"))
     return None
 
 
@@ -1038,27 +1056,41 @@ def _ids_by_name(names, people):
 
 def _standing(rid, last, people=None):
     """The verdict the record *last* holds that still stands as the checks
-    stand now (:func:`_verdict_of`): ``{"result", "names", "ids",
+    stand now (:func:`_verdict_of`): ``{"result", "names", "ids", "pair",
     "verdict"}`` with the ids the list gives its names today - ``ids`` None
-    where the list no longer gives one of them once - or None."""
+    where the list no longer gives one of them once - and, for a December
+    round's winner, ``pair``, the ids of the runoff it was between as the
+    check names it (the entry's ``runoff``, else the call's own
+    ``runoffNames``), or None."""
+    from .overrides import GOVERNOR_CALLS_CHECKED
+
     verdict = _verdict_of(last)
     if not verdict:
         return None
+    pair_names = ()
     if verdict["result"] == CALLED:
         if not checked(rid, verdict.get("call")):
             return None
         names, own = [verdict["call"]["name"]], [verdict["call"].get("id")]
+        if _round_of(verdict["call"]) == "runoff":
+            pair_names = ((GOVERNOR_CALLS_CHECKED.get(rid) or {}).get("runoff")
+                          or verdict["call"].get("runoffNames") or ())
     else:
         if not checked_runoff(rid, verdict.get("runoff")):
             return None
         names = list(verdict["runoff"].get("names") or ())
         own = list(verdict["runoff"].get("ids") or ())
     ids = own if people is None else _ids_by_name(names, people)
+    pair = None
+    if pair_names and people is not None:
+        found = _ids_by_name(list(pair_names), people)
+        pair = set(found) if found else None
     if ids is not None and verdict["result"] == CALLED:
         verdict = dict(verdict, call=dict(verdict["call"], id=ids[0]))
     elif ids is not None:
         verdict = dict(verdict, runoff=dict(verdict["runoff"], ids=ids))
-    return {"result": verdict["result"], "names": names, "ids": ids, "verdict": verdict}
+    return {"result": verdict["result"], "names": names, "ids": ids, "pair": pair,
+            "verdict": verdict}
 
 
 def _named(read):
@@ -1078,27 +1110,30 @@ def _named(read):
     return elected, runoff, read.get("round")
 
 
-def _agrees(stands, elected, runoff, round_, people=None):
+def _agrees(stands, elected, runoff, round_):
     """How this read stands to the verdict that stands: "silent" where it
-    decides nothing, "agrees" where it decides the same, "behind" where a
-    December round's winner stands and the page marks only the runoff it
-    was between, else "contradicts".
+    decides nothing, "agrees" where it decides the same in the same round,
+    "behind" where a December round's winner stands and the read decides
+    only the runoff that round was between, else "contradicts".
 
-    - A call: nobody else elected, and no runoff - but the runoff of the
-      call's own December round, which is the page behind (rule 64's way).
+    - A call: nobody else elected, in the round the call was made (a
+      November winner the page now says won a December round, or the
+      reverse, is another path to the office: the review's third read), and
+      no runoff - but the runoff of the call's own December round, which is
+      the page behind (rule 64's way).
     - A runoff: the same two, or one of them elected in the December round
       (its result, waiting for its check); one of them elected in November,
       before any runoff, contradicts it, as anyone else does."""
     if not elected and not runoff:
         return "silent"
     ids = set(stands["ids"])
-    verdict = stands["verdict"]
     if stands["result"] == CALLED:
+        made_in = _round_of(stands["verdict"].get("call"))
+        if elected and round_ and round_ != made_in:
+            return "contradicts"
         if elected <= ids and not runoff:
             return "agrees"
-        call = verdict.get("call") or {}
-        pair = set((_ids_by_name(call.get("runoffNames") or (), people) if people is not None
-                    else ()) or ()) if call.get("round") == "runoff" else set()
+        pair = stands.get("pair") or set()
         if not elected and pair and runoff == pair and ids <= pair:
             return "behind"
         return "contradicts"
@@ -1160,23 +1195,28 @@ def conclude(rid, read, previous, today, page=None, office=None, people=None):
     uncalled.
 
     - A call, or a runoff, is written only where it is checked against the
-      jurisdiction's own results (:func:`unchecked_why`,
-      :func:`unchecked_runoff_why`), and it then replaces whatever the last
-      read held.
+      jurisdiction's own results (:func:`unchecked_why`, in the round its
+      entry records, and :func:`unchecked_runoff_why`), and it then replaces
+      whatever the last read held - but a checked runoff never replaces a
+      checked call its own December round made, whatever its names: the
+      read is weighed against the call as any read is (:func:`_agrees`), as
+      the page behind or as a contradiction (its third review).
     - A read that writes no verdict keeps the last read's while that one
       still stands as the checks stand now (:func:`_standing`, its people
       found on the list by their names, never by its order) and this read
-      decides nothing else (:func:`_named`, :func:`_agrees`): a page that
-      calls nobody now, the same person by another route, the runoff's
-      December winner, or only the runoff a December call was between.
-    - Where it decides otherwise - another winner, a runoff beside a call, an
-      outright November win beside a runoff - neither is shown (rule 64's
-      way): the race is held with ``contradicts`` naming both and keeping
-      the checked verdict, and stays set aside, from the read that found it,
-      while reads decide nothing; one that agrees with the checked verdict
-      again releases it, and a checked read replaces it.
+      decides nothing else: a page that calls nobody now, the same person in
+      the same round by another route, the runoff's December winner, or
+      only the runoff a December call was between.
+    - Where it decides otherwise - another winner, another round, a runoff
+      beside a call, an outright November win beside a runoff - neither is
+      shown (rule 64's way): the race is held with ``contradicts`` naming
+      both and keeping the checked verdict, and stays set aside, from the
+      read that found it, while reads decide nothing or only the runoff;
+      one that decides the same again releases it (``released``), and a
+      checked read replaces it.
     - A kept verdict whose names the list no longer gives once concludes
-      nothing (``listChanged``), and says so: shown, its ids would name
+      nothing (``listChanged``), keeping the verdict inside it from read to
+      read until the list gives its names again: shown, its ids would name
       whoever the edited list now numbers there.
     """
     record = {"read": today.isoformat(), "rows": read.get("rows") or []}
@@ -1204,21 +1244,14 @@ def conclude(rid, read, previous, today, page=None, office=None, people=None):
     from .overrides import GOVERNOR_CALLS_CHECKED
     if call:
         record.update(result=CALLED, call=call, checked=GOVERNOR_CALLS_CHECKED[rid])
-    elif runoff and _behind_december_call(rid, last, runoff, people):
-        # A checked runoff never replaces the checked call its own December
-        # round made: the page has fallen behind (rule 64's pageBehind).
-        verdict = _standing(rid, last, people)["verdict"]
-        record.update({k: verdict[k] for k in ("call", "checked") if k in verdict},
-                      result=CALLED, keptFrom=verdict.get("read"), pageBehind=today.isoformat(),
-                      held=("the page marks only the runoff the checked call's December round "
-                            "was between: the checked verdict stands (rule 8)"))
-    elif runoff:
+    elif runoff and not _december_call_stands(rid, last, people):
         record.update(result=RUNOFF, runoff=runoff, checked=GOVERNOR_CALLS_CHECKED[rid])
     else:
         _keep_or_set_aside(rid, record, read, office, last, held, people, today)
-    if office and record.get("result") not in (CALLED, RUNOFF):
+    if office and not (record.get("result") in (CALLED, RUNOFF) and not record.get("keptFrom")):
         # The office's own read is evidence, never a verdict one field down:
-        # an unchecked call of the Commission's is in the held line alone.
+        # its call stands in the record only where it is the record's own
+        # checked verdict, and an unchecked one is in the held line alone.
         record["office"] = dict(office, call=None, runoff=None)
     status = status_of(record, people)
     if status is not None:
@@ -1231,47 +1264,60 @@ def conclude(rid, read, previous, today, page=None, office=None, people=None):
     return record
 
 
-def _behind_december_call(rid, last, runoff, people):
-    """Whether *runoff* is the runoff a checked December call that stands
-    was decided in: the same two by the list's names."""
-    stands = _standing(rid, last, people)
-    call = ((stands or {}).get("verdict") or {}).get("call") or {}
-    return bool(stands and stands["ids"] is not None and stands["result"] == CALLED
-                and call.get("round") == "runoff"
-                and sorted(call.get("runoffNames") or ()) == sorted(runoff.get("names") or ()))
+def _december_call_stands(rid, last, people):
+    """Whether a checked call a December round made stands under *last*,
+    shown or set aside or waiting on its list: a checked runoff read is then
+    weighed against it, never written over it."""
+    verdict = _verdict_of(last)
+    return bool(verdict and verdict.get("result") == CALLED
+                and _round_of(verdict.get("call")) == "runoff"
+                and checked(rid, verdict.get("call")))
 
 
 def _keep_or_set_aside(rid, record, read, office, last, held, people, today):
-    """:func:`conclude`'s part for a read that writes no checked verdict."""
+    """:func:`conclude`'s part for a read that writes no checked verdict, or
+    a checked runoff beside a December call that stands."""
     stands = _standing(rid, last, people)
     set_aside = last.get("contradicts") if last.get("result") == HELD else None
+    source = "the Commission's page" if office is not None else "the page"
     if stands and stands["ids"] is None:
+        # Waiting on the list: the verdict, and any set-aside, kept inside
+        # the hold from read to read until the list gives its names again.
         gone = [n for n in stands["names"] if _ids_by_name([n], people or ()) is None]
-        record.update(result=HELD, listChanged={"names": stands["names"], "since": today.isoformat()},
-                      held=(f"the last read's checked verdict names {_listed(stands['names'])}, and "
-                            f"the race's list no longer gives {_listed(gone)} once: it concludes "
-                            "nothing until a read against the list writes a checked one"
-                            + (f"; {held}" if held else "")))
+        waiting = last.get("listChanged") or {}
+        record.update(result=HELD, listChanged={
+            "names": stands["names"], "since": waiting.get("since") or today.isoformat(),
+            "verdict": stands["verdict"]},
+            held=(f"the last checked verdict names {_listed(stands['names'])}, and the race's "
+                  f"list no longer gives {_listed(gone)} once: it concludes nothing until the "
+                  "list gives the name again or a read against it writes a checked verdict"
+                  + (f"; {held}" if held else "")))
+        if set_aside:
+            record["contradicts"] = set_aside
         return
     elected, runoff, round_ = _named(read)
     if stands:
-        how = _agrees(stands, elected, runoff, round_, people)
+        how = _agrees(stands, elected, runoff, round_)
         verdict = stands["verdict"]
-        if how in ("agrees", "behind") or (how == "silent" and not set_aside):
-            # Kept - or, set aside, released by a page that decides the same
-            # again (a silent page releases nothing: rule 64 carries the hold).
+        if how == "agrees" or (how in ("silent", "behind") and not set_aside):
+            # Kept - or, set aside, released by a read that decides the same
+            # again; a silent page, or one showing only the runoff, releases
+            # nothing (rule 64 carries the hold).
             record.update({k: verdict[k] for k in ("call", "runoff", "checked") if k in verdict})
             record["result"] = verdict["result"]
             record["keptFrom"] = verdict.get("read")
             if set_aside:
                 record["released"] = {"setAside": set_aside.get("since"),
                                       "now": _names_of(elected | runoff, people, read, office)}
+            if last.get("listChanged"):
+                record["released"] = dict(record.get("released") or {},
+                                          listChanged=last["listChanged"].get("since"))
             if how == "behind":
                 record["pageBehind"] = today.isoformat()
-            said = {"silent": "the page decides nothing now",
-                    "agrees": "the page decides the same now",
-                    "behind": "the page marks only the runoff the checked call's December round "
-                              "was between"}[how]
+            said = {"silent": f"{source} decides nothing now",
+                    "agrees": f"{source} decides the same now",
+                    "behind": f"{source} shows only the runoff the checked call's December "
+                              "round was between"}[how]
             record["held"] = (f"{said}: the checked verdict stands (rule 8)"
                               + (f"; {held}" if held else ""))
             return
@@ -1283,27 +1329,29 @@ def _keep_or_set_aside(rid, record, read, office, last, held, people, today):
                 "was": stands["names"], "wasResult": stands["result"],
                 "wasRead": verdict.get("read"), "verdict": verdict, "now": now,
                 "since": today.isoformat()},
-                held=(f"the page now decides {_listed(now)}, and the last read's checked "
-                      f"{what} stands on the jurisdiction's own results: neither is shown until "
-                      "a person checks the page's against the office's count (rule 64)"
-                      + (f"; {held}" if held else "")))
+                held=(f"{source} now decides {_listed(now)}"
+                      + (f" ({round_} round)" if elected and round_ else "")
+                      + f", and the last read's checked {what} stands on the jurisdiction's "
+                      "own results: neither is shown until a person checks it against the "
+                      "office's count (rule 64)" + (f"; {held}" if held else "")))
             return
     if set_aside:
-        # Set aside, and this read neither agrees nor writes a checked
-        # verdict: still set aside, from the read that found it.
-        now = _names_of(elected | runoff, people, read, office) if (elected or runoff) else set_aside.get("now")
+        # Set aside, and this read neither decides the same again nor writes
+        # a checked verdict: still set aside, from the read that found it.
+        quiet = not elected and (not runoff or (stands and stands.get("pair")
+                                                and runoff == stands["pair"]))
+        now = set_aside.get("now") if quiet else _names_of(elected | runoff, people, read, office)
         what = ("call of" if set_aside.get("wasResult") == CALLED else "runoff between")
         carried = dict(set_aside, now=now)
-        if not (elected or runoff):
+        carried.pop("pageSilentOn", None)
+        if quiet:
             carried["pageSilentOn"] = today.isoformat()
-        else:
-            carried.pop("pageSilentOn", None)
         record.update(result=HELD, contradicts=carried,
                       keptFrom=last.get("keptFrom") or last.get("read"),
-                      held=(f"set aside since {set_aside.get('since')}: the page decided "
+                      held=(f"set aside since {set_aside.get('since')}: {source} decided "
                             f"{_listed(now or ['someone else'])} over the checked {what} "
-                            f"{_listed(set_aside.get('was') or ['?'])}, and no read since agrees "
-                            "with it or writes a checked verdict (rule 64)"
+                            f"{_listed(set_aside.get('was') or ['?'])}, and no read since decides "
+                            "the same or writes a checked verdict (rule 64)"
                             + (f"; {held}" if held else "")))
         return
     if held:

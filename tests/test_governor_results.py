@@ -1156,13 +1156,34 @@ class TestARunoffAndItsRounds(unittest.TestCase):
         self.assertEqual((record["result"], record["call"]["name"]),
                          (G.CALLED, "Raphael Warnock"))
         self.assertEqual(record["pageBehind"], "2026-12-03")
-        # ...nor does the same page, its runoff unchecked, set the call aside.
-        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {"G-GA-2026": dict(
-                CHECKED_BOTH["G-GA-2026"], runoff=None)}, clear=True):
-            record = G.conclude("G-GA-2026", behind, dec, datetime.date(2026, 12, 3),
-                                people=GA2022)
-        self.assertEqual(record["result"], G.CALLED)
+        # ...nor where the list and the entry have since corrected a name of
+        # the two: the pair is the entry's, found on today's list (its third
+        # review: matched against the call's stored names, the runoff
+        # replaced the December winner with no word).
+        corrected = [dict(p, name="Herschel J. Walker") if p["name"] == "Herschel Walker" else p
+                     for p in GA2022]
+        entry = dict(CHECKED_BOTH["G-GA-2026"], runoff=["Herschel J. Walker", "Raphael Warnock"])
+        later = dict(behind, runoff=dict(behind["runoff"],
+                                         names=["Raphael Warnock", "Herschel J. Walker"]))
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {"G-GA-2026": entry}, clear=True):
+            record = G.conclude("G-GA-2026", later, dec, datetime.date(2026, 12, 3),
+                                people=corrected)
+        self.assertEqual((record["result"], record["call"]["name"]),
+                         (G.CALLED, "Raphael Warnock"))
         self.assertEqual(record["pageBehind"], "2026-12-03")
+        # And a December winner's check is no check of the same person called
+        # outright in November: the entry itself records a runoff.
+        outright = {"call": {"id": "G-GA-2026:1", "name": "Raphael Warnock", "route": "table",
+                             "round": "general"}, "runoff": None, "held": None, "rows": [],
+                    "round": "general", "status": {"G-GA-2026:1": results.ELECTED}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_BOTH, clear=True):
+            self.assertIn("the check recorded is of the December round's winner",
+                          G.unchecked_why("G-GA-2026", outright["call"]))
+            record = G.conclude("G-GA-2026", outright, dec, datetime.date(2026, 12, 4),
+                                people=GA2022)
+        self.assertEqual(record["result"], G.HELD)
+        self.assertNotIn("call", record)
+        self.assertEqual(record["contradicts"]["was"], ["Raphael Warnock"])
 
     def test_a_kept_runoff_must_still_be_checked(self):
         first = self.conclude(ga2022(), CHECKED_RUNOFF)
@@ -1176,7 +1197,11 @@ class TestARunoffAndItsRounds(unittest.TestCase):
             self.assertNotIn("runoff", record)
 
 
+# The run-off's winner, the run-off it was between named beside him (a
+# December round's check names its runoff: unchecked_why's round).
 CHECKED_MP = {"G-MP-2026": {"name": "Ralph Anthony Deleon Guerrero Torres", "route": "office",
+                            "runoff": ['Blas Jonathan "BJ" Tenorio Attao',
+                                       "Ralph Anthony Deleon Guerrero Torres"],
                             "checked": "2026-11-29", "by": "test",
                             "against": [dict(OFFICE_AZ, url="https://example.invalid/mp")]}}
 
@@ -1363,7 +1388,7 @@ class TestRoutesAndWords(unittest.TestCase):
         self.assertNotIn("governor-call-unchecked", codes)
         self.assertEqual(codes["governor-call-kept"].level, "info")
         self.assertIn("the page decides the same now", codes["governor-call-kept"].detail[0])
-        self.assertIn("Katie Hobbs (infobox)", codes["governor-call-kept"].detail[0])
+        self.assertIn("Katie Hobbs (infobox", codes["governor-call-kept"].detail[0])
         quiet = {"call": None, "runoff": None, "held": None, "rows": [], "status": {}}
         kept = keeps.later(quiet, first)
         with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
@@ -1372,6 +1397,116 @@ class TestRoutesAndWords(unittest.TestCase):
                 datetime.date(2026, 11, 30))
         self.assertEqual({i.code: i.level for i in issues}.get("governor-call-kept"), "info")
         self.assertNotIn("governor-race-held", {i.code for i in issues})
+
+
+
+# ------------------------------------------- what its third review found
+
+class TestTheThirdReview(unittest.TestCase):
+
+    def test_a_list_that_lost_a_name_holds_its_verdict_from_read_to_read(self):
+        # The review's probe: renamed, the list held the race for one read,
+        # and the next silent read wrote "uncalled", the verdict gone for good.
+        order = TestTheListsOrder()
+        renamed = [dict(p, name="Katherine Hobbs") if p["name"] == "Katie Hobbs" else p
+                   for p in AZ]
+        quiet = {"call": None, "runoff": None, "held": None, "rows": [], "status": {}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+            first = order.first()
+            d2 = G.conclude("G-AZ-2026", quiet, first, datetime.date(2026, 11, 30), people=renamed)
+            d3 = G.conclude("G-AZ-2026", quiet, d2, datetime.date(2026, 12, 1), people=renamed)
+            d4 = G.conclude("G-AZ-2026", quiet, d3, datetime.date(2026, 12, 2), people=AZ)
+        self.assertEqual((d2["result"], d3["result"]), (G.HELD, G.HELD))
+        self.assertEqual(d3["listChanged"]["since"], "2026-11-30")
+        self.assertEqual(d3["listChanged"]["verdict"]["call"]["name"], "Katie Hobbs")
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+            codes = {i.code for i in validate.check_governor_results(
+                {"asOf": "2026-12-01", "races": {"G-AZ-2026": d3}}, datetime.date(2026, 12, 1))}
+        self.assertIn("governor-list-changed", codes)
+        self.assertNotIn("governor-race-held", codes)
+        # The list gives the name again: the checked verdict is shown again.
+        self.assertEqual((d4["result"], d4["call"]["name"]), (G.CALLED, "Katie Hobbs"))
+        self.assertEqual(d4["released"]["listChanged"], "2026-11-30")
+        self.assertEqual(d4["keptFrom"], "2026-11-29")
+
+    def test_a_set_aside_december_call_is_not_released_by_the_runoff_alone(self):
+        rounds = TestARunoffAndItsRounds()
+        nov = rounds.conclude(ga2022(), CHECKED_BOTH)
+        dec = rounds.conclude(ga2022(), CHECKED_BOTH, today=datetime.date(2026, 12, 2),
+                              previous=nov)
+        walker = {"call": None, "runoff": None, "held": "a test's hold", "rows": [],
+                  "round": "runoff",
+                  "status": {"G-GA-2026:2": results.ELECTED, "G-GA-2026:1": results.DEFEATED}}
+        behind = {"call": None, "held": None, "rows": [], "round": None,
+                  "runoff": {"ids": ["G-GA-2026:1", "G-GA-2026:2"],
+                             "names": ["Raphael Warnock", "Herschel Walker"], "date": "2026-12-01"},
+                  "status": {"G-GA-2026:1": results.RUNOFF, "G-GA-2026:2": results.RUNOFF}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_BOTH, clear=True):
+            aside = G.conclude("G-GA-2026", walker, dec, datetime.date(2026, 12, 3), people=GA2022)
+            self.assertEqual(aside["result"], G.HELD)
+            # The runoff alone, checked or not, says no more of December than
+            # silence does: the hold is carried, nothing released.
+            for read_out in (behind, dict(behind, runoff=None)):
+                record = G.conclude("G-GA-2026", read_out, aside, datetime.date(2026, 12, 4),
+                                    people=GA2022)
+                self.assertEqual(record["result"], G.HELD)
+                self.assertNotIn("released", record)
+                self.assertEqual(record["contradicts"]["pageSilentOn"], "2026-12-04")
+                self.assertEqual(record["contradicts"]["now"], ["Herschel Walker"])
+
+    def test_a_commission_december_call_stands_over_its_first_round_shown_again(self):
+        # The review's probe: the Commission's call carries no runoffNames,
+        # and its certified first round shown again replaced the December
+        # winner with the runoff, with no held line.
+        first = {"call": None, "held": None, "rows": [], "status": {}, "round": None,
+                 "runoff": {"ids": ["G-MP-2026:1", "G-MP-2026:2"],
+                            "names": ['Blas Jonathan "BJ" Tenorio Attao',
+                                      "Ralph Anthony Deleon Guerrero Torres"],
+                            "date": "2026-11-20"}}
+        december = {"call": {"id": "G-MP-2026:2", "name": "Ralph Anthony Deleon Guerrero Torres",
+                             "route": "office", "round": "runoff", "votes": 6352,
+                             "share": 0.531059, "of": 11961},
+                    "runoff": None, "held": None, "rows": [], "status": {}, "round": "runoff"}
+        office = {"url": G.CNMI_RESULTS, "by": G.CNMI_BY, "call": None, "runoff": None}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_MP, clear=True):
+            nov = G.conclude("G-MP-2026", first, None, AFTER, office=office, people=MP)
+            dec = G.conclude("G-MP-2026", december, nov, datetime.date(2026, 12, 5),
+                             office=dict(office, call=december["call"]), people=MP)
+            again = G.conclude("G-MP-2026", first, dec, datetime.date(2026, 12, 6),
+                               office=office, people=MP)
+        self.assertEqual(nov["result"], G.RUNOFF)
+        self.assertEqual(dec["result"], G.CALLED)
+        self.assertNotIn("runoffNames", dec["call"])
+        self.assertEqual((again["result"], again["call"]["name"]),
+                         (G.CALLED, "Ralph Anthony Deleon Guerrero Torres"))
+        self.assertEqual(again["pageBehind"], "2026-12-06")
+        self.assertIn("the Commission's page shows only the runoff", again["held"])
+
+    def test_a_kept_runoff_keeps_no_unchecked_commission_call(self):
+        # The review's probe: a kept runoff carried the Commission's unchecked
+        # December call in office.call, under words about "the page".
+        runoff_only = {"G-MP-2026": dict(CHECKED_MP["G-MP-2026"], name=None, route=None)}
+        first = {"call": None, "held": None, "rows": [], "status": {}, "round": None,
+                 "runoff": {"ids": ["G-MP-2026:1", "G-MP-2026:2"],
+                            "names": ['Blas Jonathan "BJ" Tenorio Attao',
+                                      "Ralph Anthony Deleon Guerrero Torres"],
+                            "date": "2026-11-20"}}
+        call = {"id": "G-MP-2026:2", "name": "Ralph Anthony Deleon Guerrero Torres",
+                "route": "office", "round": "runoff"}
+        december = {"call": call, "runoff": None, "held": None, "rows": [], "status": {},
+                    "round": "runoff"}
+        office = {"url": G.CNMI_RESULTS, "by": G.CNMI_BY, "call": None, "runoff": None}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, runoff_only, clear=True):
+            nov = G.conclude("G-MP-2026", first, None, AFTER, office=office, people=MP)
+            dec = G.conclude("G-MP-2026", december, nov, datetime.date(2026, 12, 5),
+                             office=dict(office, call=call), people=MP)
+            issues = validate.check_governor_results(
+                {"asOf": "2026-12-05", "races": {"G-MP-2026": dec}}, datetime.date(2026, 12, 5))
+        self.assertEqual((dec["result"], dec["keptFrom"]), (G.RUNOFF, "2026-11-29"))
+        self.assertIsNone(dec["office"]["call"])
+        self.assertIn("the Commission's page decides the same now", dec["held"])
+        past = [i for i in issues if i.code == "governor-runoff-past"]
+        self.assertIn("read but not checked: the reader calls Ralph", past[0].detail[0])
 
 
 if __name__ == "__main__":

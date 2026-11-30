@@ -2729,8 +2729,10 @@ def check_governor_results(cache, today=None, people=None):
             if day < today:
                 line = (f"{rid}: the runoff of {runoff['date']} between "
                         f"{' and '.join(runoff.get('names') or runoff.get('ids') or ())}")
-                if (r.get("held") or "").startswith("not checked: the reader calls "):
-                    line += f"; read but not checked: {r['held'][len('not checked: '):]}"
+                unchecked_at = (r.get("held") or "").find("not checked: the reader calls ")
+                if unchecked_at >= 0:
+                    line += (f"; read but not checked: "
+                             f"{r['held'][unchecked_at + len('not checked: '):]}")
                 past.append(line)
     if past:
         out.append(Issue("warn", "governor-runoff-past",
