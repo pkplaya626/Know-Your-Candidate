@@ -204,6 +204,24 @@ class TestRoster(unittest.TestCase):
         self.assertEqual(out["AK"][:2], ("Mike Dunleavy", "Q1"))
         self.assertTrue(asked and asked[0].startswith(executives.WIKIDATA_URL))
 
+    def test_an_item_with_no_english_label_is_named_by_its_article(self):
+        # Sarah Huckabee Sanders's item lost its English label in November
+        # 2026: the label service answered with the bare id, and the
+        # cross-check called the governor of Arkansas someone else.
+        data = self._bindings(("Q27986907", "Q27986907", "AR", "2023-01-10", None, "2023-01-10"))
+        data["results"]["bindings"][0]["article"] = {
+            "value": "https://en.wikipedia.org/wiki/Sarah_Huckabee_Sanders"}
+        now = executives.read_wikidata(data, "2026-11-30")
+        self.assertEqual(now["AR"][:2], ("Sarah Huckabee Sanders", "Q27986907"))
+        agree, disagree = executives.cross_check({"AR": {"name": "Sarah Huckabee Sanders"}}, now)
+        self.assertEqual((agree, disagree), (["AR"], []))
+        # With no article either, the id is no name: it confirms nobody.
+        bare = self._bindings(("Q27986907", "Q27986907", "AR", "2023-01-10", None, None))
+        agree, disagree = executives.cross_check({"AR": {"name": "Sarah Huckabee Sanders"}},
+                                                 executives.read_wikidata(bare, "2026-11-30"))
+        self.assertEqual(agree, [])
+        self.assertIn("schema:about ?person", executives._WIKIDATA_QUERY)
+
     def test_a_state_wikidata_says_nothing_of_keeps_its_last_check(self):
         # Rule 8: an answer silent on a state is no finding about it; only
         # those states keep the last check, and only for the same governor.

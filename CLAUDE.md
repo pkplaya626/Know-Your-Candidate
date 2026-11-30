@@ -1300,7 +1300,11 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     seventeen governors' confirmed first days, dates of birth and offices
     held as "no Wikidata item". A term begun after the day, or ended by it,
     is nobody's that day, and a state the answer says nothing of keeps its
-    last check for the same governor (rule 8).
+    last check for the same governor (rule 8). Nor is a bare id a name:
+    Sarah Huckabee Sanders's item lost its English label in November 2026,
+    the label service answered "Q27986907", and from November 5 the
+    cross-check called her someone else; an item with no English label is
+    named by its English Wikipedia article's title (`executives._name_of`).
     The legislature pages showed Alaska's seat counts and a red map with no
     word of its coalitions, and split New York's Senate into six "parties"
     by fusion line. They now carry the state page's count, majority and note

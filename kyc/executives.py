@@ -225,7 +225,7 @@ def weigh_headshot(gov, old=None, weigh=None):
 # office - one statement for continuous service, or one per term - against
 # which the NGA's first day in office is checked.
 _WIKIDATA_QUERY = """
-SELECT ?person ?personLabel ?state ?start ?end ?anyStart WHERE {
+SELECT ?person ?personLabel ?article ?state ?start ?end ?anyStart WHERE {
   ?office wdt:P31 wd:Q889821 ; wdt:P1001 ?st .
   ?st wdt:P31 wd:Q35657 ; wdt:P300 ?state .
   ?person p:P39 ?held . ?held ps:P39 ?office ; pq:P580 ?start .
@@ -233,6 +233,7 @@ SELECT ?person ?personLabel ?state ?start ?end ?anyStart WHERE {
   OPTIONAL { ?held pq:P582 ?end }
   FILTER(!BOUND(?end) || ?end > NOW())
   OPTIONAL { ?person p:P39 ?other . ?other ps:P39 ?office ; pq:P580 ?anyStart . }
+  OPTIONAL { ?article schema:about ?person ; schema:isPartOf <https://en.wikipedia.org/> . }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }"""
 
@@ -266,6 +267,24 @@ def wikidata_governors(today=None, fetch=None):
     return read_wikidata(data, today)
 
 
+def _name_of(row, qid):
+    """The name Wikidata's answer gives the person: the item's English label,
+    else - where the item has none and the label service answers with the
+    bare id - its English Wikipedia article's title. Sarah Huckabee
+    Sanders's item (Q27986907) lost its English label in November 2026, the
+    label service answered "Q27986907", and from November 5 the cross-check
+    called it another person and showed her first day in office, date of
+    birth and offices held as unchecked. Never the id itself: a name is
+    compared by the person's names (same_person), and an id is no name."""
+    label = (row.get("personLabel") or {}).get("value") or ""
+    if label and label != qid:
+        return label
+    article = (row.get("article") or {}).get("value") or ""
+    if article:
+        return urllib.parse.unquote(article.rsplit("/", 1)[-1]).replace("_", " ")
+    return label
+
+
 def read_wikidata(data, today):
     """:func:`wikidata_governors`' answer from the query's JSON *data*, on
     *today* (an ISO day): each state's latest term begun on or before it and
@@ -279,7 +298,7 @@ def read_wikidata(data, today):
             continue
         qid = row["person"]["value"].rsplit("/", 1)[-1]
         if code not in latest or start > latest[code][0]:
-            latest[code] = (start, row["personLabel"]["value"], qid)
+            latest[code] = (start, _name_of(row, qid), qid)
         if "anyStart" in row:
             starts.setdefault((code, qid), set()).add(row["anyStart"]["value"][:10])
     return {code: (name, qid, sorted(starts.get((code, qid), ())))
