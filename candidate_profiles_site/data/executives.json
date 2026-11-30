@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-26T18:16:43+00:00",
+ "fetched": "2026-11-29T16:52:31+00:00",
  "governors": {
   "AK": {
    "address": "Office of the Governor, P.O. Box 110001, Juneau, AK 99811-0001",
@@ -27,7 +27,11 @@
     "December 3, 2018 - December 5, 2022",
     "December 5, 2022 - Current"
    ],
-   "website": "https://gov.alaska.gov/"
+   "website": "https://gov.alaska.gov/",
+   "wikidata": "Q16209663",
+   "wikidataStarts": [
+    "2018-12-03"
+   ]
   },
   "AL": {
    "address": "600 Dexter Avenue, Montgomery, AL 36130",
@@ -186,7 +190,11 @@
     "January 8, 2019 - January 10, 2023",
     "January 10, 2023 - Current"
    ],
-   "website": "https://www.colorado.gov/governor/"
+   "website": "https://www.colorado.gov/governor/",
+   "wikidata": "Q935734",
+   "wikidataStarts": [
+    "2019-01-08"
+   ]
   },
   "CT": {
    "address": "Office of the Governor, State Capitol, 210 Capitol Avenue, Hartford, CT 06106",
@@ -383,7 +391,11 @@
     "January 15, 2019 - January 13, 2023",
     "January 13, 2023 - Current"
    ],
-   "website": "https://governor.iowa.gov/"
+   "website": "https://governor.iowa.gov/",
+   "wikidata": "Q6409269",
+   "wikidataStarts": [
+    "2017-05-24"
+   ]
   },
   "ID": {
    "address": "State Capitol, PO Box 83720, Boise, ID 83720",

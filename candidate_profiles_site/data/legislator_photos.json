@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T17:50:30+00:00",
+ "fetched": "2026-11-29T17:57:56+00:00",
  "people": {
   "ocd-person/006c1bd9-54e9-49be-9d02-12dda1119149": {
    "bytes": 61635,
@@ -848,7 +848,7 @@
    "key": "member page",
    "name": "Colin Wellenkamp",
    "page": "https://house.mo.gov/MemberDetails.aspx?district=105",
-   "read": "2026-11-02",
+   "read": "2026-11-29",
    "sha": "df7f99b8249de0a3",
    "state": "MO",
    "width": 100
@@ -6009,7 +6009,7 @@
    "key": "member page",
    "name": "John Hewkin",
    "page": "https://house.mo.gov/MemberDetails.aspx?district=120",
-   "read": "2026-11-02",
+   "read": "2026-11-29",
    "sha": "7e3db5a6f969b6f3",
    "state": "MO",
    "width": 100
