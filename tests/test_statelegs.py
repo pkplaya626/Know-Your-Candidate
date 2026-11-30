@@ -700,6 +700,38 @@ class TestImageCheck(unittest.TestCase):
         self.assertIn("https://a.gov/2.jpg", asked)
 
 
+    def test_rechecks_are_spread_over_a_week_by_member(self):
+        # Answers one run gave all fell due on one later day: every
+        # fourteenth refresh asked about 6,700 portraits at once.
+        import datetime
+        days = [statelegs.recheck_after(f"ocd-person/{n:05d}") for n in range(2000)]
+        low = statelegs.IMAGE_RECHECK_DAYS - statelegs.IMAGE_RECHECK_SPREAD + 1
+        self.assertEqual(set(days), set(range(low, statelegs.IMAGE_RECHECK_DAYS + 1)))
+        # No day of the week holds more than a fifth of them.
+        self.assertLess(max(days.count(d) for d in set(days)), len(days) / 5)
+        # One member's day is the same every run (a stable hash, not hash()).
+        self.assertEqual(statelegs.recheck_after("ocd-person/abc"),
+                         statelegs.recheck_after("ocd-person/abc"))
+        # And it is what check_images reads: a member whose answer is younger
+        # than their own day is not asked; one at their day is.
+        today = datetime.date(2026, 11, 30)
+        rows = [{"id": f"ocd-person/{n:05d}", "image": f"https://x.gov/{n}.jpg",
+                 "imageStatus": "ok", "imageBody": True} for n in range(40)]
+        for r in rows:
+            r["imageChecked"] = (today - datetime.timedelta(days=low)).isoformat()
+        asked = []
+
+        def check(url):
+            asked.append(url)
+            return True
+        fresh = {"KS": [{"id": r["id"], "image": r["image"]} for r in rows]}
+        statelegs.check_images(fresh, previous={"states": {"KS": rows}}, today=today,
+                               check=check, pause=0)
+        due = {f"https://x.gov/{n}.jpg" for n in range(40)
+               if statelegs.recheck_after(f"ocd-person/{n:05d}") <= low}
+        self.assertEqual(set(asked), due)
+        self.assertTrue(0 < len(asked) < 40)
+
     def test_a_page_or_a_pixel_is_refused_and_a_silent_host_is_reported(self):
         import datetime
         answers = {"https://www.cthousegop.com/a.jpg": statelegs.NOT_AN_IMAGE,
