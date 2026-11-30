@@ -31,6 +31,19 @@
     "name": "Jonathan S. “JKT” Kreiss-Tomkins",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-AK-2026:2",
+     "name": "Jonathan S. “JKT” Kreiss-Tomkins",
+     "of": 284905,
+     "party": "Registered Democrat",
+     "route": "table",
+     "share": 0.510858,
+     "votes": 145546
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-AK-2026:1": "Dave Bronson",
     "G-AK-2026:2": "Jonathan S. “JKT” Kreiss-Tomkins",
@@ -239,6 +252,19 @@
     "checked": "2026-11-29",
     "name": "Xavier Becerra",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-CA-2026:1",
+     "name": "Xavier Becerra",
+     "of": 13311951,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.656618,
+     "votes": 8740865
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-CA-2026:1": "Xavier Becerra",
@@ -566,6 +592,19 @@
     "name": "Josh Green",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-HI-2026:2",
+     "name": "Josh Green",
+     "of": 384703,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.726392,
+     "votes": 279445
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-HI-2026:1": "Gary Cordery",
     "G-HI-2026:2": "Josh Green"
@@ -793,6 +832,19 @@
     "name": "Maura Healey",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-MA-2026:1",
+     "name": "Maura Healey",
+     "of": 2714111,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.623098,
+     "votes": 1691156
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-MA-2026:1": "Maura Healey",
     "G-MA-2026:2": "Michael Roger Minogue",
@@ -869,6 +921,19 @@
     "checked": "2026-11-29",
     "name": "Wes Moore",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-MD-2026:1",
+     "name": "Wes Moore",
+     "of": 2260585,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.653753,
+     "votes": 1477864
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-MD-2026:1": "Wes Moore",
@@ -1137,6 +1202,19 @@
     "name": "Jim Pillen",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-NE-2026:1",
+     "name": "Jim Pillen",
+     "of": 768267,
+     "party": "Republican",
+     "route": "table",
+     "share": 0.501781,
+     "votes": 385502
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-NE-2026:1": "Jim Pillen",
     "G-NE-2026:2": "Lynne Walz",
@@ -1265,6 +1343,19 @@
     "checked": "2026-11-29",
     "name": "Deb Haaland",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-NM-2026:2",
+     "name": "Deb Haaland",
+     "of": 726002,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.573628,
+     "votes": 416455
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-NM-2026:1": "Greggory D Hull",
@@ -1547,6 +1638,19 @@
     "name": "Tina Kotek",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-OR-2026:2",
+     "name": "Tina Kotek",
+     "of": 1990823,
+     "party": "Democrat, Working Families",
+     "route": "table",
+     "share": 0.533334,
+     "votes": 1061773
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-OR-2026:1": "Brett Smith",
     "G-OR-2026:2": "Tina Kotek",
@@ -1723,6 +1827,19 @@
     "name": "Alan Wilson",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-SC-2026:1",
+     "name": "Alan Wilson",
+     "of": 2038214,
+     "party": "Republican",
+     "route": "table",
+     "share": 0.515811,
+     "votes": 1051334
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-SC-2026:1": "Alan Wilson",
     "G-SC-2026:2": "Jermaine Johnson",
@@ -1811,6 +1928,19 @@
     "checked": "2026-11-29",
     "name": "Larry Rhoden",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-SD-2026:1",
+     "name": "Larry Rhoden",
+     "of": 304496,
+     "party": "Republican",
+     "route": "table",
+     "share": 0.634934,
+     "votes": 193335
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-SD-2026:1": "Larry Rhoden",
@@ -2061,6 +2191,19 @@
     "name": "Stacey E. Plaskett",
     "route": "table"
    },
+   "confirmed": {
+    "call": {
+     "id": "G-VI-2026:3",
+     "name": "Stacey E. Plaskett",
+     "of": 19735,
+     "party": "Democratic",
+     "route": "table",
+     "share": 0.629693,
+     "votes": 12427
+    },
+    "read": "2026-11-29",
+    "result": "called"
+   },
    "listNames": {
     "G-VI-2026:1": "Adlah \"Foncie\" Donastorg",
     "G-VI-2026:2": "Warren Mosler",
@@ -2160,6 +2303,19 @@
     "checked": "2026-11-29",
     "name": "Phil Scott",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-VT-2026:5",
+     "name": "Phil Scott",
+     "of": 309055,
+     "party": "Republican",
+     "route": "table",
+     "share": 0.524334,
+     "votes": 162048
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-VT-2026:1": "June Goodband",
@@ -2291,6 +2447,19 @@
     "checked": "2026-11-29",
     "name": "Eric Barlow",
     "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-WY-2026:1",
+     "name": "Eric Barlow",
+     "of": 188624,
+     "party": "Republican",
+     "route": "table",
+     "share": 0.681228,
+     "votes": 128496
+    },
+    "read": "2026-11-29",
+    "result": "called"
    },
    "listNames": {
     "G-WY-2026:1": "Eric Barlow",

@@ -2711,7 +2711,7 @@ def check_governor_results(cache, today=None, people=None):
                          "rule 50): check each against the office's count, and record it in "
                          "overrides.GOVERNOR_CALLS_CHECKED", unchecked))
     contradicted = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
-                    if r.get("contradicts")]
+                    if r.get("contradicts") and not r.get("listChanged")]
     if contradicted:
         out.append(Issue("warn", "governor-call-contradicted",
                          f"{len(contradicted)} race(s) for governor whose page now names someone "
@@ -2738,7 +2738,13 @@ def check_governor_results(cache, today=None, people=None):
         out.append(Issue("warn", "governor-runoff-past",
                          f"{len(past)} runoff(s) for governor held, and no checked result of "
                          "each yet: the record says only who was in it", past))
-    changed = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
+    def aside(r):
+        c = r.get("contradicts") or {}
+        return (f" (set aside since {c.get('since')}: the page decided "
+                f"{' and '.join(c.get('now') or ['?'])} where the check records "
+                f"{' and '.join(c.get('was') or ['?'])})") if c else ""
+
+    changed = [f"{rid}: {r.get('held')}{aside(r)}" for rid, r in sorted(races.items())
                if r.get("listChanged")]
     if people is not None:
         for rid, r in sorted(races.items()):
@@ -2800,7 +2806,8 @@ def check_governor_results(cache, today=None, people=None):
              for rid, entry in sorted(overrides.GOVERNOR_CALLS_CHECKED.items())
              if rid in races and not names(races[rid], entry)
              and not (races[rid].get("held") or "").startswith("not checked")
-             and not races[rid].get("contradicts") and not races[rid].get("listChanged")]
+             and not races[rid].get("contradicts") and not races[rid].get("listChanged")
+             and not races[rid].get("awaitingPage")]
     if stale:
         out.append(Issue("warn", "stale-governor-check",
                          f"{len(stale)} checked call(s) in overrides.GOVERNOR_CALLS_CHECKED that "

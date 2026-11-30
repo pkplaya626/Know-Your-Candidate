@@ -5107,6 +5107,37 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       on NPR's report) and are held "not checked", their offices' pages
       refusing a script, drawn by one, or not yet found; Guam's official
       summary is recorded for the day its article is read again.
+    - **The check is the verdict, and the page confirms it**
+      (`governor_results.conclude`). What is shown is the verdict the check
+      records (`entry_verdict`: the entry's person - in the December round
+      where it names the runoff that round was between, else November's -
+      or the two its `runoff` names where it names no winner), found on
+      today's list by its names, once a read of the page has confirmed it
+      (`confirmed`: the read that decided the same, by rule 63's gates, with
+      its counts and day) and while no read since decides otherwise. A read
+      whose own call or runoff passes the check (the entry's person or two,
+      route and round, beside an office report) confirms it; a read that
+      decides nothing, the same by another route, the runoff the checked
+      December winner was between (`pageBehind`), or the checked runoff's
+      December winner ahead of its check, keeps the last confirmation, said
+      kept and from which day (rule 8), each in its own words; a read that
+      decides anything else - another winner, another round, a runoff
+      beside a call, an outright November win beside a runoff - sets the
+      race aside (`contradicts`, rule 64's way), carried from the read that
+      found it, its rounds kept, until a read decides the same again
+      (`released`) or confirms it; a name the entry gives that the list does
+      not give once - the winner's or either of the runoff's two - holds the
+      race (`listChanged`) until it does; a check the page has not confirmed
+      as the reader reads it holds the race and says so (`awaitingPage`);
+      and with no check, or one withdrawn or resting on leads, nothing is
+      shown and nothing is carried. The last record supplies only its
+      confirmation and the days it carries: a verdict is never rebuilt from
+      names an earlier record stored. Its fourth review found why: a
+      December winner whose name a person corrected in the list and the
+      entry was replaced by the runoff with no word, the stored call no
+      longer matching the entry; three rounds before it had patched the
+      verdict kept from record to record, each read finding another way
+      round it.
     - **What its reviews found, each now refused or said** (2026-11-29 and
       30, each check made by undoing it). Under a majority law "every vote"
       took the table's named rows: a page the review made from Vermont's -
@@ -5114,71 +5145,53 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       and the write-in and total lines taken out, made-up figures and no
       real count - was called for him at 50.76% of what was left, short of
       half of every vote on that made ballot, where the General Assembly
-      would elect. So a call or a runoff there needs a November table that
-      counts every vote - a row tied to everyone the list prints, and a
-      total, a write-in line or a write-in row that carries a count (a blank
-      or "TBD" Total counts nothing) - and its share is that table's alone
-      (`_every_vote_table`): taken from whichever table came first, a
-      partial one put the share on its own count. Two November tables that
-      give one person two counts conclude nothing (Alaska's final-round
-      table before its first choices). A hold names a printed candidate's
-      row the reader could not tie, and the untied rows. A runoff was
-      written on the page's word alone: it is a verdict on November's
-      count as a call is, written only where an entry's `runoff` names the
-      same two beside an office report (`unchecked_runoff_why`; an entry may
-      hold a December call beside its November runoff, and list several
-      routes), and a runoff whose day has passed with no checked result is
-      a warning (`governor-runoff-past`). A read that decides someone else
-      - another winner, a runoff beside a call, one of a runoff's two
-      elected outright in November - kept the checked call as "called"
-      beside a status naming the new person elected: neither is shown now
-      (`contradicts`, rule 64's way, `governor-call-contradicted`), the
-      checked verdict kept inside it; a read that decides nothing carries
-      the hold (`pageSilentOn`), one that decides the same again by any
-      route releases it (`released`), and a checked read replaces it. What
-      a read decides is its statuses alone (`_named`): a mark the gates
-      refused decides nothing, in the table as in the infobox (rule 64's
-      "nor does a refused page mark"). A December call stands over a page
-      that has fallen behind to the runoff it decided (`pageBehind`), the
-      runoff checked or not. A read that called nobody (a blanked table)
-      dropped the checked call: it keeps it, said kept (`governor-call-kept`,
-      an info line; a call of the same person by another route is kept so,
-      never "unchecked"). Twenty-four held records committed a `status`
-      naming the unchecked winner "elected", a field every Congress view
-      reads: a record's `status` now says only what its result does
-      (`status_of`: a call's winner elected and every other printed
-      candidate defeated, a runoff's two in it, a write-in nothing unless
-      elected), held and uncalled records carry none, a held record's
-      Commission read carries no call, and a row's page mark is `marked`,
-      never `won`. A list's ids are its order (`G-<ST>-2026:<n>`): a kept
-      verdict finds its people on today's list by their names, never by the
-      stored id (a name added second made "Jane Doe" elected under Katie
-      Hobbs's call), and one whose names the list no longer gives once
-      concludes nothing (`listChanged`, `governor-list-changed`, which also
-      names a record whose ids the list now gives other names: `listNames`
-      keeps the list's names beside the ids it used). The Northern Mariana
-      Islands' Commission is read whatever the article does (missing,
-      unread, or a shape that stops the reader: `pageUnread`), and nothing
-      of the page reaches the record. Its third read found more, each now
-      refused: a call is checked only in the round its entry records - a
-      December winner's where the entry names the runoff it was between,
-      else November's - so a December winner's check is no check of the
-      same person called outright in November, and a call another round
-      decides contradicts a call that stands; a checked runoff never
-      replaces a checked call its own December round made, but is weighed
-      against it as any read is, its pair the entry's names found on
-      today's list (the Commission's December call carries no pair of its
-      own, and a name corrected in the list and the entry broke the old
-      match: the runoff replaced the December winner with no word); a page
-      showing only the runoff releases a set-aside December call no more
-      than silence does; a list's hold keeps its verdict from read to read
-      until the list gives the name again (`released.listChanged`); and a
-      kept verdict keeps no office call it does not stand on. And `asOf` is the last day a race was
+      would elect. So a November call or runoff there needs a November table
+      that counts every vote (`_every_vote_table`) - a row tied to everyone
+      the list prints, and a write-in line, a write-in row ("Write-ins",
+      party "Write-in", "(write-in)" in the cell, the list's own declared
+      write-in) or a Total above the named rows, each with a count (a blank
+      or "TBD" Total counts nothing; a Total that is the named rows' sum
+      counts every vote only where the list declares no write-in, as
+      Georgia's lists, where only a declared write-in's votes count, often
+      do; an undeclared write-in a table leaves out is the office's count's
+      to show, which the check is made against) - and its share is that
+      table's alone: taken from whichever table came first, a partial one
+      put the share on its own count. A December round's winner stands on
+      the runoff's own table. Two November tables that give one person two
+      counts conclude nothing (Alaska's final-round table before its first
+      choices). A hold names a printed candidate's row the reader could not
+      tie, and the untied rows. A general runoff's table titled by itself
+      ("Runoff results") is read, and another office's never ("2026 Vermont
+      lieutenant gubernatorial election" read as a second mark). A runoff
+      was written on the page's word alone: it is a verdict as a call is,
+      checked only beside an office report (`unchecked_runoff_why`), and no
+      verdict of its own once the entry names the December round's winner;
+      a runoff whose day has passed with no checked result is a warning
+      (`governor-runoff-past`, naming a December winner read but not
+      checked). What a read decides is its statuses alone (`_named`): a
+      mark the gates refused decides nothing, in the table as in the
+      infobox (rule 64's "nor does a refused page mark"). Twenty-four held
+      records committed a `status` naming the unchecked winner "elected", a
+      field every Congress view reads: a record's `status` now says only
+      what its result does (`status_of`: a call's winner elected and every
+      other printed candidate defeated, a runoff's two in it, a write-in
+      nothing unless elected), held and uncalled records carry none, a
+      kept verdict's Commission read carries no call, and a row's page mark
+      is `marked`, never `won`. A list's ids are its order
+      (`G-<ST>-2026:<n>`): a name added second made "Jane Doe" elected under
+      Katie Hobbs's call, so ids are today's list's for the check's names,
+      and `listNames` keeps the list's names beside the ids a record used,
+      which validate checks against the list (`governor-list-changed`). The
+      Northern Mariana Islands' Commission is read whatever the article does
+      (missing, unread, or a shape that stops the reader: `pageUnread`),
+      nothing of the page reaches its record, and its page unread is said
+      unread, never "decides nothing". And `asOf` is the last day a race was
       read, never the day of a run that read none; a race is stale by its
       own day; a run that did not try a race keeps its unread line; one page
       that surprises the reader makes that race unread and stops no other;
-      validate reads a hand-edited record's null fields as missing, never a
-      crash that stops the build (rule 8).
+      validate lists each held race once, in the kind it is held for, and
+      reads a hand-edited record's null fields as missing, never a crash
+      that stops the build (rule 8).
     Its own command (`governors`) and refresh step - after Congress's
     results step, `continue-on-error`, Python as the step's own process, a
     budget, in a results-only run too (the critique's M8, rule 78) - never
