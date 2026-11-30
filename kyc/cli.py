@@ -2791,6 +2791,17 @@ def _executives(args):
             # confirmation for anyone still in office.
             kept = executives.carry_over(governors, executives.load_cache(args.root))
             print(f"  [warn] Wikidata could not be reached; kept the last check for {kept}")
+        else:
+            # A state its answer says nothing of today - no term held on the
+            # day - is no finding either: keep the last check for the same
+            # governor there, and say so.
+            previous = executives.load_cache(args.root) or {}
+            silent = sorted(code for code in governors if code not in wikidata
+                            and ((previous.get("governors") or {}).get(code) or {}).get("wikidata"))
+            kept = executives.carry_over(governors, previous, silent)
+            if silent:
+                print(f"  [warn] Wikidata holds no term on today's date for {', '.join(silent)}; "
+                      f"kept the last check for {kept}")
         agree, disagree = executives.cross_check(governors, wikidata)
         print(f"  Wikidata confirms {len(agree)} of {len(governors)}")
         for code, ours, theirs in disagree:
