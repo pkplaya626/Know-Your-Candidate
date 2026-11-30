@@ -27,7 +27,11 @@
     "December 3, 2018 - December 5, 2022",
     "December 5, 2022 - Current"
    ],
-   "website": "https://gov.alaska.gov/"
+   "website": "https://gov.alaska.gov/",
+   "wikidata": "Q16209663",
+   "wikidataStarts": [
+    "2018-12-03"
+   ]
   },
   "AL": {
    "address": "600 Dexter Avenue, Montgomery, AL 36130",
@@ -56,7 +60,11 @@
     "January 14, 2019 - January 16, 2023",
     "January 16, 2023 - Current"
    ],
-   "website": "https://governor.alabama.gov/"
+   "website": "https://governor.alabama.gov/",
+   "wikidata": "Q6380211",
+   "wikidataStarts": [
+    "2017-04-10"
+   ]
   },
   "AR": {
    "address": "500 Woodlane St., Little Rock, AR 72201",
@@ -156,7 +164,11 @@
     "January 7, 2019 - January 6, 2023",
     "January 6, 2023 - Current"
    ],
-   "website": "https://www.gov.ca.gov/"
+   "website": "https://www.gov.ca.gov/",
+   "wikidata": "Q461391",
+   "wikidataStarts": [
+    "2019-01-07"
+   ]
   },
   "CO": {
    "address": "State Capitol Bldg, 200 E. Colfax Ave., Rm. 136, Denver, CO 80203",
@@ -178,7 +190,11 @@
     "January 8, 2019 - January 10, 2023",
     "January 10, 2023 - Current"
    ],
-   "website": "https://www.colorado.gov/governor/"
+   "website": "https://www.colorado.gov/governor/",
+   "wikidata": "Q935734",
+   "wikidataStarts": [
+    "2019-01-08"
+   ]
   },
   "CT": {
    "address": "Office of the Governor, State Capitol, 210 Capitol Avenue, Hartford, CT 06106",
@@ -263,7 +279,11 @@
     "January 8, 2019 - January 3, 2023",
     "January 3, 2023 - Current"
    ],
-   "website": "https://www.flgov.com/"
+   "website": "https://www.flgov.com/",
+   "wikidata": "Q3105215",
+   "wikidataStarts": [
+    "2019-01-08"
+   ]
   },
   "GA": {
    "address": "206 Washington Street Suite 203, State Capitol, Atlanta, GA 30334",
@@ -285,7 +305,11 @@
     "January 14, 2019 - January 9, 2023",
     "January 9, 2023 - Current"
    ],
-   "website": "https://gov.georgia.gov/"
+   "website": "https://gov.georgia.gov/",
+   "wikidata": "Q4964973",
+   "wikidataStarts": [
+    "2019-01-14"
+   ]
   },
   "GU": {
    "address": "Ricardo J Bordallo Governor’s Complex, 513 West Marine Corps Drive, Hagatna, GU 96910",
@@ -367,7 +391,11 @@
     "January 15, 2019 - January 13, 2023",
     "January 13, 2023 - Current"
    ],
-   "website": "https://governor.iowa.gov/"
+   "website": "https://governor.iowa.gov/",
+   "wikidata": "Q6409269",
+   "wikidataStarts": [
+    "2017-05-24"
+   ]
   },
   "ID": {
    "address": "State Capitol, PO Box 83720, Boise, ID 83720",
@@ -474,7 +502,11 @@
     "January 14, 2019 - January 9, 2023",
     "January 9, 2023 - Current"
    ],
-   "website": "https://governor.kansas.gov/"
+   "website": "https://governor.kansas.gov/",
+   "wikidata": "Q6499080",
+   "wikidataStarts": [
+    "2019-01-14"
+   ]
   },
   "KY": {
    "address": "700 Capitol Avenue, Suite 100, Frankfort, Kentucky 40601",
@@ -621,7 +653,11 @@
     "January 2, 2019 - January 4, 2023",
     "January 4, 2023 - Current"
    ],
-   "website": "https://www.maine.gov/governor/mills/"
+   "website": "https://www.maine.gov/governor/mills/",
+   "wikidata": "Q6153618",
+   "wikidataStarts": [
+    "2019-01-02"
+   ]
   },
   "MI": {
    "address": "P.O. Box 30013, Lansing, Michigan 48909",
@@ -649,7 +685,11 @@
     "January 1, 2019 - January 1, 2023",
     "January 1, 2023 - Current"
    ],
-   "website": "https://www.michigan.gov/whitmer/"
+   "website": "https://www.michigan.gov/whitmer/",
+   "wikidata": "Q5607720",
+   "wikidataStarts": [
+    "2019-01-01"
+   ]
   },
   "MN": {
    "address": "130 State Capitol, 75 Rev Dr. Martin Luther King Jr. Blvd., St. Paul, MN 55155",
@@ -677,7 +717,11 @@
     "January 7, 2019 - January 2, 2023",
     "January 2, 2023 - Current"
    ],
-   "website": "https://mn.gov/governor/"
+   "website": "https://mn.gov/governor/",
+   "wikidata": "Q2434360",
+   "wikidataStarts": [
+    "2019-01-07"
+   ]
   },
   "MO": {
    "address": "P.O. Box 720, Jefferson City, MO 65102",
@@ -936,7 +980,11 @@
     "January 1, 2019 - January 1, 2023",
     "January 1, 2023 - Current"
    ],
-   "website": "http://www.governor.state.nm.us/"
+   "website": "http://www.governor.state.nm.us/",
+   "wikidata": "Q3917203",
+   "wikidataStarts": [
+    "2019-01-01"
+   ]
   },
   "NV": {
    "address": "State Capitol Building, 101 N. Carson Street, Carson City, NV 89701",
@@ -963,7 +1011,11 @@
    "terms": [
     "January 2, 2023 - Current"
    ],
-   "website": "https://gov.nv.gov/"
+   "website": "https://gov.nv.gov/",
+   "wikidata": "Q28033703",
+   "wikidataStarts": [
+    "2023-01-02"
+   ]
   },
   "NY": {
    "address": "NYS State Capitol Building, Albany, NY 12224",
@@ -1017,7 +1069,11 @@
     "January 14, 2019 - January 8, 2023",
     "January 8, 2023 - Current"
    ],
-   "website": "http://governor.ohio.gov/"
+   "website": "http://governor.ohio.gov/",
+   "wikidata": "Q1363468",
+   "wikidataStarts": [
+    "2019-01-14"
+   ]
   },
   "OK": {
    "address": "2300 N. Lincoln Blvd., Suite 212, Oklahoma City, OK 73105",
@@ -1045,7 +1101,11 @@
     "January 14, 2019 - January 9, 2023",
     "January 9, 2023 - Current"
    ],
-   "website": "http://www.gov.ok.gov/"
+   "website": "http://www.gov.ok.gov/",
+   "wikidata": "Q58322517",
+   "wikidataStarts": [
+    "2019-01-14"
+   ]
   },
   "OR": {
    "address": "900 Court Street, Suite 254, Salem, OR 97301-4047",
@@ -1150,7 +1210,11 @@
     "March 2, 2021 - January 3, 2023",
     "January 3, 2023 - Current"
    ],
-   "website": "https://governor.ri.gov/"
+   "website": "https://governor.ri.gov/",
+   "wikidata": "Q5218111",
+   "wikidataStarts": [
+    "2021-03-02"
+   ]
   },
   "SC": {
    "address": "State House, 1100 Gervais Street, Columbia, South Carolina 29201",
@@ -1179,7 +1243,11 @@
     "January 8, 2019 - January 11, 2023",
     "January 11, 2023 - Current"
    ],
-   "website": "http://governor.sc.gov/"
+   "website": "http://governor.sc.gov/",
+   "wikidata": "Q5725737",
+   "wikidataStarts": [
+    "2017-01-24"
+   ]
   },
   "SD": {
    "address": "500 East Capitol Avenue, Pierre, SD 57501",
@@ -1237,7 +1305,11 @@
    "terms": [
     "January 19, 2019 - Current"
    ],
-   "website": "https://www.tn.gov/content/tn/governor.html"
+   "website": "https://www.tn.gov/content/tn/governor.html",
+   "wikidata": "Q58321685",
+   "wikidataStarts": [
+    "2019-01-19"
+   ]
   },
   "TX": {
    "address": "P.O. Box 12428 Austin, TX 78711",
@@ -1430,7 +1502,11 @@
     "January 7, 2019 - January 3, 2023",
     "January 3, 2023 - Current"
    ],
-   "website": "https://evers.wi.gov/"
+   "website": "https://evers.wi.gov/",
+   "wikidata": "Q7822309",
+   "wikidataStarts": [
+    "2019-01-07"
+   ]
   },
   "WV": {
    "address": "1900 Kanawha Street, Charleston, WV 25305",
@@ -1483,7 +1559,11 @@
     "January 7, 2019 - January 2, 2023",
     "January 2, 2023 - Current"
    ],
-   "website": "http://governor.wy.gov/"
+   "website": "http://governor.wy.gov/",
+   "wikidata": "Q6767775",
+   "wikidataStarts": [
+    "2019-01-07"
+   ]
   }
  },
  "source": "National Governors Association, current governors",
