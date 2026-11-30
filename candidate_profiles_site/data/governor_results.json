@@ -31,6 +31,12 @@
     "name": "Jonathan S. “JKT” Kreiss-Tomkins",
     "route": "table"
    },
+   "listNames": {
+    "G-AK-2026:1": "Dave Bronson",
+    "G-AK-2026:2": "Jonathan S. “JKT” Kreiss-Tomkins",
+    "G-AK-2026:3": "Treg Taylor",
+    "G-AK-2026:4": "Bernadette M. Wilson"
+   },
    "page": {
     "revid": 1388671846,
     "timestamp": "2026-11-29T09:51:24Z",
@@ -233,6 +239,10 @@
     "checked": "2026-11-29",
     "name": "Xavier Becerra",
     "route": "table"
+   },
+   "listNames": {
+    "G-CA-2026:1": "Xavier Becerra",
+    "G-CA-2026:2": "Steve Hilton"
    },
    "page": {
     "revid": 1388655201,
@@ -556,6 +566,10 @@
     "name": "Josh Green",
     "route": "table"
    },
+   "listNames": {
+    "G-HI-2026:1": "Gary Cordery",
+    "G-HI-2026:2": "Josh Green"
+   },
    "page": {
     "revid": 1387837899,
     "timestamp": "2026-11-25T18:09:00Z",
@@ -779,6 +793,11 @@
     "name": "Maura Healey",
     "route": "table"
    },
+   "listNames": {
+    "G-MA-2026:1": "Maura Healey",
+    "G-MA-2026:2": "Michael Roger Minogue",
+    "G-MA-2026:3": "James"
+   },
    "page": {
     "revid": 1388339028,
     "timestamp": "2026-11-27T18:29:29Z",
@@ -850,6 +869,12 @@
     "checked": "2026-11-29",
     "name": "Wes Moore",
     "route": "table"
+   },
+   "listNames": {
+    "G-MD-2026:1": "Wes Moore",
+    "G-MD-2026:2": "Dan Cox",
+    "G-MD-2026:3": "Andy Ellis",
+    "G-MD-2026:4": "Cathy White"
    },
    "page": {
     "revid": 1388696134,
@@ -1112,6 +1137,12 @@
     "name": "Jim Pillen",
     "route": "table"
    },
+   "listNames": {
+    "G-NE-2026:1": "Jim Pillen",
+    "G-NE-2026:2": "Lynne Walz",
+    "G-NE-2026:3": "Rick Beard",
+    "G-NE-2026:4": "Brett Lindstrom"
+   },
    "page": {
     "revid": 1388516845,
     "timestamp": "2026-11-28T15:12:07Z",
@@ -1234,6 +1265,10 @@
     "checked": "2026-11-29",
     "name": "Deb Haaland",
     "route": "table"
+   },
+   "listNames": {
+    "G-NM-2026:1": "Greggory D Hull",
+    "G-NM-2026:2": "Deb Haaland"
    },
    "page": {
     "revid": 1388517947,
@@ -1512,6 +1547,11 @@
     "name": "Tina Kotek",
     "route": "table"
    },
+   "listNames": {
+    "G-OR-2026:1": "Brett Smith",
+    "G-OR-2026:2": "Tina Kotek",
+    "G-OR-2026:3": "Christine Drazan"
+   },
    "page": {
     "revid": 1388695394,
     "timestamp": "2026-11-29T14:56:20Z",
@@ -1683,6 +1723,12 @@
     "name": "Alan Wilson",
     "route": "table"
    },
+   "listNames": {
+    "G-SC-2026:1": "Alan Wilson",
+    "G-SC-2026:2": "Jermaine Johnson",
+    "G-SC-2026:3": "Michael Addison",
+    "G-SC-2026:4": "Walid Hakim"
+   },
    "page": {
     "revid": 1388420450,
     "timestamp": "2026-11-28T03:38:12Z",
@@ -1765,6 +1811,10 @@
     "checked": "2026-11-29",
     "name": "Larry Rhoden",
     "route": "table"
+   },
+   "listNames": {
+    "G-SD-2026:1": "Larry Rhoden",
+    "G-SD-2026:2": "Dan Ahlers"
    },
    "page": {
     "revid": 1387061371,
@@ -2011,6 +2061,13 @@
     "name": "Stacey E. Plaskett",
     "route": "table"
    },
+   "listNames": {
+    "G-VI-2026:1": "Adlah \"Foncie\" Donastorg",
+    "G-VI-2026:2": "Warren Mosler",
+    "G-VI-2026:3": "Stacey E. Plaskett",
+    "G-VI-2026:4": "Oakland Benta",
+    "G-VI-2026:5": "Gustav James"
+   },
    "page": {
     "revid": 1388355720,
     "timestamp": "2026-11-27T20:33:52Z",
@@ -2103,6 +2160,13 @@
     "checked": "2026-11-29",
     "name": "Phil Scott",
     "route": "table"
+   },
+   "listNames": {
+    "G-VT-2026:1": "June Goodband",
+    "G-VT-2026:2": "Amanda Janoo",
+    "G-VT-2026:3": "Brian Judd",
+    "G-VT-2026:4": "Dean Roy",
+    "G-VT-2026:5": "Phil Scott"
    },
    "page": {
     "revid": 1388349922,
@@ -2227,6 +2291,11 @@
     "checked": "2026-11-29",
     "name": "Eric Barlow",
     "route": "table"
+   },
+   "listNames": {
+    "G-WY-2026:1": "Eric Barlow",
+    "G-WY-2026:2": "Kenneth R. Casner",
+    "G-WY-2026:3": "Rebecca Bextel"
    },
    "page": {
     "revid": 1388426060,

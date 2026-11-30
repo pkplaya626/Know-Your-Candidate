@@ -336,7 +336,15 @@ def _build(args):
     issues.extend(validate.check_state_terms(args.root))
     # The governors' results read (rule 107): warnings and info only.
     from . import governor_results as governor_results_mod
-    issues.extend(validate.check_governor_results(governor_results_mod.load_cache(args.root)))
+    try:
+        governor_people = governor_results_mod.list_people(args.root)
+    except Exception as exc:                # said, never a crash (rule 8)
+        governor_people = None
+        issues.append(validate.Issue("warn", "governor-lists-unread",
+                                     f"the races' lists could not be read to check the governors' "
+                                     f"cache against: {exc}"))
+    issues.extend(validate.check_governor_results(governor_results_mod.load_cache(args.root),
+                                                  people=governor_people))
     departed_rows, departed_problems = _departed(args.root, snapshot, profiles)
     for level, code, message, detail in departed_problems + money_problems:
         issues.append(validate.Issue(level, code, message, detail))
