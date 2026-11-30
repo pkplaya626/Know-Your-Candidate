@@ -2693,8 +2693,10 @@ def check_governor_results(cache, today=None, people=None):
                          f"{len(waiting)} race(s) for governor whose check no read of the page "
                          "has confirmed as the reader reads it (its route, round or names): "
                          "nothing is shown until one does", waiting))
-    unlisted = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
-                if r.get("entryUnlisted")]
+    unlisted = [f"{rid}: {r.get('held')}"
+                + (f" (set aside since {(r.get('contradicts') or {}).get('since')})"
+                   if r.get("contradicts") else "")
+                for rid, r in sorted(races.items()) if r.get("entryUnlisted")]
     if unlisted:
         out.append(Issue("warn", "governor-check-unlisted",
                          f"{len(unlisted)} entr(ies) in overrides.GOVERNOR_CALLS_CHECKED naming "
@@ -2726,7 +2728,8 @@ def check_governor_results(cache, today=None, people=None):
                          "rule 50): check each against the office's count, and record it in "
                          "overrides.GOVERNOR_CALLS_CHECKED", unchecked))
     contradicted = [f"{rid}: {r.get('held')}" for rid, r in sorted(races.items())
-                    if r.get("contradicts") and not r.get("listChanged")]
+                    if r.get("contradicts") and not r.get("listChanged")
+                    and not r.get("entryUnlisted")]
     if contradicted:
         out.append(Issue("warn", "governor-call-contradicted",
                          f"{len(contradicted)} race(s) for governor whose page now names someone "
@@ -2775,6 +2778,17 @@ def check_governor_results(cache, today=None, people=None):
                          f"{len(changed)} race(s) for governor whose list has changed under a "
                          "record: a list's ids are its order, so no record's ids are shown "
                          "until it is read against the list as it is", changed))
+    shown_unchecked = [f"{rid}: {r.get('result')} "
+                       f"{(r.get('call') or {}).get('name') or ' and '.join((r.get('runoff') or {}).get('names') or ())}"
+                       for rid, r in sorted(races.items())
+                       if r.get("result") in (governor_results.CALLED, governor_results.RUNOFF)
+                       and governor_results._office_backed(
+                           overrides.GOVERNOR_CALLS_CHECKED.get(rid) or {}) is not None]
+    if shown_unchecked:
+        out.append(Issue("warn", "governor-shown-unchecked",
+                         f"{len(shown_unchecked)} race(s) for governor whose record shows a "
+                         "verdict no office-backed check in overrides.GOVERNOR_CALLS_CHECKED "
+                         "stands behind: the next read holds it", shown_unchecked))
     refused = [f"{rid}: {item.get('name')}: {item.get('why')}" for rid, r in sorted(races.items())
                for key in ("refusedMarks", "refusedRows", "refusedNames")
                for item in r.get(key) or ()]

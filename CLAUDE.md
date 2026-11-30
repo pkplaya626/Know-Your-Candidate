@@ -5168,17 +5168,24 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       race (`listChanged` where a record of the race held the name; where
       none did, the entry misspells it or names someone the list never
       printed: `entryUnlisted`, `governor-check-unlisted`, the entry to
-      fix), the read still weighed for an elected person, so a page that
-      decided someone else meanwhile is set aside beside the hold; a check
-      the page has not confirmed as the reader reads it holds the race and
-      says so (`awaitingPage`, `governor-check-unconfirmed`); a December
-      winner is confirmed only by a read of the runoff the check names (its
-      two, as the entry names them now - Warnock beating Walker confirms no
-      check of Warnock beating Oliver), and shown with the check's two; a
-      set-aside whose page decided what a person has since recorded as the
-      check is released, said settled by the check; and with no check, or
-      one withdrawn or resting on leads, nothing is shown and nothing is
-      carried, its confirmation included: a check restored waits for a read
+      fix), and nothing is weighed while the list and the check disagree
+      about a name - weighed by today's names, a list renaming the checked
+      winner read the page's own winner as someone else (its sixth review) -
+      so once they agree again the verdict is shown only after a read
+      decides it (`awaitingPage` with `afterList`), and nothing decided
+      meanwhile is passed over; a check the page has not confirmed as the
+      reader reads it holds the race and says so (`awaitingPage`,
+      `governor-check-unconfirmed`); a December winner's check is of the
+      runoff the entry names (`unchecked_why`: Warnock beating Walker is no
+      check of Warnock beating Oliver), a read of the winner over another
+      pair contradicts it, and the shown call names the check's two; a
+      set-aside is of the check it was found against, and a person changing
+      the check drops it, the race weighed afresh; and with no check, or one
+      withdrawn or resting on leads, nothing is shown and nothing is
+      carried, its confirmation included - read or not: a race whose page
+      was unread is not shown on a withdrawn check either, and validate
+      names any record shown with no check behind it
+      (`governor-shown-unchecked`) - and a check restored waits for a read
       that confirms it again. The last record supplies only its
       confirmation and the days it carries: a verdict is never rebuilt from
       names an earlier record stored. Its fourth review found why: a
@@ -5212,7 +5219,8 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       choices). A hold names a printed candidate's row the reader could not
       tie, and the untied rows. A general runoff's table titled by itself
       ("Runoff results") is read where no governor-titled runoff table is on
-      the page and every row it holds is a ticket on the list - Wikipedia
+      the page and every row it holds is a ticket on the list or a write-in
+      line (a table declined is said in the record's `notes`) - Wikipedia
       titles a party's June primary runoff the same way, and read as the
       general one it lost Georgia's November runoff and its December winner -
       and another office's table never ("2026 Vermont lieutenant

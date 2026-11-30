@@ -304,7 +304,8 @@ class TestCalls(unittest.TestCase):
         self.assertAlmostEqual(out["call"]["share"], 2273861 / 4184771, places=5)
         held = read("G-GA-2026", page("GA_infobox_call"), GA)
         self.assertIsNone(held["call"])
-        self.assertIn("gives no total or write-in line with a count", held["held"])
+        self.assertIn("Total is its named rows' sum, and the list declares write-in candidates "
+                      "(David C. Byrne) whose votes no line counts", held["held"])
 
     def test_a_plurality_under_half_elects_where_no_entry_says_otherwise(self):
         out = read("G-TN-2026", page("TN_plurality"), TN)
@@ -1465,10 +1466,16 @@ class TestTheThirdReview(unittest.TestCase):
                 {"asOf": "2026-12-01", "races": {"G-AZ-2026": d3}}, datetime.date(2026, 12, 1))}
         self.assertIn("governor-list-changed", codes)
         self.assertNotIn("governor-race-held", codes)
-        # The list gives the name again: the checked verdict is shown again.
-        self.assertEqual((d4["result"], d4["call"]["name"]), (G.CALLED, "Katie Hobbs"))
-        self.assertEqual(d4["released"]["listChanged"], "2026-11-30")
-        self.assertEqual(d4["keptFrom"], "2026-11-29")
+        # The list gives the name again: shown again once a read decides it.
+        self.assertEqual(d4["result"], G.HELD)
+        self.assertTrue(d4["awaitingPage"]["afterList"])
+        hobbs = {"call": None, "runoff": None, "held": None, "rows": [], "round": "general",
+                 "status": {"G-AZ-2026:2": results.ELECTED}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+            d5 = G.conclude("G-AZ-2026", hobbs, d4, datetime.date(2026, 12, 3), people=AZ)
+        self.assertEqual((d5["result"], d5["call"]["name"]), (G.CALLED, "Katie Hobbs"))
+        self.assertEqual(d5["released"]["listChanged"], "2026-11-30")
+        self.assertEqual(d5["keptFrom"], "2026-11-29")
 
     def test_a_set_aside_december_call_is_not_released_by_the_runoff_alone(self):
         rounds = TestARunoffAndItsRounds()
@@ -1611,7 +1618,8 @@ class TestTheCheckIsTheVerdict(unittest.TestCase):
         self.assertNotIn("governor-race-held", codes)
         self.assertNotIn("stale-governor-check", codes)
         # The page confirming the corrected name shows it again.
-        call = dict(dec["call"], name="Raphael G. Warnock")
+        call = dict(dec["call"], name="Raphael G. Warnock",
+                    runoffNames=["Raphael G. Warnock", "Herschel Walker"])
         confirmed = {"call": call, "runoff": None, "held": None, "rows": [], "round": "runoff",
                      "status": {"G-GA-2026:1": results.ELECTED}}
         with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {"G-GA-2026": entry}, clear=True):
@@ -1717,7 +1725,8 @@ class TestEveryVoteFourthReview(unittest.TestCase):
                           "party": None, "writeIn": True}]
         out = read("G-VT-2026", dict(p, text=text), declared)
         self.assertIsNone(out["call"])
-        self.assertIn("gives no total or write-in line with a count", out["held"])
+        self.assertIn("Total is its named rows' sum, and the list declares write-in candidates "
+                      "(Jane Writein) whose votes no line counts", out["held"])
         # No write-in declared: the sum is every vote the list allows for.
         self.assertEqual(read("G-VT-2026", dict(p, text=text), VT)["call"]["name"], "Phil Scott")
         # A Total above the named rows counts the others.
@@ -1855,38 +1864,61 @@ class TestTheFifthReview(unittest.TestCase):
         self.assertEqual(back["result"], G.HELD)
         self.assertIn("awaitingPage", back)
 
-    def test_a_list_hold_weighs_its_read(self):
+    def test_after_a_list_hold_the_verdict_waits_for_a_read_deciding_it(self):
+        # Its sixth review: weighed by today's names, a list renaming the
+        # checked winner read the page's own winner as someone else. The hold
+        # weighs nothing; once the list gives the name again the verdict is
+        # shown only after a read decides it, so nothing decided meanwhile is
+        # passed over.
         first = self.first()
         renamed = [dict(p, name="Katherine Hobbs") if p["name"] == "Katie Hobbs" else p
                    for p in AZ]
+        hobbs = {"call": None, "runoff": None, "held": "a test's hold", "rows": [],
+                 "round": "general", "status": {"G-AZ-2026:2": results.ELECTED}}
         with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
             held = G.conclude("G-AZ-2026", self.biggs, first, datetime.date(2026, 11, 30),
                               people=renamed)
             back = G.conclude("G-AZ-2026", self.quiet, held, datetime.date(2026, 12, 1), people=AZ)
-        self.assertEqual(held["contradicts"]["now"], ["Andy Biggs"])
+            still = G.conclude("G-AZ-2026", self.quiet, back, datetime.date(2026, 12, 2), people=AZ)
+            agreed = G.conclude("G-AZ-2026", hobbs, still, datetime.date(2026, 12, 3), people=AZ)
+            other = G.conclude("G-AZ-2026", self.biggs, still, datetime.date(2026, 12, 3), people=AZ)
         self.assertEqual(held["listChanged"]["names"], ["Katie Hobbs"])
-        # The list given back releases nothing while the page decided Biggs.
-        self.assertEqual(back["result"], G.HELD)
-        self.assertEqual(back["contradicts"]["now"], ["Andy Biggs"])
+        self.assertNotIn("contradicts", held)
+        for record in (back, still):
+            self.assertEqual(record["result"], G.HELD)
+            self.assertTrue(record["awaitingPage"]["afterList"])
+            self.assertNotIn("call", record)
+        self.assertEqual((agreed["result"], agreed["call"]["name"]), (G.CALLED, "Katie Hobbs"))
+        self.assertEqual(agreed["released"]["listChanged"], "2026-11-30")
+        self.assertEqual(other["result"], G.HELD)
+        self.assertEqual(other["contradicts"]["now"], ["Andy Biggs"])
 
-    def test_a_set_aside_the_person_settles_is_released(self):
+    def test_a_set_aside_is_of_the_check_it_was_found_against(self):
+        # Its sixth review: released on names alone, a set-aside over another
+        # round was said settled. A person changing the check drops it, and
+        # the race is weighed afresh against the new check.
         first = self.first()
         with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
             aside = G.conclude("G-AZ-2026", self.biggs, first, datetime.date(2026, 11, 30),
                                people=AZ)
         self.assertIn("contradicts", aside)
-        settled = {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], name="Andy Biggs")}
-        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, settled, clear=True):
+        changed = {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], name="Andy Biggs")}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, changed, clear=True):
             record = G.conclude("G-AZ-2026", self.quiet, aside, datetime.date(2026, 12, 1),
                                 people=AZ)
             codes = {i.code for i in validate.check_governor_results(
                 {"asOf": "2026-12-01", "races": {"G-AZ-2026": record}}, datetime.date(2026, 12, 1))}
+            biggs = {"call": {"id": "G-AZ-2026:1", "name": "Andy Biggs", "route": "table",
+                              "round": "general"}, "runoff": None, "held": None, "rows": [],
+                     "round": "general", "status": {"G-AZ-2026:1": results.ELECTED}}
+            shown = G.conclude("G-AZ-2026", biggs, record, datetime.date(2026, 12, 2), people=AZ)
         self.assertNotIn("contradicts", record)
-        self.assertEqual(record["released"]["by"], "the check now records the page's")
         self.assertNotIn("governor-call-contradicted", codes)
-        # Nothing shown until a read of the page confirms the new check.
+        # Nothing shown until a read of the page confirms the new check...
         self.assertEqual(record["result"], G.HELD)
         self.assertIn("awaitingPage", record)
+        # ...and a read that does shows it.
+        self.assertEqual((shown["result"], shown["call"]["name"]), (G.CALLED, "Andy Biggs"))
 
     def test_an_entry_naming_someone_the_list_never_printed_is_the_entrys_to_fix(self):
         typo = {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], name="Katy Hobbs")}
@@ -1919,6 +1951,114 @@ class TestTheFifthReview(unittest.TestCase):
                                 datetime.date(2026, 11, 30), fetch_office=refuse,
                                 log=lambda *_: None)
         self.assertEqual(record["held"].count("could not be read"), 1, record["held"])
+
+
+
+# ------------------------------------------- what its sixth review found
+
+class TestTheSixthReview(unittest.TestCase):
+
+    quiet = {"call": None, "runoff": None, "held": None, "rows": [], "status": {}}
+
+    def december(self):
+        rounds = TestARunoffAndItsRounds()
+        nov = rounds.conclude(ga2022(), CHECKED_RUNOFF)
+        return rounds.conclude(ga2022(), CHECKED_BOTH, today=datetime.date(2026, 12, 2),
+                               previous=nov)
+
+    def test_a_fresh_december_call_over_another_pair_is_no_check_of_it(self):
+        # Its sixth review: the pair rule held only for kept confirmations, so
+        # a first read of Warnock beating Walker confirmed a check of Warnock
+        # beating Oliver.
+        oliver = {"G-GA-2026": dict(CHECKED_BOTH["G-GA-2026"],
+                                    runoff=["Chase Oliver", "Raphael Warnock"])}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, oliver, clear=True):
+            out = read("G-GA-2026", ga2022(), GA2022, today=datetime.date(2026, 12, 2))
+            self.assertIn("the check recorded is of a December round between Chase Oliver "
+                          "and Raphael Warnock", G.unchecked_why("G-GA-2026", out["call"]))
+            record = G.conclude("G-GA-2026", out, None, datetime.date(2026, 12, 2), people=GA2022)
+        self.assertEqual(record["result"], G.HELD)
+        self.assertNotIn("call", record)
+        self.assertNotIn("confirmed", record)
+        # Beside a confirmation of the check's own pair, it contradicts it.
+        dec = self.december()
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_BOTH, clear=True):
+            other = dict(out, call=dict(out["call"], runoffNames=["Chase Oliver",
+                                                                  "Raphael Warnock"]))
+            record = G.conclude("G-GA-2026", other, dec, datetime.date(2026, 12, 3), people=GA2022)
+        self.assertEqual(record["result"], G.HELD)
+        self.assertIn("contradicts", record)
+
+    def test_a_withdrawn_check_is_not_shown_while_its_page_is_unread(self):
+        def refuse(title):
+            raise OSError("HTTP 429")
+        with tempfile.TemporaryDirectory() as root:
+            with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+                G.save_cache(G.build(root, today=AFTER, people={"G-AZ-2026": AZ},
+                                     fetch=lambda t: page("AZ_ubl_ticket"), log=lambda *_: None),
+                             root)
+            with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+                cache = G.build(root, today=datetime.date(2026, 11, 30), people={"G-AZ-2026": AZ},
+                                fetch=refuse, log=lambda *_: None)
+        record = cache["races"]["G-AZ-2026"]
+        self.assertEqual(record["result"], G.HELD)
+        self.assertNotIn("call", record)
+        self.assertNotIn("status", record)
+        self.assertIn("its check is withdrawn", record["held"])
+        # A record shown with no check behind it (a hand edit) is named.
+        shown = {"asOf": "2026-11-30", "races": {"G-AZ-2026": {
+            "result": "called", "read": "2026-11-30", "call": {"name": "Katie Hobbs"}}}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+            codes = {i.code for i in validate.check_governor_results(
+                shown, datetime.date(2026, 11, 30))}
+        self.assertIn("governor-shown-unchecked", codes)
+
+    def test_an_entry_unlisted_beside_a_set_aside_is_listed_once_with_both(self):
+        record = {"result": "held", "read": "2026-11-30",
+                  "held": "the check records Kati Hobbs's November win, and the race's list does "
+                          "not print Kati Hobbs once (the entry may misspell the name)",
+                  "entryUnlisted": {"names": ["Kati Hobbs"], "since": "2026-11-30"},
+                  "contradicts": {"was": ["Katie Hobbs"], "now": ["Andy Biggs"],
+                                  "since": "2026-11-29"}}
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+            issues = validate.check_governor_results(
+                {"asOf": "2026-11-30", "races": {"G-AZ-2026": record}}, datetime.date(2026, 11, 30))
+        codes = {i.code: i for i in issues}
+        self.assertNotIn("governor-call-contradicted", codes)
+        self.assertIn("set aside since 2026-11-29", codes["governor-check-unlisted"].detail[0])
+
+    def test_a_write_in_row_does_not_disqualify_a_self_titled_runoff_and_a_declined_table_is_noted(self):
+        p = ga2022(subs=[("2026 Georgia gubernatorial runoff election", "Runoff results")])
+        box_end = p["text"].rindex("{{Election box end}}")
+        with_write_in = (p["text"][:box_end] + "{{Election box candidate\n| party = Write-in\n"
+                         "| candidate = Kandiss Taylor (write-in)\n| votes = 512\n}}\n"
+                         + p["text"][box_end:])
+        out = read("G-GA-2026", dict(p, text=with_write_in), GA2022, today=datetime.date(2026, 12, 2))
+        # The write-in's row declines nothing here (no note says it is no
+        # ticket); whether the table is the general runoff is rule 63's to say,
+        # and a runoff holding someone no November ballot printed is not.
+        self.assertFalse(any("is not read as the general runoff" in n for n in out["notes"]))
+        stranger = (p["text"][:box_end] + "{{Election box candidate\n| party = Independent\n"
+                    "| candidate = Jane Doe\n| votes = 512\n}}\n" + p["text"][box_end:])
+        out = read("G-GA-2026", dict(p, text=stranger), GA2022, today=datetime.date(2026, 12, 2))
+        self.assertTrue(any("Jane Doe in it is no ticket on the list" in n for n in out["notes"]))
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+            record = G.conclude("G-GA-2026", out, None, datetime.date(2026, 12, 2), people=GA2022)
+        self.assertTrue(any("is not read as the general runoff" in n for n in record["notes"]))
+
+    def test_a_changed_pair_is_said_as_a_pair(self):
+        dec = self.december()
+        corrected = [dict(p, name="Herschel J. Walker") if p["name"] == "Herschel Walker" else p
+                     for p in GA2022]
+        entry = dict(CHECKED_BOTH["G-GA-2026"], runoff=["Herschel J. Walker", "Raphael Warnock"])
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {"G-GA-2026": entry}, clear=True):
+            record = G.conclude("G-GA-2026", self.quiet, dec, datetime.date(2026, 12, 3),
+                                people=corrected)
+        self.assertEqual(record["result"], G.HELD)
+        self.assertIn("confirmed Raphael Warnock's December round win over Herschel Walker and "
+                      "Raphael Warnock, where the check now names Herschel J. Walker and Raphael "
+                      "Warnock", record["held"])
+        self.assertNotIn("no longer records", record["held"])
 
 
 if __name__ == "__main__":

@@ -2880,8 +2880,9 @@ stale and unread race, a list changed under a record, and a runoff held with
 no checked result (`governor-race-held`, `governor-call-unchecked`,
 `governor-call-contradicted`, `governor-results-stale`,
 `governor-results-unread`, `governor-list-changed`, `governor-runoff-past`),
-a check no read of the page has confirmed (`governor-check-unconfirmed`) and
-an entry naming someone the list does not print (`governor-check-unlisted`);
+a check no read of the page has confirmed (`governor-check-unconfirmed`), an
+entry naming someone the list does not print (`governor-check-unlisted`) and a
+record shown with no check behind it (`governor-shown-unchecked`);
 an info line says each kept verdict (`governor-call-kept`).
 
 ### What else is on the November 3 ballot
