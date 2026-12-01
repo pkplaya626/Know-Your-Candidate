@@ -2782,8 +2782,10 @@ def check_governor_results(cache, today=None, people=None):
                        f"{(r.get('call') or {}).get('name') or ' and '.join((r.get('runoff') or {}).get('names') or ())}"
                        for rid, r in sorted(races.items())
                        if r.get("result") in (governor_results.CALLED, governor_results.RUNOFF)
-                       and governor_results._office_backed(
-                           overrides.GOVERNOR_CALLS_CHECKED.get(rid) or {}) is not None]
+                       and (governor_results._office_backed(
+                           overrides.GOVERNOR_CALLS_CHECKED.get(rid) or {}) is not None
+                            # Shown on a check since changed: the next run presents it again.
+                            or r.get("checked") != overrides.GOVERNOR_CALLS_CHECKED.get(rid))]
     if shown_unchecked:
         out.append(Issue("warn", "governor-shown-unchecked",
                          f"{len(shown_unchecked)} race(s) for governor whose record shows a "

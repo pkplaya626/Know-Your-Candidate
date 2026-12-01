@@ -5146,54 +5146,66 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       refusing a script, drawn by one, or not yet found; Guam's official
       summary is recorded for the day its article is read again.
     - **The check is the verdict, and the page confirms it**
-      (`governor_results.conclude`). What is shown is the verdict the check
-      records (`entry_verdict`: the entry's person - in the December round
-      where it names the runoff that round was between, else November's -
-      or the two its `runoff` names where it names no winner), found on
-      today's list by its names, once a read of the page has confirmed it
-      (`confirmed`: the read that decided the same, by rule 63's gates, with
-      its counts and day) and while no read since decides otherwise. A read
-      whose own call or runoff passes the check (the entry's person or two,
-      route and round, beside an office report) confirms it; a read that
-      decides nothing, the same by another route, the runoff the checked
-      December winner was between (`pageBehind`), or the checked runoff's
-      December winner ahead of its check, keeps the last confirmation, said
-      kept and from which day (rule 8), each in its own words; a read that
-      decides anything else - another winner, another round, a runoff
-      beside a call, an outright November win beside a runoff - sets the
-      race aside (`contradicts`, rule 64's way), carried from the read that
-      found it, its rounds kept, until a read decides the same again
-      (`released`) or confirms it; a name the entry gives that the list does
-      not give once - the winner's or either of the runoff's two - holds the
-      race (`listChanged` where a record of the race held the name; where
-      none did, the entry misspells it or names someone the list never
-      printed: `entryUnlisted`, `governor-check-unlisted`, the entry to
-      fix), and nothing is weighed while the list and the check disagree
-      about a name - weighed by today's names, a list renaming the checked
-      winner read the page's own winner as someone else (its sixth review) -
-      so once they agree again the verdict is shown only after a read
-      decides it (`awaitingPage` with `afterList`), and nothing decided
-      meanwhile is passed over; a check the page has not confirmed as the
-      reader reads it holds the race and says so (`awaitingPage`,
-      `governor-check-unconfirmed`); a December winner's check is of the
-      runoff the entry names (`unchecked_why`: Warnock beating Walker is no
-      check of Warnock beating Oliver), a read of the winner over another
-      pair contradicts it, and the shown call names the check's two; a
-      set-aside is of the check it was found against, and a person changing
-      the check drops it, the race weighed afresh; and with no check, or one
-      withdrawn or resting on leads, nothing is shown and nothing is
-      carried, its confirmation included - read or not: a race whose page
-      was unread is not shown on a withdrawn check either, and validate
-      names any record shown with no check behind it
-      (`governor-shown-unchecked`) - and a check restored waits for a read
-      that confirms it again. The last record supplies only its
-      confirmation and the days it carries: a verdict is never rebuilt from
-      names an earlier record stored. Its fourth review found why: a
-      December winner whose name a person corrected in the list and the
-      entry was replaced by the runoff with no word, the stored call no
-      longer matching the entry; three rounds before it had patched the
+      (`governor_results.conclude`, `present`). What is shown is the verdict
+      the check records (`entry_verdict`: the entry's person - in the
+      December round where it names the runoff that round was between, else
+      November's - or the two its `runoff` names where it names no winner),
+      found on today's list by its names. Of the page, a record keeps two
+      facts and nothing else of an earlier read's: `decided`, its latest
+      word - whatever a read decided, by rule 63's gates or by its statuses
+      alone where the reader's own gates held, in the list's names that day
+      - and `confirmed`, the latest read that decided exactly the check's
+      verdict by those gates and a route the check lists, with its counts
+      and day. A read that decides nothing leaves both, and so does one only
+      behind the check (the runoff a checked December winner was between,
+      `pageBehind`) or ahead of it (a checked runoff's December winner): read
+      as the latest word, a page fallen behind released a December call set
+      aside for another winner. Every run presents every race from those two
+      facts and the check as it stands (`present`; `represent` for a race the
+      run did not read), so an edited check is never shown on an older
+      page's word, read or not (its seventh review: a check changed while
+      the page was unread, changed and changed back, or mistyped, showed a
+      verdict a later read had contradicted). The verdict is shown where the
+      latest word does not decide otherwise and a read confirms the check as
+      it stands (`_confirms`: the same person or two, round and pair, by a
+      route the check lists now - asked only as a read was made, a check
+      that dropped a route went on showing the verdict that route had read):
+      the latest word itself, where a person has since corrected the check
+      to it (the race weighed afresh), else the confirmation kept, said kept
+      and from which day (rule 8). A latest word that decides anything else
+      - another winner, another round, a December winner over another pair,
+      a runoff beside a call, an outright November win beside a runoff -
+      sets the race aside (`contradicts`, rule 64's way) from that word's
+      day until the latest word is the check's verdict again and a read
+      confirms it (`released`); a set-aside is of the check as it stands, so
+      a person changing the check weighs the race afresh. A name the entry
+      gives that the list does not give once - the winner's or either of the
+      runoff's two - holds the race (`listChanged` where a record of the race
+      held the name; where none did, the entry misspells it or names someone
+      the list never printed: `entryUnlisted`, `governor-check-unlisted`, the
+      entry to fix); a read made meanwhile is the page's word all the same
+      (passed over, a contradiction read during such a hold was lost), and a
+      word read under names the list no longer gives waits for a read
+      (`awaitingPage`; weighed by today's names, a list renaming the checked
+      winner read the page's own winner as someone else, its sixth review).
+      A check no read confirms holds the race and gives the one reason each
+      read falls short - its own gates held, a route the check does not
+      list, no pair said for a December round, another verdict
+      (`awaitingPage`, `governor-check-unconfirmed`; the first line offered
+      three at once, none of them true of a read made before the check was
+      recorded). With no check, or one withdrawn or resting on leads,
+      nothing is shown, the confirmation is dropped and the page's word read
+      or carried meanwhile confirms nothing (`noCheck`): a check recorded or
+      restored waits for a read made under it, and its line says from what
+      day no check stood (its fifth review); validate names any record shown
+      with no check behind it (`governor-shown-unchecked`). A verdict is
+      never rebuilt from names an earlier record stored. Its fourth review
+      found why: a December winner whose name a person corrected in the list
+      and the entry was replaced by the runoff with no word, the stored call
+      no longer matching the entry; three rounds before it had patched the
       verdict kept from record to record, each read finding another way
-      round it.
+      round it, and its fifth to seventh each found another way round the
+      state kept beside it, until a record kept only the page's two facts.
     - **What its reviews found, each now refused or said** (2026-11-29 and
       30, each check made by undoing it). Under a majority law "every vote"
       took the table's named rows: a page the review made from Vermont's -
