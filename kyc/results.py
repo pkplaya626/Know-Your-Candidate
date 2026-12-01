@@ -338,6 +338,26 @@ def title_name(code):
     return TITLE_NAMES.get(code) or state_name(code)
 
 
+# The form the title of a race for governor's own article gives a place,
+# where it is not ``title_name``'s. Wikipedia titles Guam's races for
+# governor by its adjective ("2018 Guamanian gubernatorial election", "2022
+# Guamanian gubernatorial election") and moved the 2026 article to "2026
+# Guamanian gubernatorial election" on 2026-11-29 (read 2026-12-01: the old
+# title redirects there), while its House race stays "... election in Guam".
+# The refresh of 2026-11-30 failed on TestOneTitleForAGovernorsRace: the
+# photographs' reader followed the redirect and recorded the new title, which
+# the polls' reader, asking for the old one, did not.
+GOVERNOR_TITLE_NAMES = {"GU": "Guamanian"}
+
+
+def governor_title_name(code):
+    """The place as the title of its race for governor writes it:
+    ``GOVERNOR_TITLE_NAMES``'s form, else :func:`title_name`'s. One helper
+    for the polls' reader (``odds.governor_page_title``) and the
+    photographs' (``statewide_photos.race_titles``), rule 12."""
+    return GOVERNOR_TITLE_NAMES.get(code) or title_name(code)
+
+
 class PageMissing(Exception):
     """The article definitely does not exist - a fact, not a failure."""
 
