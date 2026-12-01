@@ -5270,6 +5270,37 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       validate lists each held race once, in the kind it is held for, and
       reads a hand-edited record's null fields as missing, never a crash
       that stops the build (rule 8).
+    - **What its eighth review found** (2026-12-01; each check made by
+      undoing it). A December winner over another pair read as "ahead" of a
+      checked runoff, and left it shown: ahead is of the checked two alone,
+      and such a read over those very two is the page's latest word -
+      dropped, the check brought up to that winner said no read had decided
+      it - while one that names no two is not, or it would release a
+      set-aside over another pair. A race this run did not read lost its
+      read's own reason and became "uncalled", and the committed cache's 24
+      unchecked calls would all have gone so on the first run that did not
+      read their pages: a record keeps the read's own reason apart
+      (`readHeld`), a race not read keeps it and whether the check as it
+      stands covers its read's call (`_kept_held`), and a record of the
+      earlier shape keeps its held line while no check covers the race. An
+      unchecked call with no check is said "not checked" on every day, as a
+      read of it says, never left among the holds; a race not read keeps
+      its rows in today's list's numbering (`_rows_today`: one id was two
+      people in one record); the Commission's page unread is the race
+      unread, its last read standing (`OfficeUnread`: recorded as read that
+      day, it moved `asOf` and was never stale); a hold of an earlier shape
+      gives no latest word; a record that is no record is read as none. And
+      on the page: a December round's winner stands on the runoff's own
+      table, never on November's share; a line with no count is said so -
+      it was an infobox alone, or "the leader's 100.00% of every vote" - and
+      a table holding one counts no every vote; a fusion table's people are
+      counted once (`results._counted`), or its Total read as less than its
+      rows; a share of a table's rows is never called every vote's, and the
+      printed candidates it leaves out are named; a row that fits a ticket
+      only loosely is no stranger, and holds the race where a self-titled
+      table would have been declined with its hold dropped; and a
+      self-titled table declined beside a governor-titled runoff is said in
+      the notes.
     Its own command (`governors`) and refresh step - after Congress's
     results step, `continue-on-error`, Python as the step's own process, a
     budget, in a results-only run too (the critique's M8, rule 78) - never
