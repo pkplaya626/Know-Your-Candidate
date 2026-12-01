@@ -241,15 +241,29 @@ class TestElectionLaw(unittest.TestCase):
                          {s: day for s, (day, _law) in OLD_GENERAL_RUNOFFS.items()})
         self.assertIs(results._general_runoffs(), overrides.GENERAL_RUNOFFS)
 
-    def test_congresss_entries_only(self):
-        # Phase 0 adds no office: every entry is Congress's, and a state's other
-        # offices are plurality and hold a party primary until an entry says so.
-        self.assertEqual({office for _state, office in election_law.ELECTION_LAWS}, {"S", "H"})
-        for state in ("ME", "AK", "GA", "GU", "VI", "CA", "WA"):
-            self.assertEqual(election_law.elected_by(state, "G"), election_law.PLURALITY)
-            self.assertFalse(election_law.ranked_choice(state, "G"))
-            self.assertIsNone(election_law.general_runoff(state, "G"))
+    def test_the_offices_are_congresss_and_the_governors(self):
+        # Congress's offices, and the governors' (rule 107). A state's other
+        # offices are plurality and hold a party primary until an entry says
+        # so, and a governor's law is its own entry's, never its state's
+        # Congress's: Maine's governor is plurality beside Maine's ranked
+        # choice for Congress, and no governor holds an all-party primary.
+        self.assertEqual({office for _state, office in election_law.ELECTION_LAWS},
+                         {"S", "H", "G"})
+        self.assertEqual(election_law.elected_by("ME", "G"), election_law.PLURALITY)
+        self.assertEqual(election_law.elected_by("ME", "H"), election_law.RANKED_CHOICE)
+        self.assertEqual(election_law.elected_by("AK", "G"), election_law.RANKED_CHOICE)
+        self.assertEqual(election_law.elected_by("VT", "G"),
+                         election_law.MAJORITY_OR_LEGISLATURE)
+        self.assertIsNone(election_law.general_runoff("VT", "G"))
+        self.assertEqual(election_law.general_runoff("GA", "G")[0], "2026-12-01")
+        self.assertEqual(election_law.general_runoff("MP", "G")[0], "2026-11-20")
+        for state in ("CA", "WA", "AK", "ME", "TX"):
             self.assertIsNone(election_law.all_party_primary(state, "G"))
+        for state in ("TX", "CA", "NH"):
+            self.assertEqual(election_law.elected_by(state, "G"), election_law.PLURALITY)
+            self.assertFalse(election_law.needs_majority(state, "G"))
+        for state in ("GA", "GU", "VI", "MP", "VT", "AK"):
+            self.assertTrue(election_law.needs_majority(state, "G"), state)
 
     def test_every_entry_cites_its_law(self):
         for where, entry in election_law.ELECTION_LAWS.items():
@@ -276,7 +290,12 @@ class TestElectionLaw(unittest.TestCase):
         self.assertFalse(results.general_runoff_held("GA", datetime.date(2026, 12, 1), "S"))
         self.assertTrue(results.general_runoff_held("GA", datetime.date(2026, 12, 2), "S"))
         self.assertTrue(results.general_runoff_held("GU", datetime.date(2026, 11, 18), "H"))
-        self.assertFalse(results.general_runoff_held("GA", datetime.date(2026, 12, 2), "G"))
+        # Congress's days alone (the share pages' status table asks each);
+        # the governors' are their own entries', held to data/voting_dates.json.
+        self.assertTrue(results.general_runoff_held("GA", datetime.date(2026, 12, 2), "G"))
+        self.assertFalse(results.general_runoff_held("MP", datetime.date(2026, 11, 20), "G"))
+        self.assertTrue(results.general_runoff_held("MP", datetime.date(2026, 11, 21), "G"))
+        self.assertFalse(results.general_runoff_held("TX", datetime.date(2026, 12, 2), "G"))
 
     def test_a_races_badge_reads_its_office(self):
         def kind(state, chamber):
@@ -307,7 +326,7 @@ class TestRaceLaw(unittest.TestCase):
                                datetime.date(2026, 12, 2))
         self.assertEqual(law.kinds(), dict(has_runoff=True, open_primary=False, runoff_held=True,
                                            general_runoff=True, general_runoff_held=True,
-                                           ranked_choice=False))
+                                           ranked_choice=False, majority=False))
         self.assertEqual(law.late_round, "2026-12-01")
         law = results.race_law("LA", "H", {"primary": "2026-11-03", "runoff": "2026-12-12"},
                                NIGHT)
@@ -315,7 +334,15 @@ class TestRaceLaw(unittest.TestCase):
         self.assertEqual(law.late_round, "2026-12-12")
         self.assertFalse(law.runoff_held)
         self.assertTrue(results.race_law("AK", "H", {}, NIGHT).ranked_choice)
-        self.assertFalse(results.race_law("AK", "G", {}, NIGHT).ranked_choice)
+        # Maine counts its races for Congress by ranked choice and elects its
+        # governor by plurality; Alaska counts every general election so
+        # (AS 15.15.350(c)), and Vermont's governor needs a majority with no
+        # runoff behind it (kyc/election_law.py, rule 107).
+        self.assertTrue(results.race_law("ME", "H", {}, NIGHT).ranked_choice)
+        self.assertFalse(results.race_law("ME", "G", {}, NIGHT).ranked_choice)
+        self.assertTrue(results.race_law("AK", "G", {}, NIGHT).ranked_choice)
+        self.assertTrue(results.race_law("VT", "G", {}, NIGHT).majority)
+        self.assertFalse(results.race_law("VT", "H", {}, NIGHT).majority)
 
 
 if __name__ == "__main__":

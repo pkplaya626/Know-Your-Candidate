@@ -965,6 +965,10 @@ def governor_races(root="."):
                 # it, or its last word is a party's (PR #195's second review).
                 mate = re.sub(r"\([^)]*\)", " ", str(person["runningMate"]))
                 row["aliases"] = [statewide.display_name(" ".join(mate.split()))]
+                # The running mate apart from the nominee's own name forms:
+                # the governors' results reader matches a ticket's two parts
+                # each against its own (kyc/governor_results.py, rule 107).
+                row["runningMate"] = row["aliases"][0]
             # A short form of the name an evidenced entry records for this
             # very list name ("Joe Lombardo" for "Lombardo, Joseph"; rule 91),
             # never one guessed.

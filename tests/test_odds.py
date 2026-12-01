@@ -430,7 +430,8 @@ class TestGovernorRaces(unittest.TestCase):
         self.assertTrue(all(r["chamber"] == "Governor" for r in races))
         ga = people["G-GA-2026"]
         self.assertTrue(any(p["name"] == "Keisha Lance Bottoms" and p["party"] == "Democratic" for p in ga))
-        self.assertTrue(all(set(p) <= {"name", "party", "partyKey", "listed", "aliases", "writeIn"}
+        self.assertTrue(all(set(p) <= {"name", "party", "partyKey", "listed", "aliases", "writeIn",
+                                         "runningMate"}
                             for p in ga))
         # Every list's party words key as the list means them: Alaska's
         # "Registered Republican" is a Republican (PR #195 review).
@@ -742,7 +743,13 @@ class TestOneTitleForAGovernorsRace(unittest.TestCase):
                 with open(os.path.join(folder, name), encoding="utf-8") as handle:
                     if "governor_page_title(" in handle.read():
                         callers.append(name)
-        self.assertEqual(callers, ["odds.py"])
+        # The governors' results reader (rule 107) is the other network
+        # reader that asks for the race's article, in its read alone; it
+        # writes data/governor_results.json, never an odds file.
+        self.assertEqual(callers, ["governor_results.py", "odds.py"])
+        from kyc import governor_results
+        self.assertIn("governor_page_title", inspect.getsource(governor_results.build))
+        self.assertNotIn("odds.js", inspect.getsource(governor_results))
         same = {"fetched": "2026-10-03T05:00:00+00:00", "races": {}}
         self.assertEqual(odds.payload(same), odds.payload(json.loads(json.dumps(same))))
 

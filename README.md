@@ -54,6 +54,8 @@ Python 3.9+ and the standard library. Nothing to install.
 | `… disclosures` | Link members to their filed financial disclosures (House Clerk, Senate eFD) |
 | `… results` | Read each state's primary and November results from Wikipedia: who is still in, who won |
 | `… results --check` | Report the results from the committed cache; no network |
+| `… governors` | Read each 2026 race for governor's own Wikipedia article with the results reader, against the election office's list of candidates and under the office's own law, and the Northern Mariana Islands' Commission's results page; write `data/governor_results.json` (hand-editable; no page reads it yet). A call is written only where `overrides.GOVERNOR_CALLS_CHECKED` checks it against the jurisdiction's own results; any other is held "not checked". `--max-minutes N` begins no race after N minutes and the rest keep their last read; `--race G-GA-2026` reads one. Its own refresh step, allowed to fail, after the results step. See [Who was elected governor](#who-was-elected-governor) |
+| `… governors --check` | Report the committed governors' cache; no network |
 | `… campaigns` | Look up campaign websites from each candidate's FEC committee (needs `FEC_API_KEY`) |
 | `… campaigns --check` | Report campaign-site coverage from the committed cache; no network |
 | `… enrich` | Fill gaps for everyone still running from their Wikipedia infobox and campaign site, and check every linked campaign site |
@@ -81,7 +83,7 @@ Python 3.9+ and the standard library. Nothing to install.
 `--root` and `--verbose` work on either side of the subcommand, so both
 `--verbose portraits` and `portraits --verbose` do the same thing.
 
-Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
+Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`, `governors`,
 `campaigns`, `enrich`, `odds`, `votes`, `photocopies` and `congress` touch the network, with
 the other refresh commands listed above. `build` and
 `verify` are fully offline and read the committed caches and snapshot.
@@ -154,6 +156,7 @@ CI asserts that a rebuild changes nothing.
 | `profiles.py` | Assemble profiles; derive 2026 election flags and field provenance |
 | `races.py` | Group profiles into the seats they contest |
 | `election_law.py` | Who is elected to each office and how its candidates reach the ballot, keyed on the state and the office (`ELECTION_LAWS`: plurality where no entry says otherwise, a majority or a runoff with its day, ranked choice, the all-party primaries), each provision quoted; the results reader asks it by office (rule 63) |
+| `governor_results.py` | Who was elected governor on November 3, 2026, as far as the results read have called it (the `governors` command, rule 107): an adapter onto the results reader, never a second one, reading each race's article against the election office's list (tickets split and tied nominee to nominee and running mate to running mate), under `election_law`'s governor entries, and the Northern Mariana Islands' Commission's own page; writes `data/governor_results.json`, which no page reads yet |
 | `legislators.py` | The authoritative membership, and reconciliation against it |
 | `candidates.py` | The FEC's register of who is running in 2026 |
 | `disclosures.py` | Links to members' filed financial disclosures (House Clerk, Senate eFD) |
@@ -2847,6 +2850,42 @@ from a governor's own office where the NGA's is over 1 MB is shown through
 the page, its weight and the evidence, and it is withheld, with a warning,
 once the roster names someone else. Each card's sources line says whose
 every photograph on it is.
+
+### Who was elected governor
+
+No page shows it yet: phase 1a of the governors-elect reads the results and
+keeps them, and the state pages, cards, overlays, share pages and the map
+still say that this site names no state winner. `python build_profile_site.py
+governors` (`kyc/governor_results.py`, rule 107) reads each race's own
+Wikipedia article with the reader that reads Congress's November results,
+every gate of rule 63 unchanged, and writes `data/governor_results.json`:
+
+| What | Source | How |
+|---|---|---|
+| Who is on the ballot, and whom a row can name | The election office's list of candidates for governor (`data/statewide_candidates.json`, rule 91), one person per ticket, the running mate apart | A row is the list's ticket only where its nominee fits that ticket's nominee and its running mate that ticket's running mate; a running mate alone names nobody, and a list whose own names fit each other holds its race |
+| The count | The race's own Wikipedia article: its November table, or a December runoff's, read by `results.read_race`; the infobox only where a plurality elects | Held where a table is read in part, its printed shares disagree with its counts, or a mark is refused; the revision read is kept |
+| Who is elected | `kyc/election_law.py`, keyed on (state, "G"): a majority or a runoff in Georgia, Guam, the Virgin Islands and the Northern Mariana Islands, a majority or the General Assembly in Vermont, ranked choice in Alaska, plurality elsewhere (Maine's governor included), each provision quoted as read | Under a majority law a call needs a table and a majority of every vote counted by at least half a point (`results.CLOSE_MARGIN`) |
+| The Northern Mariana Islands | The Commonwealth Election Commission's results page, read as this project | Its word alone: a round it calls unofficial, or still being counted, concludes nothing |
+| Whether a call stands | `overrides.GOVERNOR_CALLS_CHECKED`: the winner (by one or more routes, in the December round where the runoff is named beside them), or the two a runoff is between, compared with the jurisdiction's own results page, count or certification, opened as this project, the words quoted, with MultiState's state-by-state table and any news report beside it as leads (rules 50 and 102) | The check is the verdict, found on today's list by its names. A record keeps the page's latest word and the latest read that confirmed the check, and every run presents every race from them and the check as it stands, read or not. The verdict is shown where the latest word does not decide otherwise and a read confirms the check as it stands - the same person or two, round and pair, by a route the check lists now: the latest word itself where a person has since corrected the check to it, else the confirmation kept, said kept (rule 8). A read only behind or ahead of the check (the runoff a checked December winner was between, a checked runoff's December winner) is no new word; a latest word that decides anything else holds the race and shows neither (rule 64's way); a check no read confirms is held with the one reason each read falls short; a call no check covers is held "not checked"; and a check withdrawn keeps no confirmation, the page's word read or carried meanwhile confirming nothing, so a check recorded or restored waits for a read made under it |
+| What a record says | `data/governor_results.json`: each race's result (`called`, `runoff`, `held`, `uncalled`), its call or runoff, why it was held, the list's names beside the ids it used (`listNames`), the page's latest word and the latest read that confirmed the check (`decided`, `confirmed`, each with its day; `noCheck` on a word read or carried while no check stood), and the read's own reason for a hold apart from whether a check covers it (`readHeld`), which a race not read the next day keeps | A record's `status` says only what its result does - a call's winner elected and every other printed candidate defeated, a runoff's two in it - and a held record carries none; a row's `marked` is the page's own mark, never a verdict |
+
+On 2026-11-29 the reader called 37 races. Thirteen are checked against the
+office's own count and written (Alaska, California, Hawaii, Massachusetts,
+Maryland, Nebraska, New Mexico, Oregon, South Carolina, South Dakota, the
+Virgin Islands, Vermont, Wyoming); 24 rest on MultiState alone and are held
+"not checked"; the Northern Mariana Islands are held on the Commission's
+unofficial runoff count; Guam's article could not be read (it was moved that
+morning). That read's cache is not committed - it was written before a record
+kept the page's decisions - so the first refresh's read writes it whole, and
+until then the build says it is missing. The build's warnings name each held, unchecked, contradicted,
+stale and unread race, a list changed under a record, and a runoff held with
+no checked result (`governor-race-held`, `governor-call-unchecked`,
+`governor-call-contradicted`, `governor-results-stale`,
+`governor-results-unread`, `governor-list-changed`, `governor-runoff-past`),
+a check no read of the page has confirmed (`governor-check-unconfirmed`), an
+entry naming someone the list does not print (`governor-check-unlisted`) and a
+record shown with no check behind it (`governor-shown-unchecked`);
+an info line says each kept verdict (`governor-call-kept`).
 
 ### What else is on the November 3 ballot
 

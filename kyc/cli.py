@@ -334,6 +334,17 @@ def _build(args):
     for level, code, message, detail in members_mod.problems(profiles, member_sources):
         issues.append(validate.Issue(level, code, message, detail))
     issues.extend(validate.check_state_terms(args.root))
+    # The governors' results read (rule 107): warnings and info only.
+    from . import governor_results as governor_results_mod
+    try:
+        governor_people = governor_results_mod.list_people(args.root)
+    except Exception as exc:                # said, never a crash (rule 8)
+        governor_people = None
+        issues.append(validate.Issue("warn", "governor-lists-unread",
+                                     f"the races' lists could not be read to check the governors' "
+                                     f"cache against: {exc}"))
+    issues.extend(validate.check_governor_results(governor_results_mod.load_cache(args.root),
+                                                  people=governor_people))
     departed_rows, departed_problems = _departed(args.root, snapshot, profiles)
     for level, code, message, detail in departed_problems + money_problems:
         issues.append(validate.Issue(level, code, message, detail))
@@ -1487,6 +1498,33 @@ def _disclosures(args):
         seated = [p for p in members if p["chamber"] == chamber]
         have = sum(1 for p in seated if p["id"] in found)
         print(f"  {have} of {len(seated)} {chamber} members have an annual report on file")
+    return 0
+
+
+def _governors(args):
+    """Who was elected governor on November 3, as called on each race's own
+    article and, for the Northern Mariana Islands, the Commission's own page
+    (kyc/governor_results.py, rule 107). Its own step: a read that fails keeps
+    the committed cache and touches nothing else (rule 8)."""
+    from . import governor_results
+
+    if args.check:
+        cache = governor_results.load_cache(args.root)
+        if cache is None:
+            print(f"[error] no {governor_results.CACHE_PATH}; run 'governors' first.",
+                  file=sys.stderr)
+            return 2
+    else:
+        budget = args.max_minutes * 60 if args.max_minutes else None
+        print("Reading the 2026 races for governor ...")
+        cache = governor_results.build(args.root, budget=budget,
+                                       only=set(args.race) if args.race else None)
+        governor_results.save_cache(cache, args.root)
+        print(f"\n[ok] {governor_results.CACHE_PATH}")
+    counts = governor_results.summary(cache)
+    print(f"  governors as of {cache.get('asOf')}: "
+          + ", ".join(f"{n} {kind}" for kind, n in sorted(counts.items()))
+          + (f"; {len(cache.get('unread') or {})} unread this run" if cache.get("unread") else ""))
     return 0
 
 
@@ -3082,6 +3120,15 @@ def build_parser():
     res.add_argument("--check", action="store_true",
                      help="use the committed cache; make no network call")
 
+    gov = add("governors", help="who was elected governor, as each race's own article and "
+                                "the Northern Mariana Islands' Commission call it (rule 107)")
+    gov.add_argument("--check", action="store_true",
+                     help="report the committed cache; make no network call")
+    gov.add_argument("--max-minutes", type=float, default=None,
+                     help="start no race after N minutes; the rest keep their last read")
+    gov.add_argument("--race", action="append", default=None,
+                     help="read only this race id (G-GA-2026); may be given more than once")
+
     camp = add("campaigns", help="look up campaign websites from FEC committee filings")
     camp.add_argument("--check", action="store_true",
                       help="report coverage from the committed cache; no network")
@@ -3391,6 +3438,8 @@ def main(argv=None):
         return _record(args)
     if args.command == "results":
         return _results(args)
+    if args.command == "governors":
+        return _governors(args)
     if args.command == "campaigns":
         return _campaigns(args)
     if args.command == "enrich":

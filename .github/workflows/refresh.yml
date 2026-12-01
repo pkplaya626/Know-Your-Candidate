@@ -175,6 +175,18 @@ jobs:
           python build_profile_site.py field
           python build_profile_site.py results
 
+      # Who was elected governor (kyc/governor_results.py, rule 107): each
+      # race's own article, read by the Congress reader against the election
+      # office's list, and the Northern Mariana Islands' Commission's own
+      # page. Its own step, never the results step's (the critique's M8): a
+      # read that fails, or a budget that ends it, keeps the committed cache
+      # and stops nothing else (rule 8), and it never touches
+      # primary_results.json. Run in a results-only run too. No key needed.
+      - name: Read the races for governor
+        continue-on-error: true
+        timeout-minutes: 15
+        run: exec python build_profile_site.py governors --max-minutes 8
+
       # Campaign websites, one committee lookup each. Capped so the weekly
       # run stays inside the key's hourly budget alongside the steps above;
       # the cache resumes where it left off next week.
