@@ -28,6 +28,7 @@ import os
 import re
 import time
 import urllib.request
+import zlib
 
 OPENSTATES_URL = "https://data.openstates.org/people/current/{st}.csv"
 SOURCE = "Open States (Plural Policy), current legislators"
@@ -245,6 +246,22 @@ def fetch(codes, pause=0.5, timeout=60):
 # take ten minutes, so each is re-read about once a fortnight.
 IMAGE_RECHECK_DAYS = 14
 
+# Spread over the last week of that fortnight, by each member's id: answers
+# one run gave all fell due on one later day, and every fourteenth refresh
+# asked again about all 6,700 portraits at once - 68 minutes of the step on
+# 2026-11-26 and again on the 29th, against about ten on the days between.
+# Each answer stands at least IMAGE_RECHECK_DAYS - IMAGE_RECHECK_SPREAD + 1
+# days and at most IMAGE_RECHECK_DAYS, the same for one member every run.
+IMAGE_RECHECK_SPREAD = 7
+
+
+def recheck_after(member_id):
+    """How many days an answer about *member_id*'s portrait stands: between
+    ``IMAGE_RECHECK_DAYS - IMAGE_RECHECK_SPREAD + 1`` and
+    ``IMAGE_RECHECK_DAYS``, by a stable hash of the id (never Python's
+    ``hash``, which each run seeds afresh)."""
+    return IMAGE_RECHECK_DAYS - zlib.crc32(str(member_id).encode("utf-8")) % IMAGE_RECHECK_SPREAD
+
 
 def secure(url):
     """The address a page served over https loads *url* from: browsers
@@ -357,7 +374,7 @@ def check_images(by_state, previous=None, today=None, check=None, pause=0.5, wor
     Kansas's member pages name portraits the legislature no longer serves
     (123 of 165 failed to load, audit 2026-10-17, STATEGOV-03); the page
     drops a "broken" one rather than drawing nothing in its place. An answer
-    younger than ``IMAGE_RECHECK_DAYS`` is carried over from *previous* (the
+    younger than :func:`recheck_after` gives for its member is carried over from *previous* (the
     last cache) for the same person and address - except an "ok" given
     before the body was read (``imageBody``) and a "notImage", which are
     asked again. Requests
@@ -392,7 +409,8 @@ def check_images(by_state, previous=None, today=None, check=None, pause=0.5, wor
                 # pixel answered 200 with an image's address (rule 52). So is
                 # "notImage" on every run: a bot wall's page in a file's place
                 # passes, and the file is shown again once it is served.
-                if age < IMAGE_RECHECK_DAYS and (status == "broken" or (status == "ok" and body)):
+                if age < recheck_after(r["id"]) and (status == "broken"
+                                                     or (status == "ok" and body)):
                     continue
             todo.setdefault(secure(url), []).append(r)
     by_host = {}

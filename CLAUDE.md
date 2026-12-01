@@ -233,7 +233,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3675 tests, no dependencies
+python -m unittest discover tests             # 3676 tests, no dependencies
 npm install && npm test                       # 5411 real-DOM checks (needs jsdom)
 ```
 
@@ -1265,7 +1265,11 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     Rejected" or challenge page concludes nothing (rule 8). Texas's host
     refused one machine every connection (rule 8), and HEAD lies:
     Massachusetts answers it 404 for portraits GET serves, and the first
-    run called 211 working portraits missing.
+    run called 211 working portraits missing. An answer stands 8 to 14
+    days, by the member's id (`statelegs.recheck_after`): standing 14 for
+    everyone, one run's answers all fell due on one later day, and every
+    fourteenth refresh asked about 6,700 portraits at once (68 minutes of
+    the step on 2026-11-26 and again on the 29th).
 
 52. **A rejection page is not a file.** The Census server answers a burst -
     and New Mexico's 2025 senate file, always - with "Request Rejected" and
