@@ -5126,7 +5126,9 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       its share; a refused mark or a refused marked row; an article that
       cannot be read (`unread`: Guam's was moved to "2026 Guamanian
       gubernatorial election" on 2026-11-29 and its old title, the one
-      `odds.governor_page_title` builds, left a redirect to itself). A
+      `odds.governor_page_title` then built, left a redirect to itself that
+      day; the title is now the race's own, `results.governor_title_name`,
+      rule 40). A
       runoff is a runoff table the counts send the two to, never inferred
       from a first round on the page.
     - **The Northern Mariana Islands are the Commission's page's alone**
