@@ -5277,12 +5277,10 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       dropped, the check brought up to that winner said no read had decided
       it - while one that names no two is not, or it would release a
       set-aside over another pair. A race this run did not read lost its
-      read's own reason and became "uncalled", and the committed cache's 24
-      unchecked calls would all have gone so on the first run that did not
-      read their pages: a record keeps the read's own reason apart
-      (`readHeld`), a race not read keeps it and whether the check as it
-      stands covers its read's call (`_kept_held`), and a record of the
-      earlier shape keeps its held line while no check covers the race. An
+      read's own reason and became "uncalled", the 24 unchecked calls of the
+      cache then committed with them: a record keeps the read's own reason
+      apart (`readHeld`), and a race not read keeps it and whether the check
+      as it stands covers its read's call (`_kept_held`). An
       unchecked call with no check is said "not checked" on every day, as a
       read of it says, never left among the holds; a race not read keeps
       its rows in today's list's numbering (`_rows_today`: one id was two
@@ -5301,6 +5299,28 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       table would have been declined with its hold dropped; and a
       self-titled table declined beside a governor-titled runoff is said in
       the notes.
+    - **What its ninth review found** (2026-12-01; each check made by
+      undoing it). No cache of an earlier shape is committed or read: the
+      one this branch first committed, an agent's local read of 2026-11-29
+      written before records kept the page's decisions, made a held call
+      "uncalled" on a day its page was silent, and said no read had decided
+      a call its own read had made once an office report was recorded; each
+      patch for it found another such path. The first refresh's read writes
+      the cache whole, and until then `governor-results-unread` says it is
+      missing. A race not read keeps its decision, its confirmation and the
+      Commission's tickets in today's list's numbering, as its rows
+      (`_today_ids`: one id named two people); a set-aside keeps the day it
+      began through every read that decides it again (it moved to each);
+      with no check, a read its own gates hold keeps the unchecked call
+      beside its reason, and the race stays among the unchecked calls; a
+      runoff past its day names the December winner the page last named,
+      whatever words the record's line uses on a later day; a row with no
+      count, a withdrawn candidate's too, is a line not yet counted, as rule
+      63's majority reads it (`results._majority`: a table holding one passed
+      as every vote's, and "52.43% of every vote" stood beside a hold); and a
+      record no reader can take - a hand edit - stops no other race: it is
+      read as none, its race's unread line says so, and validate can read
+      what the run writes.
     Its own command (`governors`) and refresh step - after Congress's
     results step, `continue-on-error`, Python as the step's own process, a
     budget, in a results-only run too (the critique's M8, rule 78) - never

@@ -889,6 +889,11 @@ def _every_vote_table(november, people):
             return table, None
     declared = [p["name"] for p in people if p["writeIn"]]
     table = november[0]
+    if table.get("uncounted"):
+        # Before any row it ties nobody to: a printed candidate whose row
+        # has no count yet has a row (its ninth review).
+        return None, ("the November table holds a line with no count yet: its counts cannot be "
+                      "read as every vote")
     missing = [p["name"] for p in printed if p["id"] not in table["ids"]]
     if missing:
         why = (f"the November table gives no row the reader ties to {_listed(missing)}, whom "
@@ -897,9 +902,6 @@ def _every_vote_table(november, people):
             why += (f" (it holds rows with a count tied to nobody on the list: "
                     f"{_listed(table['untied'])})")
         return None, why + ": its counts cannot be read as every vote"
-    if table.get("uncounted"):
-        return None, ("the November table holds a line with no count yet: its counts cannot be "
-                      "read as every vote")
     if table.get("sumTotal") == "equal" and declared:
         return None, ("the November table's Total is its named rows' sum, and the list declares "
                       f"write-in candidates ({_listed(declared)}) whose votes no line counts")
@@ -912,9 +914,15 @@ def _every_vote_table(november, people):
 
 def _uncounted(tables):
     """Whether a table among *tables* holds a line with no count - a "TBD"
-    slot, a write-in line not yet counted - so that every vote it counts
-    cannot be read (``boxOnce`` None)."""
-    return any(rows and all(r.get("boxOnce") is None for r in rows) for _t, rows in tables)
+    slot, a write-in line not yet counted (``boxOnce`` None), or a named row
+    whose count is blank, a withdrawn candidate's too - so that every vote
+    it counts cannot be read: rule 63's majority counts a withdrawn
+    candidate's votes, and concludes nothing beside a row with none
+    (``results._majority``). Its ninth review found a named row with no
+    count counted as none, and a table holding one passed as every vote's."""
+    return any(rows and (all(r.get("boxOnce") is None for r in rows)
+                         or any(r.get("votes") is None for r in rows))
+               for _t, rows in tables)
 
 
 def _no_count(tables, name, where):
@@ -1272,31 +1280,33 @@ def represent(rid, last, people, today):
     verdict shown)."""
     record = dict(last)
     ev = entry_verdict(rid, people)
-    decided = _decided_of(last)
-    confirmed = _confirmed_of(last)
+    decided = _today_ids(_decided_of(last), people)
+    confirmed = _today_ids(_confirmed_of(last), people)
+    record.pop("decided", None)
     record.pop("confirmed", None)
     if decided:
         record["decided"] = decided
     if confirmed:
         record["confirmed"] = confirmed
     record["rows"] = _rows_today(last.get("rows"), people)
+    office = record.get("office")
+    if isinstance(office, dict) and office.get("tickets"):
+        # The Commission's tickets as today's list numbers its people, as
+        # the rows are (its ninth review).
+        record["office"] = dict(office, tickets=_rows_today(office["tickets"], people))
     source = "the Commission's page" if record.get("office") is not None else "the page"
     return present(rid, record, last, ev, people, today, source=source, how="notRead",
-                   held=_kept_held(rid, last, decided, ev))
+                   held=_kept_held(rid, last, decided))
 
 
-def _kept_held(rid, last, decided, ev):
+def _kept_held(rid, last, decided):
     """The hold a race this run did not read keeps, as its last read gave
     it: that read's own reason (``readHeld``: its gates', the
     Commission's), else, where the page's latest word is that read's call
-    or runoff, whether the check as it stands covers it - and for a record
-    written before reasons were kept apart (the committed cache of
-    2026-11-29), its held line while no check covers the race. Its eighth
-    review found each such race made "uncalled", its reason erased, on the
-    first run that did not read its page."""
-    if "readHeld" not in last:
-        return last.get("held") if ev is None and last.get("result") == HELD else None
-    if last.get("readHeld"):
+    or runoff, whether the check as it stands covers it. Its eighth review
+    found each such race made "uncalled", its reason erased, on the first
+    run that did not read its page."""
+    if isinstance(last.get("readHeld"), str) and last["readHeld"]:
         return last["readHeld"]
     if decided and decided.get("gated") and decided.get("day") == last.get("read"):
         return _not_checked(rid, decided)
@@ -1332,7 +1342,9 @@ def _rows_today(rows, people):
     people = list(people or ())
     by_id = {p["id"]: p for p in people}
     out = []
-    for row in rows or ():
+    for row in rows if isinstance(rows, list) else ():
+        if not isinstance(row, dict):
+            continue                    # a hand edit's row that is no row
         row = dict(row)
         if row.get("id"):
             person = by_id.get(row["id"])
@@ -1380,33 +1392,15 @@ def _decision(read, people):
 
 
 def _decided_of(last):
-    """The page's latest decision a record keeps (``decided``), or - for a
-    record written before decisions were kept (the committed cache of
-    2026-11-29) - the verdict it showed; else None. Its eighth review found
+    """The page's latest decision a record keeps (``decided``), else None.
+    No record of an earlier shape is read for one: its eighth review found
     an older hold's kept confirmation read as the page's latest word, a
-    later contradiction lost: no hold of an earlier shape is read as one."""
-    last = last or {}
-    if last.get("decided"):
-        return last["decided"]
-    verdict = None
-    if last.get("result") in (CALLED, RUNOFF) and (last.get("call") or last.get("runoff")):
-        verdict = {k: last[k] for k in ("result", "call", "runoff") if last.get(k)}
-        verdict["read"] = last.get("keptFrom") or last.get("read")
-    if not verdict:
-        return None
-    if verdict.get("result") == CALLED and verdict.get("call"):
-        call = verdict["call"]
-        out = {"result": CALLED, "ids": [call.get("id")], "names": [call.get("name")],
-               "round": _round_of(call), "gated": True, "call": call, "day": verdict.get("read")}
-        if call.get("runoffNames") and _round_of(call) == "runoff":
-            out["pair"] = sorted(call["runoffNames"])
-        return out
-    if verdict.get("result") == RUNOFF and verdict.get("runoff"):
-        run = verdict["runoff"]
-        return {"result": RUNOFF, "ids": sorted(run.get("ids") or ()),
-                "names": sorted(run.get("names") or ()), "round": None, "gated": True,
-                "runoff": run, "day": verdict.get("read")}
-    return None
+    later contradiction lost, and its ninth an older held line carried
+    forward saying what no read had decided - so no cache of an earlier
+    shape is committed. A value that is no decision (a hand edit) is read
+    as none (rule 8)."""
+    decided = (last or {}).get("decided")
+    return decided if isinstance(decided, dict) and decided.get("names") else None
 
 
 def _match(decided, ev):
@@ -1617,6 +1611,7 @@ def conclude(rid, read, previous, today, page=None, office=None, people=None):
         # the list's (_match).
         if ev is not None and _confirms(D, ev):
             confirmed = dict(D, day=today.isoformat())
+    decided, confirmed = _today_ids(decided, people), _today_ids(confirmed, people)
     if decided:
         record["decided"] = decided
     if confirmed:
@@ -1636,18 +1631,31 @@ def conclude(rid, read, previous, today, page=None, office=None, people=None):
 
 
 def _confirmed_of(last):
-    """The last confirmation a record keeps (``confirmed``), or - for a
-    record written before (the committed cache of 2026-11-29) - the verdict
-    it showed; never a contradiction, nor anything a hold of an earlier
-    shape kept (its eighth review)."""
-    last = last or {}
-    conf = last.get("confirmed")
-    if conf and "names" in conf:
-        return conf
-    if last.get("result") in (CALLED, RUNOFF) and (last.get("call") or last.get("runoff")):
-        return _decided_of({k: last[k] for k in ("result", "call", "runoff", "keptFrom", "read")
-                            if k in last})
-    return None
+    """The last confirmation a record keeps (``confirmed``), else None - as
+    :func:`_decided_of` reads ``decided``."""
+    conf = (last or {}).get("confirmed")
+    return conf if isinstance(conf, dict) and conf.get("names") else None
+
+
+def _today_ids(fact, people):
+    """*fact*, a decision a record keeps, with today's list's ids for its
+    names - its call's and its runoff's too - and none where a name is not
+    on the list once, which :func:`_off_list` then holds (a list's ids are
+    its order: its ninth review found rows renumbered beside a decision
+    under the old ids, one id two people in one record)."""
+    if not fact:
+        return fact
+    people = people or ()
+    fact = dict(fact)
+    ids = _ids_by_name(list(fact.get("names") or ()), people)
+    fact["ids"] = sorted(ids) if ids else []
+    if fact.get("call"):
+        own = _ids_by_name([fact["call"].get("name")], people)
+        fact["call"] = dict(fact["call"], id=own[0] if own else None)
+    if fact.get("runoff"):
+        own = _ids_by_name(list(fact["runoff"].get("names") or ()), people)
+        fact["runoff"] = dict(fact["runoff"], ids=own or [])
+    return fact
 
 
 def _off_list(decided, people):
@@ -1708,16 +1716,23 @@ def present(rid, record, last, ev, people, today, source="the page", how="silent
         record.pop("confirmed", None)
         if decided and not decided.get("noCheck"):
             record["decided"] = decided = dict(decided, noCheck=today_s)
-        if held:
-            record.update(result=HELD, held=held)
-        elif decided:
-            # As a read of it says (its eighth review: said otherwise, an
-            # unchecked call left governor-call-unchecked for a hold).
+        if decided:
+            # The page's latest word, as a read of it says, and a later
+            # read's own reason beside it (its eighth review: said
+            # otherwise, an unchecked call left governor-call-unchecked for
+            # a hold; its ninth: a read held by its own gates dropped the
+            # call the record still keeps).
             line = _not_checked(rid, decided) if decided.get("gated") else None
-            record.update(result=HELD, held=(
-                f"{line} (the read of {decided.get('day')})" if line else
-                f"{source} decided {_said(decided)} on {decided.get('day')} by its statuses "
-                f"alone, its own gates holding, and {_no_check(rid)}: nothing is shown"))
+            if line and held and held.startswith("not checked"):
+                why_ = held
+            else:
+                why_ = ((f"{line} (the read of {decided.get('day')})" if line else
+                         f"{source} decided {_said(decided)} on {decided.get('day')} by its "
+                         f"statuses alone, its own gates holding, and {_no_check(rid)}: "
+                         "nothing is shown") + (f"; {held}" if held else ""))
+            record.update(result=HELD, held=why_)
+        elif held:
+            record.update(result=HELD, held=held)
         else:
             record["result"] = UNCALLED
     elif ev["missing"]:
@@ -1764,15 +1779,21 @@ def present(rid, record, last, ev, people, today, source="the page", how="silent
         proof = next((fact for fact in (decided, confirmed)
                       if _confirms(fact, ev) and not fact.get("noCheck")), None)
         if match == "other" and not beside:
-            record["contradicts"] = {
+            aside = {
                 "was": list(ev["names"]), "wasResult": ev["result"], "wasRound": ev["round"],
                 "now": list(decided.get("names") or ()), "nowResult": decided.get("result"),
-                "nowRound": decided.get("round"), "since": decided.get("day")}
+                "nowRound": decided.get("round")}
             if ev["round"] == "runoff":
-                record["contradicts"]["wasPair"] = sorted(ev["entry"].get("runoff") or ())
+                aside["wasPair"] = sorted(ev["entry"].get("runoff") or ())
             if decided.get("pair"):
-                record["contradicts"]["nowPair"] = decided["pair"]
-            hold(f"since {decided.get('day')} {source} has decided {_said(decided)}, where the "
+                aside["nowPair"] = decided["pair"]
+            # The same set-aside keeps the day it began, whatever later read
+            # decides it again (its ninth review: it moved to each).
+            before = last.get("contradicts") or {}
+            begun = (before.get("since") if {k: v for k, v in before.items() if k != "since"}
+                     == aside else None) or decided.get("day")
+            record["contradicts"] = dict(aside, since=begun)
+            hold(f"since {begun} {source} has decided {_said(decided)}, where the "
                  f"check records {_what(ev)}: neither is shown until a read decides the check's "
                  "verdict, or a person checks the page against the office's count (rule 64)")
         elif proof is None:
@@ -1959,7 +1980,18 @@ def build(root=".", today=None, fetch=None, fetch_office=None, log=print,
     # and seventh reviews).
     for rid in sorted(out["races"]):
         if rid not in read_today and rid in people:
-            out["races"][rid] = represent(rid, out["races"][rid], people[rid], today)
+            try:
+                out["races"][rid] = represent(rid, out["races"][rid], people[rid], today)
+            except Exception as exc:       # a hand-edited record no reader can take
+                # Read as none, as a record that is no record is, never a
+                # crash that loses every other race's read (its ninth review).
+                out["races"].pop(rid)
+                earlier = out["unread"].get(rid)
+                out["unread"][rid] = (f"the cache's record could not be read ({type(exc).__name__}"
+                                      f": {exc}), so nothing of it stands"
+                                      + (f" (and this run: {earlier})" if earlier else ""))
+                log(f"    [warn] {rid}: the cache's record could not be read ({exc!r}); "
+                    "nothing of it stands")
     # A race this run did not try (a --race run's others) keeps its last
     # run's word on why it is unread, so no run's silence hides it.
     for rid, why in sorted((previous.get("unread") or {}).items()):

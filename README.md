@@ -2875,7 +2875,9 @@ Maryland, Nebraska, New Mexico, Oregon, South Carolina, South Dakota, the
 Virgin Islands, Vermont, Wyoming); 24 rest on MultiState alone and are held
 "not checked"; the Northern Mariana Islands are held on the Commission's
 unofficial runoff count; Guam's article could not be read (it was moved that
-morning). The build's warnings name each held, unchecked, contradicted,
+morning). That read's cache is not committed - it was written before a record
+kept the page's decisions - so the first refresh's read writes it whole, and
+until then the build says it is missing. The build's warnings name each held, unchecked, contradicted,
 stale and unread race, a list changed under a record, and a runoff held with
 no checked result (`governor-race-held`, `governor-call-unchecked`,
 `governor-call-contradicted`, `governor-results-stale`,

@@ -2389,25 +2389,6 @@ class TestTheEighthReview(unittest.TestCase):
         self.assertTrue(quiet["held"].startswith("not checked: the reader calls Katie Hobbs"),
                         quiet["held"])
 
-    def test_a_record_of_the_committed_shape_keeps_its_hold_unread(self):
-        legacy = {"result": "held", "read": "2026-11-29", "rows": [],
-                  "held": "not checked: the reader calls Katie Hobbs (table, general round), and "
-                          "overrides.GOVERNOR_CALLS_CHECKED records no second report of the call"}
-        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
-            kept = G.represent("G-AZ-2026", legacy, AZ, datetime.date(2026, 11, 30))
-            codes = {i.code for i in validate.check_governor_results(
-                {"asOf": "2026-11-29", "races": {"G-AZ-2026": kept}}, datetime.date(2026, 11, 30),
-                people={"G-AZ-2026": AZ})}
-        self.assertEqual((kept["result"], kept["held"]), (G.HELD, legacy["held"]))
-        self.assertIn("governor-call-unchecked", codes)
-        # With a check recorded since, it waits for a read made under it, and
-        # says nothing of a call no check covered then.
-        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
-            checked = G.represent("G-AZ-2026", legacy, AZ, datetime.date(2026, 11, 30))
-        self.assertEqual(checked["result"], G.HELD)
-        self.assertIn("awaitingPage", checked)
-        self.assertNotIn("not checked", checked["held"])
-
     def test_every_committed_hold_stays_held_on_a_day_its_page_is_unread(self):
         cache = G.load_cache(ROOT)
         if not cache:
@@ -2448,6 +2429,12 @@ class TestTheEighthReview(unittest.TestCase):
                                                     "route": "table"}}}}
         self.assertIsNone(G._decided_of(old))
         self.assertIsNone(G._confirmed_of(old))
+        # Nor a verdict an earlier shape showed, with no decision kept (its
+        # ninth review: no cache of an earlier shape is committed).
+        shown = {"result": "called", "read": "2026-11-29",
+                 "call": {"id": "G-AZ-2026:2", "name": "Katie Hobbs", "route": "table"}}
+        self.assertIsNone(G._decided_of(shown))
+        self.assertIsNone(G._confirmed_of(shown))
 
     def test_a_record_that_is_no_record_is_read_as_none(self):
         typo = {"G-VT-2026": {"name": "Phil Scot", "route": "table", "checked": "2026-11-29",
@@ -2464,6 +2451,18 @@ class TestTheEighthReview(unittest.TestCase):
         self.assertNotIn("G-AZ-2026", cache["races"])
         self.assertIn("G-AZ-2026", cache["unread"])
         self.assertIn("entryUnlisted", cache["races"]["G-VT-2026"])
+
+    def test_a_record_that_is_no_record_of_a_race_no_list_holds_is_dropped(self):
+        # A race no list holds is never presented again: a null record of it
+        # would stay in the cache for validate to trip on.
+        with tempfile.TemporaryDirectory() as root:
+            G.save_cache({"asOf": "2026-11-29", "unread": {}, "races": {"G-ZZ-2026": None}}, root)
+            with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+                cache = G.build(root, today=datetime.date(2026, 11, 30),
+                                people={"G-AZ-2026": AZ}, fetch=_refuse, log=lambda *_: None)
+        self.assertNotIn("G-ZZ-2026", cache["races"])
+        validate.check_governor_results(cache, datetime.date(2026, 11, 30),
+                                        people={"G-AZ-2026": AZ})
 
     # --- the page
 
@@ -2598,3 +2597,165 @@ class TestTheEighthReview(unittest.TestCase):
         self.assertEqual(record["result"], G.HELD)
         self.assertIn("names Raphael Warnock the December round's winner over Herschel Walker and "
                       "Raphael Warnock, which no check covers yet", record["held"])
+
+
+# ------------------------------------------- what its ninth review found
+
+class TestTheNinthReview(unittest.TestCase):
+    """Each check made by undoing it."""
+
+    quiet = TestTheEighthReview.quiet
+    two_days = TestTheEighthReview.two_days
+    ids = staticmethod(TestTheEighthReview.ids)
+
+    def test_a_record_no_reader_can_take_stops_no_other_race(self):
+        def fetch(title):
+            return page("VT_majority") if "Vermont" in title else _refuse(title)
+        crash = {"decided": {"result": "called", "names": ["Katie Hobbs"], "gated": True,
+                             "call": 5, "day": "2026-11-29"}}
+        for bad in ({"rows": [None]}, {"rows": 5}, {"rows": ["x"]}, {"decided": "x"},
+                    {"readHeld": 5}, crash):
+            with tempfile.TemporaryDirectory() as root:
+                G.save_cache({"asOf": "2026-11-29", "unread": {}, "races": {
+                    "G-AZ-2026": dict({"result": "held", "read": "2026-11-29", "held": "x",
+                                       "readHeld": "x", "rows": []}, **bad)}}, root)
+                with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, {}, clear=True):
+                    cache = G.build(root, today=datetime.date(2026, 11, 30),
+                                    people={"G-AZ-2026": AZ, "G-VT-2026": VT}, fetch=fetch,
+                                    log=lambda *_: None)
+            self.assertEqual(cache["races"]["G-VT-2026"]["read"], "2026-11-30", bad)
+            validate.check_governor_results(cache, datetime.date(2026, 11, 30),
+                                            people={"G-AZ-2026": AZ, "G-VT-2026": VT})
+            if bad is crash:
+                self.assertIn("the cache's record could not be read",
+                              cache["unread"]["G-AZ-2026"], bad)
+            else:
+                self.assertIn("G-AZ-2026", cache["races"], bad)
+        # One no reader can take is read as none, and said so.
+        self.assertNotIn("G-AZ-2026", cache["races"])
+
+    def test_a_kept_decision_takes_todays_ids(self):
+        grown = ticket_list("G-AZ-2026", [("Jane Doe", None, "Independent")]
+                            + [(p["name"], p["mate"], p["party"]) + ((True,) if p["writeIn"] else ())
+                               for p in AZ])
+        hobbs = self.ids(grown)["Katie Hobbs"]
+        was, now, _codes = self.two_days(grown, lambda t: page("AZ_ubl_ticket"), CHECKED_AZ,
+                                         first=AZ)
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+            quiet = G.conclude("G-AZ-2026", self.quiet, was, datetime.date(2026, 11, 30),
+                               people=grown)
+        for record in (now, quiet):
+            for fact in (record["decided"], record["confirmed"]):
+                self.assertEqual(fact["ids"], [hobbs])
+                self.assertEqual(fact["call"]["id"], hobbs)
+
+    def test_the_commissions_kept_tickets_take_todays_ids(self):
+        moved = ticket_list("G-MP-2026", [(p["name"], p["mate"], p["party"])
+                                          for p in (MP[1], MP[2], MP[0])])
+        certified = TestTheCommissionAlone().certified()
+
+        def refuse(url):
+            raise OSError("refused")
+        with tempfile.TemporaryDirectory() as root, \
+                mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_MP, clear=True):
+            G.save_cache(G.build(root, today=AFTER, people={"G-MP-2026": MP},
+                                 fetch=lambda t: page("MP_election_table"),
+                                 fetch_office=lambda url: certified, log=lambda *_: None), root)
+            cache = G.build(root, today=datetime.date(2026, 11, 30), people={"G-MP-2026": moved},
+                            fetch=lambda t: page("MP_election_table"), fetch_office=refuse,
+                            log=lambda *_: None)
+        record = cache["races"]["G-MP-2026"]
+        by_id = {p["id"]: p for p in moved}
+        tied = [ticket for ticket in record["office"]["tickets"] if ticket.get("id")]
+        self.assertTrue(tied)
+        for ticket in tied:
+            self.assertTrue(G._fits_person(ticket["name"], by_id[ticket["id"]]), ticket)
+        self.assertEqual(record["decided"]["call"]["id"],
+                         self.ids(moved)["Ralph Anthony Deleon Guerrero Torres"])
+
+    def test_a_past_runoff_names_the_december_winner_the_page_last_named(self):
+        rounds = TestARunoffAndItsRounds()
+        nov = rounds.conclude(ga2022(), CHECKED_RUNOFF)
+        ahead = rounds.conclude(ga2022(), CHECKED_RUNOFF, today=datetime.date(2026, 12, 2),
+                                previous=nov)
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_RUNOFF, clear=True):
+            silent = G.conclude("G-GA-2026", self.quiet, ahead, datetime.date(2026, 12, 3),
+                                people=GA2022)
+            unread = G.represent("G-GA-2026", silent, GA2022, datetime.date(2026, 12, 4))
+            for day, record in ((datetime.date(2026, 12, 3), silent),
+                                (datetime.date(2026, 12, 4), unread)):
+                past = [i for i in validate.check_governor_results(
+                    {"asOf": day.isoformat(), "races": {"G-GA-2026": record}}, day,
+                    people={"G-GA-2026": GA2022}) if i.code == "governor-runoff-past"]
+                self.assertTrue(past, day)
+                self.assertIn("names Raphael Warnock the December round's winner",
+                              " ".join(past[0].detail), day)
+
+    def test_a_set_aside_keeps_the_day_it_began(self):
+        first = TestTheSeventhReview().first()
+        biggs = TestTheSeventhReview.biggs
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, CHECKED_AZ, clear=True):
+            d1 = G.conclude("G-AZ-2026", biggs, first, datetime.date(2026, 11, 30), people=AZ)
+            d2 = G.conclude("G-AZ-2026", biggs, d1, datetime.date(2026, 12, 1), people=AZ)
+            d3 = G.conclude("G-AZ-2026", biggs, d2, datetime.date(2026, 12, 2), people=AZ)
+        for record in (d1, d2, d3):
+            self.assertEqual(record["contradicts"]["since"], "2026-11-30")
+            self.assertIn("since 2026-11-30", record["held"])
+
+    def test_a_read_held_by_its_gates_keeps_the_unchecked_call_beside_its_reason(self):
+        leads = {"G-AZ-2026": dict(CHECKED_AZ["G-AZ-2026"], against=[LEAD_AZ])}
+        was, _now, _codes = self.two_days(AZ, lambda t: page("AZ_ubl_ticket"), leads)
+        held_read = dict(self.quiet, held="the page's mark or row was refused (rule 63): a test's")
+        with mock.patch.dict(overrides.GOVERNOR_CALLS_CHECKED, leads, clear=True):
+            later = G.conclude("G-AZ-2026", held_read, was, datetime.date(2026, 12, 1), people=AZ)
+            unread = G.represent("G-AZ-2026", later, AZ, datetime.date(2026, 12, 2))
+            codes = {i.code for i in validate.check_governor_results(
+                {"asOf": "2026-12-02", "races": {"G-AZ-2026": unread}},
+                datetime.date(2026, 12, 2), people={"G-AZ-2026": AZ})}
+        for record in (later, unread):
+            self.assertTrue(record["held"].startswith("not checked: the reader calls Katie Hobbs"),
+                            record["held"])
+            self.assertIn("the page's mark or row was refused", record["held"])
+        self.assertIn("governor-call-unchecked", codes)
+        self.assertNotIn("governor-race-held", codes)
+
+    def test_a_named_row_with_no_count_is_a_line_not_yet_counted(self):
+        # A stranger's row with no count in the November table: no runoff.
+        p = ga2022()
+        start = p["text"].index("|title=2026 Georgia gubernatorial election}}")
+        i = p["text"].index("{{Election box total", start)
+        p["text"] = (p["text"][:i] + "{{Election box candidate\n| candidate = Jane Q. Public\n"
+                     "| votes = TBD\n}}\n" + p["text"][i:])
+        out = read("G-GA-2026", p, GA2022)
+        self.assertIsNone(out["runoff"])
+        self.assertIn("the November table holds a line with no count yet", out["held"])
+        # A printed candidate's row with no count: said so, never that the
+        # table gives them no row.
+        vt = page("VT_majority", [(" | votes      = 1,137", " | votes      = ")])
+        out = read("G-VT-2026", vt, VT)
+        self.assertIsNone(out["call"])
+        self.assertIn("holds a line with no count yet", out["held"])
+        self.assertNotIn("gives no row the reader ties to Dean Roy", out["held"])
+
+    def test_a_december_table_with_a_row_not_yet_counted_elects_nobody(self):
+        # The infobox declaring the winner and the loser's December count
+        # blank: rule 63's own gates refuse the mark, whatever share the
+        # table's Total would give.
+        p = ga2022(subs=[("| after_election = ", "| after_election = [[Raphael Warnock]]"),
+                         ("|candidate=[[Herschel Walker]]|votes=1,721,244",
+                          "|candidate=[[Herschel Walker]]|votes=TBD")])
+        out = read("G-GA-2026", p, GA2022, today=datetime.date(2026, 12, 2))
+        self.assertIsNone(out["call"])
+        self.assertIn("refused", out["held"])
+
+    def test_a_withdrawn_row_with_no_count_is_a_line_not_yet_counted(self):
+        # Rule 63's majority counts a withdrawn candidate's votes and holds
+        # beside a row with none: said so, never "52.43% of every vote".
+        p = page("VT_majority")
+        i = p["text"].index("{{Election box write-in with party link")
+        p["text"] = (p["text"][:i] + "{{Election box candidate\n| party = Independent\n"
+                     "| candidate = Jane Doe (withdrawn)\n| votes = \n}}\n" + p["text"][i:])
+        out = read("G-VT-2026", p, VT)
+        self.assertIsNone(out["call"])
+        self.assertIn("holds a line with no count yet", out["held"])
+        self.assertNotIn("of every vote the November table counts", out["held"])

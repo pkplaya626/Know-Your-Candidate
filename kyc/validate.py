@@ -2747,8 +2747,17 @@ def check_governor_results(cache, today=None, people=None):
             if day < today:
                 line = (f"{rid}: the runoff of {runoff['date']} between "
                         f"{' and '.join(runoff.get('names') or runoff.get('ids') or ())}")
+                # The December round's winner the page's latest word names,
+                # whatever words the record's line uses on a later day (its
+                # ninth review: read on the held line alone, the clause went
+                # once a read was silent).
+                d = r.get("decided") if isinstance(r.get("decided"), dict) else {}
                 unchecked_at = (r.get("held") or "").find("not checked: the reader calls ")
-                if unchecked_at >= 0:
+                if d.get("result") == governor_results.CALLED and d.get("round") == "runoff":
+                    line += (f"; read but not checked: the page's latest word, the read of "
+                             f"{d.get('day')}, names {' and '.join(d.get('names') or ())} the "
+                             "December round's winner")
+                elif unchecked_at >= 0:
                     line += (f"; read but not checked: "
                              f"{r['held'][unchecked_at + len('not checked: '):]}")
                 past.append(line)
