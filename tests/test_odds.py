@@ -661,7 +661,9 @@ class TestOneTitleForAGovernorsRace(unittest.TestCase):
         # article's title another, whichever places that is true of today.
         from kyc import results, statewide_photos
         saved = dict(results.TITLE_NAMES)
+        saved_governor = dict(results.GOVERNOR_TITLE_NAMES)
         results.TITLE_NAMES.clear()
+        results.GOVERNOR_TITLE_NAMES.clear()
         results.TITLE_NAMES["GU"] = "Territory of Guam"
         try:
             want = "2026 Territory of Guam gubernatorial election"
@@ -677,6 +679,36 @@ class TestOneTitleForAGovernorsRace(unittest.TestCase):
         finally:
             results.TITLE_NAMES.clear()
             results.TITLE_NAMES.update(saved)
+            results.GOVERNOR_TITLE_NAMES.clear()
+            results.GOVERNOR_TITLE_NAMES.update(saved_governor)
+
+    def test_a_race_for_governor_titled_by_the_places_adjective_is_asked_for_so(self):
+        # Made here: Wikipedia titles Guam's races for governor "Guamanian"
+        # and moved the 2026 article so on 2026-11-29; the refresh of the day
+        # after failed on the test above, the photographs' reader having
+        # recorded where the old title's redirect ended. Both readers ask for
+        # the adjective's title; the place's House race and its other
+        # offices keep its name.
+        from kyc import results, statewide_photos
+        saved = dict(results.GOVERNOR_TITLE_NAMES)
+        results.GOVERNOR_TITLE_NAMES.clear()
+        results.GOVERNOR_TITLE_NAMES["GU"] = "Guamanian"
+        try:
+            want = "2026 Guamanian gubernatorial election"
+            self.assertEqual(odds.governor_page_title("GU"), want)
+            self.assertEqual(statewide_photos.race_titles("GU", "governor"), [want])
+            self.assertEqual(statewide_photos.race_titles("GU", "lt"),
+                             ["2026 Guamanian lieutenant gubernatorial election", want])
+            self.assertIn("2026 United States House of Representatives election in Guam",
+                          results.page_titles("GU", "H"))
+            for office in ("ag", "sos"):
+                self.assertFalse(any("Guamanian" in title
+                                     for title in statewide_photos.race_titles("GU", office)))
+            # A place with no entry is asked for by title_name's name.
+            self.assertEqual(odds.governor_page_title("TX"), "2026 Texas gubernatorial election")
+        finally:
+            results.GOVERNOR_TITLE_NAMES.clear()
+            results.GOVERNOR_TITLE_NAMES.update(saved)
 
     def test_the_article_the_photographs_read_is_the_one_the_polls_ask_for(self):
         # The real record: every governor's race whose article the
