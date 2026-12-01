@@ -233,7 +233,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3676 tests, no dependencies
+python -m unittest discover tests             # 3677 tests, no dependencies
 npm install && npm test                       # 5411 real-DOM checks (needs jsdom)
 ```
 
@@ -981,8 +981,15 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     the article has and `data/statewide_photos.json` records. The House
     races' titles take the same helper, and
     `TestOneTitleForAGovernorsRace` holds the two readers to each other and
-    to the article the photographs' reader read. Only the network reader
-    asks for a title, so no odds file changes with it (rule 41).
+    to the article the photographs' reader read. A race for governor's title
+    may give the place another form than its other articles do: Wikipedia
+    titles Guam's "Guamanian" and moved the 2026 article so on 2026-11-29,
+    and the refresh of the day after failed on that test, the photographs'
+    reader having recorded where the old title's redirect ended. Both
+    readers ask through one helper (`results.governor_title_name`,
+    `GOVERNOR_TITLE_NAMES`), and Guam's House race keeps "in Guam". Only
+    the network reader asks for a title, so no odds file changes with it
+    (rule 41).
 
 41. **A file that publishes on its own may change only itself.**
     `.github/workflows/odds.yml` commits to `main` every twelve hours

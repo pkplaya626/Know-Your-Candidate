@@ -396,13 +396,14 @@ def read_members(lists, snapshot, measure=None, pause=1.0):
 def race_titles(code, office):
     """The race's own article titles, built from the race (as
     ``results.page_titles`` builds a House race's), never from a person."""
-    from .results import title_name
+    from .results import governor_title_name, title_name
     place = title_name(code)             # the name a title gives the place: one helper (rule 12)
+    governor = governor_title_name(code)  # and the form a race for governor's title gives it
     if office == "governor":
-        return [f"2026 {place} gubernatorial election"]
+        return [f"2026 {governor} gubernatorial election"]
     if office == "lt":
-        return [f"2026 {place} lieutenant gubernatorial election",
-                f"2026 {place} gubernatorial election"]
+        return [f"2026 {governor} lieutenant gubernatorial election",
+                f"2026 {governor} gubernatorial election"]
     if office == "ag":
         return [f"2026 {place} Attorney General election", f"2026 {place} attorney general election"]
     return [f"2026 {place} Secretary of State election", f"2026 {place} secretary of state election"]
