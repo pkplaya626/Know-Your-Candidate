@@ -395,6 +395,154 @@ def attach_history(code, entry, raw, cache, photo_cache, problems, as_of=None, s
                             f"race's article now links {article}; not shown; run 'history'")
 
 
+def office_reports(record):
+    """The election offices' own results a call was checked against (rule
+    107): ``[{"office", "url"}]``, each office named as its report's source
+    opens - "Alaska Division of Elections", "Wyoming Secretary of State" -
+    the words before its first comma, and its address. The check's leads (a
+    compilation, a news report) are never named as a check (rule 50)."""
+    from .governor_results import OFFICE_REPORT
+
+    out = []
+    for report in ((record or {}).get("checked") or {}).get("against") or ():
+        if report.get("kind") != OFFICE_REPORT:
+            continue
+        office = str(report.get("source") or "").split(",")[0].strip()
+        if office and report.get("url"):
+            out.append({"office": office, "url": report["url"]})
+    return out
+
+
+def governor_result(code, item, cache, people):
+    """``(result, problems)``: what this site shows of *code*'s race for
+    governor (rule 107), from ``data/governor_results.json`` alone, or
+    ``(None, [])`` where the office is not on the ballot or its list was not
+    read. Each candidate row the result names gains ``result`` ("elected",
+    "defeated" or "runoff"), found by the list's own name for the id the
+    record used (``listNames``) - never by position, since a list's ids are
+    its order (rule 107) - and only where today's list gives that name to
+    that id and the page's list gives it once.
+
+    ``result`` is ``{"kind", "read", ...}``:
+
+    - "called": ``winner`` (the page's id), ``round`` ("general" or
+      "runoff", ``pair`` the runoff's two for a December round's winner);
+    - "runoff": ``pair``, the two in it, and ``day``, the runoff's;
+    - "none": a record that shows nothing - held, uncalled, set aside, or
+      naming someone the page's list does not give once (said to the
+      build);
+    - "unread": no record of the race.
+
+    A shown result carries its credit: ``source`` ("wikipedia", or "office"
+    where the Commission's own page decides it, ``url``), the day the read
+    that confirms it was made (``read``: the kept confirmation's, rule 8)
+    and the election offices' results it was checked against
+    (``checked``)."""
+    from . import election_law
+    from .governor_results import CALLED, RUNOFF
+
+    listed = (item or {}).get("candidates")
+    if not ((item or {}).get("up") and listed):
+        return None, []
+    rid = f"G-{code}-2026"
+    record = ((cache or {}).get("races") or {}).get(rid)
+    if not isinstance(record, dict):
+        return {"kind": "unread"}, []
+    out = {"kind": "none", "read": record.get("read")}
+    if record.get("result") not in (CALLED, RUNOFF) or not isinstance(record.get("status"), dict):
+        return out, []
+    rows = listed.get("candidates") or []
+    today = {p["id"]: p["name"] for p in (people or {}).get(rid) or ()}
+    names = record.get("listNames") or {}
+    found, problems = {}, []
+    for cid in record["status"]:
+        name = names.get(cid)
+        hits = [r for r in rows if r.get("name") == name]
+        if not name or today.get(cid) != name or len(hits) != 1:
+            problems.append(f"{code}: the governor's result names {name or cid} ({cid}), whom the "
+                            "page's list does not give once under that id; no result is shown")
+            continue
+        found[cid] = hits[0]
+    if problems:
+        return out, problems
+    by = record.get("office") or {}
+    call = record.get("call") or {}
+    if record["result"] == CALLED and call.get("id") not in found:
+        return out, [f"{code}: the governor's result calls {call.get('name') or 'nobody'}, whom "
+                     "its own status does not name; no result is shown"]
+    if by:
+        # The Northern Mariana Islands: the Commission's own page decides
+        # the race, never the article (rule 107, H2).
+        if not by.get("url"):
+            return out, [f"{code}: the Commission's read names no page; no result is shown"]
+        out.update(source="office", url=by["url"], by=by.get("by") or "")
+    else:
+        title = ((record.get("page") or {}).get("title") or "").strip()
+        if not title:
+            return {"kind": "none", "read": record.get("read")}, [
+                f"{code}: the governor's result names no article it was read from; not shown"]
+        import urllib.parse
+        out.update(source="wikipedia", url="https://en.wikipedia.org/wiki/"
+                   + urllib.parse.quote(title.replace(" ", "_")))
+    out["read"] = record.get("keptFrom") or record.get("read")
+    out["checked"] = office_reports(record)
+    if not out["checked"]:
+        return {"kind": "none", "read": record.get("read")}, [
+            f"{code}: the governor's result rests on no election office's own results; not shown"]
+    if record["result"] == CALLED:
+        out.update(kind="called", winner=found[call["id"]]["id"],
+                   round=call.get("round") or "general")
+        if out["round"] == "runoff":
+            out["pair"] = [r["id"] for cid, r in sorted(found.items())
+                           if cid in set(_pair_ids(record, today))]
+    else:
+        two = (record.get("runoff") or {}).get("ids") or []
+        out.update(kind="runoff", pair=[found[cid]["id"] for cid in two])
+    law = election_law.general_runoff(code, "G")
+    if law and (out["kind"] == "runoff" or out.get("round") == "runoff"):
+        out["day"] = law[0]
+    # Only a result shown marks the people it names.
+    for cid, status in record["status"].items():
+        found[cid]["result"] = status
+    return out, problems
+
+
+def other_office_results(payload, profiles):
+    """Each member of Congress on a list for governor - tied to the list's
+    row by bioguide id through an evidenced ``OTHER_OFFICE_NOMINEES`` entry
+    (the row's ``member``, rule 91), never by a name - whose race's result
+    as this site has checked it names them (rule 107): their profile's
+    ``otherOffice`` gains ``result``, the note's words once the result is in
+    (``governor_share.other_office_result``: "Elected Governor of Alabama",
+    "Lost the race for Governor of Alabama"), which ``KYC.otherOffice`` and
+    ``share.other_office`` say from the day after Election Day in place of
+    "this site does not show that race's result" (the critique's M7: the
+    overlay called Tuberville governor-elect while his own profile said the
+    site showed no result). Returns how many."""
+    from .governor_share import other_office_result
+
+    by_id = {p.get("id"): p for p in profiles}
+    count = 0
+    for code, entry in sorted(((payload or {}).get("states") or {}).items()):
+        item = ((entry.get("ballot2026") or {}).get("offices") or {}).get("governor") or {}
+        for row in ((item.get("candidates") or {}).get("candidates") or []):
+            profile = by_id.get(row.get("member"))
+            if not profile or not profile.get("otherOffice"):
+                continue
+            said = other_office_result(row, item, code)
+            if said:
+                profile["otherOffice"]["result"] = said
+                count += 1
+    return count
+
+
+def _pair_ids(record, today):
+    """The list's ids of the two a December round was between, by the names
+    the call gives them (``runoffNames``) on today's list."""
+    names = set((record.get("call") or {}).get("runoffNames") or ())
+    return [cid for cid, name in today.items() if name in names]
+
+
 def headshot(gov):
     """The NGA headshot the card shows, or ``""``: the file itself when it is
     within the caps every portrait is held to (``photos.too_heavy``), else
@@ -657,6 +805,12 @@ def build(root="."):
     except cycle.CycleError:
         record = False
     candidates_heavy = 0
+    # Who was elected governor, as the results this site reads have called
+    # it and its check confirms (rule 107): optional, a race it does not
+    # hold reads "unread" (rule 19).
+    from . import governor_results
+    gov_cache = governor_results.load_cache(root)
+    gov_people = governor_results.list_people(root)
     # The photographs a person chose that another route stands ahead of
     # (statewide_photos.attach): their entries stand for nothing.
     shadowed = []
@@ -772,6 +926,13 @@ def build(root="."):
         # governor's overlay and the candidates' (rule 91, rule 69).
         attach_history(code, entry, governors[code], history_cache, photo_cache, problems,
                        as_of, sitting, record)
+        # Who was elected governor, as far as this site has checked it
+        # (rule 107): from data/governor_results.json alone.
+        item = ((entry.get("ballot2026") or {}).get("offices") or {}).get("governor")
+        result, unfit = governor_result(code, item, gov_cache, gov_people)
+        problems.extend(unfit)
+        if result is not None:
+            item["result"] = result
         if code in STATES:
             entry.update(_legislature(code, legislators.get(code, []), ncsl["states"].get(code),
                                       entry["governor"]["partyKey"], problems,

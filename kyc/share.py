@@ -1123,6 +1123,10 @@ def other_office(person, post=False):
     other = (not person.get("isCandidate") and person.get("otherOffice")) or None
     if not other or not other.get("text"):
         return None
+    # The race's result as this site has checked it, where it names them
+    # (rule 107: stategov.other_office_results).
+    if post and (other.get("result") or {}).get("text"):
+        return other["result"]["text"]
     return ("Was the " if post else "") + other["text"]
 
 
@@ -1217,9 +1221,16 @@ def render_profile(person, host, by_id, races_by_id, post=False, alias=None):
         found = person["otherOffice"]
         # The day read in words, as KYC.otherOffice's hover says it.
         checked = found.get("checked") or ""
-        body.append(f'<p class="share-other">{_e(other)}. <span class="faint">Source: '
-                    f'<a href="{_e(found.get("source") or "")}">the election&#x27;s Wikipedia page</a>, '
-                    f"which marks the primary&#x27;s winner (read {_e(date_words(checked) or checked)}).</span></p>")
+        result = found.get("result") or {}
+        if post and result.get("text"):
+            # The race's result: its hover's words, which name and date what
+            # this site checked (rule 107).
+            body.append(f'<p class="share-other">{_e(other)}. '
+                        f'<span class="faint">{_e(result.get("title") or "")}</span></p>')
+        else:
+            body.append(f'<p class="share-other">{_e(other)}. <span class="faint">Source: '
+                        f'<a href="{_e(found.get("source") or "")}">the election&#x27;s Wikipedia page</a>, '
+                        f"which marks the primary&#x27;s winner (read {_e(date_words(checked) or checked)}).</span></p>")
     if seat_up(person):
         body.append(f'<p class="share-next">{_e(seat_up(person))}</p>')
     # Their other roles on this site, each linked to its share page (rule 105).

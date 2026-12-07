@@ -1318,9 +1318,11 @@
      * (rule 25). A holder the list names is already listed above, for the
      * office they hold. The name is the one the page shows; the list's own
      * form ("Lombardo, Joseph") still finds them. From the day after the
-     * election it is in the past tense, as the state page's block is: this
-     * site names no state winner, and a new governor's row beside "Was a
-     * candidate" is two true things, not one person counted twice. */
+     * election it is in the past tense, as the state page's block is, and a
+     * candidate for governor whom the race's result as this site has
+     * checked it names says it, in the card's words (KYC.stategov.resultWhat,
+     * rule 107); a new governor's row beside "Was a candidate" is two true
+     * things, not one person counted twice. */
     var past = KYC.electionStatus(2026).phase === "post-election";
     // The District's own record too: its attorney general's candidates on
     // the Board of Elections' list (ballot2026.DISTRICT), though it holds no
@@ -1338,9 +1340,11 @@
           if (c.holder && namedHolder(entry[pair[0]])) return;
           var what = (c.writeIn ? "write-in candidate for " : "candidate for ") + pair[1] + ", " +
             KYC.stateName(code);
+          var result = pair[0] === "governor" && KYC.stategov.resultWhat
+            ? KYC.stategov.resultWhat(c, code) : "";
           add({ name: c.name, alt: c.printed, state: code, kind: "candidate",
-                role: past ? "Was a " + what + ", on the Nov 3, 2026 ballot"
-                  : what.charAt(0).toUpperCase() + what.slice(1) + " (Nov 3, 2026 ballot)",
+                role: result || (past ? "Was a " + what + ", on the Nov 3, 2026 ballot"
+                  : what.charAt(0).toUpperCase() + what.slice(1) + " (Nov 3, 2026 ballot)"),
                 also: c.also, href: KYC.stateUrl(code) + "#state-government" });
         });
       });

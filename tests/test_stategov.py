@@ -790,5 +790,140 @@ class TestGovernorOverlayData(unittest.TestCase):
                          set())
 
 
+class TestGovernorResult(unittest.TestCase):
+    """Rule 107, phase 1b: the result a race for governor shows comes from
+    data/governor_results.json alone, joined to the page's list by the
+    list's own name for each id the record used - never by position, as a
+    list's ids are its order - and shown only where it rests on an election
+    office's own results; anything else shows nothing, and says so."""
+
+    PEOPLE = {"G-GA-2026": [{"id": "G-GA-2026:1", "name": "Keisha Lance Bottoms"},
+                            {"id": "G-GA-2026:2", "name": "Burt Jones"},
+                            {"id": "G-GA-2026:3", "name": "X Y"}]}
+
+    def item(self):
+        return {"up": True, "candidates": {"candidates": [
+            {"id": "gov-GA-burt-jones", "name": "Burt Jones", "party": "Republican"},
+            {"id": "gov-GA-keisha-lance-bottoms", "name": "Keisha Lance Bottoms", "party": "Democratic"},
+            {"id": "gov-GA-x-y", "name": "X Y", "writeIn": True}]}}
+
+    def called(self, **more):
+        record = {"result": "called", "read": "2026-12-07",
+                  "call": {"id": "G-GA-2026:1", "name": "Keisha Lance Bottoms", "route": "table",
+                           "round": "general"},
+                  "status": {"G-GA-2026:1": "elected", "G-GA-2026:2": "defeated"},
+                  "listNames": {"G-GA-2026:1": "Keisha Lance Bottoms", "G-GA-2026:2": "Burt Jones"},
+                  "page": {"title": "2026 Georgia gubernatorial election"},
+                  "checked": {"against": [
+                      {"kind": "compilation", "source": "MultiState, Governors: 2026 State Election "
+                       "Results, read 2026-11-29", "url": "https://www.multistate.us/x"},
+                      {"kind": "office", "source": "Georgia Secretary of State, election results, "
+                       "opened 2026-11-29 as this project", "url": "https://results.sos.ga.gov/x"}]}}
+        record.update(more)
+        return {"races": {"G-GA-2026": record}}
+
+    def statuses(self, item):
+        return {r["id"]: r.get("result") for r in item["candidates"]["candidates"]}
+
+    def test_a_checked_call_is_shown_and_marks_its_people(self):
+        item = self.item()
+        result, problems = stategov.governor_result("GA", item, self.called(), self.PEOPLE)
+        self.assertEqual(problems, [])
+        self.assertEqual(result["kind"], "called")
+        self.assertEqual(result["winner"], "gov-GA-keisha-lance-bottoms")
+        self.assertEqual(result["round"], "general")
+        self.assertEqual(result["source"], "wikipedia")
+        self.assertEqual(result["url"],
+                         "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election")
+        self.assertEqual(result["read"], "2026-12-07")
+        # The office's own results alone: the compilation is a lead (rule 50).
+        self.assertEqual(result["checked"], [{"office": "Georgia Secretary of State",
+                                              "url": "https://results.sos.ga.gov/x"}])
+        self.assertEqual(self.statuses(item), {"gov-GA-burt-jones": "defeated",
+                                               "gov-GA-keisha-lance-bottoms": "elected",
+                                               "gov-GA-x-y": None})
+
+    def test_a_kept_confirmation_is_dated_by_its_own_read(self):
+        result, _ = stategov.governor_result("GA", self.item(), self.called(keptFrom="2026-12-01"),
+                                             self.PEOPLE)
+        self.assertEqual(result["read"], "2026-12-01")
+
+    def test_a_held_or_missing_record_shows_nothing_and_marks_nobody(self):
+        item = self.item()
+        self.assertEqual(stategov.governor_result("GA", item, {"races": {}}, self.PEOPLE),
+                         ({"kind": "unread"}, []))
+        self.assertEqual(stategov.governor_result("GA", item, None, self.PEOPLE),
+                         ({"kind": "unread"}, []))
+        held = {"races": {"G-GA-2026": {"result": "held", "read": "2026-12-07",
+                                        "held": "not checked: ..."}}}
+        self.assertEqual(stategov.governor_result("GA", item, held, self.PEOPLE),
+                         ({"kind": "none", "read": "2026-12-07"}, []))
+        self.assertEqual(set(self.statuses(item).values()), {None})
+
+    def test_a_list_changed_since_the_read_shows_nothing(self):
+        # A list's ids are its order: the id the record used now names
+        # someone else, so nothing is shown and the build says so.
+        people = {"G-GA-2026": [{"id": "G-GA-2026:1", "name": "Jane Doe"},
+                                {"id": "G-GA-2026:2", "name": "Burt Jones"}]}
+        item = self.item()
+        result, problems = stategov.governor_result("GA", item, self.called(), people)
+        self.assertEqual(result["kind"], "none")
+        self.assertTrue(problems and "Keisha Lance Bottoms" in problems[0])
+        self.assertEqual(set(self.statuses(item).values()), {None})
+
+    def test_a_call_resting_on_no_office_results_shows_nothing(self):
+        record = self.called()
+        record["races"]["G-GA-2026"]["checked"]["against"] = \
+            record["races"]["G-GA-2026"]["checked"]["against"][:1]
+        item = self.item()
+        result, problems = stategov.governor_result("GA", item, record, self.PEOPLE)
+        self.assertEqual(result["kind"], "none")
+        self.assertTrue(problems)
+        self.assertEqual(set(self.statuses(item).values()), {None})
+
+    def test_the_commission_decides_its_own_race(self):
+        record = self.called(office={"url": "https://www.votecnmi.gov.mp/x",
+                                     "by": "Commonwealth Election Commission"})
+        result, _ = stategov.governor_result("GA", self.item(), record, self.PEOPLE)
+        self.assertEqual((result["source"], result["url"], result["by"]),
+                         ("office", "https://www.votecnmi.gov.mp/x", "Commonwealth Election Commission"))
+
+    def test_a_runoff_and_a_december_round(self):
+        runoff = {"races": {"G-GA-2026": {
+            "result": "runoff", "read": "2026-11-05", "runoff": {"ids": ["G-GA-2026:1", "G-GA-2026:2"]},
+            "status": {"G-GA-2026:1": "runoff", "G-GA-2026:2": "runoff"},
+            "listNames": {"G-GA-2026:1": "Keisha Lance Bottoms", "G-GA-2026:2": "Burt Jones"},
+            "page": {"title": "2026 Georgia gubernatorial election"},
+            "checked": self.called()["races"]["G-GA-2026"]["checked"]}}}
+        item = self.item()
+        result, _ = stategov.governor_result("GA", item, runoff, self.PEOPLE)
+        self.assertEqual(result["kind"], "runoff")
+        self.assertEqual(sorted(result["pair"]), ["gov-GA-burt-jones", "gov-GA-keisha-lance-bottoms"])
+        self.assertEqual(result["day"], "2026-12-01")
+        december = self.called(call={"id": "G-GA-2026:1", "name": "Keisha Lance Bottoms",
+                                     "route": "table", "round": "runoff",
+                                     "runoffNames": ["Keisha Lance Bottoms", "Burt Jones"]})
+        result, _ = stategov.governor_result("GA", self.item(), december, self.PEOPLE)
+        self.assertEqual((result["round"], result["day"]), ("runoff", "2026-12-01"))
+        self.assertEqual(sorted(result["pair"]), ["gov-GA-burt-jones", "gov-GA-keisha-lance-bottoms"])
+
+    def test_no_race_without_a_list_on_the_ballot(self):
+        self.assertEqual(stategov.governor_result("GA", {"up": False}, self.called(), self.PEOPLE),
+                         (None, []))
+        self.assertEqual(stategov.governor_result("GA", {"up": True}, self.called(), self.PEOPLE),
+                         (None, []))
+
+    def test_a_members_note_takes_the_result_by_their_id(self):
+        item = self.item()
+        item["candidates"]["candidates"][1]["member"] = "B000001"
+        item["result"] = stategov.governor_result("GA", item, self.called(), self.PEOPLE)[0]
+        payload = {"states": {"GA": {"ballot2026": {"offices": {"governor": item}}}}}
+        member = {"id": "B000001", "otherOffice": {"text": "Democratic nominee for Governor of Georgia"}}
+        other = {"id": "C000001", "otherOffice": {"text": "Republican nominee for Governor of Georgia"}}
+        self.assertEqual(stategov.other_office_results(payload, [member, other]), 1)
+        self.assertEqual(member["otherOffice"]["result"]["text"], "Elected Governor of Georgia")
+        self.assertNotIn("result", other["otherOffice"], "joined by id alone, never by a name")
+
+
 if __name__ == "__main__":
     unittest.main()

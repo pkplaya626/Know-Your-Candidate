@@ -990,7 +990,14 @@ class TestThePage(unittest.TestCase):
                                                        "id", "wikipedia", "politicalHistory",
                                                        "articleNone", "articleRead", "member",
                                                        # that member no longer seated
-                                                       "memberFormer"})
+                                                       "memberFormer",
+                                                       # where the race's result as this
+                                                       # site has checked it names them
+                                                       # (rule 107: governor only)
+                                                       "result"})
+                    if person.get("result"):
+                        self.assertEqual(key, "governor")
+                        self.assertIn(person["result"], ("elected", "defeated", "runoff"))
                     if key == "governor":
                         self.assertEqual(person["id"], statewide.candidate_id(code, person["name"]))
                     else:

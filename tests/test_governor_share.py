@@ -81,8 +81,20 @@ class TestWordsTable(unittest.TestCase):
                       "Not elected in 2026 Next election: October 2027", "Not elected in 2026"):
             self.assertIn(words, marks)
         statuses = {row[7]["status"] for row in rows}
+        # The race's result as this site has checked it names a candidate in
+        # the status table's own card words (KYC.raceStatus, rule 107), after
+        # the election alone.
+        results = {"Elected", "Re-elected", "Lost in November", "Lost re-election",
+                   "Won Dec 1 runoff", "Lost Dec 1 runoff", "In the runoff",
+                   "Awaiting the Dec 1 runoff result"}
         self.assertEqual(statuses - {""}, {"On the Nov 3, 2026 ballot", "Was on the Nov 3, 2026 ballot",
-                                           "Write-in candidate", "Was a write-in candidate"})
+                                           "Write-in candidate", "Was a write-in candidate"} | results)
+        self.assertFalse({row[7]["status"] for row in rows if not row[0]} & results)
+        self.assertFalse([row for row in rows if not row[0] and row[7]["statusTitle"]])
+        # A runoff is "In the runoff" until its day, then awaiting its result.
+        self.assertIn("In the runoff", {row[7]["status"] for row in rows if row[0] is True})
+        self.assertIn("Awaiting the Dec 1 runoff result",
+                      {row[7]["status"] for row in rows if row[0] == "2027-01-10"})
 
     def test_it_holds_a_term_with_its_provision_and_without_on_every_clock(self):
         # The render suite asks the page code every row, so the overlay's
@@ -183,38 +195,43 @@ class TestWords(unittest.TestCase):
         for bare in ({}, None, {"termSource": {"url": "https://law.example.gov/"}}):
             self.assertEqual(with_term_cite("4 years (if elected)", bare), "4 years (if elected)")
 
-    def test_after_election_day_the_past_tense_the_results_and_no_winner(self):
+    def test_after_election_day_the_past_tense_the_results_and_no_winner_unread(self):
+        # A race whose result this site holds no record of (rule 107):
+        # "not read", a claim about this site (rule 19), never a winner.
         words = governor_share.share_words(found("gov-GA-keisha-lance-bottoms"), True, SOURCES,
                                            "https://results.example.gov/")
         self.assertEqual(words["seeking"], "Ran for")
         self.assertEqual(words["status"], "Was on the Nov 3, 2026 ballot")
+        self.assertEqual(words["statusTitle"], "")
         self.assertEqual(words["term"], "Term 4 years")
-        self.assertEqual(words["past"], governor_share.PAST)
+        self.assertEqual(words["past"], "This site has not read this race’s result")
         self.assertEqual(words["results"], "https://results.example.gov/")
         gov = governor_share.share_words(found("gov-GA"), True, SOURCES, "https://results.example.gov/")
         self.assertEqual(gov["mark"], "This office was on the Nov 3, 2026 ballot")
-        self.assertEqual(gov["holder"], "", "after the election the office has a winner, unnamed here")
+        self.assertEqual(gov["holder"], "", "after the election the holder line is not said")
         page = governor_share.render_governor("gov-GA-keisha-lance-bottoms",
                                               found("gov-GA-keisha-lance-bottoms"), HOST, True, SOURCES,
                                               "https://results.example.gov/")
-        self.assertIn('names no winner: <a href="https://results.example.gov/"', page)
+        self.assertIn('This site has not read this race’s result. <a href="https://results.example.gov/"', page)
+        self.assertIn(">See the official results</a>.", page)
         self.assertIn("ran for governor of Georgia", page)
-        self.assertNotRegex(page.replace("names no winner", ""), r"(?i)\b(won|winner)\b")
+        self.assertNotRegex(page, r"(?i)\b(won|winner|elected)\b")
 
     def test_after_election_day_a_governors_description_says_no_winner_is_named(self):
         # The integration of PR #180 on results-day data: the governor's
         # unfurl read "This office was on the Nov 3, 2026 ballot." and
         # stopped, while the candidates' said this site names no winner.
+        unread = "This site has not read this race’s result"
         f = found("gov-GA")
         words = governor_share.share_words(f, True, SOURCES, "https://results.example.gov/")
         _, description = governor_share.describe(f, words)
-        self.assertIn("This office was on the Nov 3, 2026 ballot. " + governor_share.PAST, description)
+        self.assertIn("This office was on the Nov 3, 2026 ballot. " + unread, description)
         _, before = governor_share.describe(f, governor_share.share_words(f, False, SOURCES))
-        self.assertNotIn(governor_share.PAST, before)
+        self.assertNotIn(unread, before)
         data = payload(up=False)
         f = found("gov-GA", data)
         _, off = governor_share.describe(f, governor_share.share_words(f, True, SOURCES, "https://r.example.gov/"))
-        self.assertNotIn(governor_share.PAST, off, "an office not on the ballot has no result to point to")
+        self.assertNotIn(unread, off, "an office not on the ballot has no result to point to")
 
     def test_a_governor_not_on_this_ballot_says_when_next(self):
         data = payload(up=False)
@@ -382,6 +399,111 @@ class TestBuiltAndVerified(unittest.TestCase):
         self.write({})
         self.assertEqual(sorted(os.listdir(self.folder)), ["gov-GA.html", "x-someone.html"])
         self.assertEqual([p for p in self.check({}) if "o" + os.sep in p[0]], [])
+
+
+WIKI = "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election"
+CHECK = [{"office": "Georgia Secretary of State", "url": "https://results.example.gov/ga"}]
+
+
+def with_result(result, statuses):
+    """The payload with the race's result as stategov.governor_result
+    writes it: the race's record and each named row's status."""
+    data = payload()
+    item = data["states"]["GA"]["ballot2026"]["offices"]["governor"]
+    item["result"] = result
+    for row in item["candidates"]["candidates"]:
+        if row["id"] in statuses:
+            row["result"] = statuses[row["id"]]
+    return data
+
+
+class TestTheCheckedResult(unittest.TestCase):
+    """Rule 107, phase 1b: a race's result is said only as far as this site
+    has checked it - a call checked against the election office's own
+    results, credited to the page it was read on and the day, and to that
+    office - and only from the day after the election."""
+
+    CALLED = {"kind": "called", "winner": "gov-GA-keisha-lance-bottoms", "round": "general",
+              "source": "wikipedia", "url": WIKI, "read": "2026-12-07", "checked": CHECK}
+
+    def test_a_call_names_the_winner_with_what_was_checked(self):
+        data = with_result(self.CALLED, {"gov-GA-keisha-lance-bottoms": "elected"})
+        f = found("gov-GA-keisha-lance-bottoms", data)
+        words = governor_share.share_words(f, "2026-12-08", SOURCES, "https://results.example.gov/")
+        self.assertEqual(words["status"], "Elected")
+        self.assertEqual(words["past"], "Elected: Keisha Lance Bottoms (Democratic), as called on "
+                         "Wikipedia’s page for the race (read Dec. 7, 2026) and checked against the "
+                         "results published by the Georgia Secretary of State")
+        self.assertEqual(words["statusTitle"], "Elected Governor of Georgia on Nov 3, 2026, as called "
+                         "on Wikipedia’s page for the race (read Dec. 7, 2026) and checked against the "
+                         "results published by the Georgia Secretary of State.")
+        page = governor_share.render_governor("gov-GA-keisha-lance-bottoms", f, HOST, "2026-12-08",
+                                              SOURCES, "https://results.example.gov/")
+        self.assertIn(f'<a href="{WIKI}"', page)
+        self.assertIn('<a href="https://results.example.gov/ga"', page)
+        # The write-in has no status of their own: rule 77.
+        writein = governor_share.share_words(found("gov-GA-david-c-byrne", data), "2026-12-08", SOURCES)
+        self.assertEqual(writein["status"], "Was a write-in candidate")
+        self.assertEqual(writein["statusTitle"], "")
+        # Never before the election, whatever the data holds.
+        early = governor_share.share_words(f, False, SOURCES)
+        self.assertEqual((early["status"], early["statusTitle"], early["past"]),
+                         ("On the Nov 3, 2026 ballot", "", ""))
+
+    def test_the_sitting_governor_who_won_is_re_elected_and_one_who_lost_lost_re_election(self):
+        for status, label in (("elected", "Re-elected"), ("defeated", "Lost re-election")):
+            person = {"id": "gov-GA-brian-kemp", "name": "Brian Kemp", "party": "Republican",
+                      "holder": True, "result": status}
+            item = {"up": True, "result": dict(self.CALLED, winner=(
+                "gov-GA-brian-kemp" if status == "elected" else "gov-GA-keisha-lance-bottoms"))}
+            self.assertEqual(governor_share.badge_words(person, "2026-12-08", item), label)
+
+    def test_a_result_this_site_has_not_confirmed_names_nobody(self):
+        data = with_result({"kind": "none", "read": "2026-12-07"}, {})
+        f = found("gov-GA-keisha-lance-bottoms", data)
+        words = governor_share.share_words(f, "2026-12-08", SOURCES, "https://results.example.gov/")
+        self.assertEqual(words["status"], "Was on the Nov 3, 2026 ballot")
+        self.assertEqual(words["past"], "This site has not confirmed a result for this race (it last "
+                         "read the results on Dec. 7, 2026): it names a winner only once a call is "
+                         "checked against the election office’s own count")
+        # A row that somehow carries a status beside a race that shows none
+        # is never badged: the race's record decides (rule 107).
+        data = with_result({"kind": "none", "read": "2026-12-07"},
+                           {"gov-GA-keisha-lance-bottoms": "elected"})
+        words = governor_share.share_words(found("gov-GA-keisha-lance-bottoms", data), "2026-12-08",
+                                           SOURCES)
+        self.assertEqual(words["status"], "Was on the Nov 3, 2026 ballot")
+
+    def test_a_runoff_and_its_december_round(self):
+        runoff = {"kind": "runoff", "pair": ["gov-GA-keisha-lance-bottoms", "gov-GA-burt-jones"],
+                  "day": "2026-12-01", "source": "wikipedia", "url": WIKI, "read": "2026-11-20",
+                  "checked": CHECK}
+        person = {"id": "gov-GA-burt-jones", "name": "Burt Jones", "party": "Republican",
+                  "result": "runoff"}
+        item = {"up": True, "result": runoff, "candidates": {"candidates": [person]}}
+        self.assertEqual(governor_share.badge_words(person, "2026-11-20", item), "In the runoff")
+        self.assertEqual(governor_share.badge_words(person, "2026-12-02", item),
+                         "Awaiting the Dec 1 runoff result")
+        decided = dict(self.CALLED, winner="gov-GA-burt-jones", round="runoff", day="2026-12-01",
+                       pair=["gov-GA-keisha-lance-bottoms", "gov-GA-burt-jones"])
+        item = {"up": True, "result": decided}
+        self.assertEqual(governor_share.badge_words(dict(person, result="elected"), "2026-12-08", item),
+                         "Won Dec 1 runoff")
+        lost = {"id": "gov-GA-keisha-lance-bottoms", "result": "defeated"}
+        self.assertEqual(governor_share.badge_words(lost, "2026-12-08", item), "Lost Dec 1 runoff")
+        other = {"id": "gov-GA-someone-else", "result": "defeated"}
+        self.assertEqual(governor_share.badge_words(other, "2026-12-08", item), "Lost in November")
+
+    def test_a_members_note_says_the_result(self):
+        data = with_result(self.CALLED, {"gov-GA-keisha-lance-bottoms": "elected"})
+        item = data["states"]["GA"]["ballot2026"]["offices"]["governor"]
+        row = item["candidates"]["candidates"][0]
+        said = governor_share.other_office_result(row, item, "GA")
+        self.assertEqual(said["text"], "Elected Governor of Georgia")
+        self.assertTrue(said["title"].startswith("Elected Governor of Georgia on Nov 3, 2026, as called "
+                                                 "on Wikipedia’s page for the race"))
+        self.assertIsNone(governor_share.other_office_result(
+            row, dict(item, result={"kind": "none", "read": "2026-12-07"}), "GA"))
 
 
 if __name__ == "__main__":

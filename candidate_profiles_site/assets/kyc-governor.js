@@ -215,7 +215,7 @@
       ? photo.img.replace('class="gov-portrait"', 'class="gov-portrait race-mate-thumb"')
         .replace('width="72" height="72"', 'width="36" height="36"')
       : '<span class="thumb-monogram" aria-hidden="true"></span>';
-    var status = statusBadge(person);
+    var status = statusBadge(person, code);
     return '<button type="button" class="race-mate" data-governor="' + KYC.escapeAttr(person.id || "") + '"' +
       (person.id ? "" : " disabled") + ">" + thumb +
       '<span class="race-mate-body"><span class="race-mate-name">' + KYC.escapeHtml(person.name) +
@@ -228,10 +228,10 @@
   }
 
   /** The badge in the cards' words: on the list for the November 3 ballot,
-   *  or a write-in; after Election Day in the past tense, and never a
-   *  winner (rule 91). */
-  function statusBadge(person) {
-    return sg().candidateBadge(person);
+   *  or a write-in; after Election Day in the past tense, and the race's
+   *  result where this site has checked it (rule 107). */
+  function statusBadge(person, code) {
+    return sg().candidateBadge(person, code);
   }
 
   /** The race panel: the other candidates as rows, write-ins apart, the
@@ -430,10 +430,6 @@
     return d.textContent.replace(/\s+/g, " ").trim();
   }
 
-  // Never "the state’s": a territory is never a state (rule 75); and never
-  // "these", which named no results before it in an unfurl or on Guam's
-  // page (the review of PR #229).
-  var PAST = "This site does not read the election’s results and names no winner";
   var RECORD = { holder: "The sitting governor: see their record ›",
                  member: "A member of Congress: see their profile ›",
                  // stategov's memberFormer: the membership snapshot no longer seats them.
@@ -447,8 +443,9 @@
    *  every case of tests/fixtures/governor_share_words.json of this code on
    *  both clocks (rule 96). The ballot mark and the holder line are the
    *  cards' own (officeMark, openSeat, rule 79), read here as text; after
-   *  Election Day the past tense and the state's results, naming no winner
-   *  (rule 91). */
+   *  Election Day the past tense, the race's result as this site has
+   *  checked it (KYC.stategov.resultSentence, rule 107) and the state's
+   *  results. */
   function shareWords(found) {
     var code = found.code;
     var p = found.person;
@@ -456,11 +453,11 @@
     var b = sg().ballotOf(code);
     var item = b && b.offices.governor;
     var out = { kind: "", office: "", seeking: "", party: "", since: "", pastTerm: "", mark: "", holder: "",
-                status: "", printed: "", ballotName: "", surnameOnly: "", runningMate: "", term: "",
-                record: "", past: "", results: "", source: "" };
+                status: "", statusTitle: "", printed: "", ballotName: "", surnameOnly: "", runningMate: "",
+                term: "", record: "", past: "", results: "", source: "" };
     if (past && item && item.up) {
       var voting = (KYC.meta && KYC.meta().voting) || {};
-      out.past = PAST;
+      out.past = sg().resultSentence(code, false);
       out.results = (voting[code] || {}).results || "";
     }
     out.party = p.party || "";
@@ -484,7 +481,10 @@
     out.kind = "Governor (Candidate)";
     out.seeking = past ? "Ran for" : "Running for";
     out.office = "Governor • " + code;
-    out.status = textOf(statusBadge(p));
+    out.status = textOf(statusBadge(p, code));
+    // The badge's hover where the race's result names them (rule 107).
+    var spec = sg().resultBadgeSpec(p, code);
+    out.statusTitle = spec ? spec.title : "";
     out.printed = p.printed ? "The list prints: " + p.printed : "";
     out.ballotName = p.ballotName ? "Printed on the ballot as “" + p.ballotName + "”" : "";
     out.surnameOnly = p.surnameOnly ? "The list gives a surname only." : "";
@@ -498,12 +498,13 @@
     return out;
   }
 
-  /** After Election Day, under an office that was on the ballot: this site
-   *  names no winner, and the state's own results are linked (rule 91). */
-  function pastLine(words) {
+  /** After Election Day, under an office that was on the ballot: the
+   *  race's result as this site has checked it, its sources linked, and the
+   *  state's own results (KYC.stategov.resultLine, rule 107): the words of
+   *  *words*.past, which the share page writes. */
+  function pastLine(words, code) {
     if (!words.past) return "";
-    return ' <span class="faint gov-past">' + KYC.escapeHtml(words.past) +
-      (words.results ? ": " + outLink(words.results, "the official results") : "") + ".</span>";
+    return ' <span class="faint gov-past">' + sg().resultLine(code) + "</span>";
   }
 
   /* ---------------------------------------------------------------- render */
@@ -569,7 +570,7 @@
     // election, the state's results, naming no winner (rule 91).
     status.innerHTML = '<span class="gov-office">' + sg().officeMark(code, "governor") + "</span>" +
       sg().openSeat(code, "governor").replace(/^<p class="/, '<span class="').replace(/<\/p>$/, "</span>") +
-      pastLine(words);
+      pastLine(words, code);
     status.hidden = !status.textContent.trim();
     el("governorModalBody").innerHTML =
       '<div class="modal-column">' + racePanel(code, gov.id) + "</div>" +
@@ -600,10 +601,10 @@
       " <strong>" + KYC.escapeHtml(words.office) + "</strong> " + stateLink(code, "governor-race") + "</span>" +
       termLine(words, termOf(code));
     var status = el("governorModalStatus");
-    status.innerHTML = statusBadge(person) +
+    status.innerHTML = statusBadge(person, code) +
       (words.ballotName ? ' <span class="faint">' + KYC.escapeHtml(words.ballotName) + "</span>" : "") +
       (words.surnameOnly ? ' <span class="faint">' + KYC.escapeHtml(words.surnameOnly) + "</span>" : "") +
-      pastLine(words);
+      pastLine(words, code);
     status.hidden = false;
     el("governorModalBody").innerHTML =
       '<div class="modal-column">' + racePanel(code, person.id) + "</div>" +

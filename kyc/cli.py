@@ -861,8 +861,13 @@ def _identity(root, profiles, race_list, summary, state_gov, fed, courts, depart
     governments, the federal payload and its courts' files, and the
     legislatures - before any of them is written or checked."""
     from . import departed as departed_mod, history as history_mod, identity
-    from . import judge_links as judge_links_mod, statelegs
+    from . import judge_links as judge_links_mod, statelegs, stategov
 
+    # A member of Congress who ran for governor: their note says the race's
+    # result as this site has checked it (rule 107), as the race's card does
+    # - here, where the build and verify both pass, or the two disagree.
+    if state_gov:
+        stategov.other_office_results(state_gov, profiles)
     history = history_mod.load_cache(root)
     links = identity.build(profiles, race_list, summary, stategov=state_gov, federal=fed,
                            courts=courts, history=history,

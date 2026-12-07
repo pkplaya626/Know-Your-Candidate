@@ -1367,8 +1367,9 @@
 
   /** The line under a state's heading: when the election is, or, from the
    *  day after it, that it has been held, with the results this site has
-   *  for Congress and the state's own for the rest (it reads no state
-   *  results and names no state winner). */
+   *  for Congress, the governor's as far as it has checked them (rule 107,
+   *  said under the office), and the state's own for the rest: it reads no
+   *  other state or local result and names no winner of them. */
   function whenLine(code) {
     var none = noElection(code);
     if (none) return '<p class="ballot-when">' + esc(none.t) + ".</p>";
@@ -1381,7 +1382,10 @@
     return '<p class="ballot-when ballot-after">The ' + esc(KYC.dateWords(
       KYC.electionStatus(cycleYear()).iso)) + " election has been held. The races for Congress " +
       "show the results this site last read" + (asOf ? ", on " + esc(KYC.dateWords(asOf)) : "") +
-      ". This site does not read state or local results and names no winner for them" +
+      (KYC.stategov && KYC.stategov.governorUp(code)
+        ? ", and the race for governor says how far this site has checked its result. This " +
+          "site does not read the other state or local results and names no winner for them"
+        : ". This site does not read state or local results and names no winner for them") +
       (results ? ": " + results : "") + ".</p>";
   }
 
