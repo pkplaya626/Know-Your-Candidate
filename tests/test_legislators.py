@@ -1289,15 +1289,22 @@ class TestAgainstTheRealSnapshot(unittest.TestCase):
         senators = [p for p in profiles if seated(p) and "Senate" in p["chamber"]]
         self.assertTrue(all(p["senateClass"] in (1, 2, 3) for p in senators))
         # The 2026 ballot by this route is the seatUp2026 set, except a
-        # record incumbent re-seated since Election Day (a special
-        # election's winner), whose next election is their new term's.
+        # senator seated since Election Day, whose next election is their
+        # new term's: 2028 for a special election's winner seated to 2029,
+        # and 2026 - the election just held - for one seated for the rest of
+        # a term ending with the cycle's Congress (Kevin Hern, sworn in on
+        # 2026-11-30, whose seatUp2026 is the House seat he held).
         from kyc import cycle
         election = cycle.general_election_day(cycle.CYCLE).isoformat()
         people = legislators.by_bioguide(self.snapshot)
         reseated = {p["id"] for p in senators
                     if (people.get(p["id"]) or {}).get("termStart", "") > election}
-        self.assertEqual({p["id"] for p in senators if p["nextElection"] == 2026},
+        self.assertEqual({p["id"] for p in senators if p["nextElection"] == 2026} - reseated,
                          {p["id"] for p in senators if p["seatUp2026"]} - reseated)
+        for p in senators:
+            if p["id"] in reseated:
+                self.assertEqual(p["nextElection"], legislators.next_election(people[p["id"]]),
+                                 p["name"])
         # Every special is a seat whose class is not the 2026 class.
         for p in senators:
             if p["senateSpecial"]:

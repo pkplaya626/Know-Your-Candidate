@@ -535,9 +535,12 @@ def _contest_round(kind, day):
 def _moved_holder(won, renumbered, labelled, sits):
     """A race's record holder whose run went elsewhere, and the race, in the
     shape both sides read: the render suite builds the same from a "moved"
-    row. *won*: seated since for the seat they won (``raceRole``); *labelled*:
-    their profile still holds the run (``contestLabel``); *sits*: they sit in
-    this race's seat (else they have left it, or sit for the one they won)."""
+    row. *won*: seated since for the seat they won (1, ``raceRole``
+    "winner"), or seated there for the rest of the old term and elected in
+    it by the results (2, ``raceRole`` "successor": :func:`won_elsewhere`);
+    *labelled*: their profile still holds the run (``contestLabel``);
+    *sits*: they sit in this race's seat (else they have left it, or sit
+    for the one they won)."""
     other = "H-AL-01-2026" if renumbered else "S-AL-2026"
     from .races import seat_label
 
@@ -546,7 +549,7 @@ def _moved_holder(won, renumbered, labelled, sits):
             "raceId": other if won else "H-AL-02-2026", "raceStatusRace": other,
             "raceStatus": "elected" if won else "defeated"}
     if won:
-        item["raceRole"] = "winner"
+        item["raceRole"] = "winner" if won == 1 else "successor"
     if labelled:
         item["contestLabel"] = seat_label(other)
         item["contestRaceId"] = other
@@ -648,12 +651,13 @@ def status_table():
                         contest.append([status, renumbered, post, decided, unconfirmed,
                                         contest_clause(item, {}, {}, _TABLE_AFTER if post else False)])
     moved = []
-    for won in (0, 1):
+    for won in (0, 1, 2):
         for renumbered in (0, 1):
             for labelled in (0, 1):
                 for post in (0, 1):
                     for sits in (0, 1):
-                        # Seated since for the seat they won: their profile
+                        # Seated since for the seat they won, for its new
+                        # term or the rest of the old one: their profile
                         # holds no other run, and they sit for that seat.
                         if won and (labelled or sits):
                             continue
@@ -1131,8 +1135,10 @@ def seat_up(person):
     newcomer read "Seat up in 2028" and a re-elected holder on the same
     term read nothing. A term begun after Election Day that ends with the
     cycle's Congress (a winner seated in December for the rest of the old
-    term) is up in the election just held and says nothing, as before: "Seat
-    up in 2026" would have stood past that day (the review of PR #229).
+    term) is up in the election just held and says nothing, whatever
+    ``seatUp2026`` says: "Seat up in 2026" would have stood past that day
+    (the review of PR #229), and stood under Mark Tedford, seated in OK-1 on
+    2026-11-30, who held no seat on the ballot (``seatUp2026`` false).
     KYC.seatUpYear says the same."""
     from . import cycle
     from .record import seated
@@ -1143,7 +1149,9 @@ def seat_up(person):
         later = int(person["electionYear"]) > cycle.CYCLE
     except (TypeError, ValueError):
         later = False
-    if not person.get("seatUp2026") or (new_term(person) and later):
+    if new_term(person):
+        return f"Seat up in {person['electionYear']}" if later else None
+    if not person.get("seatUp2026"):
         return f"Seat up in {person['electionYear']}"
     return None
 
@@ -1295,18 +1303,33 @@ def seat_words(rid):
     return seat[len("House "):] if seat.startswith("House ") else seat
 
 
+def won_elsewhere(race, person):
+    """``KYC.wonElsewhere``: *race*'s holder won the race of the seat they
+    sit in now, another race - seated since for the term it decided
+    (``raceRole`` "winner"), or elected in it by the results (their own
+    ``raceStatus``) while seated there for the rest of the old term. Kevin
+    Hern won Oklahoma's Senate special election and its regular one and was
+    sworn in on 2026-11-30, a successor by the record, and OK-1, which he
+    held, said he "ran for" the U.S. Senate in Oklahoma."""
+    rid = person.get("raceId")
+    if not rid or rid == (race or {}).get("id"):
+        return False
+    return person.get("raceRole") == "winner" or (
+        person.get("raceStatus") == "elected" and person.get("raceStatusRace") == rid)
+
+
 def moved_clause(race, person, by_id, races_by_id=None, post=False):
     """``KYC.movedLine``'s clause for a holder :func:`moved_from` names: their
     own :func:`contest_clause` where their profile still holds the run, else
     the record's words - "was re-elected in CA-40 under the state's new
-    district map", "won the race for the U.S. Senate in Kentucky" - or "ran
-    for" the race their result is for."""
+    district map", "won the race for the U.S. Senate in Kentucky" for one who
+    won the seat they sit in (:func:`won_elsewhere`) - or "ran for" the race
+    their result is for."""
     from .races import seat_label
 
     if person.get("contestLabel") and not person.get("isCandidate"):
         return contest_clause(person, by_id, races_by_id, post)
-    won = (person.get("raceRole") == "winner" and bool(person.get("raceId"))
-           and person["raceId"] != race["id"])
+    won = won_elsewhere(race, person)
     rid = person["raceId"] if won else (person.get("contestRaceId") or person.get("raceStatusRace"))
     seat = seat_words(rid)
     words = seat_in_words(seat_label(rid))

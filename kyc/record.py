@@ -277,11 +277,20 @@ def drift(record, live, snapshot):
     return out
 
 
-def seated_winner(profile):
-    """A member seated since Election Day for a race of the cycle they won
-    in a seat they did not hold (``raceRole`` "winner"): a newcomer, or a
-    House member now a senator."""
-    return seated(profile) and profile.get("raceRole") == "winner"
+def seated_since_election(profile):
+    """A member seated since Election Day in the seat of a race of the cycle
+    they ran in, a seat they did not hold: its winner, seated for the term
+    it decided (``raceRole`` "winner": a newcomer, or a House member now a
+    senator), or a successor seated for the rest of the old term whose own
+    filing is in it (``raceRole`` "successor" with a ``raceId``). What was
+    read under the filing folded into their profile while they ran is
+    theirs: Kevin Hern, sworn in to Oklahoma's Senate seat on 2026-11-30
+    after winning its special election and its regular one, and Mark
+    Tedford, seated in OK-1 the same day, were successors, and read as
+    winners alone Tedford's profile said "Raised No data" over a campaign
+    that had spent $2.3 million."""
+    return seated(profile) and (profile.get("raceRole") == "winner" or (
+        profile.get("raceRole") == "successor" and bool(profile.get("raceId"))))
 
 
 def filing_ids(profile):

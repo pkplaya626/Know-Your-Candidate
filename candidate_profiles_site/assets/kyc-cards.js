@@ -632,8 +632,11 @@
     // A mid-decade map keeps every district number, so a seat nobody
     // holds is vacant, not new: FL-20 and TX-23 read "newly drawn".
     return !holder ? (named ? named + " no longer holds the seat." : noMember()) :
-      // Seated since in the seat they won elsewhere (kyc/record.py).
-      holder.raceRole === "winner" && holder.raceId !== race.id
+      // Seated since in the seat they won elsewhere (KYC.wonElsewhere): its
+      // winner, or Kevin Hern, seated in the Senate on 2026-11-30 for the
+      // rest of the old term and elected for the new one, whom OK-1's hover
+      // called "not seeking re-election".
+      KYC.wonElsewhere(race, holder)
         ? holder.name + " won the race for " + KYC.seatInWords(holder.officeLabel) + "." :
       // Their other run, in the one set of words (KYC.contestLine).
       holder.contestLabel ? holder.name + " " + heldByWhat(holder, race) + "." :

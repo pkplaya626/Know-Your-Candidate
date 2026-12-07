@@ -5582,7 +5582,11 @@
 [1,0,0,0,0,"A Member, who held this seat, won the race for the U.S. Senate in Alabama."],
 [1,0,0,1,0,"A Member, who held this seat, won the race for the U.S. Senate in Alabama."],
 [1,1,0,0,0,"A Member, who held this seat, was re-elected in AL-1 under the state’s new district map."],
-[1,1,0,1,0,"A Member, who held this seat, was re-elected in AL-1 under the state’s new district map."]
+[1,1,0,1,0,"A Member, who held this seat, was re-elected in AL-1 under the state’s new district map."],
+[2,0,0,0,0,"A Member, who held this seat, won the race for the U.S. Senate in Alabama."],
+[2,0,0,1,0,"A Member, who held this seat, won the race for the U.S. Senate in Alabama."],
+[2,1,0,0,0,"A Member, who held this seat, was re-elected in AL-1 under the state’s new district map."],
+[2,1,0,1,0,"A Member, who held this seat, was re-elected in AL-1 under the state’s new district map."]
 ],
 "filers": [
 [{"maybeNamed":["A Similar Name"]},"Result not matched",null],

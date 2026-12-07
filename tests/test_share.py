@@ -626,6 +626,24 @@ class TestSharePages(unittest.TestCase):
         self.assertNotIn('data-id="B001282"', page)
         self.assertNotIn("Andy Barr (Republican): Elected", description)
 
+    def test_one_seated_early_in_the_seat_they_won_is_said_to_have_won_it(self):
+        # Kevin Hern won Oklahoma's Senate special election and its regular
+        # one and was sworn in on 2026-11-30 for the rest of the old term
+        # (raceRole "successor"): OK-1, which he held, said he "ran for" the
+        # U.S. Senate in Oklahoma, the result he won left out.
+        hern = person(id="H001082", name="Kevin Hern", state="OK", raceId="S-OK-2026",
+                      raceRole="successor", heldRaceId="H-OK-01-2026", officeLabel="Senate • OK",
+                      chamber="Senate", raceStatus="elected", raceStatusRace="S-OK-2026")
+        r, by_id, page, description = self._seat_left(dict(hern, id="H001082"))
+        self.assertTrue(share.won_elsewhere(r, hern))
+        self.assertIn("Kevin Hern, who held this seat, won the race for the U.S. Senate in "
+                      "Oklahoma.", description)
+        self.assertNotIn("ran for", page + description)
+        # Seated there and beaten, or never elected in it: no win is said.
+        for status in ("defeated", "nominee"):
+            self.assertFalse(share.won_elsewhere(r, dict(hern, raceStatus=status)), status)
+        self.assertFalse(share.won_elsewhere(r, dict(hern, raceStatusRace="H-OK-01-2026")))
+
     def test_a_member_reelected_under_a_new_number_is_said_so_on_the_seat_they_left(self):
         calvert = person(id="C000059", name="Ken Calvert", state="CA", raceId="H-CA-40-2026",
                          raceRole="winner", renumbered=True, officeLabel="House • CA-40",

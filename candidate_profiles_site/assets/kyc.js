@@ -425,6 +425,21 @@
     return !!item && !item.isCandidate && !item.formerMember;
   }
 
+  /** Seated since Election Day in the seat of a race of the cycle they ran
+   *  in, a seat they did not hold: its winner, seated for the term it
+   *  decided (`raceRole` "winner"), or a successor seated for the rest of
+   *  the old term whose own filing is in it (`raceRole` "successor" with a
+   *  `raceId`, rule 67). Kevin Hern, who won Oklahoma's Senate special
+   *  election and its regular one, was sworn in on 2026-11-30, and Mark
+   *  Tedford took OK-1 the same day: read as winners alone, the grid's
+   *  Senate chip and the Senate view left Hern out of the race he won, and
+   *  "Not seeking re-election" listed him for the seat he had run for.
+   *  kyc/record.py's seated_since_election says the same. */
+  function seatedSince(item) {
+    return seated(item) && (item.raceRole === "winner" ||
+      (item.raceRole === "successor" && !!item.raceId));
+  }
+
   /** "Left office Dec. 8, 2026" for a former member, else "": the day in
    *  words (dateWords), as the officials' dialog says theirs ("Left office
    *  Feb. 13, 2025"). It read "Left office 2026-12-08" on a former member's
@@ -1043,14 +1058,18 @@
    *  newcomer read "Seat up in 2028" and a re-elected holder on the same
    *  term read nothing. A term begun after Election Day that ends with the
    *  cycle's Congress (a winner seated in December for the rest of the
-   *  old term) is up in the election just held, so it says nothing, as
-   *  before: "Seat up in 2026" would have stood past that day (the review
-   *  of PR #229). kyc/share.py's seat_up says the same. */
+   *  old term) is up in the election just held, so it says nothing,
+   *  whatever `seatUp2026` says: "Seat up in 2026" would have stood past
+   *  that day (the review of PR #229), and stood under Mark Tedford, seated
+   *  in OK-1 on 2026-11-30, who held no seat on the ballot. kyc/share.py's
+   *  seat_up says the same. */
   function seatUpYear(item) {
     if (!item || !seated(item) || !item.electionYear) return "";
     var cycle = (meta().election || {}).year || 2026;
-    var next = !!newTerm(item) && Number(item.electionYear) > Number(cycle);
-    return !item.seatUp2026 || next ? String(item.electionYear) : "";
+    if (newTerm(item)) {
+      return Number(item.electionYear) > Number(cycle) ? String(item.electionYear) : "";
+    }
+    return item.seatUp2026 ? "" : String(item.electionYear);
   }
 
   /** Who Congress's record seats in *race*'s seat for the term it decided
@@ -1471,6 +1490,22 @@
     return houseSeatWords(parts[1]);
   }
 
+  /** Whether *race*'s holder won the race of the seat they sit in now,
+   *  another race: seated since for the term it decided (`raceRole`
+   *  "winner"), or elected in it by the results (their own `raceStatus`)
+   *  while seated there for the rest of the old term. Kevin Hern, who won
+   *  Oklahoma's Senate special election and its regular one, was sworn in
+   *  on 2026-11-30, a successor by the record, and OK-1, which he held,
+   *  said he "ran for" the U.S. Senate in Oklahoma, and its open seat's
+   *  hover that he was "not seeking re-election". kyc/share.py's
+   *  won_elsewhere says the same. */
+  function wonElsewhere(race, item) {
+    var rid = item && item.raceId;
+    if (!rid || rid === (race || {}).id) return false;
+    return item.raceRole === "winner" ||
+      (item.raceStatus === "elected" && item.raceStatusRace === rid);
+  }
+
   /** Whether a race's record holder's 2026 run was another race: the race
    *  they won and sit for now (`raceRole` "winner", `raceId`), or the race
    *  they ran in (`contestRaceId`, else the race their result is for,
@@ -1505,8 +1540,8 @@
   /** A moved holder's run (movedFrom), in contestLine's shape: their own
    *  contestLine where their profile still holds the run, else the record's
    *  words - "was re-elected in CA-40 under the state's new district map",
-   *  "won the race for the U.S. Senate in Kentucky" for a member seated for
-   *  the seat they won,
+   *  "won the race for the U.S. Senate in Kentucky" for a member who won
+   *  the seat they sit in (wonElsewhere), else
    *  "ran for" the race their result is for. kyc/share.py moved_clause says
    *  the same clause, and tests/fixtures/share_status_words.json ("moved")
    *  holds both to it. */
@@ -1514,7 +1549,7 @@
     var line = contestLine(item, opts);
     if (line) return line;
     opts = opts || {};
-    var won = item.raceRole === "winner" && !!item.raceId && item.raceId !== (race || {}).id;
+    var won = wonElsewhere(race, item);
     var rid = won ? item.raceId : (item.contestRaceId || item.raceStatusRace);
     var seat = seatWords(rid);
     // In a sentence, the seat in words (seatInWords); the badge keeps its label.
@@ -5006,6 +5041,7 @@
     heldSeatInWords: heldSeatInWords,
     resultsReadOn: resultsReadOn,
     movedFrom: movedFrom,
+    wonElsewhere: wonElsewhere,
     sitsIn: sitsIn,
     cycleYears: cycleYears,
     seatedTerm: function (item) {
@@ -5025,6 +5061,7 @@
     RACE_ORDER_HELD: RACE_ORDER_HELD,
     raceOrderNote: raceOrderNote,
     seated: seated,
+    seatedSince: seatedSince,
     formerText: formerText,
     ordinal: ordinal,
     ballotSource: ballotSource,

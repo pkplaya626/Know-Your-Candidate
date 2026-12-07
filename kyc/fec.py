@@ -715,14 +715,14 @@ def apply_cache(profiles, cache):
     """Overlay FEC figures onto profiles, replacing roster estimates."""
     from .normalize import NO_FILING, NOT_READ_NEW_TERM, STATUS_LABELS, UNKNOWN
 
-    from .record import seated_winner
+    from .record import seated_since_election
 
     applied = checked = 0
     by_id = totals_by_candidate_id(cache)
     for profile in profiles:
         record = cache.get(profile_key(profile)) or {}
         own_id = False
-        if record.get("receipts") is None and seated_winner(profile):
+        if record.get("receipts") is None and seated_since_election(profile):
             # A winner Congress seats is a member, keyed by name, state and
             # chamber, which the finance step has not read yet: the 2026
             # campaign's own totals, read under any of their FEC ids (rule

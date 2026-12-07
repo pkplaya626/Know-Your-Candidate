@@ -114,7 +114,7 @@ def build(profiles, races=None, committees=None, results=None, snapshot=None, ro
     The balance counts who sits now (``record.seated``); the seats up and
     who defends them count the record's incumbents, a former member among
     them, so a seat whose holder has left is still one of the 35."""
-    from .record import seated
+    from .record import seated, seated_since_election
 
     members = [p for p in profiles if seated(p)]
 
@@ -163,10 +163,13 @@ def build(profiles, races=None, committees=None, results=None, snapshot=None, ro
             "senateDefending": _split(senate_up),
             "houseSeatsUp": HOUSE_SEATS,
             # The grid's "Not seeking re-election" filter, counted alike: a
-            # member running again under a new district number is seeking it.
+            # member running again under a new district number is seeking it,
+            # and one seated since Election Day in the seat of a race they ran
+            # in is not leaving it (Kevin Hern, sworn in on 2026-11-30).
             "notSeeking": sum(
                 1 for p in holders
                 if not p.get("seekingReelection2026") and not p.get("renumbered")
+                and not seated_since_election(p)
             ),
             "challengers": sum(1 for p in profiles if p.get("isCandidate")),
             "filedCandidates": sum(
@@ -239,7 +242,11 @@ def build(profiles, races=None, committees=None, results=None, snapshot=None, ro
         # a special election's winner seated in December (raceRole "winner")
         # is under Sitting members, and the chip's note summed one short of
         # the sidebar (the review of PR #227). Outside the record phase only
-        # such a winner: a member running elsewhere is in a race's people too.
+        # such a member: a member running elsewhere is in a race's people too.
+        # So is one seated since for the rest of the old term in the seat of
+        # a race they ran in (record.seated_since_election): Kevin Hern and
+        # Mark Tedford, sworn in on 2026-11-30, left the Challengers chip for
+        # Sitting members and the note counted neither.
         from .results import on_ballot
 
         record_phase = summary["election"]["phase"] == "record"
@@ -255,7 +262,7 @@ def build(profiles, races=None, committees=None, results=None, snapshot=None, ro
         winners = sum(
             1 for r in races if ballot_known(r) for pid in r.get("candidateIds") or []
             if pid in by_id and not by_id[pid].get("isCandidate")
-            and (record_phase or by_id[pid].get("raceRole") == "winner")
+            and (record_phase or seated_since_election(by_id[pid]))
             and not by_id[pid].get("renumbered") and seated(by_id[pid])
             and on_ballot(by_id[pid]))
         if winners:

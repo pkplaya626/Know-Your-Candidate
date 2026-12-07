@@ -233,8 +233,8 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3836 tests, no dependencies
-npm install && npm test                       # 5411 real-DOM checks (needs jsdom)
+python -m unittest discover tests             # 3847 tests, no dependencies
+npm install && npm test                       # 5415 real-DOM checks (needs jsdom)
 ```
 
 Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
@@ -2160,6 +2160,30 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     never the 2026 winner: TX-18's special and regular races had different
     winners in 2024. A record incumbent who won another seat keeps the one
     they held (`heldRaceId`), which is what the seats-up counts read.
+    A successor whose own filing is in the race ran in it, and is among its
+    people as a winner is (`record.seated_since_election`, `KYC.seatedSince`):
+    what was read under the filing folded into their profile is theirs, the
+    sidebar counts them seated (`winnersSeated`), the Senate view puts them
+    in that race's seat and no other, the grid's Senate chip and the map's
+    race panel list them among its people (whatever their own seat's flags
+    say: a newcomer held no seat on the ballot), "Not seeking re-election"
+    never lists them for the seat they ran for, a filing of theirs for
+    another seat is one they left, as a winner's is (rule 74), and whether
+    they won is their own result's word (`share.won_elsewhere`,
+    `KYC.wonElsewhere`), never the record's: the Senate view's "won it in
+    2026" waits for it. Kevin Hern won Oklahoma's Senate race and its special election
+    for the rest of the old term and was sworn in on 2026-11-30, and Mark
+    Tedford took OK-1 the same day: OK-1's race said Hern "ran for" the
+    Senate seat he had won and its open-seat note that he was "not seeking
+    re-election", Tedford's profile read "Raised No data" for a campaign
+    that had raised $2.5 million, and "Seat up in 2026" after that election,
+    the grid's Senate chip left Hern out of his own race and "Not seeking
+    re-election" listed him, the Senate view counted him as a 34th seat up
+    in 2026 beside the race it listed him as running in, the map's panel
+    put him under "Seat held by" and not among the people on its ballot,
+    the Challengers chip's note counted neither, and every daily refresh
+    from December 2 to 6 failed on a test that took a senator seated since
+    Election Day to be up in 2028.
     A nominee the record seats for the term their race decided, where the
     results read marked no winner, is "Seated for the new term" ("Seated
     for the 2027–2029 term", credited to Congress's record:

@@ -1805,9 +1805,12 @@ async function testDirectoryAsync() {
     const bare = [];
     members.forEach((p) => ["education", "previous_professions", "platforms"].forEach((f) => {
       // A winner seated since Election Day keeps the ballot-linked
-      // article's facts read while they ran (enrich.apply_to_winners).
+      // article's facts read while they ran (enrich.apply_to_winners), and
+      // so does one seated for the rest of the old term who ran in the race
+      // (KYC.seatedSince): Mark Tedford, seated in OK-1 on 2026-11-30.
       const source = (p.fieldSources || {})[f];
-      const kept = p.raceRole === "winner" && source === "wikipedia" && f !== "platforms";
+      const kept = (p.raceRole === "winner" || KYC.seatedSince(p)) && source === "wikipedia" &&
+        f !== "platforms";
       if (KYC.hasValue(p, f) && p[f] && !SOURCED[source] && !kept) bare.push(p.id + " " + f);
     }));
     check("no member's education, careers or platform is shown without its source",
@@ -2726,6 +2729,47 @@ async function testMap() {
       pick(renominated[0].race.state);
       check("the race's heading is 'Still in the race' before Election Day",
         /^Still in the race/.test(raceRows().head.textContent.trim()), raceRows().head.textContent);
+      // Made here, as the data need not hold one: a member seated in the
+      // race's seat for the rest of the old term who ran in it
+      // (KYC.seatedSince) is among its people and in its count, never under
+      // "Seat held by" apart from its ballot. Kevin Hern, sworn in to
+      // Oklahoma's seat on 2026-11-30 and elected for the new term, stood
+      // under "Seat held by" beside Oklahoma's race.
+      const lendable = (code) => KYC.people().find((p) => p.state === code && KYC.seated(p) &&
+        /House/.test(p.chamber) && !p.raceRole && !p.contestLabel && !p.contestRaceId && !p.renumbered);
+      const host = renominated.find(({ race }) => lendable(race.state));
+      const lentRep = host && lendable(host.race.state);
+      let lentIds = [];
+      let lentRows = 0;
+      let lentCount = null;
+      if (lentRep) {
+        const keptRep = { chamber: lentRep.chamber, raceRole: lentRep.raceRole, raceId: lentRep.raceId,
+          raceStatus: lentRep.raceStatus, raceStatusRace: lentRep.raceStatusRace,
+          seatUp2026: lentRep.seatUp2026 };
+        // Held no seat on the ballot, as a newcomer seated early has not.
+        Object.assign(lentRep, { chamber: "Senate", raceRole: "successor", raceId: host.race.id,
+          raceStatus: "elected", raceStatusRace: host.race.id, seatUp2026: false });
+        host.race.candidateIds.push(lentRep.id);
+        try {
+          pick(host.race.state);
+          const lent = raceRows();
+          lentIds = lent.rows.map((r) => r.getAttribute("data-id"));
+          lentRows = panel.querySelectorAll('.person-row[data-id="' + lentRep.id + '"]').length;
+          const unprofiledLent = KYC.cards.unprofiledNames(host.race);
+          lentCount = lent.head && parseInt(lent.head.querySelector("span").textContent, 10) ===
+            lentIds.length + unprofiledLent.none.length + unprofiledLent.maybe.length;
+        } finally {
+          host.race.candidateIds.pop();
+          Object.keys(keptRep).forEach((k) => {
+            if (keptRep[k] === undefined) delete lentRep[k]; else lentRep[k] = keptRep[k];
+          });
+          pick(host.race.state);
+        }
+      }
+      check("made here: one seated in the race's seat for the rest of the old term who ran in it is among " +
+        "its people and its count, once", !!lentRep && lentIds.indexOf(lentRep.id) !== -1 &&
+          lentRows === 1 && lentCount === true,
+        (host ? host.race.id : "no race") + " [" + lentIds.join(",") + "] " + lentRows);
     }
     pick("TX");
     // The unsettled filers and the page their statuses come from sit with
@@ -5090,6 +5134,33 @@ async function testPeopleWording() {
     const democrats = people.filter((p) => p.party === "Democrat");
     check("searching the chip's word finds the party's people",
       democrats.length > 0 && democrats.every((p) => KYC.matchesQuery(p, "Democratic")));
+    // Made here, as the data need not hold one: a member seated in a 2026
+    // Senate seat for the rest of the old term who ran in its race
+    // (KYC.seatedSince) is among its people, and not among those not
+    // running again. Kevin Hern, sworn in on 2026-11-30, was left out of
+    // Oklahoma's race, which he won, and listed as not running again for
+    // the seat he had just won.
+    const senateRace = window.kycRaces.find((r) => r.chamber === "Senate" && !r.special);
+    const lentS = people.find((p) => KYC.seated(p) && /House/.test(p.chamber) && !p.raceRole &&
+      !p.contestLabel && !p.renumbered && p.seatUp2026 && !KYC.offBallot(KYC.contestStatus(p)));
+    const keptS = { raceRole: lentS.raceRole, raceId: lentS.raceId,
+      seekingReelection2026: lentS.seekingReelection2026 };
+    Object.assign(lentS, { raceRole: "successor", raceId: senateRace.id, seekingReelection2026: false });
+    const shownBy = (value) => {
+      const button = D.querySelector('[data-group="election"][data-value="' + value + '"]');
+      button.click();
+      const shown = !!D.querySelector('#results .card[data-id="' + lentS.id + '"]');
+      button.click();
+      return shown;
+    };
+    const inRace = shownBy("senateUp26");
+    const notRunning = shownBy("notSeeking");
+    Object.keys(keptS).forEach((k) => {
+      if (keptS[k] === undefined) delete lentS[k]; else lentS[k] = keptS[k];
+    });
+    check("made here: one seated for the rest of the old term who ran in a 2026 Senate race is among " +
+      "its people, and not among those not running again", inRace && !notRunning,
+      `${lentS.name}: ${inRace} / ${notRunning}`);
   });
   window.close();
 
@@ -5693,12 +5764,21 @@ async function testOtherSeatWords() {
       // And, as in January, a holder seated since in the seat they won
       // elsewhere (raceRole "winner"): "won the race for Senate KY" stood in
       // KY-6's open-seat hover.
-      const seatedKept = { raceRole: lent.raceRole, raceId: lent.raceId, officeLabel: lent.officeLabel };
+      const seatedKept = { raceRole: lent.raceRole, raceId: lent.raceId, officeLabel: lent.officeLabel,
+        raceStatus: lent.raceStatus, raceStatusRace: lent.raceStatusRace };
       const heldId = lent.raceId;
       Object.assign(lent, { raceRole: "winner", raceId: "S-" + lent.state + "-2026", officeLabel: "Senate • " + lent.state });
       const wonElsewhere = KYC.cards.raceBadges({ id: heldId, label: seatedKept.officeLabel, openSeat: true,
         incumbentIds: [lent.id], candidateIds: [], incumbent: { name: lent.name } });
-      Object.assign(lent, seatedKept);
+      // And one seated there for the rest of the old term and elected for
+      // the new (raceRole "successor", their own result): Kevin Hern's OK-1
+      // hover said he was "not seeking re-election".
+      Object.assign(lent, { raceRole: "successor", raceStatus: "elected", raceStatusRace: lent.raceId });
+      const electedElsewhere = KYC.cards.raceBadges({ id: heldId, label: seatedKept.officeLabel, openSeat: true,
+        incumbentIds: [lent.id], candidateIds: [], incumbent: { name: lent.name } });
+      Object.keys(seatedKept).forEach((k) => {
+        if (seatedKept[k] === undefined) delete lent[k]; else lent[k] = seatedKept[k];
+      });
       const away = KYC.cards.raceBadges({ id: "H-AL-02-2026", label: "AL-2", incumbentIds: [],
         candidateIds: [], holderMoved: { name: "A Member", to: "House • AL-1" } });
       const titles = (html) => badgesOf(html).map((b) => b.title).join(" ");
@@ -5706,8 +5786,10 @@ async function testOtherSeatWords() {
         titles(open).indexOf("is running for the U.S. Senate in " + KYC.placeWords(lent.state)) !== -1 &&
           titles(away).indexOf("is running for AL-1 under") !== -1 &&
           titles(wonElsewhere).indexOf(" won the race for the U.S. Senate in " + KYC.placeWords(lent.state)) !== -1 &&
-          !LABEL.test(titles(open) + " " + titles(away) + " " + titles(wonElsewhere)),
-        titles(open) + " / " + titles(away) + " / " + titles(wonElsewhere));
+          titles(electedElsewhere).indexOf(" won the race for the U.S. Senate in " + KYC.placeWords(lent.state)) !== -1 &&
+          !/not seeking re-election/.test(titles(electedElsewhere)) &&
+          !LABEL.test([open, away, wonElsewhere, electedElsewhere].map(titles).join(" ")),
+        [open, away, wonElsewhere, electedElsewhere].map(titles).join(" / "));
     });
     window.close();
 
@@ -6987,8 +7069,18 @@ async function testSenate() {
   // Every 2026 Senate race is a seat, whoever holds it now; later years are
   // the sitting senators who neither held nor won one.
   const senateRaces = races.filter((r) => r.chamber === "Senate");
-  const placed = new Set(senateRaces.flatMap((r) =>
-    r.incumbentIds.slice(0, 1).concat(r.winnerId ? [r.winnerId] : [])));
+  // Whoever sits in a race's seat since Election Day having run in it: its
+  // winner, or one seated there for the rest of the old term (Kevin Hern,
+  // sworn in on 2026-11-30), listed in that seat and nowhere else.
+  const sitter = (r) => {
+    const w = r.winnerId && KYC.byId(r.winnerId);
+    if (w && KYC.seated(w)) return w.id;
+    const s = r.candidateIds.map(KYC.byId).find((p) => p && KYC.seated(p) &&
+      p.raceRole === "successor" && p.raceId === r.id);
+    return s ? s.id : null;
+  };
+  const placed = new Set(senateRaces.flatMap((r) => r.incumbentIds.slice(0, 1)
+    .concat(r.winnerId ? [r.winnerId] : [], sitter(r) ? [sitter(r)] : [])));
   const unplaced = senators.filter((p) => !placed.has(p.id));
   const ids = (root) => [...root.querySelectorAll(".card")].map((c) => c.getAttribute("data-id"));
   const offBallot = (p) => KYC.offBallot(KYC.contestStatus(p));
@@ -7044,6 +7136,58 @@ async function testSenate() {
     check("the groups hold the whole Senate", groups.reduce((n, g) =>
       n + Number(g.getAttribute("data-seats")), 0) + specials.length === senators.length,
       groups.map((g) => g.getAttribute("data-seats")).join(","));
+    // Made here, as the data need not hold one: a member seated in a race's
+    // seat for the rest of the old term who ran in it (KYC.seatedSince) is
+    // that seat's, and has no seat of their own. Kevin Hern, sworn in to
+    // Oklahoma's seat on 2026-11-30, was listed as running for it and again
+    // as a 34th seat up in 2026.
+    const hostRace = senateRaces.find((r) => r.year === year && !r.special && !r.winnerId &&
+      r.incumbentIds.length && KYC.seated(KYC.byId(r.incumbentIds[0])));
+    const lentRep = people.find((p) => KYC.seated(p) && /House/.test(p.chamber) && !p.raceRole);
+    let seatedThere = null;
+    let ownSeats = null;
+    let awaitingRole = null;
+    let electedRole = null;
+    if (hostRace && lentRep) {
+      const heldBy = KYC.byId(hostRace.incumbentIds[0]);
+      const keptRep = { chamber: lentRep.chamber, raceRole: lentRep.raceRole, raceId: lentRep.raceId,
+        raceStatus: lentRep.raceStatus, raceStatusRace: lentRep.raceStatusRace };
+      Object.assign(lentRep, { chamber: "Senate", raceRole: "successor", raceId: hostRace.id,
+        raceStatus: "nominee", raceStatusRace: hostRace.id });
+      heldBy.formerMember = { left: "2026-11-30" };
+      hostRace.candidateIds.push(lentRep.id);
+      // The first line of the seat's block, as the view draws it.
+      const roleOf = () => {
+        const box = D.createElement("div");
+        box.innerHTML = KYC.senate.render(people, races, {}).html;
+        const title = box.querySelector('[id="senate-seat-' + hostRace.id + '"]');
+        const role = title && title.closest("section").querySelector(".senate-role");
+        return role ? role.textContent : null;
+      };
+      try {
+        const seats = [].concat(...KYC.senate.groups(people, races).map((g) => g.seats));
+        seatedThere = seats.filter((s) => s.race === hostRace).map((s) => s.winner && s.winner.id)[0];
+        ownSeats = seats.filter((s) => s.holder === lentRep || s.running.indexOf(lentRep) !== -1).length;
+        awaitingRole = roleOf();
+        Object.assign(lentRep, { raceStatus: "elected" });
+        electedRole = roleOf();
+      } finally {
+        hostRace.candidateIds.pop();
+        delete heldBy.formerMember;
+        Object.keys(keptRep).forEach((k) => {
+          if (keptRep[k] === undefined) delete lentRep[k]; else lentRep[k] = keptRep[k];
+        });
+      }
+    }
+    check("made here: one seated in a 2026 seat for the rest of the old term who ran in its race holds it, " +
+      "and no other seat", !!lentRep && seatedThere === lentRep.id && ownSeats === 0,
+      `${hostRace && hostRace.id}: ${seatedThere} / ${ownSeats}`);
+    // And says they won it only once their own result elects them: one who
+    // ran and has no result yet, or lost, holds the seat to the term's end.
+    check("made here: such a seat says they won it only once their own result elects them",
+      !!hostRace && awaitingRole === "Holds the seat" &&
+        electedRole === "Holds the seat (won it in " + hostRace.year + ")",
+      `${awaitingRole} / ${electedRole}`);
     check("later years list their senators", later.every((g, i) => {
       const shown = ids(g);
       const expected = regular(years[i + 1]).map((p) => p.id);
@@ -7056,15 +7200,14 @@ async function testSenate() {
     check("every 2026 Senate race has a seat block", blocks.every(Boolean),
       `${blocks.filter(Boolean).length} of ${upRaces.length}`);
     // Whoever sits in the seat now: its winner once seated, else who held it.
-    const lead = (r) => r.winnerId && KYC.seated(KYC.byId(r.winnerId)) ? r.winnerId
-      : r.incumbentIds[0];
+    const lead = (r) => sitter(r) || r.incumbentIds[0];
     check("each seat block leads with its sitting senator",
       upRaces.every((r, i) => !blocks[i] || ids(blocks[i])[0] === lead(r)));
     const race = upRaces.find((r) => r.candidateIds.some((id) => !offBallot(KYC.byId(id))));
     const block = seatOf(race);
     // A winner seated in the seat holds it now, and leads the block instead.
     const running = race ? race.candidateIds.map(KYC.byId)
-      .filter((p) => !offBallot(p) && p.id !== race.winnerId) : [];
+      .filter((p) => !offBallot(p) && p.id !== race.winnerId && p.id !== sitter(race)) : [];
     check("a 2026 seat lists its race's candidates after the incumbent", !!block &&
       running.length > 0 && running.every((p) => ids(block).indexOf(p.id) > 0 ||
         (p.incumbentId && ids(block).indexOf(p.incumbentId) > 0)),
@@ -19166,7 +19309,9 @@ async function testSharePages() {
       const item = { id: "FAKE", isCandidate: false, name: "A Member", party: "Republican",
         officeLabel: won ? seatOf(other) : "House • AL-2", raceId: won ? other : "H-AL-02-2026",
         raceStatusRace: other, raceStatus: won ? "elected" : "defeated" };
-      if (won) item.raceRole = "winner";
+      // won 1: seated since for the seat they won; 2: seated there for the
+      // rest of the old term and elected in it (Kevin Hern, 2026-11-30).
+      if (won) item.raceRole = won === 2 ? "successor" : "winner";
       if (labelled) Object.assign(item, { contestLabel: seatOf(other), contestRaceId: other });
       if (renumbered) item.renumbered = true;
       if (!sits && !won) item.formerMember = { left: "2027-01-03" };
@@ -19175,7 +19320,8 @@ async function testSharePages() {
         KYC.movedSentence(race, item, { now: post ? AFTER_DAY : CAMPAIGN_DAY }) !== sentence;
     });
     check("and a seat's holder whose run went elsewhere, seated in it or not, won elsewhere or not",
-      (table.moved || []).length >= 16 && table.moved.some((row) => row[0]) &&
+      (table.moved || []).length >= 16 && table.moved.some((row) => row[0] === 1) &&
+        table.moved.some((row) => row[0] === 2) &&
         table.moved.some((row) => !row[4]) && moved.length === 0,
       moved.slice(0, 4).map((r) => JSON.stringify(r)).join(" | ") || `${(table.moved || []).length} cases`);
     // A seat in a sentence is in words (rules 4, 96): "Held by Andy Barr,
@@ -24325,8 +24471,11 @@ async function testStatePhone() {
       check("a holder running elsewhere is named as the section names them, never on this ballot",
         moved.length > 0 && moved.every((s) => {
           const row = readRow(s);
-          const holder = /^(?:Open seat\. )?Held by (.+?), who /.exec(row.held);
-          return holder && !row.ballot.some((g) => g.names.some((n) => n.indexOf(holder[1] + " (") === 0));
+          // "X, who held this seat, ..." once they sit elsewhere: Kevin Hern,
+          // seated in the Senate on 2026-11-30, left OK-1 before January.
+          const m = /^(?:Open seat\. )?(?:Held by (.+?), who |(.+?), who held this seat, )/.exec(row.held);
+          const holder = m && (m[1] || m[2]);
+          return !!holder && !row.ballot.some((g) => g.names.some((n) => n.indexOf(holder + " (") === 0));
         }), moved.length + " rows");
       const renumbered = rowsWhere((r) => !!r.holderMoved);
       check("a renumbered member's old seat says where they run under the new map",
@@ -27912,10 +28061,16 @@ async function testWordsSinceElectionDay() {
         chip("eliminated", "show"));
       const december = { id: "Z0", name: "Pat December", isCandidate: false, chamber: "Senate", state: "OH",
         electionYear: 2026, seatUp2026: true, term_start: "2026-12-08 - 2027-01-03" };
-      check("a winner seated after Election Day for the rest of the old term has no 'Seat up' line; " +
-        "one seated for the new term has", !!w.KYC.seatUpYear && w.KYC.seatUpYear(december) === "" &&
+      // Nor one who held no seat on the ballot (seatUp2026 false): Mark
+      // Tedford, seated in OK-1 on 2026-11-30, read "Seat up in 2026".
+      check("a winner seated after Election Day for the rest of the old term has no 'Seat up' line, " +
+        "whether or not they held a seat on the ballot; one seated for the new term has, and so does " +
+        "a seat not on the ballot", !!w.KYC.seatUpYear && w.KYC.seatUpYear(december) === "" &&
+        w.KYC.seatUpYear(Object.assign({}, december, { seatUp2026: false, chamber: "House" })) === "" &&
         w.KYC.seatUpYear(Object.assign({}, december, { electionYear: 2028,
-          term_start: "2027-01-03 - 2029-01-03" })) === "2028",
+          term_start: "2027-01-03 - 2029-01-03" })) === "2028" &&
+        w.KYC.seatUpYear(Object.assign({}, december, { seatUp2026: false, electionYear: 2030,
+          term_start: "2025-01-03 - 2031-01-03" })) === "2030",
       w.KYC.seatUpYear ? JSON.stringify(w.KYC.seatUpYear(december)) : "(no seatUpYear)");
       check("the election chips' hovers say nobody is running", !after ||
         (!/running for it|not running again|whose primary is settled/.test(
@@ -28659,7 +28814,7 @@ async function testAlsoLines() {
   if (!only || only === "counties") await testCounties();
   if (!only || only === "stategov") await testStateGov();
   if (!only || only === "index.html") await testDirectoryAsync();
-  if (!only || only === "index.html") await testSenate();
+  if (!only || only === "index.html" || only === "senate") await testSenate();
   if (!only || only === "index.html") await testBallotCounts();
   if (!only || only === "index.html" || only === "striptense") await testStripTense();
   if (!only || only === "index.html") await testRenumbered();
@@ -28727,7 +28882,7 @@ if (!only || only === "states") await testCertifiedBallots();
   if (!only || only === "links") await testOtherRunWalk();
   if (!only || only === "links") await testDecidedRaceWords();
   if (!only || only === "links") await testHolderOffTheBallot();
-  if (!only || only === "index.html") await testPeopleWording();
+  if (!only || only === "index.html" || only === "wording") await testPeopleWording();
   if (!only || only === "index.html") await testPeopleWordingAfterElection();
   if (!only || only === "index.html" || only === "words") await testWordsSinceElectionDay();
   if (!only || only === "frame") await testFrame();

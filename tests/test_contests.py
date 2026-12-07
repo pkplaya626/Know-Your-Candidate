@@ -437,6 +437,23 @@ class TestValidation(unittest.TestCase):
         codes = [i.code for i in validate.check_results([casar, garcia], [race])]
         self.assertNotIn("multiple-nominees", codes)
 
+    def test_a_holder_is_judged_in_the_race_their_result_is_for(self):
+        # Kevin Hern, seated on 2026-11-30 in the Senate seat he won
+        # (raceRole "successor", no contest left on his profile), read as
+        # OK-1's "nominee" whom the roster marks as not seeking re-election.
+        hern = member("H001082", "Kevin Hern", "OK", 1)
+        hern.update(raceId="S-OK-2026", raceRole="successor", raceStatus="elected",
+                    raceStatusRace="S-OK-2026", seekingReelection2026=False)
+        race = {"id": "H-OK-01-2026", "state": "OK", "settled": True,
+                "incumbentIds": ["H001082"], "candidateIds": [], "results": {}}
+        codes = [i.code for i in validate.check_results([hern], [race])]
+        self.assertNotIn("nominee-marked-retiring", codes)
+        # A result for that very race is still judged there.
+        hern.update(raceId="H-OK-01-2026", raceRole=None, raceStatus="nominee",
+                    raceStatusRace="H-OK-01-2026")
+        codes = [i.code for i in validate.check_results([hern], [race])]
+        self.assertIn("nominee-marked-retiring", codes)
+
     def test_a_cross_party_link_is_an_error(self):
         a = member("M1", "Mike Rogers", "AL", 3, party="Republican")
         b = candidate("FEC_1", "Mike Rogers", "AL", chamber="Senate", party="Democrat")
