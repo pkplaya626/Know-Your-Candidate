@@ -42,6 +42,9 @@
     disputed: "var(--text)",
     vacant: "var(--vacant-fill)",
     none: "var(--none-fill)",
+    /* A result not yet shown (rule 107): rule 104's grid of its own, never
+     * a party's colour, hatched by KYC.svgFill. */
+    pending: "var(--pending-fill)",
   };
   /* An office the state does not have is drawn like a nonpartisan body: in
    * neither party's colour, and apart from "not covered". */
@@ -1058,6 +1061,7 @@
   /** The legend for one of the map's state views: [[fill, label]]. "Vacant"
    * and "Sources disagree" appear only when some state is. */
   function legend(mode) {
+    if (mode === "governor2026" && after()) return electedLegend();
     var rows = (LEGENDS[mode] || []).slice();
     if (OFFICES[mode]) {
       if (any(function (s) {
@@ -1083,6 +1087,25 @@
     if ((mode === "legislature" || mode === "trifecta") && any(function (s) { return lagging(s); })) {
       rows.push([FILL.vacant, "Not stated: a chamber's new term has begun and the roster may be behind it"]);
     }
+    return rows;
+  }
+
+  /** The 2026 governor's races view's key after the election (rule 107):
+   *  a key for each fill a state is drawn in, and none for one no state
+   *  takes. */
+  function electedLegend() {
+    var rows = [];
+    var fills = {};
+    gd().states && Object.keys(gd().states).forEach(function (code) {
+      if (ballot(code)) fills[look(code, "governor2026").fill] = true;
+    });
+    [[FILL.R, "Elected: Republican"], [FILL.D, "Elected: Democratic"],
+     [FILL.I, "Elected: another party"],
+     [FILL.pending, "No result confirmed here yet, or a runoff"],
+     [FILL.none, "No governor's election in 2026"]].forEach(function (row) {
+      if (fills[row[0]]) rows.push(row);
+    });
+    rows.push([FILL.nonpartisan, "D.C.: a mayor, not a governor"]);
     return rows;
   }
 
@@ -1157,6 +1180,21 @@
       return { fill: FILL[gov.partyKey] || FILL.I,
                text: name + ": Gov. " + gov.name + " (" + gov.party + ")" };
     }
+    if (mode === "governor2026" && after() && ballot(code).offices.governor.up) {
+      // After the election, the race by its result as far as this site has
+      // checked it (rule 107): a confirmed call in the governor-elect's
+      // party, anything else - a runoff, a race not confirmed or not read -
+      // the not-yet-called grid, never a party's colour (rule 40).
+      var result = resultOf(code) || { kind: "unread" };
+      var winner = result.kind === "called" ? listRow(code, result.winner) : null;
+      if (winner) {
+        return { fill: FILL[result.partyKey] || FILL.I,
+                 text: name + ": elected " + winner.name + (winner.party ? " (" + winner.party + ")" : "") +
+                   ", as this site has checked it" };
+      }
+      return { fill: FILL.pending, text: name + ": " + (result.kind === "runoff" && result.day
+        ? "in the " + shortDay(result.day) + " runoff" : "no result confirmed here yet") };
+    }
     if (mode === "governor2026") {
       // An open seat, where the election office's list leaves the governor
       // off (rule 91): said in words; the colour stays the sitting
@@ -1210,6 +1248,16 @@
     if (mode === "governor") {
       return '<span class="party-' + KYC.escapeAttr(s.governor.partyKey.toLowerCase()) + '">' +
         KYC.escapeHtml(s.governor.party) + "</span>";
+    }
+    if (mode === "governor2026" && after() && ballot(code) && ballot(code).offices.governor.up) {
+      // After the election, the race's result as far as this site has
+      // checked it (rule 107), in the head of its panel.
+      var result = resultOf(code) || { kind: "unread" };
+      var winner = result.kind === "called" ? listRow(code, result.winner) : null;
+      return winner ? '<span class="party-' + KYC.escapeAttr(String(result.partyKey || "i").toLowerCase()) +
+          '">Elected: ' + KYC.escapeHtml(winner.name) + "</span>"
+        : result.kind === "runoff" && result.day ? "In the " + KYC.escapeHtml(shortDay(result.day)) + " runoff"
+        : '<span class="faint">No result confirmed here yet</span>';
     }
     if (mode === "governor2026") {
       var b = ballot(code);

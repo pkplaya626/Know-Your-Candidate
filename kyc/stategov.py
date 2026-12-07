@@ -426,7 +426,8 @@ def governor_result(code, item, cache, people):
     ``result`` is ``{"kind", "read", ...}``:
 
     - "called": ``winner`` (the page's id), ``round`` ("general" or
-      "runoff", ``pair`` the runoff's two for a December round's winner);
+      "runoff", ``pair`` the runoff's two for a December round's winner),
+      ``partyKey`` (the winner's, for the map's fill);
     - "runoff": ``pair``, the two in it, and ``day``, the runoff's;
     - "none": a record that shows nothing - held, uncalled, set aside, or
       naming someone the page's list does not give once (said to the
@@ -490,8 +491,13 @@ def governor_result(code, item, cache, people):
         return {"kind": "none", "read": record.get("read")}, [
             f"{code}: the governor's result rests on no election office's own results; not shown"]
     if record["result"] == CALLED:
-        out.update(kind="called", winner=found[call["id"]]["id"],
-                   round=call.get("round") or "general")
+        from .odds import list_party_key
+        winner = found[call["id"]]
+        # The governor-elect's party as the list writes it, keyed as the
+        # markets key a list's words (a fusion line is its first party's):
+        # the map's 2026 governor's races view fills by it (rule 107).
+        out.update(kind="called", winner=winner["id"], round=call.get("round") or "general",
+                   partyKey=(list_party_key(winner.get("party")) or "i").upper())
         if out["round"] == "runoff":
             out["pair"] = [r["id"] for cid, r in sorted(found.items())
                            if cid in set(_pair_ids(record, today))]

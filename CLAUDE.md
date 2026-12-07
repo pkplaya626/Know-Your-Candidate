@@ -5397,8 +5397,14 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       (`resultBadgeSpec`, `governor_share.result_what`). No possessive of
       an office's name ("the Alaska Division of Elections's" read wrong).
       Never before Election Day, never on the page's word alone, never a
-      projection (rule 40). The map's Governors view keeps who governs now:
-      its "as called" switch is the next phase.
+      projection (rule 40). The map's 2026 governor's races view, from the
+      day after the election, draws each race by that result: a confirmed
+      call in the governor-elect's party (`partyKey`, the list's words keyed
+      as the markets key them), anything else - a runoff, a race not
+      confirmed or not read - rule 104's not-yet-called grid, never a party's
+      colour, a key for each fill drawn (`electedLegend`) and the panel's head
+      naming the governor-elect; the Governors view keeps who governs now,
+      and its "as called" switch is the next phase.
 
 ## District maps
 

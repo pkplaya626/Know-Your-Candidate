@@ -3020,7 +3020,11 @@ On the page:
 - the map has a "2026 governor's races" view: a state electing its governor
   is drawn in the party of its current governor, every other state in the
   empty grey, and the legend says the colour is the current governor's; an
-  open seat says so in the state's label, naming the list.
+  open seat says so in the state's label, naming the list. From the day after
+  the election each race is drawn by its result as far as this site has
+  checked it: a confirmed call in the governor-elect's party, a runoff or a
+  race not yet confirmed in the not-yet-called grid, with a key for each and
+  the panel's head naming the governor-elect.
 
 ### Statewide candidates
 

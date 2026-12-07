@@ -26361,6 +26361,91 @@ async function testGovernorCards() {
  * (rule 27). Every check makes the state it tests: the odds are
  * constructed, a market under another race's id, a governor with and
  * without an agreed date of birth and a linked record. */
+/* Rule 107, phase 1b: after the election the map's 2026 governor's races
+ * view draws each race by its result as far as this site has checked it -
+ * a confirmed call in the governor-elect's party, anything else (a runoff,
+ * a race not confirmed or not read) the not-yet-called grid, never a
+ * party's colour - with a key for each fill drawn and the panel's head
+ * naming the governor-elect. Made here over three states, whatever the
+ * data's results, and the data's own states held to their records. */
+async function testGovernorsElectedMap() {
+  const map = await buildPage("map.html", { now: "2026-12-08T12:00:00", hash: "#/?mode=governor2026" });
+  await settle(50);
+  const { window, D } = map;
+  const KYC = window.KYC;
+  const data = window.kycStateGov;
+  const shape = (c) => D.querySelector('#usMap [data-state="' + c + '"]');
+  const pending = KYC.svgFill("var(--pending-fill)");
+  const up = Object.keys(data.states).filter((c) => {
+    const item = ((data.states[c].ballot2026 || {}).offices || {}).governor;
+    return item && item.up && item.candidates && item.candidates.candidates.some((p) => !p.writeIn);
+  });
+  suite("map.html after Election Day — the 2026 governor's races by their checked results (rule 107)", () => {
+    check("no page errors", map.errors.length === 0, map.errors.join(" | "));
+    // The data's own: each state on the ballot in its governor-elect's
+    // party where its record shows a call, else the grid.
+    const off = up.filter((c) => {
+      const result = KYC.stategov.resultOf(c) || {};
+      const want = result.kind === "called" ? "var(--party-" + String(result.partyKey || "i").toLowerCase() +
+        (String(result.partyKey || "I") === "I" ? "-fill)" : ")") : pending;
+      return shape(c).style.fill !== want;
+    });
+    check("each race in the data is drawn by its own record", up.length > 0 && off.length === 0,
+      off.slice(0, 5).join(" "));
+    // Made here: a call, a runoff and a race not confirmed.
+    const [a, b, c] = up;
+    const saved = [a, b, c].map((code) => {
+      const item = data.states[code].ballot2026.offices.governor;
+      return { item, result: item.result, rows: item.candidates.candidates.map((p) => p.result) };
+    });
+    const firstOf = (code) => data.states[code].ballot2026.offices.governor.candidates.candidates
+      .filter((p) => !p.writeIn);
+    const winner = firstOf(a)[0];
+    let fills = [];
+    let legend = "";
+    let head = "";
+    let labels = [];
+    try {
+      saved[0].item.result = { kind: "called", winner: winner.id, round: "general", partyKey: "D",
+        source: "wikipedia", url: "https://en.wikipedia.org/wiki/x", read: "2026-12-07",
+        checked: [{ office: "Made Office", url: "https://results.example.gov/x" }] };
+      winner.result = "elected";
+      const two = firstOf(b).slice(0, 2);
+      saved[1].item.result = { kind: "runoff", pair: two.map((p) => p.id), day: "2026-12-01",
+        source: "wikipedia", url: "https://en.wikipedia.org/wiki/y", read: "2026-11-20",
+        checked: [{ office: "Made Office", url: "https://results.example.gov/y" }] };
+      saved[2].item.result = { kind: "none", read: "2026-12-07" };
+      D.querySelector('[data-mode="governor"]').click();
+      D.querySelector('[data-mode="governor2026"]').click();
+      fills = [a, b, c].map((code) => shape(code).style.fill);
+      labels = [a, b, c].map((code) => shape(code).getAttribute("aria-label") || "");
+      legend = D.getElementById("mapLegend").textContent;
+      shape(a).dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
+      head = (D.getElementById("panelCounts") || { textContent: "" }).textContent;
+    } finally {
+      saved.forEach((s) => {
+        s.item.result = s.result;
+        s.item.candidates.candidates.forEach((p, i) => {
+          if (s.rows[i] === undefined) delete p.result; else p.result = s.rows[i];
+        });
+      });
+      D.querySelector('[data-mode="governor"]').click();
+      D.querySelector('[data-mode="governor2026"]').click();
+    }
+    check("made here: a confirmed call is its governor-elect's party, a runoff and a race not confirmed " +
+      "the grid", fills[0] === "var(--party-d)" && fills[1] === pending && fills[2] === pending,
+      fills.join(" | "));
+    check("made here: each says so in its label",
+      labels[0].indexOf("elected " + winner.name) !== -1 && /in the Dec 1 runoff/.test(labels[1]) &&
+      /no result confirmed here yet/.test(labels[2]), labels.join(" | "));
+    check("made here: the key names each fill drawn",
+      /Elected: Democratic/.test(legend) && /No result confirmed here yet, or a runoff/.test(legend) &&
+      /No governor's election in 2026/.test(legend) && !/current governor/.test(legend), legend);
+    check("made here: the panel's head names the governor-elect", head.indexOf("Elected: " + winner.name) !== -1,
+      head);
+  });
+}
+
 async function testGovernorOverlays() {
   // A profile is linked only from the "Also on this site" line, which names
   // the person's own profile by id (rule 105); the card itself is none.
@@ -28974,6 +29059,7 @@ async function testAlsoLines() {
   if (!only || only === "states" || only === "governors" || only === "terms") await testTermsBegun();
   if (!only || only === "states" || only === "terms" || only === "legterms") await testLegislativeTerms();
   if (!only || only === "states" || only === "governors") await testGovernorOverlays();
+  if (!only || only === "map.html" || only === "governors") await testGovernorsElectedMap();
   if (!only || only === "states" || only === "governors" || only === "photos") await testGovernorPhotoCredits();
   if (!only || only === "states") await testElectionNight();
   if (!only || only === "states") await testQualifiedBallot();
