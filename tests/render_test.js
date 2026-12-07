@@ -6969,9 +6969,14 @@ async function testRenumbered() {
       moved.length > 0 && wrong.length === 0, wrong.map((r) => r.id).join(", "));
     const shown = new Set([...D.querySelectorAll("#results .card")].map((c) => c.getAttribute("data-id")));
     const renumbered = window.legislatorsData.filter((p) => p.renumbered);
+    // Once the new Congress sits, this list on a campaign clock may hold
+    // nobody: every member who held a seat on the 2026 ballot and sits now
+    // ran for the seat they sit in (KYC.seatedSince) or under a new number,
+    // and the rest have left. Before then it lists the members leaving.
     check("'Not seeking re-election' leaves out members running again under a new number",
-      shown.size > 0 && renumbered.length > 0 && renumbered.every((p) => !shown.has(p.id)),
-      renumbered.filter((p) => shown.has(p.id)).map((p) => p.name).join(", "));
+      (shown.size > 0 || !oldCongressSits(window)) && renumbered.length > 0 &&
+        renumbered.every((p) => !shown.has(p.id)),
+      renumbered.filter((p) => shown.has(p.id)).map((p) => p.name).join(", ") || shown.size + " shown");
     const lost = window.legislatorsData.filter((p) => KYC.seated(p) && p.contestRaceId &&
       p.contestRaceId.startsWith("H-" + p.state + "-") && KYC.offBallot(KYC.contestStatus(p)));
     check("and keeps one who ran under a new number and lost",
@@ -26187,9 +26192,17 @@ async function testGovernorCards() {
     check("the sidebar marks neither Congress nor its candidates as the page",
       !D.querySelector('.site-nav [data-nav="congress"][aria-current], .site-nav [data-nav="candidates"][aria-current]'));
     D.querySelector('[data-group="election"][data-value="notSeeking"]').click();
+    // Congress's grid, filtered: its cards, or - once the new Congress sits,
+    // when this filter on a campaign clock may hold nobody (testRenumbered) -
+    // the grid's own line for that ("No profiles match these filters. 81
+    // members who have left Congress match and are hidden"), never a
+    // governor's card or the Governors view's words.
+    const congressShown = !!D.querySelector("#results .card") ||
+      (!oldCongressSits(window) &&
+        /^No profiles match these filters/.test(D.getElementById("resultsLabel").textContent));
     check("choosing a Congress filter shows Congress's profiles, filtered",
       pressed().join() === "chamber:all,election:notSeeking" && !D.querySelector("#results .gcard") &&
-        !!D.querySelector("#results .card"), pressed().join());
+        congressShown, pressed().join());
     await go("#/?chamber=governors&sort=name");
     check("the sort menu says it orders Congress's cards", /Governors and their races are listed by state/
       .test(D.getElementById("sortNote").textContent) && !D.getElementById("sortNote").hidden);
@@ -28817,7 +28830,7 @@ async function testAlsoLines() {
   if (!only || only === "index.html" || only === "senate") await testSenate();
   if (!only || only === "index.html") await testBallotCounts();
   if (!only || only === "index.html" || only === "striptense") await testStripTense();
-  if (!only || only === "index.html") await testRenumbered();
+  if (!only || only === "index.html" || only === "renumbered") await testRenumbered();
   if (!only || only === "index.html") await testPhoneMenus();
   if (!only || only === "index.html") await testBootSurvivesAFailure();
   if (!only || only === "index.html" || only === "search") await testSearchAndFilters();
