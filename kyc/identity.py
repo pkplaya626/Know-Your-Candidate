@@ -835,7 +835,7 @@ def _legislator_node(links, code, member, chamber_titles):
 
 def _seat_while_a_candidate(record, person, history, legislators, forms=()):
     """For a member seated since Election Day for a race they won (rule 67's
-    ``record.seated_winner``), the legislator rule 24's own test ties to the
+    ``record.seated_since_election``), the legislator rule 24's own test ties to the
     filing folded into their profile (``record.filing_ids``, where the
     history cache still holds the record read while they ran, rule 86): the
     seat they held as a candidate, which the legislature's roster still
@@ -850,9 +850,9 @@ def _seat_while_a_candidate(record, person, history, legislators, forms=()):
     "Chris Rabb" and "Josh Turek", and asked under that name alone neither
     seat was found. Only a report rests on it: nothing is linked by it."""
     from .nominee_photos import legislator_for
-    from .record import filing_ids, seated_winner
+    from .record import filing_ids, seated_since_election
 
-    if not seated_winner(record):
+    if not seated_since_election(record):
         return None
     names = []
     for name in [person.get("name"), *forms, record.get("wikipedia")]:
@@ -882,7 +882,7 @@ def _join_legislators(links, legislators, chamber_titles):
     legislature on a roster's word. On the first January rehearsal fourteen
     of them were listed among the look-alikes for a person to settle."""
     from .nominee_photos import held_seats, legislator_for, same_name
-    from .record import seated_winner
+    from .record import seated_since_election
 
     history = links.history_cache or {}
     unsettled = []
@@ -905,7 +905,7 @@ def _join_legislators(links, legislators, chamber_titles):
             continue
         was = (None if joinable or node.kind != "profile"
                else _seat_while_a_candidate(record, person, history, legislators, node.forms))
-        if not joinable and node.kind == "profile" and seated_winner(record):
+        if not joinable and node.kind == "profile" and seated_since_election(record):
             # A winner seated since Election Day is asked of the roster-behind
             # test, not the join: say why that test did not hold, never "not a
             # candidate" (the January rehearsal's Houston Gaines, Wes Climer).
@@ -1175,8 +1175,8 @@ def build(profiles, races=None, summary=None, stategov=None, federal=None, court
         # their profile (record.filing_ids, history.folded): on January 3
         # Colin Allred's TX-33 profile lost the bioguide id his item gives,
         # and his Senate filing, sharing only the item, became a pair to warn.
-        from .record import filing_ids, seated_winner
-        keys = [person["id"]] + (filing_ids(person) if seated_winner(person) else [])
+        from .record import filing_ids, seated_since_election
+        keys = [person["id"]] + (filing_ids(person) if seated_since_election(person) else [])
         from_history(node, next((k for k in keys if hist.get(k)), person["id"]), _wikidata(person),
                      article=person.get("wikipedia"))
 

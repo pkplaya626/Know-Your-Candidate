@@ -18,8 +18,10 @@
  * senateSpecial come from the pipeline, keyed on bioguide id. A 2026 seat
  * is its race - every Senate race of the cycle, whoever holds the seat now:
  * the race's incumbentIds names who held it (a senator who has since left
- * is a former member, "Held the seat until"), and its winner, once seated,
- * is listed in that seat and nowhere else, so the Senate stays 100 seats.
+ * is a former member, "Held the seat until"), and its winner, once seated -
+ * or one seated in it for the rest of the old term who ran in the race
+ * (KYC.seatedSince) - is listed in that seat and nowhere else, so the
+ * Senate stays 100 seats.
  * Candidates are the race's candidateIds plus any member whose
  * contestRaceId is that race; statuses come from KYC.contestStatus. Cards
  * are KYC.cards.card, so they look and open exactly like the grid's (one
@@ -99,11 +101,18 @@
       if (race.chamber !== "Senate" || KYC.recordPhase()) return;
       var holder = race.incumbentIds.map(KYC.byId).filter(Boolean)[0] || null;
       // Seated since Election Day for the term this race decided: the seat
-      // is theirs now, shown as held, never as a challenger.
+      // is theirs now, shown as held, never as a challenger. So is one
+      // seated in it for the rest of the old term who ran in the race
+      // (KYC.seatedSince): Kevin Hern, sworn in on 2026-11-30, was listed
+      // as running for Oklahoma's seat and again as a 34th seat up in 2026.
       var winner = KYC.byId(race.winnerId);
       winner = winner && KYC.seated(winner) ? winner : null;
+      winner = winner || race.candidateIds.map(KYC.byId).filter(function (p) {
+        return p && KYC.seatedSince(p) && p.raceId === race.id;
+      })[0] || null;
       if (holder) placed[holder.id] = true;
       if (race.winnerId) placed[race.winnerId] = true;
+      if (winner) placed[winner.id] = true;
       put(race.year + (race.special ? "s" : "r"), {
         holder: holder, winner: winner, race: race, state: race.state,
         senateClass: race.senateClass || (holder && holder.senateClass) || null,
@@ -180,8 +189,13 @@
     // side by side - stacked, each seat took a screen of mostly empty width.
     var row = [];
     if (winner.length) {
+      // "Won it" only of one the race elected: a successor who ran in it
+      // and lost, or has no result yet, holds the seat until the term ends.
+      var won = seat.winner.raceRole === "winner" ||
+        (seat.winner.raceStatus === "elected" && seat.winner.raceStatusRace === seat.race.id);
       row.push('<div class="senate-side senate-holder"><p class="senate-role">' +
-               "Holds the seat (won it in " + seat.race.year + ")</p>" + cards(winner) + "</div>");
+               (won ? "Holds the seat (won it in " + seat.race.year + ")" : "Holds the seat") +
+               "</p>" + cards(winner) + "</div>");
     }
     if (holder.length) {
       var role = KYC.seated(seat.holder) ? "Holds the seat"

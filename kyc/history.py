@@ -663,9 +663,9 @@ def folded(profile, people):
     69), as a challenger's is. A newcomer's January dialog read "No linked
     record of public offices" over the state senate and assembly terms
     shown a week before (the January sweep of 2026-11-11)."""
-    from .record import filing_ids, seated_winner
+    from .record import filing_ids, seated_since_election
 
-    if not seated_winner(profile):
+    if not seated_since_election(profile):
         return None
     for pid in filing_ids(profile):
         found = people.get(pid)

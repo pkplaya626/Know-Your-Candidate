@@ -849,7 +849,7 @@ class TestTheRecordPhase(SettledEntries):
         self.assertIn("identity-look-alike", codes(links))
 
     def seated(self, **extra):
-        # A winner seated since Election Day (record.seated_winner), their
+        # A winner seated since Election Day (record.seated_since_election), their
         # filing folded into the member's profile.
         row = member("E000001", "Gina Example", state="TX", chamber="House",
                      officeLabel="House • TX-37", raceRole="winner", fecCandidateId="H6TX00001",

@@ -1868,12 +1868,12 @@ def apply_to_winners(profiles, cache, as_of=None):
     Congressional Directory's record wins wherever it has one. Never the
     campaign's platform (a sitting member's is their official site's, rule
     86) or portrait (a member's comes by bioguide id, rule 24)."""
-    from .record import filing_ids, seated_winner
+    from .record import filing_ids, seated_since_election
 
     people = (cache or {}).get("people") or {}
     counts = collections.Counter()
     for profile in profiles:
-        if not seated_winner(profile) or people.get(profile["id"]):
+        if not seated_since_election(profile) or people.get(profile["id"]):
             continue
         for pid in filing_ids(profile):
             entry = people.get(pid) or {}

@@ -68,6 +68,10 @@
       // chip listed the former holders and the losers of 17 of the 35
       // races and none of the winners (January rehearsal of 2026-11-11).
       if (!item.isCandidate && item.raceRole === "winner" && senate(item.raceId)) return true;
+      // So is one seated for the rest of the old term who ran in the race
+      // (KYC.seatedSince): Kevin Hern, sworn in on 2026-11-30, was left out
+      // of Oklahoma's, which he won.
+      if (KYC.seatedSince(item) && senate(item.raceId)) return true;
       if (!item.isCandidate) return senate(item.contestRaceId) && !KYC.otherCampaign(item);
       return senate(item.raceId);
     },
@@ -83,8 +87,11 @@
         return !!item.formerMember && !KYC.seated(item) && !!item.seatUp2026 &&
           !item.seekingReelection2026 && !item.renumbered;
       }
+      // Nor one seated since Election Day in the seat of a race they ran in
+      // (KYC.seatedSince): Kevin Hern, sworn in to Oklahoma's Senate seat on
+      // 2026-11-30, read as not running again for the seat he had just won.
       return item.seatUp2026 && !item.isCandidate && !item.seekingReelection2026 &&
-        !item.renumbered;
+        !item.renumbered && !KYC.seatedSince(item);
     },
     // Kept for links shared before the chip changed: 469 of 475 races had
     // someone besides the holder in them, so it barely narrowed the grid
@@ -248,9 +255,12 @@
     "age-asc": function (a, b) { return ageOrder(a, b, 1); },
     senate26: function (a, b) {
       var rank = function (x) {
-        // A seated winner of a 2026 Senate race too, as the chip has them.
+        // A seated winner of a 2026 Senate race too, and one seated for the
+        // rest of the old term who ran in it (KYC.seatedSince), as the chip
+        // has them.
         return x.chamber.indexOf("Senate") !== -1 && (x.seatUp2026 || x.isCandidate) ||
-          (x.raceRole === "winner" && String(x.raceId || "").indexOf("S-") === 0) ? 0 : 1;
+          ((x.raceRole === "winner" || KYC.seatedSince(x)) &&
+            String(x.raceId || "").indexOf("S-") === 0) ? 0 : 1;
       };
       return (
         rank(a) - rank(b) ||

@@ -1041,6 +1041,11 @@ def check_results(profiles, races):
             member = by_id[pid]
             if member.get("contestRaceId") not in (None, race["id"]):
                 continue           # judged in the race they are contesting
+            if member.get("raceStatusRace") not in (None, race["id"]):
+                # Their result is another race's: Kevin Hern, seated in the
+                # Senate seat he won (raceRole "successor", no contest), read
+                # as OK-1's "nominee" marked as not seeking re-election.
+                continue
             status = member.get("raceStatus")
             if status in ("eliminated", "withdrawn") and member.get("seekingReelection2026"):
                 beaten.append(f"{race['id']}: {member['name']} is {status} yet "

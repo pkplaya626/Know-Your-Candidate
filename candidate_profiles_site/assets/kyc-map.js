@@ -527,9 +527,13 @@
     if (mode === "house") {
       return people.filter(function (x) { return x.chamber.indexOf("House") !== -1; });
     }
+    // One seated in a 2026 seat since Election Day who ran in its race
+    // (KYC.seatedSince) is in it whatever their own seat's flags say: a
+    // newcomer seated for the rest of the old term held no seat on the
+    // ballot (Mark Tedford's OK-1 profile reads seatUp2026 false).
     return people.filter(function (x) {
       return x.chamber.indexOf("Senate") !== -1 &&
-        (x.seatUp2026 || x.isCandidate || x.raceRole === "winner");
+        (x.seatUp2026 || x.isCandidate || x.raceRole === "winner" || KYC.seatedSince(x));
     });
   }
 
@@ -843,9 +847,14 @@
     if (raceFirst) {
       var raceOf = {};
       stateRaces.forEach(function (r) { raceOf[r.id] = r; });
+      // Its holder, its winner, or one seated in its seat for the rest of
+      // the old term who ran in it (KYC.seatedSince): Kevin Hern, sworn in on
+      // 2026-11-30 and elected for the new term, stood under "Seat held by"
+      // beside Oklahoma's race, not among the people on its ballot.
       var holdsThisRace = function (x) {
         return stateRaces.some(function (r) {
-          return (r.incumbentIds || []).indexOf(x.id) !== -1 || r.winnerId === x.id;
+          return (r.incumbentIds || []).indexOf(x.id) !== -1 || r.winnerId === x.id ||
+            (KYC.seatedSince(x) && x.raceId === r.id);
         });
       };
       var inRace = function (x) {

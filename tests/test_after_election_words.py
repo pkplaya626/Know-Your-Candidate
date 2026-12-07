@@ -371,6 +371,19 @@ class TestSeatUpInOneReading(unittest.TestCase):
         self.assertIsNone(share.seat_up(self.member(
             seatUp2026=True, electionYear=2026, term_start="2026-12-08 - 2027-01-03")))
 
+    def test_so_does_one_who_held_no_seat_on_the_ballot(self):
+        # Mark Tedford, seated in OK-1 on 2026-11-30 for the rest of the old
+        # term, held no seat on the 2026 ballot (seatUp2026 false) and read
+        # "Seat up in 2026" on his share page after the election.
+        self.assertIsNone(share.seat_up(self.member(
+            seatUp2026=False, raceRole="successor", electionYear=2026,
+            term_start="2026-11-30 - 2027-01-03")))
+
+    def test_a_seat_not_on_the_ballot_still_says_its_year(self):
+        self.assertEqual(share.seat_up(self.member(
+            chamber="Senate", seatUp2026=False, electionYear=2030,
+            term_start="2025-01-03 - 2031-01-03")), "Seat up in 2030")
+
 
 class TestThePagesWrittenOnce(unittest.TestCase):
     """about.html and districts/index.html, written by the build, in the
@@ -579,6 +592,28 @@ class TestASeatedWinnersMoneyNotReadYet(unittest.TestCase):
     def test_a_member_who_did_not_win_a_new_seat_is_untouched(self):
         person = self.winner(raceRole=None)
         fec.apply_cache([person], {})
+        self.assertEqual(person["receipts"], "No data")
+
+    FILING = {"fec:H6OH01001": {
+        "candidate_id": "H6OH01001", "receipts": 2400000.0, "disbursements": 2332928.63,
+        "cash_on_hand": 157345.07, "election_year": 2026,
+        "coverage_start": "2026-01-01", "coverage_end": "2026-10-14"}}
+
+    def test_a_successor_who_ran_keeps_their_filings_totals(self):
+        # Mark Tedford, seated in OK-1 on 2026-11-30 for the rest of the old
+        # term (raceRole "successor"), read "Raised No data" over the
+        # campaign the filing folded into his profile had reported.
+        person = self.winner(raceRole="successor", raceId="H-OH-01-2026",
+                             fecCandidateId="H6OH01001")
+        fec.apply_cache([person], dict(self.FILING))
+        self.assertNotIn("receipts", person.get("quality") or {})
+        self.assertEqual(person["receipts"], "$2,400,000.00")
+
+    def test_a_successor_who_did_not_run_is_untouched(self):
+        # Seated for the rest of the old term and never in the race (an
+        # appointee): no race, so no 2026 campaign of theirs to show.
+        person = self.winner(raceRole="successor", raceId=None, fecCandidateId="H6OH01001")
+        fec.apply_cache([person], dict(self.FILING))
         self.assertEqual(person["receipts"], "No data")
 
 

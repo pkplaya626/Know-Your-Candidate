@@ -362,6 +362,132 @@ class TestAnIncumbentWhoWonAnotherSeat(unittest.TestCase):
                          sum(1 for rid in self.record["races"] if rid.startswith("S-")))
 
 
+class TestOneSeatedEarlyInTheSeatTheyWon(unittest.TestCase):
+    """December: a representative who won the state's Senate race, and its
+    special election for the rest of the old term, sworn in before January
+    (Kevin Hern, Oklahoma, 2026-11-30). By the record a successor - seated
+    for the old term, not the one the race decided - whose own filing is in
+    the race: among its people, keeping what was read under that filing
+    (record.seated_since_election), and counted where the sidebar counts
+    the winners seated. Hypothetical: KY-6's holder and Kentucky's Senate
+    seat, by id only."""
+
+    @classmethod
+    def setUpClass(cls):
+        from kyc import candidates
+
+        raw = sources.load_all(ROOT)
+        if cycle.phase(legislators.load_snapshot(ROOT)) != "campaign":
+            raise unittest.SkipTest("January 3 has happened: the committed data is the case")
+        cls.raw, cls.record = raw, raw["record"]
+        cls.field = candidates.load_cache(ROOT)
+        cls.house = cls.record["incumbents"]["H-KY-06-2026"]["bioguide"]
+        cls.senator = cls.record["incumbents"]["S-KY-2026"]["bioguide"]
+        snapshot = legislators.load_snapshot(ROOT)
+        mine = next(p for p in snapshot["legislators"] if p["bioguide"] == cls.house)
+        cls.filing = next((i for i in mine.get("fecAll") or [] if i.startswith("S")), None)
+        if not cls.filing:
+            raise unittest.SkipTest("KY-6's holder lists no Senate filing")
+
+    def build(self, fec_ids):
+        snapshot = copy.deepcopy(legislators.load_snapshot(ROOT))
+        people = [p for p in snapshot["legislators"] if p["bioguide"] != self.senator]
+        for p in people:
+            if p["bioguide"] == self.house:
+                p.update(chamber="Senate", district=None, senateClass=2, fec=fec_ids,
+                         termStart="2026-11-30", termEnd="2027-01-03", how="special-election")
+        snapshot["legislators"] = people
+        snapshot["fetched"] = "2026-12-06T16:26:00+00:00"
+        members, gone = [], []
+        for row in self.raw["members"]:
+            bid = (row.get("Bioguide ID") or "").upper()
+            if bid == self.senator:
+                gone.append(dict(row, **{"Left Office": "2026-11-30", "Last Congress": "119",
+                                         "Left Via": "legislators-historical"}))
+            elif bid == self.house:
+                members.append(dict(row, Chamber="Senate", District="",
+                                    **{"Term Start": "2026-11-30"}))
+            else:
+                members.append(row)
+        roster = dict(self.raw, members=members, former=list(self.raw.get("former") or []) + gone)
+        profiles, _ = build_profiles(roster, snapshot=snapshot, field=self.field)
+        built = {r["id"]: r for r in races.build(profiles, record=self.record)}
+        return profiles, built, next(p for p in profiles if p["id"] == self.house)
+
+    def test_a_successor_in_the_race_they_ran_in(self):
+        profiles, built, person = self.build([self.filing])
+        self.assertEqual((person["raceRole"], person["raceId"], person["heldRaceId"]),
+                         ("successor", "S-KY-2026", "H-KY-06-2026"))
+        self.assertTrue(record.seated_since_election(person))
+        senate = built["S-KY-2026"]
+        self.assertIn(self.house, senate["candidateIds"])
+        self.assertNotIn(self.house, senate["incumbentIds"])
+        # Never the race's winner by the record: that is the results' word.
+        self.assertNotEqual(senate.get("winnerId"), self.house)
+
+    def test_counted_once_seated_where_the_sidebar_counts_the_winners(self):
+        from kyc import summary
+
+        profiles, built, person = self.build([self.filing])
+
+        def seated_count(status):
+            person.update(raceStatus=status, raceStatusRace="S-KY-2026")
+            return summary.build(profiles, races=list(built.values()))["election"].get(
+                "winnersSeated") or 0
+
+        self.assertEqual(seated_count("elected") - seated_count("withdrawn"), 1)
+
+    def test_not_counted_as_not_running_again(self):
+        """The grid's "Not seeking re-election", counted alike: the seat
+        they sit in is the race they ran in, which Hern had just won; the
+        flags speak of the seat they held on the ballot (rule 1)."""
+        from kyc import summary
+
+        profiles, built, person = self.build([self.filing])
+        self.assertTrue(person["seatUp2026"])
+        self.assertFalse(person["seekingReelection2026"])
+        ran = summary.build(profiles, races=list(built.values()))["election"]["notSeeking"]
+        profiles, built, _person = self.build([])
+        did_not = summary.build(profiles, races=list(built.values()))["election"]["notSeeking"]
+        self.assertEqual(did_not - ran, 1)
+
+    def test_their_filing_for_the_seat_they_held_is_one_they_left(self):
+        """A filing for the other chamber, among the ids Congress's record
+        lists for them, is a run they left: the race they ran in and sit for
+        is their 2026 run (rule 74), as a winner's is. Made here: a House
+        filing of theirs, past the threshold, for the seat they held."""
+        snapshot = legislators.load_snapshot(ROOT)
+        mine = next(p for p in snapshot["legislators"] if p["bioguide"] == self.house)
+        house_id = next((i for i in mine.get("fecAll") or [] if i.startswith("H")), None)
+        if not house_id:
+            self.skipTest("KY-6's holder lists no House filing")
+        row = {"candidate_id": house_id, "name": "MADE, MEMBER", "office": "H", "state": "KY",
+               "district_number": 6, "party": "REP", "party_full": "REPUBLICAN PARTY",
+               "receipts": 250000.0, "disbursements": 1000.0, "cash_on_hand_end_period": 0.0,
+               "incumbent_challenge": "C", "candidate_status": "C", "has_raised_funds": True,
+               "coverage_start_date": "2025-01-01T00:00:00", "coverage_end_date": "2026-09-30T00:00:00",
+               "last_f2_date": "2025-02-01"}
+        kept = self.field
+        self.field = dict(kept, candidates=[r for r in kept["candidates"]
+                                            if r["candidate_id"] != house_id] + [row])
+        try:
+            _profiles, _built, ran = self.build([self.filing])
+            _profiles, _built, did_not = self.build([])
+        finally:
+            self.field = kept
+        self.assertIsNone(ran.get("contestRaceId"))
+        self.assertIsNone(ran.get("alsoRunningId"))
+        # Who did not run in the race they sit for: the filing is their run.
+        self.assertEqual(did_not.get("contestRaceId"), "H-KY-06-2026")
+
+    def test_a_successor_who_did_not_run_is_in_no_race(self):
+        _profiles, built, person = self.build([])
+        self.assertEqual(person["raceRole"], "successor")
+        self.assertIsNone(person["raceId"])
+        self.assertFalse(record.seated_since_election(person))
+        self.assertNotIn(self.house, built["S-KY-2026"]["candidateIds"])
+
+
 class TestTheWinnersFiling(unittest.TestCase):
     """A special election's winner seated in December has a filing in the
     field, with its own FEC_ profile. One person: folded into the member
