@@ -4870,7 +4870,18 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     (`ended`: "Was Attorney General of Texas, until the term the 2026
     election chose began on Jan. 1, 2027"), read on the reader's day by
     `KYC.alsoHtml` and on the share pages' day as the governor's share page
-    reads its own.
+    reads its own. The map is held to the same rule. An office whose new term
+    has begun on the reader's day while the roster still names the holder
+    who was not on the ballot for it is drawn "not stated" in the vacant grey
+    in the Governors and the officers' views. Its hover is that view's words
+    and `pastTermText`'s sentence, its badge is the legislatures' short words,
+    and a key row explains it (`KYC.stategov.look`, `rosterBehind`); it is
+    never drawn in the outgoing holder's party. On 2026-12-07 Alaska's
+    governorship passed to the governor the 2026 election chose, and the
+    Governors view, reading the National Governors Association's roster of
+    that day, still drew it Republican under "Gov. Mike Dunleavy". The
+    Trifectas view still reads the roster's governor where no chamber's term
+    has begun.
     Its re-read found more, each now refused or said, each with a check made
     by undoing it. In the record phase a candidate's open offices are said
     to have been open when the record was read (`openWhenRead`, rule 69),

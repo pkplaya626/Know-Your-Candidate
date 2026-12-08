@@ -25867,6 +25867,24 @@ async function testTermsBegun() {
       // One sentence, the share page's and the overlay's.
       check("the overlay's words are the card's", K.stategov.pastTermText("MI", "governor") ===
         (begunJan ? note.textContent : ""), K.stategov.pastTermText("MI", "governor"));
+      // The map's Governors and attorneys general views: an office whose new
+      // term has begun while the roster still names the holder who was not
+      // on the ballot is drawn as not stated, never in that holder's party
+      // (Alaska's governorship on 2026-12-07, drawn Republican under "Gov.
+      // Mike Dunleavy"), and the key says what the grey means.
+      for (const [key, begun, who] of [["governor", begunJan, "who governs"],
+                                       ["ag", begunDec, "the attorney general"]]) {
+        const look = K.stategov.look("MI", key);
+        const badge = K.stategov.badge("MI", key);
+        const keyRow = K.stategov.legend(key).some((r) => /new term has begun and the roster may be behind/.test(r[1]));
+        check(begun ? `the map's ${key} view draws it as not stated, in the card's words`
+          : `before its term begins, the map's ${key} view draws the holder in their party`,
+          begun ? look.fill === "var(--vacant-fill)" &&
+            look.text === "Michigan: " + who + " is not stated here. " + K.stategov.pastTermText("MI", key) &&
+            /Not stated: a new term has begun/.test(badge) && keyRow
+            : look.fill !== "var(--vacant-fill)" && !/not stated/i.test(look.text + badge) && !keyRow,
+          look.fill + " | " + look.text + " | " + badge);
+      }
       const words = K.governor.shareWords({ kind: "governor", code: "MI", person: s.governor });
       check("the share words carry it, and no \"In office since\" beside it",
         begunJan ? words.pastTerm === note.textContent && words.since === ""
@@ -25890,6 +25908,8 @@ async function testTermsBegun() {
       check("a holder on the ballot keeps \"In office since\" on every clock",
         /In office since January 1, 2019/.test(box(K.stategov.governorCard("MI")).textContent) &&
           !K.stategov.pastTermText("MI", "governor"), clock);
+      check("and the map draws them in their party", K.stategov.look("MI", "governor").fill !== "var(--vacant-fill)" &&
+        /^Michigan: Gov\. Pat Example/.test(K.stategov.look("MI", "governor").text), K.stategov.look("MI", "governor").text);
       // A gap (no day read) says nothing of a new term on any clock.
       offices.governor.outgoing = leaving("Pat Example", "term-limit");
       delete offices.governor.termBegins;
