@@ -4879,9 +4879,15 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     never drawn in the outgoing holder's party. On 2026-12-07 Alaska's
     governorship passed to the governor the 2026 election chose, and the
     Governors view, reading the National Governors Association's roster of
-    that day, still drew it Republican under "Gov. Mike Dunleavy". The
-    Trifectas view still reads the roster's governor where no chamber's term
-    has begun.
+    that day, still drew it Republican under "Gov. Mike Dunleavy". So no
+    party's hold on both branches is stated from such a governor either
+    (`trifectaWithheld`): the Trifectas view draws the state in the same grey,
+    its hover saying whether one party holds the governorship and the
+    legislature is not stated here, with `pastTermText`'s sentence; the state
+    page's paragraph and its glance box say it in words, and the glance box's
+    governor line carries `pastTermBrief`, never the roster's name alone as
+    who governs. A chamber's own lag is said first (rule 106), and the key's
+    one grey row names whichever roster may be behind, or both.
     Its re-read found more, each now refused or said, each with a check made
     by undoing it. In the record phase a candidate's open offices are said
     to have been open when the record was read (`openWhenRead`, rule 69),

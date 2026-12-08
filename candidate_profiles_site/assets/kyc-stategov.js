@@ -1084,8 +1084,14 @@
     } else if (mode !== "governor" && any(function (s) { return s.legislature === "disputed"; })) {
       rows.push([FILL.disputed, "Sources disagree"]);
     }
-    if ((mode === "legislature" || mode === "trifecta") && any(function (s) { return lagging(s); })) {
-      rows.push([FILL.vacant, "Not stated: a chamber's new term has begun and the roster may be behind it"]);
+    var chamberLag = (mode === "legislature" || mode === "trifecta") &&
+      any(function (s) { return lagging(s); });
+    var governorLag = mode === "trifecta" && anyBehind("governor");
+    if (chamberLag || governorLag) {
+      rows.push([FILL.vacant, chamberLag && governorLag
+        ? "Not stated: a new term has begun and a roster may be behind it"
+        : chamberLag ? "Not stated: a chamber's new term has begun and the roster may be behind it"
+        : "Not stated: the governor's new term has begun and the roster may be behind it"]);
     }
     if ((mode === "governor" || OFFICES[mode]) && anyBehind(mode)) {
       rows.push([FILL.vacant, "Not stated: the office's new term has begun and the roster may be behind it"]);
@@ -1156,6 +1162,22 @@
       : "whether one party holds the governorship and the legislature") +
       " is not stated here: the roster may still list members whose terms ended when a chamber's " +
       "new term began";
+  }
+
+  /** The same in place of the trifecta once a governor's new term has
+   *  begun and the governors' roster still names the holder who was not on
+   *  the ballot for it (rule 105): the governorship's party is then the
+   *  roster's, which may be the outgoing governor's (Alaska's on
+   *  2026-12-07). A chamber's lag is said first, in its own words (rule
+   *  106); "" where neither is behind. One wording for the map's hover and
+   *  badge, the state page's paragraph and its glance box (rule 12). */
+  function trifectaWithheld(code, s, short, now) {
+    if (lagging(s, now)) return withheld("trifecta", short);
+    if (!rosterBehind(code, "governor", now)) return "";
+    if (short) return withheld("trifecta", true);
+    return "whether one party holds the governorship and the legislature is not stated here: " +
+      "the governor's new term has begun and the roster this site reads may still list the " +
+      "governor whose term ended";
   }
 
   function upperFirst(text) {
@@ -1261,6 +1283,10 @@
       return { fill: FILL.none, text: name + ": its legislature is not covered here" };
     }
     if (lagging(s)) return { fill: FILL.vacant, text: name + ": " + withheld(mode) };
+    if (mode === "trifecta" && rosterBehind(code, "governor")) {
+      return { fill: FILL.vacant, text: name + ": whether one party holds the governorship and " +
+        "the legislature is not stated here. " + pastTermText(code, "governor") };
+    }
     if (mode === "legislature") {
       var key = s.legislature === "coalition" ? "split" : s.legislature;
       return { fill: FILL[key] || FILL.split, text: name + " legislature: " + control(s.legislature) };
@@ -1310,6 +1336,7 @@
     }
     if (!s.legislature) return '<span class="faint">Legislature not covered</span>';
     if (lagging(s)) return withheld(mode, true);
+    if (mode === "trifecta" && rosterBehind(code, "governor")) return withheld(mode, true);
     if (mode === "trifecta") {
       return KYC.escapeHtml(s.trifecta === "R" || s.trifecta === "D" ? PARTY[s.trifecta] + " trifecta"
         : s.trifecta === "nonpartisan" ? "Nonpartisan legislature"
@@ -1734,7 +1761,8 @@
         html += '<p class="gov-note">' + KYC.escapeHtml(s.note) + " " +
           link(s.noteSource, "Legislature's roster") + "</p>";
       }
-      html += '<p class="gov-trifecta">' + KYC.escapeHtml(lagging(s) ? upperFirst(withheld("trifecta"))
+      var held = trifectaWithheld(code, s);
+      html += '<p class="gov-trifecta">' + KYC.escapeHtml(held ? upperFirst(held)
         : trifectaText(s.trifecta)) + ".</p>";
     }
     var hasFederal = !!(s.federalCourts && s.federalCourts.length);
@@ -2039,6 +2067,10 @@
       '<p class="glance-who">' + KYC.escapeHtml(gov.name) + ' <span class="party-' +
       KYC.escapeAttr(String(gov.partyKey || "i").toLowerCase()) + '">(' + KYC.escapeHtml(gov.party) +
       ")</span></p>" +
+      // Once the governor's new term has begun, the roster's name is not
+      // shown as who governs without the card's finding beside it (rule 105).
+      (rosterBehind(code, "governor") ? '<p class="faint">' +
+        KYC.escapeHtml(upperFirst(pastTermBrief(code, "governor"))) + ".</p>" : "") +
       (s.lt || s.ag || s.sos ? '<p class="faint">' + (s.territory ? "Territorial" : "Statewide") +
         " officers below.</p>" : "") + "</div>";
     var leg = '<div class="glance-box"><p class="glance-kind">Legislature</p>' + (s.upper
@@ -2047,7 +2079,8 @@
         // Neither the trifecta nor a coalition note is stated from a roster
         // that may be behind a new term (rule 106).
         (lagging(s) ? '<p class="glance-control">' + KYC.escapeHtml(withheld("trifecta", true)) + "</p>"
-          : '<p class="glance-control">' + KYC.escapeHtml(trifectaText(s.trifecta).split(":")[0]) + "</p>" +
+          : '<p class="glance-control">' + KYC.escapeHtml(trifectaWithheld(code, s, true) ||
+              trifectaText(s.trifecta).split(":")[0]) + "</p>" +
             (s.legislature === "coalition" && s.note ? '<p class="faint">' + KYC.escapeHtml(s.note) + "</p>" : ""))
       : '<p class="faint">' + (s.territory ? "The territory’s legislature is not covered here."
         : "Not covered here.") + "</p>") + "</div>";
