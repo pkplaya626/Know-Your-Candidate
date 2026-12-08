@@ -2,6 +2,7 @@
 real people that must never land in the repository, and a membership that
 seats one person in every seat."""
 
+import copy
 import os
 import sys
 import tempfile
@@ -280,6 +281,101 @@ class TestTheFictionalMemberships(unittest.TestCase):
                         f"{seat}: one of the December round's two is seated")
         self.assertNotIn(richest["candidate_id"], linked,
                          f"{seat}: never the best-funded filer the results defeated")
+
+    def test_january_keeps_a_member_seated_early_who_won_and_moves_out_one_who_lost(self):
+        # On 2026-11-30 Kevin Hern was sworn in to Oklahoma's Senate seat
+        # after winning its special election and its regular one, and Mark
+        # Tedford to OK-1. Their filings were members' then, so among no
+        # race's filers, and neither was his seat's record incumbent: the
+        # fiction gave the Senate seat to the best-funded filer left, whom the
+        # primary had eliminated, archived Hern as OK-1's holder who had won
+        # nothing, and seated a newcomer in OK-1 (the refresh of 2026-12-07,
+        # #297). The state is made here, whatever the day's data holds: a
+        # member seated since Election Day in a House seat whose race the
+        # results make them win, and a senator seated since Election Day in a
+        # Senate seat whose race the results make someone else win.
+        from unittest import mock
+        from kyc import candidates, fec, results
+        from kyc.profiles import build_profiles
+        raw = sources.load_all(ROOT)
+        snap = legislators.load_snapshot(ROOT)
+        if cycle.phase(snap) == "record":
+            self.skipTest("the new Congress is sitting: the committed data is the case")
+        field = candidates.load_cache(ROOT)
+        profiles, _ = build_profiles(raw, snapshot=snap, field=field, finance=fec.load_cache(ROOT))
+        record = raw["record"]
+        member_ids = {i for p in snap["legislators"] for i in p.get("fecAll") or []}
+        own = {p.get("fecCandidateId") for p in profiles if not p["isCandidate"]} - {None}
+        filers = {}
+        for row in field["candidates"]:
+            rid = candidates.race_id(row)
+            if rid in record["races"] and row["candidate_id"] not in member_ids | own \
+                    and row.get("incumbent_challenge") != "I":
+                filers.setdefault(rid, []).append(row)
+        people = legislators.by_bioguide(snap)
+        held = {inc["bioguide"]: rid for rid, inc in record["incumbents"].items() if inc}
+        ordered = sorted(record["races"])
+
+        def incumbent(rid):
+            return (record["incumbents"].get(rid) or {}).get("bioguide")
+
+        # A House seat whose holder leaves and a member of another House
+        # record seat who is seated in it on November 30, by special election,
+        # with a filing of their own in its race that the results elect.
+        house = next(rid for rid in ordered if rid.startswith("H-")
+                     and incumbent(rid) in people and len(filers.get(rid) or []) >= 2)
+        mover = next(bid for bid in sorted(people) if bid in held and bid != incumbent(house)
+                     and held[bid].startswith("H-") and held[bid] != house
+                     and people[bid]["chamber"] == "House")
+        won = filers[house][0]
+        # A Senate seat on the ballot (not a special, whose own rule seats its
+        # winner) and a senator whose seat is not on it, seated there on
+        # November 30 with a filing in its race that the results defeat,
+        # beside a filer they elect.
+        senate = next(rid for rid in ordered if rid.startswith("S-")
+                      and not record["races"][rid].get("special")
+                      and incumbent(rid) in people and len(filers.get(rid) or []) >= 2)
+        senator = next(bid for bid in sorted(people) if bid not in held
+                       and people[bid]["chamber"] == "Senate"
+                       and people[bid]["state"] != record["races"][senate]["state"])
+        lost, elected = filers[senate][0], filers[senate][1]
+        made = copy.deepcopy(snap)
+        by_id = {p["bioguide"]: p for p in made["legislators"]}
+        for bid, rid, filing in ((mover, house, won), (senator, senate, lost)):
+            race = record["races"][rid]
+            gone_holder = by_id.pop(incumbent(rid))
+            by_id[bid].update(
+                chamber=race["chamber"], state=race["state"],
+                district=race.get("district") if race["chamber"] == "House" else None,
+                senateClass=race.get("senateClass") if race["chamber"] == "Senate" else None,
+                termStart="2026-11-30", termEnd=gone_holder["termEnd"], how="special-election",
+                fec=[filing["candidate_id"]],
+                fecAll=sorted(set(by_id[bid].get("fecAll") or []) | {filing["candidate_id"]}))
+        made["legislators"] = sorted(by_id.values(), key=lambda p: p["bioguide"])
+        status = {house: {won["candidate_id"]: "elected"},
+                  senate: {lost["candidate_id"]: "defeated", elected["candidate_id"]: "elected"}}
+        with mock.patch.object(legislators, "load_snapshot", return_value=made), \
+                mock.patch.object(results, "load_cache",
+                                  return_value={"races": {r: {"status": st}
+                                                          for r, st in status.items()}}):
+            snapshot, gone, _log = rehearsal.january()
+        after = legislators.by_bioguide(snapshot)
+        race = record["races"][house]
+        self.assertTrue(mover in after, f"{house}: {mover}, seated early, won it and keeps it")
+        self.assertEqual((after[mover]["chamber"], after[mover]["state"], after[mover]["district"]),
+                         ("House", race["state"], race["district"]), house)
+        self.assertEqual(after[mover]["termStart"], rehearsal.NEW_TERM, "for the new term")
+        self.assertEqual(sum(1 for p in snapshot["legislators"] if p["chamber"] == "House"
+                             and p["state"] == race["state"]
+                             and p.get("district") == race["district"]), 1, house)
+        race = record["races"][senate]
+        self.assertFalse(senator in after, f"{senate}: {senator}, seated early, lost it and leaves")
+        self.assertTrue(senator in {g["id"]["bioguide"] for g in gone}, senate)
+        sitting = [p for p in snapshot["legislators"] if p["chamber"] == "Senate"
+                   and p["state"] == race["state"]
+                   and p.get("senateClass") == race.get("senateClass")]
+        self.assertEqual(len(sitting), 1, senate)
+        self.assertNotIn(lost["candidate_id"], sitting[0].get("fecAll") or [], senate)
 
     def test_december_replaces_one_appointee(self):
         for label in ("december-loses", "december-wins"):
