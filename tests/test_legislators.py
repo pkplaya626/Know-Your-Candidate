@@ -1001,6 +1001,32 @@ class TestANewCongress(unittest.TestCase):
         self.assertNotIn("X000001", stale(issues))
         self.assertIn("X000001", stale(gone))
 
+    def test_after_election_day_only_an_unchecked_other_office_is_listed(self):
+        # Asked before the build joined the governors' results (rule 107),
+        # the warning listed every member, Stacey Plaskett's checked win in
+        # the U.S. Virgin Islands among them (2026-12-08).
+        overrides.OTHER_OFFICE_NOMINEES["X000001"] = (
+            "Democratic nominee for Governor of Somewhere", "https://example.org/d", "2026-10-17")
+        overrides.OTHER_OFFICE_NOMINEES["X000002"] = (
+            "Republican nominee for Governor of Elsewhere", "https://example.org/r", "2026-10-17")
+        profiles = [
+            {"id": "X000001", "otherOffice": {"text": "Democratic nominee for Governor of Somewhere",
+                                              "result": {"text": "Elected Governor of Somewhere"}}},
+            {"id": "X000002", "otherOffice": {"text": "Republican nominee for Governor of Elsewhere"}}]
+        try:
+            after = validate.check_other_office_after(profiles, today=datetime.date(2026, 11, 20))
+            before = validate.check_other_office_after(profiles, today=datetime.date(2026, 10, 20))
+        finally:
+            del overrides.OTHER_OFFICE_NOMINEES["X000001"]
+            del overrides.OTHER_OFFICE_NOMINEES["X000002"]
+        listed = [d for i in after if i.code == "other-office-after-election" for d in i.detail]
+        self.assertIn("X000002", listed)
+        self.assertNotIn("X000001", listed)
+        self.assertEqual(before, [])
+        # The overrides' own check no longer asks it, with no results joined.
+        self.assertNotIn("other-office-after-election",
+                         [i.code for i in validate.check_overrides(profiles, {})])
+
     def test_every_other_office_nomination_is_sourced_and_dated(self):
         for member_id, (text, source, checked) in overrides.OTHER_OFFICE_NOMINEES.items():
             self.assertRegex(member_id, r"^[A-Z]\d{6}$")

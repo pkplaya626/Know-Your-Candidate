@@ -376,6 +376,10 @@ def _build(args):
     from . import identity as identity_mod
     for level, code, message, detail in identity_mod.problems(links):
         issues.append(validate.Issue(level, code, message, detail))
+    # The members shown as another office's nominee whose race's result this
+    # site has not checked: asked once _identity has joined the results
+    # (stategov.other_office_results, rule 107).
+    issues.extend(validate.check_other_office_after(profiles))
     # What the judges' Wikipedia and portrait join withheld (kyc/judge_links.py):
     # said by every build, not only by the refresh that found it.
     from . import judge_links as judge_links_mod, statewide_photos as statewide_photos_mod

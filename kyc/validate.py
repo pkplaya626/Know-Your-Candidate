@@ -241,6 +241,31 @@ def _new_term(profile):
             and start >= general_election_day(CYCLE).isoformat())
 
 
+def check_other_office_after(profiles, today=None):
+    """After Election Day a member shown as another office's nominee
+    (``overrides.OTHER_OFFICE_NOMINEES``) is a claim about a ballot already
+    voted on, unless their note carries the race's result as this site has
+    checked it (``stategov.other_office_results``, rule 107: "Elected
+    Governor of the U.S. Virgin Islands"). Those without one are listed, to
+    read each result from its source and replace or remove the entry. Asked
+    of the profiles once the build has joined the results: asked before, as
+    it was, it listed every one of them. *today*, a date, for tests."""
+    import datetime
+    from . import overrides
+    from .cycle import CYCLE, general_election_day
+
+    if (today or datetime.date.today()) <= general_election_day(CYCLE):
+        return []
+    settled = {p.get("id") for p in profiles if (p.get("otherOffice") or {}).get("result")}
+    unsettled = sorted(k for k in overrides.OTHER_OFFICE_NOMINEES if k not in settled)
+    if not unsettled:
+        return []
+    return [Issue("warn", "other-office-after-election",
+                  f"{len(unsettled)} members are shown as another office's nominee after "
+                  "Election Day, their race's result not checked here; read each result from "
+                  "its source and replace or remove the entry", unsettled)]
+
+
 def check_overrides(profiles, raw, snapshot=None):
     """Flag curated entries that no longer match anything.
 
@@ -269,16 +294,6 @@ def check_overrides(profiles, raw, snapshot=None):
         issues.append(Issue("warn", "stale-other-office",
                             f"{len(dead_other)} overrides.OTHER_OFFICE_NOMINEES entries match "
                             "no member", dead_other))
-    import datetime
-    from .cycle import CYCLE, general_election_day
-    if overrides.OTHER_OFFICE_NOMINEES and \
-            datetime.date.today() > general_election_day(CYCLE):
-        issues.append(Issue("warn", "other-office-after-election",
-                            f"{len(overrides.OTHER_OFFICE_NOMINEES)} members are shown as "
-                            "another office's nominee after Election Day; read each result "
-                            "from its source and replace or remove the entry",
-                            sorted(overrides.OTHER_OFFICE_NOMINEES)))
-
     # Not an error, just useful: members who are also 2026 candidates. Only
     # while the campaign runs: once the Congress the cycle elects sits, a
     # seated member's other 2026 run is a record their cards say, and the
