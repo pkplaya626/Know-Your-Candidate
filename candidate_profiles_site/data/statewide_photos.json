@@ -1,15 +1,15 @@
 {
  "articles": {
   "AK|governor|Bronson, Dave": {
-   "none": "not-linked",
+   "article": "Dave Bronson",
    "page": "2026 Alaska gubernatorial election"
   },
   "AK|governor|Kreiss-Tomkins, Jonathan S. “JKT”": {
-   "none": "not-linked",
+   "article": "Jonathan Kreiss-Tomkins",
    "page": "2026 Alaska gubernatorial election"
   },
   "AK|governor|Taylor, Treg": {
-   "none": "not-linked",
+   "article": "Treg Taylor",
    "page": "2026 Alaska gubernatorial election"
   },
   "AK|governor|Wilson, Bernadette M.": {
@@ -286,19 +286,23 @@
   },
   "NE|governor|Brett Lindstrom": {
    "article": "Brett Lindstrom",
-   "page": "2026 Nebraska gubernatorial election"
+   "page": "2026 Nebraska gubernatorial election",
+   "read": "2026-11-16"
   },
   "NE|governor|Jim Pillen": {
    "article": "Jim Pillen",
-   "page": "2026 Nebraska gubernatorial election"
+   "page": "2026 Nebraska gubernatorial election",
+   "read": "2026-11-16"
   },
   "NE|governor|Lynne Walz": {
    "article": "Lynne Walz",
-   "page": "2026 Nebraska gubernatorial election"
+   "page": "2026 Nebraska gubernatorial election",
+   "read": "2026-11-16"
   },
   "NE|governor|Rick Beard": {
    "none": "not-linked",
-   "page": "2026 Nebraska gubernatorial election"
+   "page": "2026 Nebraska gubernatorial election",
+   "read": "2026-11-16"
   },
   "NH|governor|Cinde Warmington": {
    "article": "Cinde Warmington",
@@ -314,75 +318,93 @@
   },
   "NM|governor|DEB HAALAND": {
    "article": "Deb Haaland",
-   "page": "2026 New Mexico gubernatorial election"
+   "page": "2026 New Mexico gubernatorial election",
+   "read": "2026-11-16"
   },
   "NM|governor|GREGGORY D HULL": {
    "article": "Gregg Hull",
-   "page": "2026 New Mexico gubernatorial election"
+   "page": "2026 New Mexico gubernatorial election",
+   "read": "2026-11-16"
   },
   "NV|governor|Ford, Aaron D.": {
    "article": "Aaron Ford",
-   "page": "2026 Nevada gubernatorial election"
+   "page": "2026 Nevada gubernatorial election",
+   "read": "2026-11-16"
   },
   "NV|governor|Ford, Danielle": {
    "none": "not-linked",
-   "page": "2026 Nevada gubernatorial election"
+   "page": "2026 Nevada gubernatorial election",
+   "read": "2026-11-16"
   },
   "NV|governor|Lombardo, Joseph": {
    "article": "Joe Lombardo",
-   "page": "2026 Nevada gubernatorial election"
+   "page": "2026 Nevada gubernatorial election",
+   "read": "2026-11-16"
   },
   "NY|governor|Bruce A. Blakeman": {
    "article": "Bruce Blakeman",
-   "page": "2026 New York gubernatorial election"
+   "page": "2026 New York gubernatorial election",
+   "read": "2026-11-16"
   },
   "NY|governor|Kathy C. Hochul": {
    "article": "Kathy Hochul",
-   "page": "2026 New York gubernatorial election"
+   "page": "2026 New York gubernatorial election",
+   "read": "2026-11-16"
   },
   "OH|governor|Amy Acton": {
    "article": "Amy Acton",
-   "page": "2026 Ohio gubernatorial election"
+   "page": "2026 Ohio gubernatorial election",
+   "read": "2026-11-16"
   },
   "OH|governor|Don Kissick": {
    "none": "not-linked",
-   "page": "2026 Ohio gubernatorial election"
+   "page": "2026 Ohio gubernatorial election",
+   "read": "2026-11-16"
   },
   "OH|governor|Vivek Ramaswamy": {
    "article": "Vivek Ramaswamy",
-   "page": "2026 Ohio gubernatorial election"
+   "page": "2026 Ohio gubernatorial election",
+   "read": "2026-11-16"
   },
   "OK|governor|CYNDI MUNSON": {
    "article": "Cyndi Munson",
-   "page": "2026 Oklahoma gubernatorial election"
+   "page": "2026 Oklahoma gubernatorial election",
+   "read": "2026-11-16"
   },
   "OK|governor|JERRY GRIFFIN": {
    "none": "not-linked",
-   "page": "2026 Oklahoma gubernatorial election"
+   "page": "2026 Oklahoma gubernatorial election",
+   "read": "2026-11-16"
   },
   "OK|governor|MIKE MAZZEI": {
    "article": "Mike Mazzei",
-   "page": "2026 Oklahoma gubernatorial election"
+   "page": "2026 Oklahoma gubernatorial election",
+   "read": "2026-11-16"
   },
   "OK|governor|ORLANDO LYNN BUSH": {
    "none": "not-linked",
-   "page": "2026 Oklahoma gubernatorial election"
+   "page": "2026 Oklahoma gubernatorial election",
+   "read": "2026-11-16"
   },
   "OK|governor|ROBERT E BROOKS SR": {
    "none": "not-linked",
-   "page": "2026 Oklahoma gubernatorial election"
+   "page": "2026 Oklahoma gubernatorial election",
+   "read": "2026-11-16"
   },
   "OR|governor|Brett Smith": {
    "none": "not-linked",
-   "page": "2026 Oregon gubernatorial election"
+   "page": "2026 Oregon gubernatorial election",
+   "read": "2026-11-16"
   },
   "OR|governor|Christine Drazan": {
    "article": "Christine Drazan",
-   "page": "2026 Oregon gubernatorial election"
+   "page": "2026 Oregon gubernatorial election",
+   "read": "2026-11-16"
   },
   "OR|governor|Tina Kotek": {
    "article": "Tina Kotek",
-   "page": "2026 Oregon gubernatorial election"
+   "page": "2026 Oregon gubernatorial election",
+   "read": "2026-11-16"
   },
   "PA|governor|JOSH SHAPIRO": {
    "article": "Josh Shapiro",
@@ -398,221 +420,187 @@
   },
   "RI|governor|AARON CHRISTOPHER GUCKIAN": {
    "none": "not-linked",
-   "page": "2026 Rhode Island gubernatorial election"
+   "page": "2026 Rhode Island gubernatorial election",
+   "read": "2026-11-16"
   },
   "RI|governor|C D REYNOLDS": {
    "none": "not-linked",
-   "page": "2026 Rhode Island gubernatorial election"
+   "page": "2026 Rhode Island gubernatorial election",
+   "read": "2026-11-16"
   },
   "RI|governor|HELENA BUONANNO FOULKES": {
    "article": "Helena Foulkes",
-   "page": "2026 Rhode Island gubernatorial election"
+   "page": "2026 Rhode Island gubernatorial election",
+   "read": "2026-11-16"
   },
   "RI|governor|JASJIT S GOTRA": {
    "none": "not-linked",
-   "page": "2026 Rhode Island gubernatorial election"
+   "page": "2026 Rhode Island gubernatorial election",
+   "read": "2026-11-16"
   },
   "RI|governor|KENNETH J BLOCK": {
    "article": "Ken Block (politician)",
-   "page": "2026 Rhode Island gubernatorial election"
+   "page": "2026 Rhode Island gubernatorial election",
+   "read": "2026-11-16"
   },
   "SC|governor|Alan Wilson": {
    "article": "Alan Wilson (politician)",
-   "page": "2026 South Carolina gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Carolina gubernatorial election"
   },
   "SC|governor|Jermaine Johnson": {
    "article": "Jermaine Johnson (politician)",
-   "page": "2026 South Carolina gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Carolina gubernatorial election"
   },
   "SC|governor|Michael Addison": {
    "none": "not-linked",
-   "page": "2026 South Carolina gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Carolina gubernatorial election"
   },
   "SC|governor|Walid Hakim": {
    "none": "not-linked",
-   "page": "2026 South Carolina gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Carolina gubernatorial election"
   },
   "SD|governor|Dan Ahlers": {
    "article": "Dan Ahlers",
-   "page": "2026 South Dakota gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Dakota gubernatorial election"
   },
   "SD|governor|Larry Rhoden": {
    "article": "Larry Rhoden",
-   "page": "2026 South Dakota gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 South Dakota gubernatorial election"
   },
   "TN|governor|Charles Van Morgan": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Dave Seeman": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|David Hatley": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Dean Brewer": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Eddie Lee Murphy": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Jerri Green": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Karl Knox Smithson": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|L. Webb Taylor": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Lauren Pinkston": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Marsha Blackburn": {
    "article": "Marsha Blackburn",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Misam Abidi": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Ray Brown": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Robert C. Vick": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Victor L. Scoggin": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TN|governor|Wendell Jackson": {
    "none": "not-linked",
-   "page": "2026 Tennessee gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Tennessee gubernatorial election"
   },
   "TX|governor|GINA HINOJOSA": {
    "article": "Gina Hinojosa",
-   "page": "2026 Texas gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Texas gubernatorial election"
   },
   "TX|governor|GREG ABBOTT": {
    "article": "Greg Abbott",
-   "page": "2026 Texas gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Texas gubernatorial election"
   },
   "TX|governor|PAT DIXON": {
    "none": "not-linked",
-   "page": "2026 Texas gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Texas gubernatorial election"
   },
   "VI|governor|Adlah \"Foncie\" Donastorg": {
    "article": "Adlah Donastorg Jr.",
-   "page": "2026 United States Virgin Islands gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 United States Virgin Islands gubernatorial election"
   },
   "VI|governor|Gustav James": {
    "none": "not-linked",
-   "page": "2026 United States Virgin Islands gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 United States Virgin Islands gubernatorial election"
   },
   "VI|governor|Oakland Benta": {
    "none": "not-linked",
-   "page": "2026 United States Virgin Islands gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 United States Virgin Islands gubernatorial election"
   },
   "VI|governor|Stacey E. Plaskett": {
    "article": "Stacey Plaskett",
-   "page": "2026 United States Virgin Islands gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 United States Virgin Islands gubernatorial election"
   },
   "VI|governor|Warren Mosler": {
    "article": "Warren Mosler",
-   "page": "2026 United States Virgin Islands gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 United States Virgin Islands gubernatorial election"
   },
   "VT|governor|AMANDA JANOO": {
    "none": "not-linked",
-   "page": "2026 Vermont gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Vermont gubernatorial election"
   },
   "VT|governor|BRIAN JUDD": {
    "none": "not-linked",
-   "page": "2026 Vermont gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Vermont gubernatorial election"
   },
   "VT|governor|DEAN ROY": {
    "none": "not-linked",
-   "page": "2026 Vermont gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Vermont gubernatorial election"
   },
   "VT|governor|JUNE GOODBAND": {
    "none": "not-linked",
-   "page": "2026 Vermont gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Vermont gubernatorial election"
   },
   "VT|governor|PHIL SCOTT": {
    "article": "Phil Scott",
-   "page": "2026 Vermont gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Vermont gubernatorial election"
   },
   "WI|governor|David Crowley": {
-   "article": "David Crowley (Wisconsin politician)",
-   "page": "2026 Wisconsin gubernatorial election",
-   "read": "2026-11-03"
+   "article": "David Crowley",
+   "page": "2026 Wisconsin gubernatorial election"
   },
   "WI|governor|Tom Tiffany": {
    "article": "Tom Tiffany",
-   "page": "2026 Wisconsin gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Wisconsin gubernatorial election"
   },
   "WY|governor|Eric Barlow": {
    "article": "Eric Barlow",
-   "page": "2026 Wyoming gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Wyoming gubernatorial election"
   },
   "WY|governor|Kenneth R. Casner": {
    "none": "not-linked",
-   "page": "2026 Wyoming gubernatorial election",
-   "read": "2026-11-03"
+   "page": "2026 Wyoming gubernatorial election"
   },
   "WY|governor|Rebecca Bextel": {
-   "none": "not-linked",
-   "page": "2026 Wyoming gubernatorial election",
-   "read": "2026-11-03"
+   "none": "article-not-theirs",
+   "page": "2026 Wyoming gubernatorial election"
   }
  },
- "articlesRead": "2026-11-16",
+ "articlesRead": "2026-12-07",
  "licenceDoubts": {
   "CO|ag|Michael J. Allen": [
    "https://upload.wikimedia.org/wikipedia/commons/8/89/Allen_Headshot_-_Pikes_Peak_background_(cropped).jpg"
@@ -625,9 +613,8 @@
   ]
  },
  "misses": {
-  "AK|governor|Bronson, Dave": "not-linked",
-  "AK|governor|Kreiss-Tomkins, Jonathan S. “JKT”": "not-linked",
-  "AK|governor|Taylor, Treg": "not-linked",
+  "AK|governor|Kreiss-Tomkins, Jonathan S. “JKT”": "file-name",
+  "AK|governor|Taylor, Treg": "no-image",
   "AK|governor|Wilson, Bernadette M.": "not-linked",
   "AK|lt|Church, Josh": "not-linked",
   "AK|lt|English, Candi": "not-linked",
@@ -635,19 +622,26 @@
   "AK|lt|Shower, Michael K.": "not-linked",
   "AL|ag|JEFF McLAUGHLIN": "no-image",
   "AL|ag|KATHERINE ROBERTSON": "not-linked",
+  "AL|lt|JOHN WAHL": "file-name",
   "AL|lt|PHILLIP ENSLER": "public-domain-unsupported",
-  "AL|sos|CAROLEENE DOBSON": "not-linked",
+  "AL|sos|CAROLEENE DOBSON": "no-image",
   "AL|sos|WAYNE ROGERS": "not-linked",
   "AR|governor|Colt Shelby": "not-linked",
+  "AR|governor|State Senator Fred Love": "shape",
   "AR|lt|Michael Kalagias": "not-linked",
   "AR|sos|Kelly Grappe": "not-linked",
   "AR|sos|Michael Pakko": "not-linked",
   "AR|sos|Senator Kim Hammer": "no-image",
+  "AZ|governor|HOURIHAN, TERI ANN": "not-linked",
+  "AZ|governor|LOMBARDO, RISA": "not-linked",
+  "AZ|lt|Castillo, Lisa": "not-linked",
+  "AZ|lt|Harrolle Mohan, Angela": "not-linked",
   "AZ|sos|COLLIER, DUWAYNE": "not-linked",
   "CA|ag|Michael E. Gates": "not-linked",
   "CO|ag|Michael J. Allen": "licence-doubt-listed",
   "CO|governor|Eric Mulder": "not-linked",
   "CO|governor|Erik Underwood": "not-linked",
+  "CO|governor|Greg Lopez": "public-domain-unsupported",
   "CO|governor|Jeff Peckman": "no-image",
   "CO|governor|Phil Weiser": "public-domain-unsupported",
   "CO|governor|Stephen T. Hamilton": "not-linked",
@@ -670,6 +664,7 @@
   "DC|ag|Manuel Rivera": "not-linked",
   "DE|ag|David C. \"Dave\" Graham": "not-linked",
   "FL|governor|Charles Burkett": "not-linked",
+  "FL|governor|David Jolly": "licence-doubt",
   "FL|governor|Dean Ocean Abrams": "not-linked",
   "FL|governor|Frank J. Russo": "not-linked",
   "FL|governor|Jeffrey Peter \"Dr. Jeff\" Datto": "not-linked",
@@ -690,15 +685,16 @@
   "GU|ag|FISHER, Thomas Joseph": "file-name",
   "GU|ag|PAULUHN, Jordan Lawrence Evangelista": "not-linked",
   "GU|ag|SANTOS, Peter John": "not-linked",
-  "GU|ag|TYDINGCO, Phillip James": "article-not-theirs",
-  "GU|lt|CALVO, Edward John": "no-image",
+  "GU|ag|TYDINGCO, Phillip James": "file-name",
+  "GU|governor|ADA, Vicente A.": "file-name",
+  "GU|governor|TERLAJE, Therese Maria": "file-name",
   "GU|lt|PEREZ, Sabina Eileen": "file-name",
   "HI|governor|Gary Cordery": "not-linked",
   "HI|lt|Daniel Anthony": "not-linked",
   "HI|lt|Derek S.K. Kawakami": "shape",
   "IA|ag|Nate Willems": "not-linked",
+  "IA|governor|Rob Sand": "file-name",
   "IA|governor|Zach Lahn": "not-linked",
-  "IA|lt|Dave Muhlbauer": "no-image",
   "IA|lt|Derek Wulf": "not-linked",
   "IA|sos|Paul D. Pate": "licence-doubt-listed",
   "IA|sos|Ryan Peterman": "not-linked",
@@ -712,6 +708,7 @@
   "ID|sos|Shawn Keenan": "not-linked",
   "IL|ag|Robert W. Fioretti": "not-linked",
   "IL|governor|Collin Corbett": "not-linked",
+  "IL|governor|Darren Bailey": "file-name",
   "IL|lt|Aaron B. Del Mar": "not-linked",
   "IL|lt|Carolyn Schofield": "not-linked",
   "IL|lt|Christian Mitchell": "file-name",
@@ -723,8 +720,8 @@
   "IN|sos|Max Engling": "not-linked",
   "KS|ag|Chris Mann": "file-name",
   "KS|ag|Kris Kobach": "licence-doubt",
+  "KS|governor|Ty Masterson": "file-name",
   "KS|lt|Jeffrey Klemp": "no-image",
-  "KS|lt|KC Ohaebosim": "no-image",
   "KS|sos|Jennifer Day": "file-name",
   "KS|sos|Pat Proctor": "file-name",
   "KS|sos|Scott E. Morgan": "not-linked",
@@ -752,7 +749,6 @@
   "MI|lt|Bobbie Clay": "not-linked",
   "MI|lt|Jay DeBoyer": "no-image",
   "MI|lt|Robert Donald Cowper II": "not-linked",
-  "MI|lt|Winnie Brinks": "no-image",
   "MI|sos|Anthony G. Forlini": "file-name",
   "MI|sos|Christine Sloan": "not-linked",
   "MI|sos|Eric Borregard": "not-linked",
@@ -768,10 +764,10 @@
   "MN|sos|Tad Jude": "file-name",
   "MP|ag|EVANGELISTA, Michael Norita": "not-linked",
   "MP|ag|GLASS, Jonathan Robert": "not-linked",
-  "MP|ag|TORRES, Joaquin Deleon Guerrero": "article-not-theirs",
+  "MP|ag|TORRES, Joaquin Deleon Guerrero": "ambiguous",
   "MP|governor|CAMACHO, Lawrence Fejeran": "not-linked",
   "MP|lt|DELEON GUERRERO, Edith E.": "not-linked",
-  "MP|lt|JONES, Benjamin Jr. Mendiola": "article-not-theirs",
+  "MP|lt|JONES, Benjamin Jr. Mendiola": "no-image",
   "ND|ag|Tim Lamb": "not-linked",
   "ND|sos|Ryan Braunberger": "file-name",
   "NE|ag|Jocelyn Brasher": "not-linked",
@@ -832,13 +828,13 @@
   "RI|governor|C D REYNOLDS": "not-linked",
   "RI|governor|JASJIT S GOTRA": "not-linked",
   "RI|governor|KENNETH J BLOCK": "file-name",
-  "SC|ag|David Stumbo": "not-linked",
+  "SC|ag|David Stumbo": "no-image",
   "SC|ag|Richard Hricik": "not-linked",
+  "SC|governor|Jermaine Johnson": "file-name",
   "SC|governor|Michael Addison": "not-linked",
   "SC|governor|Walid Hakim": "not-linked",
   "SC|lt|Arnold E Karr": "not-linked",
   "SC|lt|Candace Brewer": "not-linked",
-  "SC|lt|Mike Reichenbach": "file-name",
   "SC|lt|Sam Skardon": "not-linked",
   "SC|sos|Jason Belton": "not-linked",
   "SD|ag|Lance Russell": "no-image",
@@ -862,17 +858,17 @@
   "TN|governor|Robert C. Vick": "not-linked",
   "TN|governor|Victor L. Scoggin": "not-linked",
   "TN|governor|Wendell Jackson": "not-linked",
+  "TX|ag|MAYES MIDDLETON": "not-a-portrait",
   "TX|ag|NATHAN JOHNSON": "public-domain-unsupported",
   "TX|ag|TOM OXFORD": "not-linked",
   "TX|governor|PAT DIXON": "not-linked",
   "TX|lt|ANTHONY CRISTO": "not-linked",
   "TX|lt|KEVIN MCCORMICK": "not-linked",
-  "VI|governor|Adlah \"Foncie\" Donastorg": "no-image",
+  "VI|governor|Adlah \"Foncie\" Donastorg": "file-name",
   "VI|governor|Gustav James": "not-linked",
   "VI|governor|Oakland Benta": "not-linked",
   "VI|lt|Colin Robertson": "not-linked",
   "VI|lt|Merwin Potter": "not-linked",
-  "VI|lt|Milton E. Potter": "no-image",
   "VI|lt|Positive Nelson": "not-linked",
   "VI|lt|Randolph Bennett": "not-linked",
   "VT|ag|EDWIN HOWELL KEMON": "not-linked",
@@ -887,13 +883,13 @@
   "VT|sos|SARAH COPELAND HANZAS": "file-name",
   "WI|ag|Eric Toney": "not-linked",
   "WI|lt|David Varnam": "not-linked",
-  "WI|lt|Sarah Godlewski": "shape",
   "WI|sos|Jay Schroeder": "not-linked",
+  "WI|sos|JoCasta Zamarripa": "not-a-portrait",
   "WI|sos|Pete Karas": "not-linked",
+  "WY|governor|Eric Barlow": "file-name",
   "WY|governor|Kenneth R. Casner": "not-linked",
-  "WY|governor|Rebecca Bextel": "not-linked",
+  "WY|governor|Rebecca Bextel": "article-not-theirs",
   "WY|sos|Bryan McCarty": "not-linked",
-  "WY|sos|Robert Short": "no-image",
   "WY|sos|Tamara Trujillo": "file-name"
  },
  "notPortraits": {
@@ -911,6 +907,27 @@
   ]
  },
  "photos": {
+  "AK|governor|Bronson, Dave": {
+   "article": "Dave Bronson",
+   "by": "The Alaska Landmine from Anchorage, USA",
+   "bytes": 22792,
+   "credit": {
+    "by": "The Alaska Landmine from Anchorage, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dave_Bronson_March_2022.jpg",
+    "via": "Wikimedia Commons",
+    "year": 2022,
+    "yearForm": 4
+   },
+   "evidence": "The race's article '2026 Alaska gubernatorial election' links [[Dave Bronson]] for the list's 'Bronson, Dave'; the article 'Dave Bronson' leads with File:Dave Bronson March 2022.jpg",
+   "height": 334,
+   "page": "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Dave_Bronson_March_2022.jpg/250px-Dave_Bronson_March_2022.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
+  },
   "AL|governor|DOUG JONES": {
    "article": "Doug Jones (politician)",
    "by": "United States Senate",
@@ -929,7 +946,7 @@
    "height": 303,
    "page": "https://en.wikipedia.org/wiki/2026_Alabama_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Senator_Doug_Jones_official_photo_%28cropped%29_2.jpg/250px-Senator_Doug_Jones_official_photo_%28cropped%29_2.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -941,30 +958,9 @@
    "height": 250,
    "page": "https://bioguide.congress.gov/search/bio/T000278",
    "photo": "https://www.congress.gov/img/member/t000278_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 200
-  },
-  "AL|lt|JOHN WAHL": {
-   "article": "John Wahl",
-   "by": "Stephen Quinn",
-   "bytes": 104598,
-   "credit": {
-    "by": "Stephen Quinn",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:John_Wahl_(cropped).png",
-    "via": "Wikimedia Commons",
-    "year": 2023,
-    "yearForm": 4
-   },
-   "evidence": "The race's article '2026 Alabama lieutenant gubernatorial election' links [[John Wahl]] for the list's 'JOHN WAHL'; the article 'John Wahl' leads with File:John Wahl (cropped).png",
-   "height": 333,
-   "page": "https://en.wikipedia.org/wiki/2026_Alabama_lieutenant_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/John_Wahl_%28cropped%29.png/250px-John_Wahl_%28cropped%29.png",
-   "read": "2026-11-16",
-   "route": "wikipedia",
-   "width": 250
   },
   "AR|ag|Attorney General Tim Griffin": {
    "article": "Tim Griffin",
@@ -984,7 +980,7 @@
    "height": 312,
    "page": "https://en.wikipedia.org/wiki/2026_Arkansas_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Rep_Tim_Griffin_Official_Photo_%28cropped%29.jpg/250px-Rep_Tim_Griffin_Official_Photo_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1005,7 +1001,7 @@
    "height": 321,
    "page": "https://en.wikipedia.org/wiki/2026_Arkansas_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Governor_Sarah_Huckabee_Sanders_2026.jpg/250px-Governor_Sarah_Huckabee_Sanders_2026.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1040,7 +1036,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Arkansas_lieutenant_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Leslie_Rutledge_%2825475720912%29_%281%29.jpg/250px-Leslie_Rutledge_%2825475720912%29_%281%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1051,7 +1047,7 @@
    "height": 1000,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2292",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 800
   },
@@ -1062,7 +1058,7 @@
    "height": 1000,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2427",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 799
   },
@@ -1074,7 +1070,7 @@
    "height": 263,
    "page": "https://bioguide.congress.gov/search/bio/B001302",
    "photo": "https://www.congress.gov/img/member/b001302_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 175
   },
@@ -1085,7 +1081,7 @@
    "height": 1000,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2343",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 800
   },
@@ -1096,7 +1092,7 @@
    "height": 832,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2366",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 666
   },
@@ -1107,7 +1103,7 @@
    "height": 370,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2460",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 296
   },
@@ -1118,7 +1114,7 @@
    "height": 1000,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2635",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 752
   },
@@ -1129,7 +1125,7 @@
    "height": 894,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2640",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 715
   },
@@ -1140,7 +1136,7 @@
    "height": 870,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2634",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 696
   },
@@ -1151,7 +1147,7 @@
    "height": 955,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2642",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 764
   },
@@ -1162,7 +1158,7 @@
    "height": 832,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2451",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 666
   },
@@ -1173,7 +1169,7 @@
    "height": 291,
    "page": "https://www.azcleanelections.gov/Custom/CandidateList?location=",
    "photo": "https://www.azcleanelections.gov/Custom/Picture/2302",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 233
   },
@@ -1195,7 +1191,7 @@
    "height": 317,
    "page": "https://en.wikipedia.org/wiki/2026_California_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Rob_Bonta_official_portrait_%28cropped%29.jpg/250px-Rob_Bonta_official_portrait_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1216,7 +1212,7 @@
    "height": 328,
    "page": "https://en.wikipedia.org/wiki/2026_California_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Steve_Hilton_%2854233445987_crop%29.jpg/250px-Steve_Hilton_%2854233445987_crop%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1238,7 +1234,7 @@
    "height": 312,
    "page": "https://en.wikipedia.org/wiki/2026_California_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/HHS_Xavier_Becerra.jpg/250px-HHS_Xavier_Becerra.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1249,7 +1245,7 @@
    "height": 290,
    "page": "https://voterguide.sos.ca.gov/candidates/lt-governor-candidate-statements.htm",
    "photo": "https://voterguide.sos.ca.gov/img/lt-governor/ma.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 207
   },
@@ -1271,7 +1267,7 @@
    "height": 244,
    "page": "https://en.wikipedia.org/wiki/2026_California_lieutenant_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gloria_Romero%2C_c._2007.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 179
   },
@@ -1282,7 +1278,7 @@
    "height": 290,
    "page": "https://voterguide.sos.ca.gov/candidates/sos-candidate-statements.htm",
    "photo": "https://voterguide.sos.ca.gov/img/sos/wagner.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "guide",
    "width": 207
   },
@@ -1304,7 +1300,7 @@
    "height": 313,
    "page": "https://en.wikipedia.org/wiki/2026_California_Secretary_of_State_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Shirley_Weber_%28cropped%29.jpg/250px-Shirley_Weber_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1325,7 +1321,7 @@
    "height": 364,
    "page": "https://en.wikipedia.org/wiki/2026_Colorado_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Jena_Griswold_%28cropped%29.JPG/250px-Jena_Griswold_%28cropped%29.JPG",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1376,22 +1372,22 @@
   },
   "CO|lt|Lesley Dahlkemper": {
    "article": "Lesley Dahlkemper",
-   "by": "MyMountainTown",
-   "bytes": 93193,
+   "by": "Maryland GovPics",
+   "bytes": 25472,
    "credit": {
-    "by": "MyMountainTown",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Lesley_Dahlkemper_(cropped).png",
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lesley_Dahlkemper_(55685487767).jpg",
     "via": "Wikimedia Commons",
-    "year": 2021,
-    "yearForm": 4
+    "yearForm": 4,
+    "yearUnstated": true
    },
-   "evidence": "The race's article '2026 Colorado gubernatorial election' links [[Lesley Dahlkemper]] for the list's 'Lesley Dahlkemper'; the article 'Lesley Dahlkemper' leads with File:Lesley Dahlkemper (cropped).png",
-   "height": 333,
+   "evidence": "The race's article '2026 Colorado gubernatorial election' links [[Lesley Dahlkemper]] for the list's 'Lesley Dahlkemper'; the article 'Lesley Dahlkemper' leads with File:Lesley Dahlkemper (55685487767).jpg",
+   "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Colorado_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Lesley_Dahlkemper_%28cropped%29.png/250px-Lesley_Dahlkemper_%28cropped%29.png",
-   "read": "2026-11-16",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Lesley_Dahlkemper_%2855685487767%29.jpg/250px-Lesley_Dahlkemper_%2855685487767%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1418,7 +1414,7 @@
    },
    "page": "https://en.wikipedia.org/wiki/2026_Connecticut_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Governor_Ned_Lamont_of_Connecticut%2C_official_portrait.jpg/250px-Governor_Ned_Lamont_of_Connecticut%2C_official_portrait.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1439,7 +1435,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Connecticut_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ryan_Fazio%2C_2026_%28cropped%29.jpg/250px-Ryan_Fazio%2C_2026_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1461,7 +1457,7 @@
    "height": 309,
    "page": "https://en.wikipedia.org/wiki/2026_Delaware_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Kathy_Jennings_CFPB.png/250px-Kathy_Jennings_CFPB.png",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1483,7 +1479,7 @@
    "height": 345,
    "page": "https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Official_portrait_of_Attorney_General_James_Uthmeier%2C_2025_%28cropped_2%29.jpg/250px-Official_portrait_of_Attorney_General_James_Uthmeier%2C_2025_%28cropped_2%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1505,7 +1501,7 @@
    "height": 341,
    "page": "https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jose_Javier_Rodriguez_Senate_Photo.jpg/250px-Jose_Javier_Rodriguez_Senate_Photo.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1517,7 +1513,7 @@
    "height": 219,
    "page": "https://bioguide.congress.gov/search/bio/D000032",
    "photo": "https://www.congress.gov/img/member/d000032_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 175
   },
@@ -1562,7 +1558,7 @@
    "height": 262,
    "page": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Moliere_dimanche.png/250px-Moliere_dimanche.png",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1584,7 +1580,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Gwen_Graham%2C_Official_Portrait%2C_114th_Congress_%28cropped%29.jpg/250px-Gwen_Graham%2C_Official_Portrait%2C_114th_Congress_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1606,7 +1602,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Keisha_Lance_Bottoms_%28cropped%29.jpg/250px-Keisha_Lance_Bottoms_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1627,7 +1623,7 @@
    "height": 306,
    "page": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Rick_Jackson_%28cropped%29_%28cropped%29.png/250px-Rick_Jackson_%28cropped%29_%28cropped%29.png",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1648,7 +1644,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Guam_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Douglas_B._Moylan_%28cropped%29.jpg/250px-Douglas_B._Moylan_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1680,6 +1676,27 @@
    "tie": "Route 1(d). The article the race's own article links for her ('Therese Terlaje', recorded in statewide_photos.json articles for GU|governor|TERLAJE, Therese Maria) says in its own words: \"Terlaje has served as a member of the Legislature of Guam since 2017 ... having served in the 35th (2019–2021), 36th (2021–2023), 37th (2023–2025), and 38th (2025-present) sessions of the legislature. Terlaje is running for Governor of Guam.\" and links this very page (https://guamlegislature.gov/about-tmt/). The Guam Legislature's own page for her names \"Senator Therese M. Terlaje\" beside the photograph, \"34th – 38th (2017 – present)\". The file is named for her initials (TMT), not a seat. Offered in the 768w rendition the page's srcset lists (64 KB, 768x960), within the caps.",
    "width": 768
   },
+  "GU|lt|CALVO, Edward John": {
+   "article": "Edward Calvo (lieutenant governor)",
+   "by": "Maryland GovPics",
+   "bytes": 18503,
+   "credit": {
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_Calvo_(55686882315).jpg",
+    "via": "Wikimedia Commons",
+    "yearForm": 4,
+    "yearUnstated": true
+   },
+   "evidence": "The race's article '2026 Guamanian gubernatorial election' links [[Edward Calvo (lieutenant governor)]] for the list's 'CALVO, Edward John'; the article 'Edward Calvo (lieutenant governor)' leads with File:Edward Calvo (55686882315).jpg",
+   "height": 334,
+   "page": "https://en.wikipedia.org/wiki/2026_Guamanian_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Edward_Calvo_%2855686882315%29.jpg/250px-Edward_Calvo_%2855686882315%29.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
+  },
   "HI|governor|Josh Green": {
    "article": "Josh Green (politician)",
    "by": "Aloha102",
@@ -1697,7 +1714,7 @@
    "height": 344,
    "page": "https://en.wikipedia.org/wiki/2026_Hawaii_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Josh_Green_Official_Photo_2022_%28cropped%29_%28cropped%29.jpg/250px-Josh_Green_Official_Photo_2022_%28cropped%29_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1718,28 +1735,28 @@
    "height": 331,
    "page": "https://en.wikipedia.org/wiki/2026_Iowa_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Brenna_Bird_by_Gage_Skidmore_2.jpg/250px-Brenna_Bird_by_Gage_Skidmore_2.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
-  "IA|governor|Rob Sand": {
-   "article": "Rob Sand",
-   "by": "Rob Sand for Governor",
-   "bytes": 21314,
+  "IA|lt|Dave Muhlbauer": {
+   "article": "Dave Muhlbauer",
+   "by": "Maryland GovPics",
+   "bytes": 21672,
    "credit": {
-    "by": "Rob Sand for Governor",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Rob_Sand_campaign_headshot_(cropped_1).jpg",
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dave_Muhlbauer_(55686474576).jpg",
     "via": "Wikimedia Commons",
-    "year": 2025,
-    "yearForm": 4
+    "yearForm": 4,
+    "yearUnstated": true
    },
-   "evidence": "The race's article '2026 Iowa gubernatorial election' links [[Rob Sand]] for the list's 'Rob Sand'; the article 'Rob Sand' is the nominee's, and the race's infobox sets File:Rob Sand campaign headshot (cropped 1).jpg beside them",
+   "evidence": "The race's article '2026 Iowa gubernatorial election' links [[Dave Muhlbauer]] for the list's 'Dave Muhlbauer'; the article 'Dave Muhlbauer' leads with File:Dave Muhlbauer (55686474576).jpg",
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Iowa_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rob_Sand_campaign_headshot_%28cropped_1%29.jpg/250px-Rob_Sand_campaign_headshot_%28cropped_1%29.jpg",
-   "read": "2026-11-16",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Dave_Muhlbauer_%2855686474576%29.jpg/250px-Dave_Muhlbauer_%2855686474576%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1761,7 +1778,7 @@
    "height": 335,
    "page": "https://en.wikipedia.org/wiki/2026_Idaho_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Raul_Labrador_115th_%28cropped%29.jpg/250px-Raul_Labrador_115th_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1782,7 +1799,7 @@
    "height": 359,
    "page": "https://en.wikipedia.org/wiki/2026_Idaho_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Brad_Little_official_photo_%28cropped%29.jpg/250px-Brad_Little_official_photo_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1803,7 +1820,7 @@
    "height": 329,
    "page": "https://en.wikipedia.org/wiki/2026_Idaho_lieutenant_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Scott_Bedke_in_2022_%28cropped%29.jpg/250px-Scott_Bedke_in_2022_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1824,13 +1841,13 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Illinois_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kwame_Raoul_RFCG_%28adjust2%29.jpg/250px-Kwame_Raoul_RFCG_%28adjust2%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
   "IL|governor|Darren Bailey": {
    "by": "Cobiblair",
-   "bytes": 60172,
+   "bytes": 37624,
    "chosen": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Darren_Bailey_at_a_2022_Campaign_Event.jpg",
    "credit": {
     "by": "Cobiblair",
@@ -1842,14 +1859,14 @@
     "yearForm": 4
    },
    "evidence": "File:Darren Bailey at a 2022 Campaign Event.jpg, described \"Republican nominee for Illinois Governor Darren Bailey at a campaign event, 2022.\"; in Category:Darren Bailey; the Wikidata item's image (P18)",
-   "height": 462,
+   "height": 350,
    "page": "https://commons.wikimedia.org/wiki/File:Darren_Bailey_at_a_2022_Campaign_Event.jpg",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Darren_Bailey_at_a_2022_Campaign_Event.jpg/330px-Darren_Bailey_at_a_2022_Campaign_Event.jpg",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Darren_Bailey_at_a_2022_Campaign_Event.jpg/250px-Darren_Bailey_at_a_2022_Campaign_Event.jpg",
    "read": "2026-11-17",
    "route": "curated",
    "seen": "him alone, smiling, glasses, checked shirt, before a brick wall and a white railing; nobody else anywhere in the frame (a grey box and a shrub at the right edge). The automatic route refused the article's lead (a crop of this file) for the words 'Campaign Event' in its name; the photograph itself is no scene A second reader looked again and measured: My own count on the card: brow at about band 3.6 (source y ~165), chin at about band 6.5 (source y ~345): about 180 source px at 62.5 px a band, about 2.9 tenths of the card; the card keeps x 0-500, y 0-625, only the lower shirt cut",
    "tie": "the article 'Darren Bailey', which the race's own article (2026 Illinois gubernatorial election) links for him (statewide_photos.json articles); its item Q59781882 names this file as its image (P18) and its Commons sitelink is Category:Darren Bailey, which holds the file. Author Cobiblair is the uploader, own work, CC BY-SA 4.0: no licence doubt (the two crops of it, uploaded by others, are doubts and not offered)",
-   "width": 330
+   "width": 250
   },
   "IL|governor|JB Pritzker": {
    "article": "JB Pritzker",
@@ -1868,7 +1885,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Illinois_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/JB_Pritzker_2026_%28cropped_3x4%29.jpg/250px-JB_Pritzker_2026_%28cropped_3x4%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1889,28 +1906,28 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Kansas_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cindy_Holscher_1_%283x4_cropped%29.jpg/250px-Cindy_Holscher_1_%283x4_cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
-  "KS|governor|Ty Masterson": {
-   "article": "Ty Masterson",
-   "by": "NicholasGian25",
-   "bytes": 35009,
+  "KS|lt|KC Ohaebosim": {
+   "article": "KC Ohaebosim",
+   "by": "Maryland GovPics",
+   "bytes": 20566,
    "credit": {
-    "by": "NicholasGian25",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:TY_mASTERSON_(cropped_2).jpg",
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KC_Ohaebosim_(55685480942).jpg",
     "via": "Wikimedia Commons",
-    "year": 2026,
-    "yearForm": 4
+    "yearForm": 4,
+    "yearUnstated": true
    },
-   "evidence": "The race's article '2026 Kansas gubernatorial election' links [[Ty Masterson]] for the list's 'Ty Masterson'; the article 'Ty Masterson' is the nominee's, and the race's infobox sets File:TY mASTERSON (cropped 2).jpg beside them",
-   "height": 334,
+   "evidence": "The race's article '2026 Kansas gubernatorial election' links [[KC Ohaebosim]] for the list's 'KC Ohaebosim'; the article 'KC Ohaebosim' leads with File:KC Ohaebosim (55685480942).jpg",
+   "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Kansas_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TY_mASTERSON_%28cropped_2%29.jpg/250px-TY_mASTERSON_%28cropped_2%29.jpg",
-   "read": "2026-11-16",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/KC_Ohaebosim_%2855685480942%29.jpg/250px-KC_Ohaebosim_%2855685480942%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1932,7 +1949,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Massachusetts_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Andrea_Campbell_official_attorney_general_headshot%2C_2023_%283x4%29.jpg/250px-Andrea_Campbell_official_attorney_general_headshot%2C_2023_%283x4%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1954,7 +1971,7 @@
    "height": 324,
    "page": "https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Maura_Healey%2C_official_portrait%2C_governor_%28cropped%29.jpg/250px-Maura_Healey%2C_official_portrait%2C_governor_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1976,7 +1993,7 @@
    "height": 318,
    "page": "https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kim_Driscoll%2C_official_portrait%2C_lieutenant_governor.jpg/250px-Kim_Driscoll%2C_official_portrait%2C_lieutenant_governor.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -1997,7 +2014,7 @@
    "height": 312,
    "page": "https://en.wikipedia.org/wiki/2026_Maryland_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Anthony_G._Brown_%28November_2023%29.jpg/250px-Anthony_G._Brown_%28November_2023%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2018,7 +2035,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Maryland_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Dan_Cox_Mar2020_%2849617550556%29.jpg/250px-Dan_Cox_Mar2020_%2849617550556%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2045,7 +2062,7 @@
    },
    "page": "https://en.wikipedia.org/wiki/2026_Maryland_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Wes_Moore_Official_Governor_Portrait.jpg/250px-Wes_Moore_Official_Governor_Portrait.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2087,7 +2104,7 @@
    "height": 314,
    "page": "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Headshot_of_Hannah_Pingree_in_February_2026_%28cropped%29.jpg/250px-Headshot_of_Hannah_Pingree_in_February_2026_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2108,7 +2125,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Robert_Charles_%28cropped%29.jpg/250px-Robert_Charles_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2129,30 +2146,36 @@
    "height": 323,
    "page": "https://en.wikipedia.org/wiki/2026_Michigan_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Eli_Savit_Photo_%28cropped_2%29.jpg/250px-Eli_Savit_Photo_%28cropped_2%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
   "MI|governor|Jocelyn Benson": {
    "article": "Jocelyn Benson",
    "by": "JFM Photo 73",
-   "bytes": 6151,
+   "bytes": 14412,
    "credit": {
     "by": "JFM Photo 73",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:SOS_Jocelyn_Benson_web_(cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SOS_Jocelyn_Benson_web.jpg",
     "via": "Wikimedia Commons",
     "year": 2019,
     "yearForm": 4
    },
-   "evidence": "The race's article '2026 Michigan gubernatorial election' links [[Jocelyn Benson]] for the list's 'Jocelyn Benson'; the article 'Jocelyn Benson' is the nominee's, and the race's infobox sets File:SOS Jocelyn Benson web (cropped).jpg beside them",
-   "height": 148,
+   "evidence": "The race's article '2026 Michigan gubernatorial election' links [[Jocelyn Benson]] for the list's 'Jocelyn Benson'; the article 'Jocelyn Benson' leads with File:SOS Jocelyn Benson web.jpg; taken in place of File:Jocelyn Benson (53367310194) (`) (cropped).jpg, which the race's infobox sets beside them and this reader refused (public-domain-unsupported)",
+   "height": 301,
+   "inPlaceOf": {
+    "file": "Jocelyn Benson (53367310194) (`) (cropped).jpg",
+    "height": 3202,
+    "why": "public-domain-unsupported",
+    "width": 2660
+   },
    "page": "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/SOS_Jocelyn_Benson_web_%28cropped%29.jpg/120px-SOS_Jocelyn_Benson_web_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/SOS_Jocelyn_Benson_web.jpg/250px-SOS_Jocelyn_Benson_web.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
-   "width": 120
+   "width": 250
   },
   "MI|governor|John James": {
    "bioguide": "J000307",
@@ -2162,9 +2185,30 @@
    "height": 219,
    "page": "https://bioguide.congress.gov/search/bio/J000307",
    "photo": "https://www.congress.gov/img/member/j000307_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 175
+  },
+  "MI|lt|Winnie Brinks": {
+   "article": "Winnie Brinks",
+   "by": "Maryland GovPics",
+   "bytes": 19910,
+   "credit": {
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winnie_Brinks_(55686649474).jpg",
+    "via": "Wikimedia Commons",
+    "yearForm": 4,
+    "yearUnstated": true
+   },
+   "evidence": "The race's article '2026 Michigan gubernatorial election' links [[Winnie Brinks]] for the list's 'Winnie Brinks'; the article 'Winnie Brinks' leads with File:Winnie Brinks (55686649474).jpg",
+   "height": 333,
+   "page": "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Winnie_Brinks_%2855686649474%29.jpg/250px-Winnie_Brinks_%2855686649474%29.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
   },
   "MI|sos|Garlin Gilchrist II": {
    "article": "Garlin Gilchrist",
@@ -2189,7 +2233,7 @@
    },
    "page": "https://en.wikipedia.org/wiki/2026_Michigan_Secretary_of_State_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Garlin_Gilchrist_in_Grand_Rapids.jpg/250px-Garlin_Gilchrist_in_Grand_Rapids.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2211,7 +2255,7 @@
    "height": 325,
    "page": "https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Keith_Ellison_portrait.jpg/250px-Keith_Ellison_portrait.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2223,7 +2267,7 @@
    "height": 225,
    "page": "https://bioguide.congress.gov/search/bio/K000367",
    "photo": "https://www.congress.gov/img/member/k000367_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 180
   },
@@ -2266,7 +2310,7 @@
    "height": 324,
    "page": "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/BJ_Attao_Headshot_2025.jpg/250px-BJ_Attao_Headshot_2025.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2288,7 +2332,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Governor_Torres_official_portrait%2C_high_resolution_%281%29.jpg/250px-Governor_Torres_official_portrait%2C_high_resolution_%281%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2310,7 +2354,7 @@
    "height": 312,
    "page": "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Edmund_Villagomez_22nd_CNMI_Leg.jpg/250px-Edmund_Villagomez_22nd_CNMI_Leg.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2332,7 +2376,7 @@
    "height": 229,
    "page": "https://en.wikipedia.org/wiki/2026_North_Dakota_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Drew_Wrigley_-_official_U.S._Attorney_portrait_%28cropped%29.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 180
   },
@@ -2354,7 +2398,7 @@
    "height": 338,
    "page": "https://en.wikipedia.org/wiki/2026_North_Dakota_Secretary_of_State_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Michael_Howe_ND_Blue_Book_2023.png/250px-Michael_Howe_ND_Blue_Book_2023.png",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2375,7 +2419,7 @@
    "height": 375,
    "page": "https://en.wikipedia.org/wiki/2026_Nebraska_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mike_Hilgers.jpg/250px-Mike_Hilgers.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2466,7 +2510,7 @@
   "NH|governor|Kelly Ayotte": {
    "article": "Kelly Ayotte",
    "by": "Staff Sgt. David Marquis",
-   "bytes": 46528,
+   "bytes": 27417,
    "credit": {
     "basis": "PD-USGov missing SDC copyright status",
     "by": "Staff Sgt. David Marquis",
@@ -2478,12 +2522,12 @@
     "yearForm": 4
    },
    "evidence": "The race's article '2026 New Hampshire gubernatorial election' links [[Kelly Ayotte]] for the list's 'Kelly Ayotte'; the article 'Kelly Ayotte' is the nominee's, and the race's infobox sets File:NH Governor Kelly Ayotte (December 11, 2025).jpg beside them",
-   "height": 448,
+   "height": 339,
    "page": "https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg/330px-NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg",
-   "read": "2026-11-02",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg/250px-NH_Governor_Kelly_Ayotte_%28December_11%2C_2025%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
-   "width": 330
+   "width": 250
   },
   "NM|governor|DEB HAALAND": {
    "article": "Deb Haaland",
@@ -2755,7 +2799,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Pennsylvania_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Josh_Shapiro_December_2025_B.jpg/250px-Josh_Shapiro_December_2025_B.jpg",
-   "read": "2026-11-16",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2863,7 +2907,7 @@
    "height": 368,
    "page": "https://en.wikipedia.org/wiki/2026_Rhode_Island_Secretary_of_State_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Rhode_Island_Secretary_Of_State_Gregg_M._Amore.jpg/250px-Rhode_Island_Secretary_Of_State_Gregg_M._Amore.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2885,7 +2929,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_South_Carolina_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Alan_Wilson_in_August_2025.jpg/250px-Alan_Wilson_in_August_2025.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2902,6 +2946,27 @@
    "seen": "an official studio portrait: he alone, head and shoulders, smiling, in a navy suit, white shirt and floral tie, a round pin on the lapel, before a plain grey backdrop; nobody else in the frame. The file is small (125x175) and soft but plainly a face A second reader looked again and measured: on the helper's card (one band = 15.6 source px) brow near band 2.5, chin near band 6.4: about 3.9 tenths",
    "tie": "route 1(d): the article the race's own article '2026 South Carolina gubernatorial election' links for the list's 'Jermaine Johnson' ('Jermaine Johnson (politician)', statewide_photos.json articles) says \"A member of the Democratic Party, he is a member for South Carolina House of Representatives, representing the 52nd district\" and its infobox \"Member of the South Carolina House of Representatives Incumbent ... 52nd district (2024–present)\", born \"July 4, 1985\"; the South Carolina Legislature's own member page for District 52 names \"Representative Jermaine L. Johnson, Sr.\" beside this image and gives the same birth date, July 4, 1985 (a second tie beyond the name). This site's own legislature roster (data/legislature/sc.js) already shows this very file on his card, credited to the South Carolina General Assembly. NOTE for the reviewer: the article says he did not run for re-election to the House in 2026 and its infobox already names a successor ('Succeeded by Malcolm Taylor'); the Legislature's page still names him for District 52 today, 2026-11-17",
    "width": 125
+  },
+  "SC|lt|Mike Reichenbach": {
+   "article": "Mike Reichenbach (politician)",
+   "by": "Maryland GovPics",
+   "bytes": 21495,
+   "credit": {
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mike_Reichenbach_(55686593353).jpg",
+    "via": "Wikimedia Commons",
+    "yearForm": 4,
+    "yearUnstated": true
+   },
+   "evidence": "The race's article '2026 South Carolina gubernatorial election' links [[Mike Reichenbach (politician)]] for the list's 'Mike Reichenbach'; the article 'Mike Reichenbach (politician)' leads with File:Mike Reichenbach (55686593353).jpg",
+   "height": 333,
+   "page": "https://en.wikipedia.org/wiki/2026_South_Carolina_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Mike_Reichenbach_%2855686593353%29.jpg/250px-Mike_Reichenbach_%2855686593353%29.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
   },
   "SC|sos|Mark Hammond": {
    "article": "Mark Hammond (American politician)",
@@ -2920,7 +2985,7 @@
    "height": 323,
    "page": "https://en.wikipedia.org/wiki/2026_South_Carolina_Secretary_of_State_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mark_Hammond_cropped.jpg/250px-Mark_Hammond_cropped.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2941,7 +3006,7 @@
    "height": 356,
    "page": "https://en.wikipedia.org/wiki/2026_South_Dakota_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Larry_Rhoden_2025_%28cropped%29.jpg/250px-Larry_Rhoden_2025_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -2953,30 +3018,37 @@
    "height": 225,
    "page": "https://bioguide.congress.gov/search/bio/B001243",
    "photo": "https://www.congress.gov/img/member/b001243_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 180
   },
   "TX|governor|GINA HINOJOSA": {
-   "by": "Texas House of Representatives",
-   "bytes": 33335,
-   "chosen": "https://house.texas.gov/images/members/3210.jpg?v=1",
-   "evidence": "alt \"Representative Hinojosa, Gina\" on the member page headed \"Rep. Hinojosa, Gina - District 49\" (title \"Official Home Page of the Texas House of Representatives Website for Rep. Hinojosa, Gina.\"); file 3210.jpg is her member id, the same id as the article's State House link house.texas.gov/members/3210",
-   "height": 175,
-   "page": "https://house.texas.gov/members/49",
-   "photo": "https://house.texas.gov/images/members/3210.jpg?v=1",
-   "read": "2026-11-17",
-   "route": "curated",
-   "seen": "An official studio head-and-shoulders portrait of Gina Hinojosa alone on a grey backdrop: dark jacket, striped collar, smiling at the camera. Nobody else in the frame, no words, no graphic. Small file (125x175) but sharp enough for the card. A second reader looked again and measured: On the card: brow (eyebrows) at about band 4.0, chin at about band 6.7: about 2.7 tenths of the card's height (one band = 15.6 source px; the face spans roughly 42 source px), well over the tenth required. (The first reader wrote 3.7 to 7.4; my reading of the ruler puts the brow and chin higher, but either way it passes.)",
-   "tie": "Route 1(d). The article her race's own article links for her (statewide_photos.json articles: 'Gina Hinojosa', from '2026 Texas gubernatorial election', read 2026-11-03) says in its own words that she holds the seat now: \"she has represented the 49th district in the Texas House of Representatives since 2017\", infobox \"Member of the Texas House of Representatives from the 49th district Incumbent Assumed office January 10, 2017\", and links \"house.texas.gov/members/3210\" as her State House website. The Texas House's own member page for District 49 names her beside the photograph; the file is keyed by her member id 3210, not by the seat.",
-   "width": 125
+   "article": "Gina Hinojosa",
+   "by": "Tashara Parker",
+   "bytes": 130218,
+   "credit": {
+    "by": "Tashara Parker",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gina_Hinojosa_in_February_2026_(cropped).png",
+    "via": "Wikimedia Commons",
+    "year": 2026,
+    "yearForm": 4
+   },
+   "evidence": "The race's article '2026 Texas gubernatorial election' links [[Gina Hinojosa]] for the list's 'GINA HINOJOSA'; the article 'Gina Hinojosa' is the nominee's, and the race's infobox sets File:Gina Hinojosa in February 2026 (cropped).png beside them",
+   "height": 334,
+   "page": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gina_Hinojosa_in_February_2026_%28cropped%29.png/250px-Gina_Hinojosa_in_February_2026_%28cropped%29.png",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
   },
   "TX|governor|GREG ABBOTT": {
    "article": "Greg Abbott",
    "by": "USDAgov",
    "bytes": 23633,
    "credit": {
-    "basis": "PD-USGov missing SDC copyright status",
+    "basis": "PD USDA",
     "by": "USDAgov",
     "licence": "Public domain",
     "licenceUrl": null,
@@ -2989,49 +3061,49 @@
    "height": 328,
    "page": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Greg_Abbott_2026.jpg/250px-Greg_Abbott_2026.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
   "TX|lt|DAN PATRICK": {
    "article": "Dan Patrick (politician)",
-   "by": "Redwhiteandboujee",
-   "bytes": 20687,
+   "by": "Maryland GovPics",
+   "bytes": 21212,
    "credit": {
-    "by": "Redwhiteandboujee",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Dan_Patrick_Texas_(alt_crop).jpg",
+    "by": "Maryland GovPics",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lt._Governor_Dan_Patrick_(2025)_(cropped).jpg",
     "via": "Wikimedia Commons",
-    "year": 2017,
+    "year": 2025,
     "yearForm": 4
    },
-   "evidence": "The race's article '2026 Texas lieutenant gubernatorial election' links [[Dan Patrick (politician)]] for the list's 'DAN PATRICK'; the article 'Dan Patrick (politician)' is the nominee's, and the race's infobox sets File:Dan Patrick Texas (alt crop).jpg beside them",
-   "height": 312,
+   "evidence": "The race's article '2026 Texas lieutenant gubernatorial election' links [[Dan Patrick (politician)]] for the list's 'DAN PATRICK'; the article 'Dan Patrick (politician)' is the nominee's, and the race's infobox sets File:Lt. Governor Dan Patrick (2025) (cropped).jpg beside them",
+   "height": 326,
    "page": "https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Dan_Patrick_Texas_%28alt_crop%29.jpg/250px-Dan_Patrick_Texas_%28alt_crop%29.jpg",
-   "read": "2026-11-02",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lt._Governor_Dan_Patrick_%282025%29_%28cropped%29.jpg/250px-Lt._Governor_Dan_Patrick_%282025%29_%28cropped%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
   "TX|lt|VIKKI GOODWIN": {
    "article": "Vikki Goodwin",
-   "by": "Cole-Wilson-93",
-   "bytes": 17643,
+   "by": "Maryland GovPics",
+   "bytes": 20630,
    "credit": {
-    "by": "Cole-Wilson-93",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:HiRes-Vikki_Goodwin-6381-red_(cropped)_(cropped).jpg",
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vikki_Goodwin_(55685486822).jpg",
     "via": "Wikimedia Commons",
-    "year": 2019,
+    "year": 2026,
     "yearForm": 4
    },
-   "evidence": "The race's article '2026 Texas lieutenant gubernatorial election' links [[Vikki Goodwin]] for the list's 'VIKKI GOODWIN'; the article 'Vikki Goodwin' is the nominee's, and the race's infobox sets File:HiRes-Vikki Goodwin-6381-red (cropped) (cropped).jpg beside them",
-   "height": 333,
+   "evidence": "The race's article '2026 Texas lieutenant gubernatorial election' links [[Vikki Goodwin]] for the list's 'VIKKI GOODWIN'; the article 'Vikki Goodwin' is the nominee's, and the race's infobox sets File:Vikki Goodwin (55685486822).jpg beside them",
+   "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/HiRes-Vikki_Goodwin-6381-red_%28cropped%29_%28cropped%29.jpg/250px-HiRes-Vikki_Goodwin-6381-red_%28cropped%29_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Vikki_Goodwin_%2855685486822%29.jpg/250px-Vikki_Goodwin_%2855685486822%29.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -3043,7 +3115,7 @@
    "height": 219,
    "page": "https://bioguide.congress.gov/search/bio/P000610",
    "photo": "https://www.congress.gov/img/member/p000610_200.jpg",
-   "read": "2026-11-29",
+   "read": "2026-12-07",
    "route": "member",
    "width": 175
   },
@@ -3060,13 +3132,34 @@
     "yearForm": 4,
     "yearUnstated": true
    },
-   "evidence": "The race's article '2026 United States Virgin Islands gubernatorial election' links [[Warren Mosler]] for the list's 'Warren Mosler'; the article 'Warren Mosler' leads with File:Warren Mosler 2012 cropped.jpg",
+   "evidence": "The race's article '2026 United States Virgin Islands gubernatorial election' links [[Warren Mosler]] for the list's 'Warren Mosler'; the article 'Warren Mosler' is the nominee's, and the race's infobox sets File:Warren Mosler 2012 cropped.jpg beside them",
    "height": 314,
    "page": "https://en.wikipedia.org/wiki/2026_United_States_Virgin_Islands_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Warren_Mosler_2012_cropped.jpg/250px-Warren_Mosler_2012_cropped.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
+  },
+  "VI|lt|Milton E. Potter": {
+   "article": "Milton E. Potter",
+   "by": "Maryland GovPics",
+   "bytes": 62785,
+   "credit": {
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milton_Potter_(55685489937).jpg",
+    "via": "Wikimedia Commons",
+    "yearForm": 4,
+    "yearUnstated": true
+   },
+   "evidence": "The race's article '2026 United States Virgin Islands gubernatorial election' links [[Milton E. Potter]] for the list's 'Milton E. Potter'; the article 'Milton E. Potter' leads with File:Milton Potter (55685489937).jpg",
+   "height": 667,
+   "page": "https://en.wikipedia.org/wiki/2026_United_States_Virgin_Islands_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Milton_Potter_%2855685489937%29.jpg/500px-Milton_Potter_%2855685489937%29.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 500
   },
   "VT|ag|CHARITY R. CLARK": {
    "article": "Charity Clark",
@@ -3085,7 +3178,7 @@
    "height": 312,
    "page": "https://en.wikipedia.org/wiki/2026_Vermont_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Charity_Clark.jpg/250px-Charity_Clark.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -3107,7 +3200,7 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Vermont_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Phil_Scott_2019_%28cropped%29.jpg/250px-Phil_Scott_2019_%28cropped%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -3128,7 +3221,7 @@
    "height": 334,
    "page": "https://en.wikipedia.org/wiki/2026_Wisconsin_Attorney_General_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Josh_Kaul-13_-_44610449305_%283x4b%29.jpg/250px-Josh_Kaul-13_-_44610449305_%283x4b%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -3171,7 +3264,28 @@
    "height": 333,
    "page": "https://en.wikipedia.org/wiki/2026_Wisconsin_gubernatorial_election",
    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tom_Tiffany_%283x4_crop%29.jpg/250px-Tom_Tiffany_%283x4_crop%29.jpg",
-   "read": "2026-11-02",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
+  },
+  "WI|lt|Sarah Godlewski": {
+   "article": "Sarah Godlewski",
+   "by": "MaiLee 9",
+   "bytes": 33900,
+   "credit": {
+    "by": "MaiLee 9",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Godlewski_in_2026.jpg",
+    "via": "Wikimedia Commons",
+    "year": 2026,
+    "yearForm": 4
+   },
+   "evidence": "The race's article '2026 Wisconsin gubernatorial election' links [[Sarah Godlewski]] for the list's 'Sarah Godlewski'; the article 'Sarah Godlewski' leads with File:Godlewski in 2026.jpg",
+   "height": 413,
+   "page": "https://en.wikipedia.org/wiki/2026_Wisconsin_gubernatorial_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Godlewski_in_2026.jpg/250px-Godlewski_in_2026.jpg",
+   "read": "2026-12-07",
    "route": "wikipedia",
    "width": 250
   },
@@ -3188,87 +3302,113 @@
    "seen": "A studio head-and-shoulders portrait of one man alone (grey beard, dark suit, red paisley tie) on a mottled grey backdrop; nobody else in the frame or at its edges, no text over him. The card keeps him whole-faced; the circle crop too. A second reader looked again and measured: face brow to chin: brow at about band 2.7, chin (beard line under the lip/jaw) at about band 5.5 of the card: about 2.8 tenths of the card (one band = 26.8 source px)",
    "tie": "Route 1(d). The race's own article links 'Eric Barlow' (statewide_photos.json articles: race page '2026 Wyoming gubernatorial election', read 2026-11-03); that article says in its own words \"Member of the Wyoming Senate from the 23rd district Incumbent\" (and \"Governor-elect of Wyoming Assuming office January 4, 2027\"). The Wyoming Legislature's member record legID 1995 names him \"Senator Eric Barlow\", Senate District 23, \"Senate: 2023-Present\", with legPhoto 68th-BarlowEric.jpg; the Wyoming Secretary of State's 2026 general election candidate list prints \"Republican Eric Barlow\" in its GOVERNOR row. This site's own legislature page already shows this file on his Senate District 23 card, credited to the Wyoming Legislature. The file is keyed by name, not by seat.",
    "width": 214
+  },
+  "WY|sos|Robert Short": {
+   "article": "Robert Short (politician)",
+   "by": "Maryland GovPics",
+   "bytes": 22156,
+   "credit": {
+    "by": "Maryland GovPics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Short_(55686892950).jpg",
+    "via": "Wikimedia Commons",
+    "yearForm": 4,
+    "yearUnstated": true
+   },
+   "evidence": "The race's article '2026 Wyoming Secretary of State election' links [[Robert Short (politician)]] for the list's 'Robert Short'; the article 'Robert Short (politician)' is the nominee's, and the race's infobox sets File:Robert Short (55686892950).jpg beside them",
+   "height": 334,
+   "page": "https://en.wikipedia.org/wiki/2026_Wyoming_Secretary_of_State_election",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Robert_Short_%2855686892950%29.jpg/250px-Robert_Short_%2855686892950%29.jpg",
+   "read": "2026-12-07",
+   "route": "wikipedia",
+   "width": 250
   }
  },
  "racesRead": {
-  "AK|governor": "2026-11-16",
-  "AK|lt": "2026-11-16",
-  "AL|ag": "2026-11-16",
-  "AL|governor": "2026-11-16",
-  "AL|lt": "2026-11-16",
-  "AL|sos": "2026-11-16",
-  "AR|ag": "2026-11-16",
-  "AR|governor": "2026-11-16",
-  "AR|lt": "2026-11-16",
-  "AR|sos": "2026-11-16",
-  "AZ|ag": "2026-11-16",
-  "AZ|governor": "2026-11-16",
-  "AZ|lt": "2026-11-16",
-  "AZ|sos": "2026-11-16",
-  "CA|governor": "2026-11-16",
-  "CA|lt": "2026-11-16",
-  "CA|sos": "2026-11-16",
+  "AK|governor": "2026-12-07",
+  "AK|lt": "2026-12-07",
+  "AL|ag": "2026-12-07",
+  "AL|governor": "2026-12-07",
+  "AL|lt": "2026-12-07",
+  "AL|sos": "2026-12-07",
+  "AR|ag": "2026-12-07",
+  "AR|governor": "2026-12-07",
+  "AR|lt": "2026-12-07",
+  "AR|sos": "2026-12-07",
+  "AZ|ag": "2026-12-07",
+  "AZ|governor": "2026-12-07",
+  "AZ|lt": "2026-12-07",
+  "AZ|sos": "2026-12-07",
+  "CA|ag": "2026-12-07",
+  "CA|governor": "2026-12-07",
+  "CA|lt": "2026-12-07",
+  "CA|sos": "2026-12-07",
+  "CO|ag": "2026-12-07",
   "CO|governor": "2026-11-16",
-  "CO|lt": "2026-11-16",
-  "CO|sos": "2026-11-16",
-  "CT|ag": "2026-11-16",
-  "CT|governor": "2026-11-16",
-  "CT|lt": "2026-11-16",
-  "CT|sos": "2026-11-16",
-  "DC|ag": "2026-11-16",
-  "DE|ag": "2026-11-16",
-  "FL|ag": "2026-11-16",
-  "FL|governor": "2026-11-16",
-  "FL|lt": "2026-11-16",
-  "GA|ag": "2026-11-16",
-  "GA|governor": "2026-11-16",
-  "GA|lt": "2026-11-16",
-  "GA|sos": "2026-11-16",
-  "GU|ag": "2026-11-16",
-  "GU|governor": "2026-11-16",
-  "GU|lt": "2026-11-16",
-  "HI|governor": "2026-11-16",
-  "HI|lt": "2026-11-16",
-  "IA|ag": "2026-11-16",
-  "IA|governor": "2026-11-16",
-  "IA|lt": "2026-11-16",
-  "IA|sos": "2026-11-16",
-  "ID|ag": "2026-11-16",
-  "ID|governor": "2026-11-16",
-  "ID|lt": "2026-11-16",
-  "ID|sos": "2026-11-16",
-  "IL|ag": "2026-11-16",
-  "IL|governor": "2026-11-16",
-  "IL|lt": "2026-11-16",
-  "IL|sos": "2026-11-16",
-  "IN|sos": "2026-11-16",
-  "KS|ag": "2026-11-16",
-  "KS|governor": "2026-11-16",
-  "KS|lt": "2026-11-16",
-  "KS|sos": "2026-11-16",
-  "MA|ag": "2026-11-16",
-  "MA|governor": "2026-11-16",
-  "MA|lt": "2026-11-16",
-  "MA|sos": "2026-11-16",
-  "MD|ag": "2026-11-16",
-  "MD|governor": "2026-11-16",
+  "CO|lt": "2026-12-07",
+  "CO|sos": "2026-12-07",
+  "CT|ag": "2026-12-07",
+  "CT|governor": "2026-12-07",
+  "CT|lt": "2026-12-07",
+  "CT|sos": "2026-12-07",
+  "DC|ag": "2026-12-07",
+  "DE|ag": "2026-12-07",
+  "FL|ag": "2026-12-07",
+  "FL|governor": "2026-12-07",
+  "FL|lt": "2026-12-07",
+  "GA|ag": "2026-12-07",
+  "GA|governor": "2026-12-07",
+  "GA|lt": "2026-12-07",
+  "GA|sos": "2026-12-07",
+  "GU|ag": "2026-12-07",
+  "GU|governor": "2026-12-07",
+  "GU|lt": "2026-12-07",
+  "HI|governor": "2026-12-07",
+  "HI|lt": "2026-12-07",
+  "IA|ag": "2026-12-07",
+  "IA|governor": "2026-12-07",
+  "IA|lt": "2026-12-07",
+  "IA|sos": "2026-12-07",
+  "ID|ag": "2026-12-07",
+  "ID|governor": "2026-12-07",
+  "ID|lt": "2026-12-07",
+  "ID|sos": "2026-12-07",
+  "IL|ag": "2026-12-07",
+  "IL|governor": "2026-12-07",
+  "IL|lt": "2026-12-07",
+  "IL|sos": "2026-12-07",
+  "IN|sos": "2026-12-07",
+  "KS|ag": "2026-12-07",
+  "KS|governor": "2026-12-07",
+  "KS|lt": "2026-12-07",
+  "KS|sos": "2026-12-07",
+  "MA|ag": "2026-12-07",
+  "MA|governor": "2026-12-07",
+  "MA|lt": "2026-12-07",
+  "MA|sos": "2026-12-07",
+  "MD|ag": "2026-12-07",
+  "MD|governor": "2026-12-07",
   "MD|lt": "2026-11-16",
-  "MI|ag": "2026-11-16",
-  "MI|lt": "2026-11-16",
-  "MI|sos": "2026-11-16",
-  "MN|ag": "2026-11-16",
+  "ME|governor": "2026-12-07",
+  "MI|ag": "2026-12-07",
+  "MI|governor": "2026-12-07",
+  "MI|lt": "2026-12-07",
+  "MI|sos": "2026-12-07",
+  "MN|ag": "2026-12-07",
   "MN|governor": "2026-11-16",
-  "MN|lt": "2026-11-16",
-  "MN|sos": "2026-11-16",
-  "MP|ag": "2026-11-16",
-  "MP|governor": "2026-11-16",
-  "MP|lt": "2026-11-16",
-  "ND|ag": "2026-11-16",
-  "ND|sos": "2026-11-16",
+  "MN|lt": "2026-12-07",
+  "MN|sos": "2026-12-07",
+  "MP|ag": "2026-12-07",
+  "MP|governor": "2026-12-07",
+  "MP|lt": "2026-12-07",
+  "ND|ag": "2026-12-07",
+  "ND|sos": "2026-12-07",
   "NE|ag": "2026-11-16",
   "NE|governor": "2026-11-16",
   "NE|lt": "2026-11-16",
   "NE|sos": "2026-11-16",
+  "NH|governor": "2026-12-07",
   "NM|ag": "2026-11-16",
   "NM|governor": "2026-11-16",
   "NM|lt": "2026-11-16",
@@ -3291,7 +3431,31 @@
   "PA|lt": "2026-11-16",
   "RI|ag": "2026-11-16",
   "RI|governor": "2026-11-16",
-  "RI|lt": "2026-11-16"
+  "RI|lt": "2026-11-16",
+  "RI|sos": "2026-12-07",
+  "SC|ag": "2026-12-07",
+  "SC|governor": "2026-12-07",
+  "SC|lt": "2026-12-07",
+  "SC|sos": "2026-12-07",
+  "SD|ag": "2026-12-07",
+  "SD|governor": "2026-12-07",
+  "SD|lt": "2026-12-07",
+  "SD|sos": "2026-12-07",
+  "TN|governor": "2026-12-07",
+  "TX|ag": "2026-12-07",
+  "TX|governor": "2026-12-07",
+  "TX|lt": "2026-12-07",
+  "VI|governor": "2026-12-07",
+  "VI|lt": "2026-12-07",
+  "VT|ag": "2026-12-07",
+  "VT|governor": "2026-12-07",
+  "VT|lt": "2026-12-07",
+  "VT|sos": "2026-12-07",
+  "WI|ag": "2026-12-07",
+  "WI|lt": "2026-12-07",
+  "WI|sos": "2026-12-07",
+  "WY|governor": "2026-12-07",
+  "WY|sos": "2026-12-07"
  },
- "read": "2026-11-29"
+ "read": "2026-12-07"
 }

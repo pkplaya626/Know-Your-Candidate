@@ -116,41 +116,9 @@
   "width": 2048
  },
  "bioguide:A000383": {
-  "credit": {
-   "attribution": false,
-   "by": "Daniel Rios",
-   "file": "https://commons.wikimedia.org/wiki/File:Alan_S_Armstrong_official_portrait_(cropped_2).jpg",
-   "form": 4,
-   "licence": "Public domain",
-   "licenceUrl": null,
-   "nonFree": false,
-   "year": 2026
-  },
-  "height": 1280,
-  "linked": "Alan S. Armstrong",
   "name": "Alan Armstrong",
-  "set": [
-   [
-    120,
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg/120px-Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg"
-   ],
-   [
-    250,
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg/250px-Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg"
-   ],
-   [
-    330,
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg/330px-Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg"
-   ],
-   [
-    500,
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg/500px-Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg"
-   ]
-  ],
-  "title": "Alan Armstrong",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg/960px-Alan_S_Armstrong_official_portrait_%28cropped_2%29.jpg",
-  "via": "wikipedia",
-  "width": 1004
+  "url": null,
+  "via": "unresolved"
  },
  "bioguide:B000490": {
   "bytes": 57356,
@@ -6547,6 +6515,14 @@
   "via": "clerk.house.gov",
   "width": 335
  },
+ "bioguide:T000493": {
+  "bytes": 129067,
+  "height": 410,
+  "name": "Mark Tedford",
+  "url": "https://clerk.house.gov/images/members/T000493.jpg",
+  "via": "clerk.house.gov",
+  "width": 335
+ },
  "bioguide:U000040": {
   "bytes": 54572,
   "height": 410,
@@ -7319,7 +7295,7 @@
   "name": "Adrian Boafo",
   "original": "https://mgaleg.maryland.gov/2026RS/images/boafo01.jpg",
   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/0/09/Adrian_Boafo_Feb2023.jpg"
   ],
@@ -9229,7 +9205,7 @@
    "width": 2964
   },
   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/5",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "state": "NV",
   "url": "https://i0.wp.com/leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Buck.Carrie.387.jpg?w=500&ssl=1",
   "via": "state-legislature",
@@ -11582,7 +11558,7 @@
   "name": "Fred Wellman",
   "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Fred_Wellman%2C_August_2025.png",
   "page": "https://www.wikidata.org/wiki/Q131344046",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "set": [
    [
     120,
@@ -12287,7 +12263,7 @@
   "name": "Jacqui V Irwin",
   "original": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_42.jpg",
   "page": "https://www.assembly.ca.gov/assemblymembers/42",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/6/62/Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
   ],
@@ -12454,7 +12430,7 @@
   "name": "James Talarico",
   "original": "https://house.texas.gov/images/members/3685.jpg?v=1",
   "page": "https://house.texas.gov/members/3685",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/7/70/James_Talarico_Press_Conference_(cropped).jpg",
    "https://upload.wikimedia.org/wikipedia/commons/8/8b/James_Talarico_Press_Conference.jpg"
@@ -13088,7 +13064,7 @@
    "width": 1500
   },
   "page": "https://senatedems.com/moss",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/2/22/Michigan_Senator_Jeremy_Moss_2019.jpg"
   ],
@@ -13556,7 +13532,7 @@
   "name": "John Andrew Williams",
   "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/John_Drew_Williams_Headshot.jpg",
   "page": "https://www.wikidata.org/wiki/Q136086044",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "set": [
    [
     120,
@@ -15883,7 +15859,7 @@
   "name": "Martin R Zamora",
   "original": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
   "page": "https://www.nmlegis.gov/Members/Legislator?SponCode=HZAMO",
-  "read": "2026-11-26",
+  "read": "2026-12-07",
   "state": "NM",
   "url": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
   "via": "state-legislature",
@@ -18113,7 +18089,7 @@
   "name": "Rebecca Bennett",
   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Rebecca_Bennett_and_Andy_Kim_Nov_2026_%28cropped1%29.jpeg",
   "page": "https://www.wikidata.org/wiki/Q141373045",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "set": [
    [
     120,
@@ -18355,7 +18331,7 @@
   "name": "Rick Brattin",
   "original": "https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Brattin31.jpg",
   "page": "https://www.senate.mo.gov/Senators/Member?id=5",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "state": "MO",
   "url": "https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Brattin31.jpg",
   "via": "state-legislature",
@@ -19321,7 +19297,7 @@
   "name": "Sean McCann",
   "original": "https://senatedems.com/mccann/wp-content/uploads/sites/20/2022/12/MDS_McCann_DSC5430.jpg",
   "page": "https://senatedems.com/mccann",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "state": "MI",
   "url": "https://senatedems.com/mccann/wp-content/uploads/sites/20/2022/12/MDS_McCann_DSC5430.jpg",
   "via": "state-legislature",
@@ -20464,9 +20440,51 @@
   "width": 1908
  },
  "person:victoria broderick|TN|H": {
+  "bytes": 48080,
+  "credit": {
+   "attribution": false,
+   "by": "House Creative Services",
+   "file": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(3x4).jpg",
+   "form": 4,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "nonFree": false,
+   "year": 2026
+  },
+  "evidence": "Wikidata Q141992951 (\"Victoria Broderick\") carries FEC candidate id H4TN04270 (P1839) and the image File:Victoria Broderick (3x4).jpg (P18); its English article is the one their ballot page links, \"Victoria Broderick\"",
+  "fec": "H4TN04270",
+  "file": "File:Victoria Broderick (3x4).jpg",
+  "height": 3328,
+  "item": "Q141992951",
+  "label": "Victoria Broderick",
   "name": "Victoria Broderick",
-  "url": null,
-  "via": "unresolved"
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Victoria_Broderick_%283x4%29.jpg",
+  "page": "https://www.wikidata.org/wiki/Q141992951",
+  "read": "2026-12-07",
+  "set": [
+   [
+    120,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Broderick_%283x4%29.jpg/120px-Victoria_Broderick_%283x4%29.jpg"
+   ],
+   [
+    250,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Broderick_%283x4%29.jpg/250px-Victoria_Broderick_%283x4%29.jpg"
+   ],
+   [
+    330,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Broderick_%283x4%29.jpg/330px-Victoria_Broderick_%283x4%29.jpg"
+   ],
+   [
+    500,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Broderick_%283x4%29.jpg/500px-Victoria_Broderick_%283x4%29.jpg"
+   ]
+  ],
+  "shownHeight": 440,
+  "shownWidth": 330,
+  "tie": "its English article is the one their ballot page links, \"Victoria Broderick\"",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Victoria_Broderick_%283x4%29.jpg/330px-Victoria_Broderick_%283x4%29.jpg",
+  "via": "wikidata-fec",
+  "width": 2496
  },
  "person:vincent dixie|TN|H": {
   "credit": {
@@ -20751,7 +20769,7 @@
   "name": "Yolanda Rena Prince",
   "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Yolanda_Prince.jpg",
   "page": "https://www.wikidata.org/wiki/Q139698851",
-  "read": "2026-11-29",
+  "read": "2026-12-07",
   "set": [
    [
     120,

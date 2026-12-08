@@ -5544,6 +5544,16 @@
   "url": null,
   "website": null
  },
+ "H6KY05202": {
+  "committee_id": "C00935551",
+  "fetched": "2026-12-07T21:19:25+00:00",
+  "found": true,
+  "last_file_date": "2026-11-30",
+  "name": "MIKEL WEIN CAMPAIGN",
+  "person": "Mikel Wein",
+  "url": "https://www.weinforky5.com",
+  "website": "WWW.WEINFORKY5.COM"
+ },
  "H6KY06184": {
   "committee_id": "C00912261",
   "fetched": "2026-09-13T22:19:03+00:00",
@@ -5833,6 +5843,16 @@
   "person": "Anjanita Monique Appeaning",
   "url": null,
   "website": null
+ },
+ "H6LA06174": {
+  "committee_id": "C00958959",
+  "fetched": "2026-12-07T21:19:25+00:00",
+  "found": true,
+  "last_file_date": "2026-12-04",
+  "name": "CHAUNA BANKS FOR CONGRESS",
+  "person": "Chauna Banks",
+  "url": "https://www.chaunabanksforcongress.com",
+  "website": "WWW.CHAUNABANKSFORCONGRESS.COM"
  },
  "H6LA06182": {
   "committee_id": "C00958033",
@@ -8654,6 +8674,16 @@
   "url": "https://elizabethfitzgibbonforglenngrothmansseatincongress.org",
   "website": "ELIZABETHFITZGIBBONFORGLENNGROTHMANSSEATINCONGRESS.ORG"
  },
+ "H6WI06274": {
+  "committee_id": "C00952291",
+  "fetched": "2026-12-07T21:19:25+00:00",
+  "found": true,
+  "last_file_date": "2026-12-03",
+  "name": "MATTHEW ARNDT FOR CONGRESS",
+  "person": "Matthew John Arndt",
+  "url": null,
+  "website": null
+ },
  "H6WI07207": {
   "committee_id": "C00920868",
   "fetched": "2026-09-13T22:19:03+00:00",
@@ -9623,6 +9653,16 @@
   "person": "John Hoeven",
   "url": "https://www.hoevenforsenate.com",
   "website": "WWW.HOEVENFORSENATE.COM"
+ },
+ "S0NJ00258": {
+  "committee_id": "C00953778",
+  "fetched": "2026-12-07T21:19:25+00:00",
+  "found": true,
+  "last_file_date": "2026-12-03",
+  "name": "VERONICA C FERNANDEZ FOR US SENATE",
+  "person": "Veronica Fernandez",
+  "url": "https://www.veronicaforsenate.com",
+  "website": "WWW.VERONICAFORSENATE.COM"
  },
  "S0NM00058": {
   "committee_id": "C00443689",
@@ -10708,6 +10748,16 @@
   "person": "Mike Marvin",
   "url": "https://marvinforsenate.com",
   "website": "MARVINFORSENATE.COM"
+ },
+ "S6NE00202": {
+  "committee_id": "C00962845",
+  "fetched": "2026-12-07T21:19:25+00:00",
+  "found": true,
+  "last_file_date": "2026-12-03",
+  "name": "CONBOY FOR US SENATE",
+  "person": "Chuck Conboy",
+  "url": null,
+  "website": null
  },
  "S6NH00091": {
   "committee_id": "C00588772",
