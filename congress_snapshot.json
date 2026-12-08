@@ -1,6 +1,6 @@
 {
  "count": 539,
- "fetched": "2026-11-29T16:20:43+00:00",
+ "fetched": "2026-12-07T20:50:23+00:00",
  "legislators": [
   {
    "address": "272 Cannon House Office Building Washington DC 20515-0104",
@@ -77,6 +77,7 @@
    "phone": "202-225-5931",
    "senateClass": null,
    "social": {
+    "bluesky": "repauchincloss.bsky.social",
     "facebook": "RepAuchincloss",
     "twitter": "RepAuchincloss",
     "twitter_id": "1330278736554582016",
@@ -219,6 +220,7 @@
    "phone": "202-225-3201",
    "senateClass": null,
    "social": {
+    "bluesky": "reppeteaguilar.bsky.social",
     "facebook": "reppeteaguilar",
     "twitter": "RepPeteAguilar",
     "twitter_id": "3018670151",
@@ -306,11 +308,11 @@
    "phone": "202-225-4005",
    "senateClass": null,
    "social": {
-    "facebook": "JodeyArrington",
+    "facebook": "repjodeyarrington",
     "instagram": "repjodeyarrington",
     "twitter": "RepArrington",
     "twitter_id": "816284664658874368",
-    "youtube": "UC3lif8TFPOe-tJ2-pE4Rp7Q"
+    "youtube_id": "UC3lif8TFPOe-tJ2-pE4Rp7Q"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -350,10 +352,10 @@
    "phone": "202-225-2876",
    "senateClass": null,
    "social": {
-    "facebook": "100089595940547",
+    "facebook": "repmarkalford",
     "instagram": "RepMarkAlford",
     "twitter": "RepMarkAlford",
-    "youtube": "@RepAlford"
+    "youtube": "RepAlford"
    },
    "state": "MO",
    "termEnd": "2027-01-03",
@@ -433,6 +435,7 @@
    "phone": "202-225-4065",
    "senateClass": null,
    "social": {
+    "bluesky": "repyassamin.bsky.social",
     "facebook": "RepYassAnsari",
     "instagram": "RepYassAnsari",
     "twitter": "RepYassAnsari"
@@ -450,7 +453,7 @@
    "bioguide": "A000382",
    "birthday": "1971-02-23",
    "chamber": "Senate",
-   "contactForm": "https://alsobrooks.senate.gov/",
+   "contactForm": "https://www.alsobrooks.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -475,47 +478,16 @@
    "phone": "202-224-4524",
    "senateClass": 1,
    "social": {
+    "bluesky": "alsobrooks.senate.gov",
     "facebook": "SenatorAlsobrooks",
     "instagram": "sen_alsobrooks"
    },
    "state": "MD",
    "termEnd": "2031-01-03",
    "termStart": "2025-01-03",
-   "url": "https://www.alsobrooks.senate.gov",
+   "url": "https://alsobrooks.senate.gov",
    "votesmart": 212637,
    "wikipedia": "Angela Alsobrooks"
-  },
-  {
-   "address": "330 Hart Senate Office Building Washington DC 20510",
-   "ballotpedia": "Alan Armstrong",
-   "bioguide": "A000383",
-   "birthday": "1962-07-11",
-   "chamber": "Senate",
-   "contactForm": null,
-   "district": null,
-   "endType": null,
-   "fec": [],
-   "fecAll": [],
-   "govtrack": 457040,
-   "how": "appointment",
-   "last": "Armstrong",
-   "name": "Alan Armstrong",
-   "nameParts": {
-    "first": "Alan",
-    "last": "Armstrong",
-    "official_full": "Alan Armstrong"
-   },
-   "office": "330 Hart Senate Office Building",
-   "opensecrets": null,
-   "party": "Republican",
-   "phone": "202-224-4721",
-   "senateClass": 2,
-   "state": "OK",
-   "termEnd": "2027-01-03",
-   "termStart": "2026-03-24",
-   "url": "https://www.armstrong.senate.gov",
-   "votesmart": 237497,
-   "wikipedia": "Alan S. Armstrong"
   },
   {
    "address": "2407 Rayburn House Office Building Washington DC 20515-1002",
@@ -549,6 +521,7 @@
    "phone": "202-225-3631",
    "senateClass": null,
    "social": {
+    "bluesky": "bishop.house.gov",
     "facebook": "sanfordbishop",
     "twitter": "SanfordBishop",
     "twitter_id": "249410485",
@@ -1003,6 +976,7 @@
    "phone": "202-224-5852",
    "senateClass": 3,
    "social": {
+    "bluesky": "bennet.senate.gov",
     "facebook": "senbennetco",
     "instagram": "SenBennetCO",
     "twitter": "SenatorBennet",
@@ -1047,6 +1021,7 @@
    "phone": "202-224-2823",
    "senateClass": 3,
    "social": {
+    "bluesky": "blumenthal.senate.gov",
     "facebook": "SenBlumenthal",
     "instagram": "senblumenthal",
     "twitter": "SenBlumenthal",
@@ -1091,6 +1066,7 @@
    "phone": "202-225-0855",
    "senateClass": null,
    "social": {
+    "bluesky": "repbonamici.bsky.social",
     "facebook": "congresswomanbonamici",
     "instagram": "RepBonamici",
     "twitter": "RepBonamici",
@@ -1135,10 +1111,12 @@
    "phone": "202-225-4324",
    "senateClass": null,
    "social": {
-    "facebook": "RepJoyceBeatty",
+    "bluesky": "repbeatty.bsky.social",
+    "facebook": "656884781042633",
     "instagram": "repbeatty",
     "twitter": "RepBeatty",
     "twitter_id": "1531521632",
+    "youtube": "RepBeatty",
     "youtube_id": "UCtVl3kb7Xvt3pY7l6x-M6LA"
    },
    "state": "OH",
@@ -1224,11 +1202,12 @@
    "phone": "202-225-5811",
    "senateClass": null,
    "social": {
-    "facebook": "RepJuliaBrownley",
+    "bluesky": "juliabrownley.house.gov",
+    "facebook": "repbrownley",
     "instagram": "RepBrownley",
     "twitter": "RepBrownley",
     "twitter_id": "1243902714",
-    "youtube": "RepJuliaBrownley",
+    "youtube": "RepBrownley",
     "youtube_id": "UCFrC4Ouk5R6xQztS9PZin_A"
    },
    "state": "CA",
@@ -1268,6 +1247,7 @@
    "phone": "202-225-5716",
    "senateClass": null,
    "social": {
+    "bluesky": "bera.house.gov",
     "facebook": "RepAmiBera",
     "instagram": "repbera",
     "twitter": "RepBera",
@@ -1408,11 +1388,13 @@
    "phone": "202-225-4376",
    "senateClass": null,
    "social": {
+    "bluesky": "beyer.house.gov",
     "facebook": "RepDonBeyer",
     "instagram": "repdonbeyer",
     "mastodon": "@RepDonBeyer@mas.to",
     "twitter": "RepDonBeyer",
     "twitter_id": "2962868158",
+    "youtube": "RepDonBeyer",
     "youtube_id": "UCPJGVbOVcAVGiBwq8qr_T9w"
    },
    "state": "VA",
@@ -1455,7 +1437,7 @@
     "facebook": "RepBost",
     "twitter": "RepBost",
     "twitter_id": "2964877294",
-    "youtube_id": "UCYA1psY06vSf3QadHuCrmjQ"
+    "youtube_id": "UCxgLCZzKuY7g_8-Iu1PSlPQ"
    },
    "state": "IL",
    "termEnd": "2027-01-03",
@@ -1495,9 +1477,12 @@
    "phone": "202-225-6111",
    "senateClass": null,
    "social": {
+    "bluesky": "congressmanboyle.bsky.social",
     "facebook": "CongressmanBoyle",
+    "mastodon": "@CongBoyle@mastodon.world",
     "twitter": "CongBoyle",
     "twitter_id": "4304448314",
+    "youtube": "congressmanboyle",
     "youtube_id": "UCMP_Anj7lz4eZuSh8GwFqQQ"
    },
    "state": "PA",
@@ -1556,7 +1541,7 @@
    "bioguide": "B001299",
    "birthday": "1979-07-16",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.banks.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -1625,8 +1610,10 @@
    "phone": "202-225-8220",
    "senateClass": null,
    "social": {
+    "bluesky": "repbarragan.bsky.social",
     "facebook": "CongresswomanBarragan",
     "instagram": "repbarragan",
+    "mastodon": "@RepBarragan@mastodon.world",
     "twitter": "RepBarragan",
     "twitter_id": "816833925456789505"
    },
@@ -1671,7 +1658,8 @@
     "instagram": "RepJackBergman",
     "twitter": "RepJackBergman",
     "twitter_id": "815241612154417152",
-    "youtube": "RepJackBergman"
+    "youtube": "RepBergman",
+    "youtube_id": "UCEGDaO6kZAVxnf77jOkVbnw"
    },
    "state": "MI",
    "termEnd": "2027-01-03",
@@ -1729,7 +1717,7 @@
    "bioguide": "B001303",
    "birthday": "1962-02-10",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.bluntrochester.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -1754,6 +1742,7 @@
    "phone": "202-224-2441",
    "senateClass": 1,
    "social": {
+    "bluesky": "bluntrochester.senate.gov",
     "facebook": "Rep.BluntRochester",
     "instagram": "senlbr",
     "twitter": "SenLBR",
@@ -1801,7 +1790,7 @@
     "instagram": "sentedbudd",
     "twitter": "RepTedBudd",
     "twitter_id": "817138492614524928",
-    "youtube": "@sentedbudd"
+    "youtube": "sentedbudd"
    },
    "state": "NC",
    "termEnd": "2029-01-03",
@@ -1843,7 +1832,7 @@
     "facebook": "RepTroyBalderson",
     "twitter": "RepBalderson",
     "twitter_id": "1037341536592310272",
-    "youtube": "UCm6vJzx-mu4Xr56FnQKRz0w"
+    "youtube_id": "UCm6vJzx-mu4Xr56FnQKRz0w"
    },
    "state": "OH",
    "termEnd": "2027-01-03",
@@ -1886,7 +1875,7 @@
     "facebook": "RepJimBaird",
     "twitter": "RepJimBaird",
     "twitter_id": "1086316494450032640",
-    "youtube": "UCAe6fGhotC9J9tR_QONYzFA"
+    "youtube_id": "UCAe6fGhotC9J9tR_QONYzFA"
    },
    "state": "IN",
    "termEnd": "2027-01-03",
@@ -1966,6 +1955,7 @@
    "phone": "202-225-7032",
    "senateClass": null,
    "social": {
+    "bluesky": "repshontelbrown.bsky.social",
     "facebook": "RepShontelBrown",
     "mastodon": "@RepShontelBrown@mastodon.social",
     "twitter": "RepShontelBrown",
@@ -2056,7 +2046,7 @@
     "instagram": "repnikki",
     "twitter": "RepNikkiB",
     "twitter_id": "1603476713995911168",
-    "youtube": "UCp0Ykb-qUGx3ekTH9MIEK-w"
+    "youtube_id": "UCp0Ykb-qUGx3ekTH9MIEK-w"
    },
    "state": "IL",
    "termEnd": "2027-01-03",
@@ -2100,7 +2090,7 @@
     "instagram": "RepEricBurlison",
     "twitter": "RepEricBurlison",
     "twitter_id": "1606342594765590528",
-    "youtube": "UCuJFygzYhGiXMZHjhTQy20w"
+    "youtube_id": "UCuJFygzYhGiXMZHjhTQy20w"
    },
    "state": "MO",
    "termEnd": "2027-01-03",
@@ -2143,7 +2133,7 @@
     "facebook": "100089040632497",
     "instagram": "repbrecheen",
     "twitter": "repbrecheen",
-    "youtube": "UCSX3nV53o-1-e0nFA6pPs2w"
+    "youtube_id": "UCSX3nV53o-1-e0nFA6pPs2w"
    },
    "state": "OK",
    "termEnd": "2027-01-03",
@@ -2183,11 +2173,13 @@
    "phone": "202-225-4115",
    "senateClass": null,
    "social": {
+    "bluesky": "balint.house.gov",
     "facebook": "repbeccab",
     "instagram": "repbeccab",
     "twitter": "RepBeccaB",
     "twitter_id": "1606115178210365448",
-    "youtube": "YouTubeChannelID"
+    "youtube": "repbeccab",
+    "youtube_id": "UCMC34yudOdRW3VNzocAlhtw"
    },
    "state": "VT",
    "termEnd": "2027-01-03",
@@ -2230,7 +2222,7 @@
     "facebook": "senkatiebritt",
     "instagram": "senkatiebritt",
     "twitter": "SenKatieBritt",
-    "youtube": "UCbrYQF8n5ftTPqn8ZNo5vYw"
+    "youtube_id": "UCbrYQF8n5ftTPqn8ZNo5vYw"
    },
    "state": "AL",
    "termEnd": "2029-01-03",
@@ -2480,6 +2472,7 @@
    "phone": "202-225-5711",
    "senateClass": null,
    "social": {
+    "bluesky": "bynum.house.gov",
     "facebook": "repbynum",
     "instagram": "repbynum",
     "twitter": "RepBynum"
@@ -2564,6 +2557,11 @@
    "party": "Democrat",
    "phone": "202-225-2939",
    "senateClass": null,
+   "social": {
+    "bluesky": "congressmanblair.bsky.social",
+    "instagram": "congressmanblair",
+    "twitter": "repevertonblair"
+   },
    "state": "GA",
    "termEnd": "2027-01-03",
    "termStart": "2026-09-01",
@@ -2602,7 +2600,7 @@
    "phone": "202-225-1986",
    "senateClass": null,
    "social": {
-    "facebook": "70063393423",
+    "facebook": "repkencalvert",
     "instagram": "repkencalvert",
     "twitter": "KenCalvert",
     "twitter_id": "22545491",
@@ -2647,6 +2645,7 @@
    "phone": "202-224-3441",
    "senateClass": 1,
    "social": {
+    "bluesky": "cantwell.senate.gov",
     "facebook": "senatorcantwell",
     "twitter": "SenatorCantwell",
     "twitter_id": "117501995",
@@ -2692,7 +2691,8 @@
    "phone": "202-225-3315",
    "senateClass": null,
    "social": {
-    "facebook": "jameseclyburn",
+    "bluesky": "repjamesclyburn.bsky.social",
+    "facebook": "repjamesclyburn",
     "instagram": "repjamesclyburn",
     "twitter": "RepJamesClyburn",
     "twitter_id": "188019606",
@@ -2972,7 +2972,7 @@
     "instagram": "TomColeOK04",
     "twitter": "TomColeOK04",
     "twitter_id": "23124635",
-    "youtube": "reptomcole",
+    "youtube": "TomColeOK04",
     "youtube_id": "UCvqzPm_YnNkfEHpm3SEMJMQ"
    },
    "state": "OK",
@@ -3098,6 +3098,7 @@
    "phone": "202-225-3341",
    "senateClass": null,
    "social": {
+    "bluesky": "repjimcosta.bsky.social",
     "facebook": "RepJimCosta",
     "twitter": "RepJimCosta",
     "twitter_id": "245451804",
@@ -3186,7 +3187,7 @@
    "phone": "202-225-1640",
    "senateClass": null,
    "social": {
-    "facebook": "152569121550",
+    "facebook": "repcuellar",
     "instagram": "RepCuellar",
     "twitter": "RepCuellar",
     "twitter_id": "210926192",
@@ -3232,6 +3233,7 @@
    "phone": "202-225-3376",
    "senateClass": null,
    "social": {
+    "bluesky": "usrepkathycastor.bsky.social",
     "facebook": "USRepKathyCastor",
     "instagram": "usrepkathycastor",
     "twitter": "USRepKCastor",
@@ -3277,12 +3279,13 @@
    "phone": "202-225-6231",
    "senateClass": null,
    "social": {
-    "facebook": "repyvettedclarke",
-    "instagram": "repyvettedclarke",
+    "bluesky": "repyvetteclarke.bsky.social",
+    "facebook": "repyvetteclarke",
+    "instagram": "repyvetteclarke",
     "twitter": "RepYvetteClarke",
     "twitter_id": "240812994",
-    "youtube": "repyvetteclarke",
-    "youtube_id": "UC8SuQiuL2P9fUHAxuRoTdUQ"
+    "youtube": "RepYvetteDClarke",
+    "youtube_id": "UCuz1ofl3ZqdkjRahPzTKGDQ"
    },
    "state": "NY",
    "termEnd": "2027-01-03",
@@ -3321,6 +3324,7 @@
    "phone": "202-225-3265",
    "senateClass": null,
    "social": {
+    "bluesky": "repcohen.bsky.social",
     "facebook": "CongressmanSteveCohen",
     "instagram": "repcohen",
     "twitter": "RepCohen",
@@ -3365,11 +3369,12 @@
    "phone": "202-225-2076",
    "senateClass": null,
    "social": {
-    "facebook": "joecourtney",
+    "bluesky": "repjoecourtney.bsky.social",
+    "facebook": "repjoecourtney",
     "instagram": "repjoecourtney",
     "twitter": "RepJoeCourtney",
     "twitter_id": "85396297",
-    "youtube": "repcourtney",
+    "youtube": "RepCourtneyCT2",
     "youtube_id": "UCGVIfe1T2hO1Lx7ap5Wkv1w"
    },
    "state": "CT",
@@ -3409,6 +3414,7 @@
    "phone": "202-225-4011",
    "senateClass": null,
    "social": {
+    "bluesky": "carson.house.gov",
     "facebook": "CongressmanAndreCarson",
     "instagram": "repandrecarson",
     "twitter": "RepAndreCarson",
@@ -3499,6 +3505,7 @@
    "phone": "202-225-5464",
    "senateClass": null,
    "social": {
+    "bluesky": "chu.house.gov",
     "facebook": "RepJudyChu",
     "instagram": "repjudychu",
     "twitter": "RepJudyChu",
@@ -3590,6 +3597,7 @@
    "phone": "202-224-5042",
    "senateClass": 2,
    "social": {
+    "bluesky": "coons.senate.gov",
     "facebook": "senatorchriscoons",
     "instagram": "senatorchriscoons",
     "twitter": "ChrisCoons",
@@ -3634,7 +3642,8 @@
    "phone": "202-225-3236",
    "senateClass": null,
    "social": {
-    "facebook": "326420614138023",
+    "bluesky": "joaquincastrotx.bsky.social",
+    "facebook": "joaquincastrotx",
     "instagram": "joaquincastrotx",
     "mastodon": "@Joaquincastrotx@mastodon.social",
     "twitter": "JoaquinCastrotx",
@@ -3828,7 +3837,8 @@
    "phone": "202-225-2836",
    "senateClass": null,
    "social": {
-    "facebook": "CongresswomanClark",
+    "bluesky": "whipkclark.bsky.social",
+    "facebook": "repkclark",
     "instagram": "repkclark",
     "twitter": "RepKClark",
     "twitter_id": "2293131060",
@@ -4004,6 +4014,7 @@
    "phone": "202-225-3601",
    "senateClass": null,
    "social": {
+    "bluesky": "carbajal.house.gov",
     "facebook": "repsaludcarbajal",
     "instagram": "repcarbajal",
     "twitter": "RepCarbajal",
@@ -4073,7 +4084,7 @@
    "bioguide": "C001114",
    "birthday": "1960-05-10",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.curtis.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -4142,9 +4153,9 @@
    "phone": "202-225-7742",
    "senateClass": null,
    "social": {
-    "facebook": "RepCloudTX",
-    "instagram": "repcloudtx",
-    "twitter": "RepCloudTX",
+    "facebook": "repmichaelcloud",
+    "instagram": "repmichaelcloud",
+    "twitter": "RepMichaelCloud",
     "twitter_id": "1039879658400112640",
     "youtube": "RepCloudTX"
    },
@@ -4190,7 +4201,7 @@
     "instagram": "repclyde",
     "twitter": "Rep_Clyde",
     "twitter_id": "1357017361568694274",
-    "youtube": "UC-o-UOnLuu8pZxZpShG4s7A"
+    "youtube_id": "UC-o-UOnLuu8pZxZpShG4s7A"
    },
    "state": "GA",
    "termEnd": "2027-01-03",
@@ -4229,6 +4240,7 @@
    "phone": "202-225-4561",
    "senateClass": null,
    "social": {
+    "bluesky": "casten.house.gov",
     "facebook": "RepSeanCasten",
     "instagram": "repseancasten",
     "mastodon": "@RepCasten@mastodon.social",
@@ -4276,7 +4288,7 @@
     "instagram": "repbencline",
     "twitter": "RepBenCline",
     "twitter_id": "1072158357237174272",
-    "youtube": "@congressmanbencline8000"
+    "youtube": "congressmanbencline8000"
    },
    "state": "VA",
    "termEnd": "2027-01-03",
@@ -4361,7 +4373,7 @@
     "instagram": "dancrenshawtx",
     "twitter": "RepDanCrenshaw",
     "twitter_id": "1080894931311431682",
-    "youtube": "UC2XDiCjAHtJqnSEzrHAY5IQ"
+    "youtube_id": "UC2XDiCjAHtJqnSEzrHAY5IQ"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -4400,6 +4412,7 @@
    "phone": "202-225-7882",
    "senateClass": null,
    "social": {
+    "bluesky": "crow.house.gov",
     "facebook": "RepJasonCrow",
     "twitter": "RepJasonCrow",
     "twitter_id": "1080191866509901826"
@@ -4444,6 +4457,7 @@
    "phone": "202-225-5256",
    "senateClass": null,
    "social": {
+    "bluesky": "cisneros.house.gov",
     "facebook": "RepGilCisneros",
     "instagram": "repgilcisneros"
    },
@@ -4485,7 +4499,9 @@
    "phone": "202-225-6636",
    "senateClass": null,
    "social": {
+    "bluesky": "reptroycarter.bsky.social",
     "facebook": "RepTroyCarter",
+    "mastodon": "@reptroycarter@mastodon.social",
     "twitter": "RepTroyCarter",
     "twitter_id": "1352760304271241218"
    },
@@ -4529,7 +4545,7 @@
     "facebook": "RepMikeCarey",
     "twitter": "RepMikeCarey",
     "twitter_id": "1457745193197780993",
-    "youtube": "@congressmanmikecarey"
+    "youtube": "congressmanmikecarey"
    },
    "state": "OH",
    "termEnd": "2027-01-03",
@@ -4615,6 +4631,7 @@
    "phone": "202-225-8885",
    "senateClass": null,
    "social": {
+    "bluesky": "repjasmine.bsky.social",
     "facebook": "RepJasmine",
     "instagram": "RepJasmine",
     "twitter": "RepJasmine",
@@ -4658,6 +4675,7 @@
    "phone": "202-225-5645",
    "senateClass": null,
    "social": {
+    "bluesky": "repcasar.bsky.social",
     "facebook": "RepCasar",
     "instagram": "RepCasar",
     "twitter": "RepCasar",
@@ -4703,7 +4721,7 @@
     "facebook": "100088851021670",
     "twitter": "RepEliCrane",
     "twitter_id": "1608891205902794753",
-    "youtube": "@rep.elicrane"
+    "youtube": "rep.elicrane"
    },
    "state": "AZ",
    "termEnd": "2027-01-03",
@@ -4747,7 +4765,7 @@
     "instagram": "repjuanciscomani",
     "twitter": "RepCiscomani",
     "twitter_id": "1603530970593775616",
-    "youtube": "UCD329AYGX7YnMMSUaTKWHwA"
+    "youtube_id": "UCD329AYGX7YnMMSUaTKWHwA"
    },
    "state": "AZ",
    "termEnd": "2027-01-03",
@@ -4870,10 +4888,10 @@
    "phone": "202-225-2536",
    "senateClass": null,
    "social": {
-    "instagram": "byrondonalds",
+    "instagram": "repdonaldspress",
     "twitter": "RepDonaldsPress",
     "twitter_id": "1343968646050283522",
-    "youtube": "UCjy0W7sksMz37IYY27tAZNQ"
+    "youtube_id": "UCjy0W7sksMz37IYY27tAZNQ"
    },
    "state": "FL",
    "termEnd": "2027-01-03",
@@ -4913,11 +4931,10 @@
    "phone": "202-225-5006",
    "senateClass": null,
    "social": {
-    "facebook": "CongressmanDKDavis",
+    "facebook": "officialrepdannydavis",
     "twitter": "RepDannyDavis",
     "twitter_id": "789244177",
-    "youtube": "dannykdavis07",
-    "youtube_id": "UCdhrT09_XMr31tuI8OcKsjQ"
+    "youtube_id": "UCj7w8NnoxbCuB1VYKjjod_g"
    },
    "state": "IL",
    "termEnd": "2027-01-03",
@@ -4957,7 +4974,8 @@
    "phone": "202-225-4431",
    "senateClass": null,
    "social": {
-    "facebook": "DianaDeGette",
+    "bluesky": "degette.house.gov",
+    "facebook": "repdianadegette",
     "twitter": "RepDianaDeGette",
     "twitter_id": "28599820",
     "youtube": "RepDianaDeGette",
@@ -5087,7 +5105,8 @@
    "phone": "202-225-4865",
    "senateClass": null,
    "social": {
-    "facebook": "lloyddoggett",
+    "bluesky": "doggett.house.gov",
+    "facebook": "replloyddoggett",
     "instagram": "replloyddoggett",
     "twitter": "RepLloydDoggett",
     "twitter_id": "153944899",
@@ -5132,6 +5151,7 @@
    "phone": "202-225-2301",
    "senateClass": null,
    "social": {
+    "bluesky": "deluzio.house.gov",
     "facebook": "RepChrisDeluzio",
     "instagram": "RepDeluzio",
     "twitter": "RepDeluzio",
@@ -5183,6 +5203,7 @@
    "phone": "202-224-2152",
    "senateClass": 2,
    "social": {
+    "bluesky": "durbin.senate.gov",
     "facebook": "SenatorDurbin",
     "twitter": "SenatorDurbin",
     "twitter_id": "247334603",
@@ -5229,7 +5250,7 @@
     "facebook": "RepMonicaDLC",
     "instagram": "RepMonicaDLC",
     "twitter": "RepMonicaDLC",
-    "youtube": "@RepMonicaDLC"
+    "youtube": "RepMonicaDLC"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -5357,6 +5378,7 @@
    "phone": "202-225-6311",
    "senateClass": null,
    "social": {
+    "bluesky": "repdelbene.bsky.social",
     "facebook": "RepDelBene",
     "instagram": "repdelbene",
     "twitter": "RepDelBene",
@@ -5446,6 +5468,7 @@
    "phone": "202-224-2854",
    "senateClass": 3,
    "social": {
+    "bluesky": "duckworth.senate.gov",
     "facebook": "SenDuckworth",
     "instagram": "SenDuckworth",
     "twitter": "SenDuckworth",
@@ -5490,6 +5513,7 @@
    "phone": "202-225-2095",
    "senateClass": null,
    "social": {
+    "bluesky": "repmarkdesaulnier.bsky.social",
     "facebook": "RepMarkDeSaulnier",
     "instagram": "repdesaulnier",
     "twitter": "RepDeSaulnier",
@@ -5532,6 +5556,7 @@
    "phone": "202-225-4071",
    "senateClass": null,
    "social": {
+    "bluesky": "debbiedingell.house.gov",
     "facebook": "RepDebbieDingell",
     "instagram": "repdingell",
     "twitter": "RepDebDingell",
@@ -5576,9 +5601,9 @@
    "senateClass": null,
    "social": {
     "facebook": "CongressmanWarrenDavidson",
-    "instagram": "instawarrendavidson",
-    "twitter": "WarrenDavidson",
-    "twitter_id": "742735530287304704",
+    "instagram": "repwarrendavidson",
+    "twitter": "Rep_Davidson",
+    "twitter_id": "1762595748238213120",
     "youtube_id": "UCMzuyZWzk44YRNesFzPTeUw"
    },
    "state": "OH",
@@ -5701,11 +5726,12 @@
    "phone": "202-225-4731",
    "senateClass": null,
    "social": {
+    "bluesky": "repdean.bsky.social",
     "facebook": "RepMadeleineDean",
     "instagram": "repmadeleinedean",
     "twitter": "RepDean",
     "twitter_id": "567508925",
-    "youtube": "UCHj4veUyhPzzOW-Jvn7MqUg"
+    "youtube_id": "UCHj4veUyhPzzOW-Jvn7MqUg"
    },
    "state": "PA",
    "termEnd": "2027-01-03",
@@ -5787,6 +5813,7 @@
    "phone": "202-225-4811",
    "senateClass": null,
    "social": {
+    "bluesky": "repdexteror.bsky.social",
     "facebook": "RepDexterOR",
     "instagram": "repdexteror",
     "twitter": "RepDexterOR"
@@ -5873,7 +5900,7 @@
     "instagram": "repmikeezell",
     "twitter": "RepEzell",
     "twitter_id": "1602788004749344768",
-    "youtube": "UCseRXy2_n4j97lndfkQ_hAw"
+    "youtube_id": "UCseRXy2_n4j97lndfkQ_hAw"
    },
    "state": "MS",
    "termEnd": "2027-01-03",
@@ -5915,7 +5942,7 @@
    "social": {
     "facebook": "RepChuckEdwards",
     "instagram": "repchuckedwards",
-    "twitter": "RepEdwards",
+    "twitter": "RepChuckEdwards",
     "twitter_id": "1602748099792879616"
    },
    "state": "NC",
@@ -6048,8 +6075,10 @@
    "phone": "202-225-4001",
    "senateClass": null,
    "social": {
+    "bluesky": "repdwightevans.bsky.social",
     "facebook": "RepDwightEvans",
     "instagram": "repdwightevans",
+    "mastodon": "@repdwightevans@mastodon.world",
     "twitter": "RepDwightEvans",
     "twitter_id": "90639372"
    },
@@ -6090,8 +6119,9 @@
    "phone": "202-225-4365",
    "senateClass": null,
    "social": {
+    "bluesky": "repespaillat.bsky.social",
     "facebook": "RepEspaillat",
-    "instagram": "repadrianoespaillat",
+    "instagram": "repespaillat",
     "twitter": "RepEspaillat",
     "twitter_id": "817076257770835968",
     "youtube_id": "UCi0niBYFhEY70Dz8InbX5OQ"
@@ -6180,7 +6210,7 @@
     "instagram": "repescobar",
     "twitter": "RepEscobar",
     "twitter_id": "1075517806551154689",
-    "youtube": "UC46TX2P8K0CA_4gZv8_R2Og"
+    "youtube_id": "UC46TX2P8K0CA_4gZv8_R2Og"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -6261,6 +6291,7 @@
    "phone": "202-225-4016",
    "senateClass": null,
    "social": {
+    "bluesky": "elfreth.house.gov",
     "facebook": "RepSarahElfreth",
     "instagram": "RepSarahElfreth",
     "twitter": "repsarahelfreth"
@@ -6302,7 +6333,8 @@
    "phone": "202-225-3901",
    "senateClass": null,
    "social": {
-    "facebook": "Congressman-Cleo-Fields",
+    "bluesky": "repfields.bsky.social",
+    "facebook": "61569937980769",
     "instagram": "repcleofields_",
     "twitter": "repfields"
    },
@@ -6476,6 +6508,7 @@
    "phone": "202-225-3515",
    "senateClass": null,
    "social": {
+    "bluesky": "repbillfoster.bsky.social",
     "facebook": "CongressmanBillFoster",
     "twitter": "RepBillFoster",
     "twitter_id": "1080509366",
@@ -6566,6 +6599,7 @@
    "phone": "202-225-9890",
    "senateClass": null,
    "social": {
+    "bluesky": "frankel.house.gov",
     "facebook": "RepLoisFrankel",
     "instagram": "reploisfrankel",
     "twitter": "RepLoisFrankel",
@@ -6655,7 +6689,7 @@
    "phone": "202-225-4276",
    "senateClass": null,
    "social": {
-    "facebook": "repbrianfitzpatrick",
+    "facebook": "repbrianfitz",
     "instagram": "repbrianfitz",
     "twitter": "RepBrianFitz",
     "twitter_id": "816303263586914304",
@@ -6698,11 +6732,12 @@
    "phone": "202-225-2571",
    "senateClass": null,
    "social": {
+    "bluesky": "repfletcher.bsky.social",
     "facebook": "RepFletcher",
     "instagram": "repfletcher",
     "twitter": "RepFletcher",
     "twitter_id": "1075904377221722113",
-    "youtube": "UCIWDLoDPvawP118TNWi-9rg"
+    "youtube_id": "UCIWDLoDPvawP118TNWi-9rg"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -6745,7 +6780,8 @@
     "instagram": "RepRussFulcher",
     "twitter": "RepRussFulcher",
     "twitter_id": "1078741899572240384",
-    "youtube": "UCx2AS0O5frzPB8D6TqJ3Mqg"
+    "youtube": "RepRussFulcher",
+    "youtube_id": "UCx2AS0O5frzPB8D6TqJ3Mqg"
    },
    "state": "ID",
    "termEnd": "2027-01-03",
@@ -6789,7 +6825,7 @@
     "instagram": "repfischbach",
     "twitter": "RepFischbach",
     "twitter_id": "1344375287484723205",
-    "youtube": "UCAxs5zhFdAkGbkRnuC3osDw"
+    "youtube_id": "UCAxs5zhFdAkGbkRnuC3osDw"
    },
    "state": "MN",
    "termEnd": "2027-01-03",
@@ -6875,7 +6911,7 @@
     "instagram": "RepFranklin",
     "twitter": "RepFranklin",
     "twitter_id": "1343664721384398849",
-    "youtube": "@RepFranklin"
+    "youtube": "RepFranklin"
    },
    "state": "FL",
    "termEnd": "2027-01-03",
@@ -6957,7 +6993,7 @@
     "facebook": "RepFinstad",
     "instagram": "repfinstad",
     "twitter": "RepFinstad",
-    "youtube": "@repfinstad"
+    "youtube": "repfinstad"
    },
    "state": "MN",
    "termEnd": "2027-01-03",
@@ -6997,6 +7033,7 @@
    "phone": "202-225-2176",
    "senateClass": null,
    "social": {
+    "bluesky": "frost.house.gov",
     "facebook": "RepMaxwellFrost",
     "instagram": "RepMaxwellFrost",
     "twitter": "RepMaxwellFrost",
@@ -7040,11 +7077,12 @@
    "phone": "202-225-1784",
    "senateClass": null,
    "social": {
+    "bluesky": "foushee.house.gov",
     "facebook": "RepValerieFoushee",
     "instagram": "repvaleriefoushee",
     "twitter": "ValerieFoushee",
     "twitter_id": "1611471154732060692",
-    "youtube": "@RepValerieFoushee"
+    "youtube": "RepValerieFoushee"
    },
    "state": "NC",
    "termEnd": "2027-01-03",
@@ -7089,7 +7127,7 @@
     "instagram": "reprussellfry",
     "twitter": "RepRussellFry",
     "twitter_id": "1603514304354983941",
-    "youtube": "@reprussellfry"
+    "youtube": "reprussellfry"
    },
    "state": "SC",
    "termEnd": "2027-01-03",
@@ -7129,6 +7167,7 @@
    "phone": "202-224-4254",
    "senateClass": 3,
    "social": {
+    "bluesky": "fetterman.senate.gov",
     "facebook": "SenFettermanPA",
     "instagram": "senfettermanpa"
    },
@@ -7210,7 +7249,8 @@
    "phone": "202-225-4931",
    "senateClass": null,
    "social": {
-    "facebook": "congressman.shomari.figures",
+    "bluesky": "repscfigures.bsky.social",
+    "facebook": "61571773900898",
     "instagram": "repscfigures",
     "twitter": "repscfigures"
    },
@@ -7294,6 +7334,7 @@
    "phone": "202-225-4176",
    "senateClass": null,
    "social": {
+    "bluesky": "friedman.house.gov",
     "facebook": "RepLauraFriedman",
     "instagram": "RepLauraFriedman",
     "twitter": "RepFriedmanCA"
@@ -7336,6 +7377,13 @@
    "party": "Republican",
    "phone": "202-225-2706",
    "senateClass": null,
+   "social": {
+    "facebook": "CongressmanRandyFine",
+    "instagram": "repfine",
+    "twitter": "RepFine",
+    "youtube": "RepFine",
+    "youtube_id": "UCEInpAi7hRegTWY-K66-h6w"
+   },
    "state": "FL",
    "termEnd": "2027-01-03",
    "termStart": "2025-04-02",
@@ -7372,6 +7420,11 @@
    "party": "Republican",
    "phone": "202-225-5211",
    "senateClass": null,
+   "social": {
+    "facebook": "61570681866170",
+    "instagram": "repclayfuller",
+    "twitter": "RepClayFuller"
+   },
    "state": "GA",
    "termEnd": "2027-01-03",
    "termStart": "2026-04-14",
@@ -7463,7 +7516,7 @@
    "phone": "202-225-7041",
    "senateClass": null,
    "social": {
-    "facebook": "118514606128",
+    "facebook": "repsamgraves",
     "instagram": "repsamgraves",
     "twitter": "RepSamGraves",
     "twitter_id": "29766367",
@@ -7640,6 +7693,7 @@
    "phone": "202-225-1880",
    "senateClass": null,
    "social": {
+    "bluesky": "repgaramendi.bsky.social",
     "facebook": "repgaramendi",
     "instagram": "repgaramendi",
     "twitter": "RepGaramendi",
@@ -7750,7 +7804,7 @@
    "bioguide": "G000574",
    "birthday": "1979-11-20",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.gallego.senate.gov/connect/",
    "district": null,
    "endType": null,
    "fec": [
@@ -7775,6 +7829,7 @@
    "phone": "202-224-4521",
    "senateClass": 1,
    "social": {
+    "bluesky": "gallego.senate.gov",
     "facebook": "RepRubenGallego",
     "instagram": "reprubengallego",
     "twitter": "RepRubenGallego",
@@ -7860,8 +7915,8 @@
    "phone": "202-225-2531",
    "senateClass": null,
    "social": {
-    "facebook": "USCongressmanVicenteGonzalez",
-    "instagram": "repvicentegonzaleztx",
+    "facebook": "repvicentegonzalez",
+    "instagram": "repvicentegonzalez",
     "twitter": "RepGonzalez",
     "twitter_id": "818536152588238849",
     "youtube_id": "UC5H6oYLKQ_xIXO5CG7fh4hw"
@@ -7947,9 +8002,10 @@
    "social": {
     "facebook": "RepJimmyGomez",
     "instagram": "repjimmygomez",
+    "mastodon": "@RepJimmyGomez@mastodon.social",
     "twitter": "RepJimmyGomez",
     "twitter_id": "2371339658",
-    "youtube": "UCOmm091WM6D01xTdzsWNvbQ"
+    "youtube_id": "UCOmm091WM6D01xTdzsWNvbQ"
    },
    "state": "CA",
    "termEnd": "2027-01-03",
@@ -7990,6 +8046,7 @@
    "phone": "202-225-8203",
    "senateClass": null,
    "social": {
+    "bluesky": "chuygarcia.house.gov",
     "facebook": "RepChuyGarcia",
     "twitter": "RepChuyGarcia",
     "twitter_id": "1082427779583541248"
@@ -8073,7 +8130,7 @@
    "phone": "202-225-3484",
    "senateClass": null,
    "social": {
-    "youtube": "UCaEs0pYlL_1cLlPBHfl0RIg"
+    "youtube_id": "UCaEs0pYlL_1cLlPBHfl0RIg"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -8323,6 +8380,7 @@
    "phone": "202-225-7944",
    "senateClass": null,
    "social": {
+    "bluesky": "repdangoldman.bsky.social",
     "facebook": "RepDanGoldman",
     "instagram": "repdangoldman",
     "twitter": "RepDanGoldman",
@@ -8365,11 +8423,12 @@
    "phone": "202-225-3536",
    "senateClass": null,
    "social": {
+    "bluesky": "gluesenkampperez.house.gov",
     "facebook": "RepMGP",
     "instagram": "repmgp",
     "twitter": "RepMGP",
     "twitter_id": "1603127874512453632",
-    "youtube": "@repmgp"
+    "youtube": "repmgp"
    },
    "state": "WA",
    "termEnd": "2027-01-03",
@@ -8537,7 +8596,8 @@
    "phone": "202-225-5206",
    "senateClass": null,
    "social": {
-    "facebook": "61571606604866",
+    "bluesky": "goodlander.house.gov",
+    "facebook": "repgoodlander",
     "instagram": "repgoodlander",
     "twitter": "RepGoodlander"
    },
@@ -8620,6 +8680,13 @@
    "party": "Democrat",
    "phone": "202-225-2435",
    "senateClass": null,
+   "social": {
+    "facebook": "repadelitasgrijalva",
+    "instagram": "repgrijalva",
+    "twitter": "rep_grijalva",
+    "youtube": "RepGrijalva",
+    "youtube_id": "UC5y_iAH0m-eMMYiZjdZKfeA"
+   },
    "state": "AZ",
    "termEnd": "2027-01-03",
    "termStart": "2025-11-12",
@@ -8656,6 +8723,13 @@
    "party": "Republican",
    "phone": "202-225-3076",
    "senateClass": null,
+   "social": {
+    "facebook": "RepJamesGallagher",
+    "instagram": "repgallagherca1",
+    "twitter": "RepGallagherCA1",
+    "youtube": "JamesGallagher_CA01",
+    "youtube_id": "UC_QiXlmBhjwX4_1yKmMO_lw"
+   },
    "state": "CA",
    "termEnd": "2027-01-03",
    "termStart": "2026-06-10",
@@ -8726,11 +8800,12 @@
    "phone": "202-224-5941",
    "senateClass": 2,
    "social": {
+    "bluesky": "hickenlooper.senate.gov",
     "facebook": "SenatorHick",
     "instagram": "senatorhick",
     "twitter": "SenatorHick",
     "twitter_id": "1318728336923787264",
-    "youtube": "UCU6pcq-AZA9wnmIPBj6ePwQ"
+    "youtube_id": "UCU6pcq-AZA9wnmIPBj6ePwQ"
    },
    "state": "CO",
    "termEnd": "2027-01-03",
@@ -8774,7 +8849,7 @@
     "instagram": "senatorhagerty",
     "twitter": "SenatorHagerty",
     "twitter_id": "1346873610875654147",
-    "youtube": "UCqLlLx05ScUwxVHvevyaDFg"
+    "youtube_id": "UCqLlLx05ScUwxVHvevyaDFg"
    },
    "state": "TN",
    "termEnd": "2027-01-03",
@@ -8860,6 +8935,7 @@
    "phone": "202-224-6361",
    "senateClass": 1,
    "social": {
+    "bluesky": "hirono.senate.gov",
     "facebook": "senatorhirono",
     "instagram": "maziehirono",
     "twitter": "MazieHirono",
@@ -8905,6 +8981,7 @@
    "phone": "202-224-5521",
    "senateClass": 1,
    "social": {
+    "bluesky": "heinrich.senate.gov",
     "facebook": "MartinHeinrich",
     "instagram": "senatormartinheinrich",
     "twitter": "MartinHeinrich",
@@ -8951,11 +9028,11 @@
    "phone": "202-225-5541",
    "senateClass": null,
    "social": {
-    "facebook": "CongressmanJimHimes",
+    "facebook": "repjimhimes",
     "instagram": "repjimhimes",
     "mastodon": "@RepJimHimes@mastodon.social",
     "twitter": "jahimes",
-    "youtube": "congressmanhimes",
+    "youtube": "RepJimHimes",
     "youtube_id": "UCCeB6czh6nhCHxOMCk_V4yA"
    },
    "state": "CT",
@@ -9127,10 +9204,11 @@
    "phone": "202-225-9894",
    "senateClass": null,
    "social": {
+    "bluesky": "repstevenhorsford.bsky.social",
     "instagram": "rephorsford",
     "twitter": "RepHorsford",
     "twitter_id": "389840566",
-    "youtube": "UCNEpy5bPXiyAavRzYnPlhDQ"
+    "youtube_id": "UCNEpy5bPXiyAavRzYnPlhDQ"
    },
    "state": "NV",
    "termEnd": "2027-01-03",
@@ -9212,6 +9290,7 @@
    "phone": "202-225-5161",
    "senateClass": null,
    "social": {
+    "bluesky": "rephuffman.bsky.social",
     "facebook": "RepHuffman",
     "instagram": "rephuffman",
     "twitter": "RepHuffman",
@@ -9302,6 +9381,7 @@
    "phone": "202-224-3324",
    "senateClass": 3,
    "social": {
+    "bluesky": "hassan.senate.gov",
     "facebook": "SenatorHassan",
     "instagram": "senatorhassan",
     "twitter": "SenatorHassan",
@@ -9429,11 +9509,12 @@
    "phone": "202-225-4476",
    "senateClass": null,
    "social": {
+    "bluesky": "repjahanahayes.bsky.social",
     "facebook": "RepJahanaHayes",
     "instagram": "repjahanahayes",
     "twitter": "RepJahanaHayes",
     "twitter_id": "1082086081238102018",
-    "youtube": "UCXngpVME5LZjcdXxZQxSDQA"
+    "youtube_id": "UCXngpVME5LZjcdXxZQxSDQA"
    },
    "state": "CT",
    "termEnd": "2027-01-03",
@@ -9443,31 +9524,24 @@
    "wikipedia": "Jahana Hayes"
   },
   {
-   "address": "171 Cannon House Office Building Washington DC 20515-3601",
+   "address": "142 Hart Senate Office Building Washington DC 20510",
    "ballotpedia": "Kevin Hern",
    "bioguide": "H001082",
    "birthday": "1961-12-04",
-   "chamber": "House",
+   "chamber": "Senate",
    "contactForm": null,
-   "district": 1,
+   "district": null,
    "endType": null,
    "fec": [
-    "H8OK01157"
+    "S6OK04247"
    ],
    "fecAll": [
     "H8OK01157",
     "S6OK04247"
    ],
    "govtrack": 412748,
-   "how": null,
+   "how": "special-election",
    "last": "Hern",
-   "leadership": [
-    {
-     "chamber": "house",
-     "start": "2025-01-03",
-     "title": "House Republican Policy Committee Chair"
-    }
-   ],
    "name": "Kevin Hern",
    "nameParts": {
     "first": "Kevin",
@@ -9475,21 +9549,21 @@
     "middle": "R.",
     "official_full": "Kevin Hern"
    },
-   "office": "171 Cannon House Office Building",
+   "office": "142 Hart Senate Office Building",
    "opensecrets": "N00040829",
    "party": "Republican",
-   "phone": "202-225-2211",
-   "senateClass": null,
+   "phone": "202-224-4721",
+   "senateClass": 2,
    "social": {
     "facebook": "repkevinhern",
     "twitter": "repkevinhern",
     "twitter_id": "1067818539179024386",
-    "youtube": "UC9XRRGCgGOEtEOwUAo1rYZg"
+    "youtube_id": "UC9XRRGCgGOEtEOwUAo1rYZg"
    },
    "state": "OK",
    "termEnd": "2027-01-03",
-   "termStart": "2025-01-03",
-   "url": "https://hern.house.gov",
+   "termStart": "2026-11-30",
+   "url": "https://www.hern.senate.gov",
    "votesmart": 180004,
    "wikipedia": "Kevin Hern"
   },
@@ -9523,11 +9597,12 @@
    "phone": "202-225-4315",
    "senateClass": null,
    "social": {
+    "bluesky": "houlahan.house.gov",
     "facebook": "RepChrissyHoulahan",
     "instagram": "repchrissyhoulahan",
     "twitter": "RepHoulahan",
     "twitter_id": "1052896620797460481",
-    "youtube": "UCGydnnhsUZqFBscmcWcT-zQ"
+    "youtube_id": "UCGydnnhsUZqFBscmcWcT-zQ"
    },
    "state": "PA",
    "termEnd": "2027-01-03",
@@ -9612,7 +9687,7 @@
     "instagram": "senatorhawley",
     "twitter": "SenHawleyPress",
     "twitter_id": "1080960924687704064",
-    "youtube": "UCMzt8xq6qQ3XQ_DlNfJx0-w"
+    "youtube_id": "UCMzt8xq6qQ3XQ_DlNfJx0-w"
    },
    "state": "MO",
    "termEnd": "2031-01-03",
@@ -9777,6 +9852,7 @@
    "phone": "202-225-6416",
    "senateClass": null,
    "social": {
+    "bluesky": "repvalhoyle.bsky.social",
     "facebook": "repvalhoyle",
     "instagram": "RepHoyle",
     "twitter": "repvalhoyle",
@@ -9823,7 +9899,7 @@
    "social": {
     "facebook": "RepWesleyHunt",
     "instagram": "repwph",
-    "twitter": "RepWesleyHunt",
+    "twitter": "RepWPH",
     "twitter_id": "1602751001756311556"
    },
    "state": "TX",
@@ -9866,7 +9942,7 @@
    "senateClass": null,
    "social": {
     "twitter": "RepHageman",
-    "youtube": "@rephageman"
+    "youtube": "rephageman"
    },
    "state": "WY",
    "termEnd": "2027-01-03",
@@ -9905,6 +9981,11 @@
    "party": "Republican",
    "phone": "202-225-4576",
    "senateClass": null,
+   "social": {
+    "facebook": "RepAbeHamadeh",
+    "instagram": "repabehamadeh",
+    "twitter": "RepAbeHamadeh"
+   },
    "state": "AZ",
    "termEnd": "2027-01-03",
    "termStart": "2025-01-03",
@@ -9986,7 +10067,8 @@
     "facebook": "61571570223582",
     "instagram": "repjeffhurd",
     "twitter": "RepJeffHurd",
-    "youtube": "@RepJeffHurd03"
+    "youtube": "RepJeffHurd",
+    "youtube_id": "UCl3D5lROZVY4-ZAKqomTX9Q"
    },
    "state": "CO",
    "termEnd": "2027-01-03",
@@ -10127,7 +10209,7 @@
    "bioguide": "H001104",
    "birthday": "1967-08-25",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.husted.senate.gov/contact/",
    "district": null,
    "endType": "special-election",
    "fec": [
@@ -10152,7 +10234,7 @@
    "phone": "202-224-3353",
    "senateClass": 3,
    "state": "OH",
-   "termEnd": "2026-11-03",
+   "termEnd": "2026-12-15",
    "termStart": "2025-01-21",
    "url": "https://www.husted.senate.gov",
    "votesmart": 45796,
@@ -10279,7 +10361,8 @@
    "phone": "202-225-1605",
    "senateClass": null,
    "social": {
-    "facebook": "115356957005",
+    "bluesky": "hankjohnson.house.gov",
+    "facebook": "rephankjohnson",
     "instagram": "rephankjohnson",
     "twitter": "RepHankJohnson",
     "twitter_id": "24745957",
@@ -10418,7 +10501,7 @@
    "phone": "202-225-5936",
    "senateClass": null,
    "social": {
-    "facebook": "RepHakeemJeffries",
+    "facebook": "repjeffries",
     "instagram": "repjeffries",
     "twitter": "RepJeffries",
     "twitter_id": "467823431",
@@ -10511,6 +10594,7 @@
     "mastodon": "@RepJayapal@mastodon.social",
     "twitter": "RepJayapal",
     "twitter_id": "815733290955112448",
+    "youtube": "repjayapal",
     "youtube_id": "UCmyD0_-2Oowkfwc_Raghclw"
    },
    "state": "WA",
@@ -10723,8 +10807,10 @@
    "phone": "202-225-2040",
    "senateClass": null,
    "social": {
+    "bluesky": "sarajacobs.house.gov",
     "facebook": "RepSaraJacobs",
     "instagram": "repsarajacobs",
+    "mastodon": "@RepSaraJacobs@mastodon.social",
     "twitter": "RepSaraJacobs",
     "twitter_id": "1345103905869455361"
    },
@@ -10770,7 +10856,7 @@
     "facebook": "RepJohnJames",
     "instagram": "RepJohnJames",
     "twitter": "RepJames",
-    "youtube": "@RepJohnJames"
+    "youtube": "RepJohnJames"
    },
    "state": "MI",
    "termEnd": "2027-01-03",
@@ -10810,6 +10896,7 @@
    "phone": "202-225-4372",
    "senateClass": null,
    "social": {
+    "bluesky": "jonathanjackson.house.gov",
     "facebook": "repjackson",
     "instagram": "repjackson"
    },
@@ -10851,6 +10938,7 @@
    "phone": "202-225-2231",
    "senateClass": null,
    "social": {
+    "bluesky": "repjuliejohnson.bsky.social",
     "facebook": "61569064997067",
     "instagram": "repjuliejohnson",
     "twitter": "RepJulieJohnson"
@@ -10910,7 +10998,7 @@
    "bioguide": "J000312",
    "birthday": "1951-04-27",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.justice.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -10976,7 +11064,8 @@
    "phone": "202-225-4146",
    "senateClass": null,
    "social": {
-    "facebook": "RepresentativeMarcyKaptur",
+    "bluesky": "repmarcykaptur.bsky.social",
+    "facebook": "repmarcykaptur",
     "instagram": "repmarcykaptur",
     "twitter": "RepMarcyKaptur",
     "twitter_id": "581141508",
@@ -11071,7 +11160,8 @@
    "phone": "202-225-3111",
    "senateClass": null,
    "social": {
-    "facebook": "Congressman.Keating",
+    "bluesky": "keating.house.gov",
+    "facebook": "usrepkeating",
     "twitter": "USRepKeating",
     "twitter_id": "232992031",
     "youtube": "RepBillKeating",
@@ -11114,7 +11204,7 @@
    "phone": "202-225-5406",
    "senateClass": null,
    "social": {
-    "facebook": "191056827594903",
+    "facebook": "mikekellypa",
     "twitter": "MikeKellyPA",
     "twitter_id": "935368364",
     "youtube": "repmikekelly",
@@ -11246,6 +11336,7 @@
    "phone": "202-224-4024",
    "senateClass": 1,
    "social": {
+    "bluesky": "kaine.senate.gov",
     "facebook": "SenatorKaine",
     "instagram": "sentimkaine",
     "youtube": "SenatorTimKaine",
@@ -11290,6 +11381,7 @@
    "phone": "202-225-0773",
    "senateClass": null,
    "social": {
+    "bluesky": "robinkelly.house.gov",
     "facebook": "reprobinkelly",
     "instagram": "reprobinkelly",
     "twitter": "RepRobinKelly",
@@ -11510,12 +11602,12 @@
     "instagram": "SenJohnKennedy",
     "twitter": "SenJohnKennedy",
     "twitter_id": "816683274076614656",
-    "youtube": "UCDgjkA5Y_npoxeUiSW18JZQ"
+    "youtube_id": "UCDgjkA5Y_npoxeUiSW18JZQ"
    },
    "state": "LA",
    "termEnd": "2029-01-03",
    "termStart": "2023-01-03",
-   "url": "https://www.kennedy.senate.gov/public",
+   "url": "https://www.kennedy.senate.gov",
    "votesmart": 35496,
    "wikipedia": "John Kennedy (Louisiana politician)"
   },
@@ -11525,7 +11617,7 @@
    "bioguide": "K000394",
    "birthday": "1982-07-12",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.kim.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -11550,6 +11642,7 @@
    "phone": "202-224-4744",
    "senateClass": 1,
    "social": {
+    "bluesky": "kim.senate.gov",
     "facebook": "SenatorAndyKim",
     "instagram": "SenatorAndyKim"
    },
@@ -11595,7 +11688,7 @@
     "instagram": "repyoungkim",
     "twitter": "RepYoungKim",
     "twitter_id": "1344677401465397249",
-    "youtube": "@RepYoungKim"
+    "youtube": "RepYoungKim"
    },
    "state": "CA",
    "termEnd": "2027-01-03",
@@ -11682,7 +11775,7 @@
     "facebook": "repjenkiggans",
     "instagram": "repjenkiggans",
     "twitter": "RepJenKiggans",
-    "youtube": "@repjenkiggans"
+    "youtube": "repjenkiggans"
    },
    "state": "VA",
    "termEnd": "2027-01-03",
@@ -11722,6 +11815,7 @@
    "phone": "202-225-7084",
    "senateClass": null,
    "social": {
+    "bluesky": "kamlager-dove.house.gov",
     "facebook": "RepKamlagerDove",
     "instagram": "rep_kamlagerdove",
     "twitter": "RepKamlagerDove"
@@ -11767,7 +11861,7 @@
     "facebook": "100089382125341",
     "twitter": "RepKiley",
     "twitter_id": "1610356961475809280",
-    "youtube": "@repkevinkiley"
+    "youtube": "repkevinkiley"
    },
    "state": "CA",
    "termEnd": "2027-01-03",
@@ -11806,10 +11900,11 @@
    "phone": "202-225-3306",
    "senateClass": null,
    "social": {
+    "bluesky": "reptimkennedy.bsky.social",
     "facebook": "reptimkennedy",
     "instagram": "reptimkennedy",
     "twitter": "reptimkennedy",
-    "youtube": "@reptimkennedy"
+    "youtube": "reptimkennedy"
    },
    "state": "NY",
    "termEnd": "2027-01-03",
@@ -11973,12 +12068,13 @@
    "phone": "202-225-6190",
    "senateClass": null,
    "social": {
+    "bluesky": "fernandez.house.gov",
     "facebook": "RepTeresaLF",
     "instagram": "repteresalf",
     "mastodon": "@RepTeresaLF@mastodon.social",
     "twitter": "RepTeresaLF",
     "twitter_id": "1345147845926670337",
-    "youtube": "@rep.teresalegerfernandez8059"
+    "youtube": "rep.teresalegerfernandez8059"
    },
    "state": "NM",
    "termEnd": "2027-01-03",
@@ -12196,11 +12292,12 @@
    "phone": "202-225-8273",
    "senateClass": null,
    "social": {
+    "bluesky": "lynch.house.gov",
     "facebook": "repstephenlynch",
     "instagram": "repstephenlynch",
     "twitter": "RepStephenLynch",
     "twitter_id": "310310133",
-    "youtube": "RepLynch",
+    "youtube": "CongressmanStephenLynch",
     "youtube_id": "UCxL4zG0YWqC5XTO4af_FOgw"
    },
    "state": "MA",
@@ -12287,6 +12384,7 @@
    "phone": "202-224-6621",
    "senateClass": 2,
    "social": {
+    "bluesky": "lujan.senate.gov",
     "facebook": "SenatorLujan",
     "instagram": "senatorlujan",
     "twitter": "SenatorLujan",
@@ -12478,6 +12576,7 @@
    "social": {
     "facebook": "RepTedLieu",
     "instagram": "RepTedLieu",
+    "mastodon": "@tedlieu@fosstodon.org",
     "twitter": "RepTedLieu",
     "twitter_id": "3044993235",
     "youtube_id": "UC9qcJxTqfDNBnVul1IojlFg"
@@ -12523,6 +12622,7 @@
     "instagram": "RepLoudermilk",
     "twitter": "RepLoudermilk",
     "twitter_id": "2914163523",
+    "youtube": "rep.barryloudermilk2718",
     "youtube_id": "UC2Kfw8fjca8k3w3KpzL5tNg"
    },
    "state": "GA",
@@ -12604,6 +12704,7 @@
    "phone": "202-225-3252",
    "senateClass": null,
    "social": {
+    "bluesky": "susielee.house.gov",
     "facebook": "RepSusieLee",
     "instagram": "repsusielee",
     "twitter": "RepSusieLee",
@@ -12646,11 +12747,12 @@
    "phone": "202-225-3906",
    "senateClass": null,
    "social": {
+    "bluesky": "levin.house.gov",
     "facebook": "RepMikeLevin",
     "instagram": "RepMikeLevin",
     "twitter": "RepMikeLevin",
     "twitter_id": "1072134139560620033",
-    "youtube": "UCYFDRohyZgoPy5rXOaVZO-A"
+    "youtube_id": "UCYFDRohyZgoPy5rXOaVZO-A"
    },
    "state": "CA",
    "termEnd": "2027-01-03",
@@ -12735,7 +12837,7 @@
     "instagram": "repluna",
     "twitter": "RepLuna",
     "twitter_id": "1610230835289923584",
-    "youtube": "@RepLuna"
+    "youtube": "RepLuna"
    },
    "state": "FL",
    "termEnd": "2027-01-03",
@@ -12865,7 +12967,7 @@
     "instagram": "RepMikeLawler",
     "twitter": "RepMikeLawler",
     "twitter_id": "1590372047015886853",
-    "youtube": "@RepMikeLawler"
+    "youtube": "RepMikeLawler"
    },
    "state": "NY",
    "termEnd": "2027-01-03",
@@ -12947,6 +13049,7 @@
    "phone": "202-225-2216",
    "senateClass": null,
    "social": {
+    "bluesky": "repgreglandsman.bsky.social",
     "facebook": "RepGregLandsman",
     "instagram": "repgreglandsman",
     "twitter": "repgreglandsman"
@@ -12989,10 +13092,11 @@
    "phone": "202-225-2135",
    "senateClass": null,
    "social": {
+    "bluesky": "repsummerlee.bsky.social",
     "facebook": "RepSummerLee",
     "instagram": "repsummerlee",
     "twitter": "RepSummerLee",
-    "youtube": "UCqQJ44qlkVxWV5N12YeacyA"
+    "youtube_id": "UCqQJ44qlkVxWV5N12YeacyA"
    },
    "state": "PA",
    "termEnd": "2027-01-03",
@@ -13117,6 +13221,7 @@
    "phone": "202-225-8104",
    "senateClass": null,
    "social": {
+    "bluesky": "liccardo.house.gov",
     "instagram": "repliccardo",
     "twitter": "repliccardo"
    },
@@ -13160,6 +13265,7 @@
    "phone": "202-224-2742",
    "senateClass": 2,
    "social": {
+    "bluesky": "markey.senate.gov",
     "facebook": "EdJMarkey",
     "instagram": "senmarkeymemes",
     "twitter": "SenMarkey",
@@ -13249,6 +13355,7 @@
    "phone": "202-225-6101",
    "senateClass": null,
    "social": {
+    "bluesky": "repmcgovern.bsky.social",
     "facebook": "RepJimMcGovern",
     "instagram": "repmcgovern",
     "twitter": "RepMcGovern",
@@ -13294,7 +13401,7 @@
    "senateClass": null,
    "social": {
     "facebook": "RepNicole",
-    "twitter": "RepMalliotakis",
+    "twitter": "RepNicole",
     "twitter_id": "1344750588026900481"
    },
    "state": "NY",
@@ -13379,11 +13486,12 @@
    "phone": "202-225-4741",
    "senateClass": null,
    "social": {
+    "bluesky": "repkweisimfume.bsky.social",
     "facebook": "RepKweisiMfume",
     "instagram": "repkweisimfume",
     "twitter": "RepKweisiMfume",
     "twitter_id": "1276209702322438148",
-    "youtube": "UCbE6PJy-4U0DxosEW2TBQRA"
+    "youtube_id": "UCbE6PJy-4U0DxosEW2TBQRA"
    },
    "state": "MD",
    "termEnd": "2027-01-03",
@@ -13510,6 +13618,7 @@
    "phone": "202-224-2621",
    "senateClass": 3,
    "social": {
+    "bluesky": "murray.senate.gov",
     "instagram": "senpattymurray",
     "twitter": "PattyMurray",
     "twitter_id": "293131808",
@@ -13604,12 +13713,12 @@
    "phone": "202-225-3461",
    "senateClass": null,
    "social": {
-    "facebook": "gregorymeeksny05",
+    "facebook": "repgregorymeeks",
     "instagram": "repgregorymeeks",
     "twitter": "RepGregoryMeeks",
     "twitter_id": "22812754",
-    "youtube": "gwmeeks",
-    "youtube_id": "UCljJnwgQS6Z6-NypDyqKJZQ"
+    "youtube": "repgregorymeeks",
+    "youtube_id": "UCEBfDBHghdR-O5dRQgbQIDQ"
    },
    "state": "NY",
    "termEnd": "2027-01-03",
@@ -13649,6 +13758,7 @@
    "phone": "202-225-6631",
    "senateClass": null,
    "social": {
+    "bluesky": "mccollum.house.gov",
     "facebook": "repbettymccollum",
     "instagram": "repbettymccollum",
     "twitter": "BettyMcCollum04",
@@ -13783,6 +13893,7 @@
    "phone": "202-225-4572",
    "senateClass": null,
    "social": {
+    "bluesky": "repgwenmoore.bsky.social",
     "facebook": "GwenSMoore",
     "instagram": "RepGwenMoore",
     "twitter": "RepGwenMoore",
@@ -13828,6 +13939,7 @@
    "phone": "202-225-7163",
    "senateClass": null,
    "social": {
+    "bluesky": "dorismatsui.bsky.social",
     "facebook": "doris.matsui",
     "instagram": "repdorismatsui",
     "twitter": "DorisMatsui",
@@ -14059,6 +14171,7 @@
    "phone": "202-225-2601",
    "senateClass": null,
    "social": {
+    "bluesky": "meng.house.gov",
     "facebook": "repgracemeng",
     "twitter": "RepGraceMeng",
     "twitter_id": "1051127714",
@@ -14146,7 +14259,8 @@
    "phone": "202-225-8020",
    "senateClass": null,
    "social": {
-    "facebook": "CongressmanSethMoulton",
+    "bluesky": "moulton.house.gov",
+    "facebook": "repmoulton",
     "instagram": "repmoulton",
     "twitter": "RepMoulton",
     "twitter_id": "3091316093",
@@ -14194,7 +14308,7 @@
     "instagram": "senrogermarshall",
     "twitter": "SenatorMarshall",
     "twitter_id": "1336344005588738052",
-    "youtube": "UCR3nOFMqBB-kRpKFwgapMaQ"
+    "youtube_id": "UCR3nOFMqBB-kRpKFwgapMaQ"
    },
    "state": "KS",
    "termEnd": "2027-01-03",
@@ -14361,6 +14475,7 @@
    "phone": "202-225-3615",
    "senateClass": null,
    "social": {
+    "bluesky": "morelle.house.gov",
     "facebook": "RepJoeMorelle",
     "twitter": "RepJoeMorelle",
     "twitter_id": "1064595993222615040"
@@ -14402,6 +14517,7 @@
    "phone": "202-225-4501",
    "senateClass": null,
    "social": {
+    "bluesky": "mcbath.house.gov",
     "facebook": "RepLucyMcBath",
     "instagram": "replucymcbath",
     "twitter": "RepLucyMcBath",
@@ -14576,7 +14692,7 @@
     "instagram": "repblakemoore",
     "twitter": "RepBlakeMoore",
     "twitter_id": "1337452596093587462",
-    "youtube": "@RepBlakeMoore"
+    "youtube": "RepBlakeMoore"
    },
    "state": "UT",
    "termEnd": "2027-01-03",
@@ -14745,7 +14861,7 @@
     "instagram": "repmoskowitz",
     "twitter": "RepMoskowitz",
     "twitter_id": "1610009027743830018",
-    "youtube": "@RepMoskowitz"
+    "youtube": "RepMoskowitz"
    },
    "state": "FL",
    "termEnd": "2027-01-03",
@@ -14915,7 +15031,7 @@
     "facebook": "CongressmanMaxMiller",
     "instagram": "repmaxmiller",
     "twitter": "repmaxmiller",
-    "youtube": "@RepMaxMiller"
+    "youtube": "RepMaxMiller"
    },
    "state": "OH",
    "termEnd": "2027-01-03",
@@ -14999,7 +15115,7 @@
     "facebook": "RepNateMoran",
     "instagram": "RepNateMoran",
     "twitter": "RepNateMoran",
-    "youtube": "@RepNateMoran"
+    "youtube": "RepNateMoran"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -15038,11 +15154,12 @@
    "phone": "202-225-3531",
    "senateClass": null,
    "social": {
+    "bluesky": "kevinmullin.house.gov",
     "facebook": "CongressmanKevinMullin",
     "instagram": "repkevinmullin",
     "twitter": "RepKevinMullin",
     "twitter_id": "1610411994888409088",
-    "youtube": "UCAenuXjUZagZyD4HQL7_2ZA"
+    "youtube_id": "UCAenuXjUZagZyD4HQL7_2ZA"
    },
    "state": "CA",
    "termEnd": "2027-01-03",
@@ -15083,6 +15200,7 @@
    "phone": "202-225-7919",
    "senateClass": null,
    "social": {
+    "bluesky": "menendez.house.gov",
     "facebook": "repmenendez",
     "instagram": "repmenendez",
     "twitter": "RepMenendez",
@@ -15125,6 +15243,7 @@
    "phone": "202-225-6365",
    "senateClass": null,
    "social": {
+    "bluesky": "mcclellan.house.gov",
     "instagram": "repmcclellan",
     "twitter": "RepMcClellan"
    },
@@ -15168,7 +15287,7 @@
     "facebook": "61555755717517",
     "instagram": "RepCelesteMaloy",
     "twitter": "RepMaloyUtah",
-    "youtube": "@RepCelesteMaloy"
+    "youtube": "RepCelesteMaloy"
    },
    "state": "UT",
    "termEnd": "2027-01-03",
@@ -15291,6 +15410,7 @@
    "phone": "202-225-3701",
    "senateClass": null,
    "social": {
+    "bluesky": "congressmannion.bsky.social",
     "facebook": "CongressmanJohnMannion",
     "instagram": "congressmannion",
     "twitter": "JohnMannionNY22"
@@ -15333,6 +15453,7 @@
    "phone": "202-225-2721",
    "senateClass": null,
    "social": {
+    "bluesky": "repaprildelaney.bsky.social",
     "facebook": "RepAprilDelaney",
     "instagram": "repaprildelaney",
     "twitter": "RepAprilDelaney"
@@ -15415,8 +15536,9 @@
    "phone": "202-225-2871",
    "senateClass": null,
    "social": {
+    "bluesky": "kellymorrisonmn.bsky.social",
     "facebook": "repkellymorrison",
-    "instagram": "kellymorrisonmn",
+    "instagram": "repkellymorrison",
     "twitter": "kellymorrisonmn"
    },
    "state": "MN",
@@ -15582,6 +15704,7 @@
    "phone": "202-225-4165",
    "senateClass": null,
    "social": {
+    "bluesky": "mcbride.house.gov",
     "facebook": "CongresswomanSarahMcBride",
     "instagram": "congresswomansarahmcbride"
    },
@@ -15709,6 +15832,12 @@
    "party": "Democrat",
    "phone": "202-225-5611",
    "senateClass": null,
+   "social": {
+    "bluesky": "congressmin.bsky.social",
+    "facebook": "thecongressmin",
+    "instagram": "repdavemin",
+    "twitter": "CongressMin"
+   },
    "state": "CA",
    "termEnd": "2027-01-03",
    "termStart": "2025-01-03",
@@ -15722,7 +15851,7 @@
    "bioguide": "M001242",
    "birthday": "1967-02-14",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.moreno.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -15762,7 +15891,7 @@
    "bioguide": "M001243",
    "birthday": "1965-08-17",
    "chamber": "Senate",
-   "contactForm": "https://mccormick.senate.gov/",
+   "contactForm": "https://www.mccormick.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -15789,12 +15918,12 @@
    "social": {
     "facebook": "SenMcCormickPA",
     "instagram": "senmccormickpa",
-    "youtube": "@SenMcCormickPA"
+    "youtube": "SenMcCormickPA"
    },
    "state": "PA",
    "termEnd": "2031-01-03",
    "termStart": "2025-01-03",
-   "url": "https://www.mccormick.senate.gov",
+   "url": "https://mccormick.senate.gov",
    "votesmart": null,
    "wikipedia": "Dave McCormick"
   },
@@ -15804,9 +15933,9 @@
    "bioguide": "M001244",
    "birthday": "1975-03-28",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.moody.senate.gov/contact-us/",
    "district": null,
-   "endType": "special-election",
+   "endType": null,
    "fec": [
     "S6FL00640"
    ],
@@ -15814,7 +15943,7 @@
     "S6FL00640"
    ],
    "govtrack": 457033,
-   "how": "appointment",
+   "how": "special-election",
    "last": "Moody",
    "name": "Ashley Moody",
    "nameParts": {
@@ -15829,8 +15958,8 @@
    "phone": "202-224-3041",
    "senateClass": 3,
    "state": "FL",
-   "termEnd": "2026-11-03",
-   "termStart": "2025-01-21",
+   "termEnd": "2029-01-03",
+   "termStart": "2026-11-04",
    "url": "https://www.moody.senate.gov",
    "votesmart": 183198,
    "wikipedia": "Ashley Moody"
@@ -15865,6 +15994,12 @@
    "party": "Democrat",
    "phone": "202-225-3816",
    "senateClass": null,
+   "social": {
+    "bluesky": "menefee.house.gov",
+    "facebook": "repcdmenefee",
+    "instagram": "repcdmenefee",
+    "twitter": "RepCDMenefee"
+   },
    "state": "TX",
    "termEnd": "2027-01-03",
    "termStart": "2026-02-02",
@@ -15901,6 +16036,11 @@
    "party": "Democrat",
    "phone": "202-225-5034",
    "senateClass": null,
+   "social": {
+    "facebook": "repanalilia",
+    "instagram": "repanalilia",
+    "twitter": "RepAnalilia"
+   },
    "state": "NJ",
    "termEnd": "2027-01-03",
    "termStart": "2026-04-20",
@@ -15939,6 +16079,7 @@
    "phone": "202-225-5635",
    "senateClass": null,
    "social": {
+    "bluesky": "nadler.house.gov",
     "facebook": "CongressmanNadler",
     "twitter": "RepJerryNadler",
     "twitter_id": "40302336",
@@ -15983,6 +16124,7 @@
    "phone": "202-225-5601",
    "senateClass": null,
    "social": {
+    "bluesky": "neal.house.gov",
     "facebook": "reprichardneal",
     "twitter": "RepRichardNeal",
     "twitter_id": "442824717",
@@ -16116,10 +16258,12 @@
    "phone": "202-225-6501",
    "senateClass": null,
    "social": {
+    "bluesky": "norcross.house.gov",
     "facebook": "DonaldNorcrossNJ",
-    "instagram": "donald_norcross",
+    "instagram": "donaldnorcross",
     "twitter": "DonaldNorcross",
     "twitter_id": "3122099613",
+    "youtube": "donaldnorcross",
     "youtube_id": "UC7kXK_PyDiOT8YrdP0jYZHw"
    },
    "state": "NJ",
@@ -16207,7 +16351,7 @@
     "instagram": "repralphnorman",
     "twitter": "RepRalphNorman",
     "twitter_id": "880480631108644864",
-    "youtube": "UCVVIZjUpGRB1pgQGDBVBU8Q"
+    "youtube_id": "UCVVIZjUpGRB1pgQGDBVBU8Q"
    },
    "state": "SC",
    "termEnd": "2027-01-03",
@@ -16253,6 +16397,7 @@
    "phone": "202-225-2161",
    "senateClass": null,
    "social": {
+    "bluesky": "neguse.house.gov",
     "facebook": "RepJoeNeguse",
     "twitter": "RepJoeNeguse",
     "twitter_id": "1078749802765139968"
@@ -16299,7 +16444,7 @@
     "instagram": "repzachnunn",
     "twitter": "ZachNunn",
     "twitter_id": "1610323831809363971",
-    "youtube": "UCHcM0qd2GQ2CbOHSGZ06rrA"
+    "youtube_id": "UCHcM0qd2GQ2CbOHSGZ06rrA"
    },
    "state": "IA",
    "termEnd": "2027-01-03",
@@ -16384,7 +16529,7 @@
     "instagram": "repburgessowens",
     "twitter": "RepBurgessOwens",
     "twitter_id": "1344481217685692416",
-    "youtube": "UCxeB7xjbLDJM9Yw6brXsX6Q"
+    "youtube_id": "UCxeB7xjbLDJM9Yw6brXsX6Q"
    },
    "state": "UT",
    "termEnd": "2027-01-03",
@@ -16505,6 +16650,7 @@
    "phone": "202-224-3521",
    "senateClass": 2,
    "social": {
+    "bluesky": "ossoff.senate.gov",
     "facebook": "SenOssoff",
     "instagram": "jonossoff",
     "twitter": "SenOssoff",
@@ -16591,6 +16737,7 @@
    "phone": "202-225-3061",
    "senateClass": null,
    "social": {
+    "bluesky": "repjohnnyo.bsky.social",
     "instagram": "repjohnnyo",
     "twitter": "RepJohnnyO"
    },
@@ -16729,7 +16876,7 @@
     "instagram": "repaugustpfluger",
     "twitter": "RepPfluger",
     "twitter_id": "1341120751399809026",
-    "youtube": "UC8bJT16wpa7co50ELvpMTTg"
+    "youtube_id": "UC8bJT16wpa7co50ELvpMTTg"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -16901,7 +17048,8 @@
    "phone": "202-225-6116",
    "senateClass": null,
    "social": {
-    "facebook": "ChelliePingree",
+    "bluesky": "pingree.house.gov",
+    "facebook": "91529332807",
     "instagram": "chelliepingree",
     "mastodon": "@chelliepingree@mastodon.social",
     "twitter": "ChelliePingree",
@@ -17034,6 +17182,7 @@
    "phone": "202-225-2906",
    "senateClass": null,
    "social": {
+    "bluesky": "pocan.house.gov",
     "facebook": "repmarkpocan",
     "instagram": "repmarkpocan",
     "twitter": "RepMarkPocan",
@@ -17079,10 +17228,12 @@
    "phone": "202-225-0508",
    "senateClass": null,
    "social": {
+    "bluesky": "repscottpeters.bsky.social",
     "facebook": "RepScottPeters",
     "instagram": "repscottpeters",
     "twitter": "RepScottPeters",
     "twitter_id": "1135486501",
+    "youtube": "repscottpeters",
     "youtube_id": "UCQK77QJxW7Xr-S3zqeMd-0g"
    },
    "state": "CA",
@@ -17210,6 +17361,7 @@
    "phone": "202-225-2861",
    "senateClass": null,
    "social": {
+    "bluesky": "usrepjimmypanetta.bsky.social",
     "facebook": "RepJimmyPanetta",
     "instagram": "repjimmypanetta",
     "twitter": "RepJimmyPanetta",
@@ -17254,6 +17406,7 @@
    "phone": "202-225-5456",
    "senateClass": null,
    "social": {
+    "bluesky": "repchrispappas.bsky.social",
     "twitter": "RepChrisPappas",
     "twitter_id": "1067748650485497862"
    },
@@ -17294,11 +17447,12 @@
    "phone": "202-225-5111",
    "senateClass": null,
    "social": {
+    "bluesky": "pressley.house.gov",
     "facebook": "RepAyannaPressley",
     "instagram": "RepAyannaPressley",
     "twitter": "RepPressley",
     "twitter_id": "1080584229510172678",
-    "youtube": "UCkhjut8oXdxN7HGg5eRT9Fw"
+    "youtube_id": "UCkhjut8oXdxN7HGg5eRT9Fw"
    },
    "state": "MA",
    "termEnd": "2027-01-03",
@@ -17338,6 +17492,7 @@
    "phone": "202-225-2645",
    "senateClass": null,
    "social": {
+    "bluesky": "pettersen.house.gov",
     "facebook": "repbrittanypettersen",
     "instagram": "reppettersen",
     "twitter": "reppettersen"
@@ -17380,9 +17535,9 @@
    "phone": "202-225-5751",
    "senateClass": null,
    "social": {
-    "facebook": "CAOHouseofReps",
-    "instagram": "housecreativeservices",
-    "twitter": "caohouse"
+    "facebook": "congresswomannelliepou",
+    "instagram": "RepNellie",
+    "twitter": "RepNellie"
    },
    "state": "NJ",
    "termEnd": "2027-01-03",
@@ -17422,6 +17577,11 @@
    "party": "Republican",
    "phone": "202-225-4136",
    "senateClass": null,
+   "social": {
+    "facebook": "61577293801543",
+    "instagram": "patronisfl",
+    "twitter": "PatronisFL"
+   },
    "state": "FL",
    "termEnd": "2027-01-03",
    "termStart": "2025-04-02",
@@ -17506,6 +17666,7 @@
    "phone": "202-224-4642",
    "senateClass": 2,
    "social": {
+    "bluesky": "reed.senate.gov",
     "facebook": "SenJackReed",
     "twitter": "SenJackReed",
     "twitter_id": "486694111",
@@ -17550,6 +17711,7 @@
    "phone": "202-225-3032",
    "senateClass": null,
    "social": {
+    "bluesky": "ross.house.gov",
     "facebook": "RepDeborahRoss",
     "instagram": "repdeborahross",
     "twitter": "RepDeborahRoss",
@@ -17697,7 +17859,7 @@
    "bioguide": "R000584",
    "birthday": "1943-05-03",
    "chamber": "Senate",
-   "contactForm": "https://www.risch.senate.gov/public/index.cfm?p=Email",
+   "contactForm": "https://www.risch.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -17765,7 +17927,8 @@
    "phone": "202-225-5330",
    "senateClass": null,
    "social": {
-    "facebook": "CongressmanRaulRuizMD",
+    "bluesky": "repraulruizmd.bsky.social",
+    "facebook": "repraulruizmd",
     "twitter": "RepRaulRuizMD",
     "twitter_id": "1089859058",
     "youtube": "repraulruiz",
@@ -17812,6 +17975,7 @@
     "facebook": "aumuaamata",
     "twitter": "RepAmata",
     "twitter_id": "3026622545",
+    "youtube": "congresswomanaumuaamata2861",
     "youtube_id": "UCGdrLQbt1PYDTPsampx4t1A"
    },
    "state": "AS",
@@ -17937,10 +18101,12 @@
    "phone": "202-225-5341",
    "senateClass": null,
    "social": {
+    "bluesky": "raskin.house.gov",
     "facebook": "repraskin",
     "instagram": "repraskin",
     "twitter": "RepRaskin",
     "twitter_id": "806906355214852096",
+    "youtube": "RepRaskin",
     "youtube_id": "UChxDE6vho5BfBTOqiBsDmKg"
    },
    "state": "MD",
@@ -17981,6 +18147,7 @@
    "phone": "202-224-6244",
    "senateClass": 1,
    "social": {
+    "bluesky": "rosen.senate.gov",
     "facebook": "RepJackyRosen",
     "instagram": "repjackyrosen",
     "twitter": "SenJackyRosen",
@@ -18193,6 +18360,7 @@
    "phone": "202-225-5701",
    "senateClass": null,
    "social": {
+    "bluesky": "ramirez.house.gov",
     "facebook": "Repdeliaramirez",
     "instagram": "repdeliaramirez",
     "twitter": "repdeliaramirez"
@@ -18237,7 +18405,7 @@
     "facebook": "SenatorRicketts",
     "instagram": "SenatorRicketts",
     "twitter": "SenatorRicketts",
-    "youtube": "@SenatorRicketts"
+    "youtube": "SenatorRicketts"
    },
    "state": "NE",
    "termEnd": "2027-01-03",
@@ -18276,6 +18444,11 @@
    "party": "Republican",
    "phone": "202-225-5705",
    "senateClass": null,
+   "social": {
+    "facebook": "RepMikeRulli",
+    "instagram": "repmikerulli",
+    "twitter": "repmichaelrulli"
+   },
    "state": "OH",
    "termEnd": "2027-01-03",
    "termStart": "2025-01-03",
@@ -18355,6 +18528,13 @@
    "party": "Democrat",
    "phone": "202-225-5916",
    "senateClass": null,
+   "social": {
+    "bluesky": "repemilyrandall.bsky.social",
+    "facebook": "RepEmilyRandall",
+    "instagram": "repemilyrandall",
+    "youtube": "CongresswomanEmilyRandall",
+    "youtube_id": "UCXN0DLTU3Xg2nQxw3rZqhvA"
+   },
    "state": "WA",
    "termEnd": "2027-01-03",
    "termStart": "2025-01-03",
@@ -18393,6 +18573,7 @@
    "phone": "202-225-5441",
    "senateClass": null,
    "social": {
+    "bluesky": "reprileyny.bsky.social",
     "facebook": "RepRileyNY",
     "instagram": "RepRileyNY"
    },
@@ -18442,6 +18623,7 @@
    "phone": "202-224-5141",
    "senateClass": 1,
    "social": {
+    "bluesky": "sanders.senate.gov",
     "facebook": "senatorsanders",
     "twitter": "SenSanders",
     "twitter_id": "29442313",
@@ -18495,6 +18677,7 @@
    "phone": "202-224-6542",
    "senateClass": 3,
    "social": {
+    "bluesky": "schumer.senate.gov",
     "facebook": "senschumer",
     "instagram": "senschumer",
     "twitter": "SenSchumer",
@@ -18633,7 +18816,7 @@
     "instagram": "congressmanpetesessions",
     "twitter": "PeteSessions",
     "twitter_id": "24735461",
-    "youtube": "@congressmanpetesessions"
+    "youtube": "congressmanpetesessions"
    },
    "state": "TX",
    "termEnd": "2027-01-03",
@@ -18673,11 +18856,12 @@
    "phone": "202-225-5911",
    "senateClass": null,
    "social": {
-    "facebook": "63158229861",
+    "bluesky": "repbradsherman.bsky.social",
+    "facebook": "congressmanbradsherman",
     "instagram": "congressmansherman",
     "twitter": "BradSherman",
     "twitter_id": "30216513",
-    "youtube": "shermanca27",
+    "youtube": "CongressmanBradShermanCA",
     "youtube_id": "UCPisrz6-SLwVy2l9Mcy8kug"
    },
    "state": "CA",
@@ -18717,11 +18901,12 @@
    "phone": "202-225-8901",
    "senateClass": null,
    "social": {
+    "bluesky": "adamsmith.house.gov",
     "facebook": "RepAdamSmith",
     "instagram": "repadamsmith",
     "twitter": "RepAdamSmith",
     "twitter_id": "58928690",
-    "youtube": "CongressmanAdamSmith",
+    "youtube": "repadamsmith",
     "youtube_id": "UCcrHso483LOfC6WwDnzAh-g"
    },
    "state": "WA",
@@ -18763,7 +18948,7 @@
    "phone": "202-225-3765",
    "senateClass": null,
    "social": {
-    "facebook": "RepChrisSmith",
+    "facebook": "371621772908416",
     "instagram": "repchrissmith",
     "youtube": "USRepChrisSmith",
     "youtube_id": "UCtCNUDo3-I1gsd_03ppDfZg"
@@ -18914,7 +19099,7 @@
    "bioguide": "S001150",
    "birthday": "1960-06-22",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.schiff.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -18940,6 +19125,7 @@
    "phone": "202-224-3841",
    "senateClass": 1,
    "social": {
+    "bluesky": "schiff.senate.gov",
     "facebook": "SenAdamSchiff",
     "instagram": "SenAdamSchiff",
     "twitter": "SenAdamSchiff",
@@ -18983,11 +19169,12 @@
    "phone": "202-225-6676",
    "senateClass": null,
    "social": {
-    "facebook": "CongresswomanLindaSanchez",
+    "bluesky": "replindasanchez.bsky.social",
+    "facebook": "replindasanchez",
     "instagram": "replindasanchez",
     "twitter": "RepLindaSanchez",
     "twitter_id": "312134473",
-    "youtube": "LindaTSanchez",
+    "youtube": "RepLindaSanchez",
     "youtube_id": "UCu1K6uHxjMgj2mvzM7O9-ow"
    },
    "state": "CA",
@@ -19029,6 +19216,7 @@
    "social": {
     "facebook": "RepStricklandWA",
     "instagram": "repstricklandwa",
+    "mastodon": "@RepStricklandWA@mastodon.social",
     "twitter": "RepStricklandWA",
     "twitter_id": "1343646545955213312"
    },
@@ -19165,6 +19353,7 @@
    "phone": "202-224-2841",
    "senateClass": 2,
    "social": {
+    "bluesky": "shaheen.senate.gov",
     "facebook": "SenatorShaheen",
     "instagram": "senatorshaheen",
     "twitter": "SenatorShaheen",
@@ -19215,7 +19404,6 @@
     "instagram": "repdavid",
     "twitter": "RepDavid",
     "twitter_id": "229197216",
-    "youtube": "RepDavidSchweikert",
     "youtube_id": "UCVvuNVzkOUp7p_Pzkc6Zuvw"
    },
    "state": "AZ",
@@ -19308,6 +19496,7 @@
    "phone": "202-225-2665",
    "senateClass": null,
    "social": {
+    "bluesky": "sewell.house.gov",
     "facebook": "RepSewell",
     "instagram": "repterriasewell",
     "twitter": "RepTerriSewell",
@@ -19585,6 +19774,7 @@
     "instagram": "repstefanik",
     "twitter": "RepStefanik",
     "twitter_id": "2962813893",
+    "youtube": "repelisestefanik",
     "youtube_id": "UCHvf42C8Vw6QnjwO2L2ukKA"
    },
    "state": "NY",
@@ -19794,6 +19984,7 @@
    "phone": "202-224-5641",
    "senateClass": 2,
    "social": {
+    "bluesky": "smith.senate.gov",
     "facebook": "USSenTinaSmith",
     "instagram": "senatortinasmith",
     "twitter": "SenTinaSmith",
@@ -19837,6 +20028,7 @@
    "phone": "202-225-2011",
    "senateClass": null,
    "social": {
+    "bluesky": "scanlon.house.gov",
     "facebook": "repmgs",
     "instagram": "repmgs",
     "twitter": "RepMGS",
@@ -19855,7 +20047,7 @@
    "bioguide": "S001208",
    "birthday": "1976-07-10",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.slotkin.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -19880,6 +20072,7 @@
    "phone": "202-224-4822",
    "senateClass": 1,
    "social": {
+    "bluesky": "slotkin.senate.gov",
     "facebook": "SenElissaSlotkin",
     "instagram": "senslotkin",
     "twitter": "RepSlotkin",
@@ -19922,6 +20115,7 @@
    "phone": "202-225-9888",
    "senateClass": null,
    "social": {
+    "bluesky": "repgregstanton.bsky.social",
     "facebook": "repgregstanton",
     "instagram": "repgregstanton",
     "twitter": "RepGregStanton",
@@ -20050,7 +20244,7 @@
     "instagram": "repgregsteube",
     "twitter": "RepGregSteube",
     "twitter_id": "1083125649609506816",
-    "youtube": "@RepGregSteube"
+    "youtube": "RepGregSteube"
    },
    "state": "FL",
    "termEnd": "2027-01-03",
@@ -20132,6 +20326,7 @@
    "phone": "202-225-7761",
    "senateClass": null,
    "social": {
+    "bluesky": "repkimschrier.bsky.social",
     "facebook": "repkimschrier",
     "twitter": "RepKimSchrier",
     "twitter_id": "1080462532815532032"
@@ -20217,6 +20412,7 @@
    "phone": "202-225-6316",
    "senateClass": null,
    "social": {
+    "bluesky": "repstansbury.bsky.social",
     "facebook": "RepStansbury",
     "twitter": "Rep_Stansbury",
     "twitter_id": "1404519992582942724"
@@ -20258,7 +20454,7 @@
    "phone": "202-225-4801",
    "senateClass": null,
    "social": {
-    "facebook": "repdalestrong",
+    "facebook": "dalestrongal",
     "instagram": "repdalestrong",
     "twitter": "RepDaleStrong"
    },
@@ -20300,6 +20496,7 @@
    "phone": "202-225-3831",
    "senateClass": null,
    "social": {
+    "bluesky": "scholten.house.gov",
     "facebook": "100089476625799",
     "instagram": "RepScholten",
     "twitter": "RepScholten"
@@ -20342,11 +20539,12 @@
    "phone": "202-225-6265",
    "senateClass": null,
    "social": {
+    "bluesky": "repemiliasykes.bsky.social",
     "facebook": "repemiliasykes",
     "instagram": "RepEmiliaSykes",
     "twitter": "RepEmiliaSykes",
     "twitter_id": "1611527835742519297",
-    "youtube": "@repemiliasykes"
+    "youtube": "repemiliasykes"
    },
    "state": "OH",
    "termEnd": "2027-01-03",
@@ -20429,6 +20627,7 @@
    "phone": "202-225-5905",
    "senateClass": null,
    "social": {
+    "bluesky": "repericsorensen.bsky.social",
     "instagram": "repericsorensen",
     "twitter": "RepEricSorensen",
     "twitter_id": "1611441794704674828"
@@ -20471,6 +20670,7 @@
    "phone": "202-225-5643",
    "senateClass": null,
    "social": {
+    "bluesky": "salinas.house.gov",
     "facebook": "RepSalinas",
     "instagram": "repsalinas",
     "twitter": "repsalinas"
@@ -20516,7 +20716,7 @@
     "facebook": "116059838031776",
     "instagram": "senericschmitt",
     "twitter": "SenEricSchmitt",
-    "youtube": "@senericschmitt"
+    "youtube": "senericschmitt"
    },
    "state": "MO",
    "termEnd": "2029-01-03",
@@ -20639,6 +20839,7 @@
    "phone": "202-225-5136",
    "senateClass": null,
    "social": {
+    "bluesky": "repsuhas.bsky.social",
     "facebook": "RepSuhasSubramanyam",
     "instagram": "repsuhas",
     "twitter": "RepSuhas"
@@ -20681,6 +20882,7 @@
    "phone": "202-225-2661",
    "senateClass": null,
    "social": {
+    "bluesky": "replsimon.bsky.social",
     "facebook": "RepLSimon",
     "instagram": "RepLSimon",
     "twitter": "RepLSimon"
@@ -20698,7 +20900,7 @@
    "bioguide": "S001232",
    "birthday": "1985-11-18",
    "chamber": "Senate",
-   "contactForm": null,
+   "contactForm": "https://www.sheehy.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -20806,8 +21008,8 @@
     "instagram": "benniegthompson",
     "twitter": "BennieGThompson",
     "twitter_id": "82453460",
-    "youtube": "RepBennieThompson",
-    "youtube_id": "UCzt2pBxh0dI24kYrWretXRw"
+    "youtube": "RepBennieG.ThompsonMS02",
+    "youtube_id": "UCMNkCRTAs9F9wN3rMbQfwPg"
    },
    "state": "MS",
    "termEnd": "2027-01-03",
@@ -20993,8 +21195,7 @@
     "instagram": "repmiketurner",
     "twitter": "RepMikeTurner",
     "twitter_id": "51228911",
-    "youtube": "CongressmanTurner",
-    "youtube_id": "UC-6Ss-aZ3OPisf9GdVGtN8g"
+    "youtube_id": "UCxbpjLbEoYvOIfuRmfR7CWQ"
    },
    "state": "OH",
    "termEnd": "2027-01-03",
@@ -21077,6 +21278,7 @@
    "phone": "202-225-5965",
    "senateClass": null,
    "social": {
+    "bluesky": "titus.house.gov",
     "facebook": "CongresswomanTitus",
     "instagram": "dinatitusnv",
     "twitter": "RepDinaTitus",
@@ -21121,6 +21323,7 @@
    "phone": "202-225-5076",
    "senateClass": null,
    "social": {
+    "bluesky": "reppaultonko.bsky.social",
     "facebook": "reppaultonko",
     "instagram": "reppaultonko",
     "twitter": "RepPaulTonko",
@@ -21165,6 +21368,7 @@
    "phone": "202-225-2305",
    "senateClass": null,
    "social": {
+    "bluesky": "repmarktakano.bsky.social",
     "facebook": "RepMarkTakano",
     "instagram": "repmarktakano",
     "twitter": "RepMarkTakano",
@@ -21210,6 +21414,7 @@
    "phone": "202-225-6161",
    "senateClass": null,
    "social": {
+    "bluesky": "normajtorrres.bsky.social",
     "facebook": "RepNormaTorres",
     "instagram": "repnormatorres",
     "mastodon": "@repnormatorres@mstdn.social",
@@ -21383,9 +21588,10 @@
    "social": {
     "facebook": "RepRashida",
     "instagram": "reprashida",
+    "mastodon": "@RepRashida@mastodon.social",
     "twitter": "RepRashida",
     "twitter_id": "1079769536730140672",
-    "youtube": "UCl5GK07sD5TZIhKcsDNSExA"
+    "youtube_id": "UCl5GK07sD5TZIhKcsDNSExA"
    },
    "state": "MI",
    "termEnd": "2027-01-03",
@@ -21424,12 +21630,13 @@
    "phone": "202-225-3411",
    "senateClass": null,
    "social": {
+    "bluesky": "trahan.house.gov",
     "facebook": "reploritrahan",
     "instagram": "reploritrahan",
     "mastodon": "@RepLoriTrahan@mastodon.social",
     "twitter": "RepLoriTrahan",
     "twitter_id": "1079802482640019456",
-    "youtube": "UCsRXg0BmoS4Rkjz-pqX1PmQ"
+    "youtube_id": "UCsRXg0BmoS4Rkjz-pqX1PmQ"
    },
    "state": "MA",
    "termEnd": "2027-01-03",
@@ -21469,11 +21676,13 @@
    "phone": "202-225-4361",
    "senateClass": null,
    "social": {
+    "bluesky": "repritchie.bsky.social",
     "facebook": "RepRitchie",
     "instagram": "repritchie",
+    "mastodon": "@RitchieTorres@universeodon.com",
     "twitter": "RepRitchie",
     "twitter_id": "1276403757224546304",
-    "youtube": "@RepRitchie"
+    "youtube": "RepRitchie"
    },
    "state": "NY",
    "termEnd": "2027-01-03",
@@ -21513,11 +21722,12 @@
    "phone": "202-225-4906",
    "senateClass": null,
    "social": {
+    "bluesky": "tokuda.house.gov",
     "facebook": "RepJillTokuda",
     "instagram": "repjilltokuda",
     "twitter": "RepJillTokuda",
     "twitter_id": "1610730477563805699",
-    "youtube": "UCBXwZrEZWQiSXebInVuYuvw"
+    "youtube_id": "UCBXwZrEZWQiSXebInVuYuvw"
    },
    "state": "HI",
    "termEnd": "2027-01-03",
@@ -21556,6 +21766,7 @@
    "phone": "202-225-5802",
    "senateClass": null,
    "social": {
+    "bluesky": "thanedar.house.gov",
     "facebook": "CongressmanShriThanedar",
     "instagram": "RepShriThanedar",
     "twitter": "RepShriThanedar",
@@ -21640,12 +21851,53 @@
    "party": "Democrat",
    "phone": "202-225-2415",
    "senateClass": null,
+   "social": {
+    "facebook": "CongressmanTran",
+    "instagram": "repderektran",
+    "twitter": "RepDerekTranCA"
+   },
    "state": "CA",
    "termEnd": "2027-01-03",
    "termStart": "2025-01-03",
    "url": "https://tran.house.gov",
    "votesmart": 213645,
    "wikipedia": "Derek Tran"
+  },
+  {
+   "address": "171 Cannon House Office Building Washington DC 20515-3601",
+   "ballotpedia": "Mark Tedford",
+   "bioguide": "T000493",
+   "birthday": "1969-06-26",
+   "chamber": "House",
+   "contactForm": null,
+   "district": 1,
+   "endType": null,
+   "fec": [
+    "H6OK01235"
+   ],
+   "fecAll": [
+    "H6OK01235"
+   ],
+   "govtrack": 456789,
+   "how": null,
+   "last": "Tedford",
+   "name": "Mark Tedford",
+   "nameParts": {
+    "first": "Mark",
+    "last": "Tedford",
+    "official_full": "Mark Tedford"
+   },
+   "office": "171 Cannon House Office Building",
+   "opensecrets": null,
+   "party": "Republican",
+   "phone": "202-225-2211",
+   "senateClass": null,
+   "state": "OK",
+   "termEnd": "2027-01-03",
+   "termStart": "2026-11-30",
+   "url": null,
+   "votesmart": null,
+   "wikipedia": "Mark Tedford"
   },
   {
    "address": "2228 Rayburn House Office Building Washington DC 20515-1314",
@@ -21677,6 +21929,7 @@
    "phone": "202-225-2976",
    "senateClass": null,
    "social": {
+    "bluesky": "underwood.house.gov",
     "twitter": "RepUnderwood",
     "twitter_id": "1080539438508400642"
    },
@@ -21718,7 +21971,7 @@
    "phone": "202-225-2361",
    "senateClass": null,
    "social": {
-    "facebook": "8037068318",
+    "facebook": "repnydiavelazquez",
     "twitter": "NydiaVelazquez",
     "twitter_id": "164369297",
     "youtube": "nydiavelazquez",
@@ -21762,6 +22015,7 @@
    "phone": "202-224-4654",
    "senateClass": 3,
    "social": {
+    "bluesky": "vanhollen.senate.gov",
     "facebook": "chrisvanhollen",
     "instagram": "chrisvanhollen",
     "twitter": "ChrisVanHollen",
@@ -21848,6 +22102,7 @@
    "phone": "202-225-8045",
    "senateClass": null,
    "social": {
+    "bluesky": "vargas.house.gov",
     "facebook": "RepJuanVargas",
     "instagram": "repjuanvargas",
     "twitter": "RepJuanVargas",
@@ -21941,7 +22196,7 @@
     "instagram": "jeffvandrew",
     "twitter": "Congressman_JVD",
     "twitter_id": "1468677099594698757",
-    "youtube": "UCc5AGO_bQLeiv313Bbr35fg"
+    "youtube_id": "UCc5AGO_bQLeiv313Bbr35fg"
    },
    "state": "NJ",
    "termEnd": "2027-01-03",
@@ -22066,6 +22321,7 @@
    "phone": "202-225-2365",
    "senateClass": null,
    "social": {
+    "bluesky": "repgabevasquez.bsky.social",
     "facebook": "100089328694464",
     "instagram": "RepGabeVasquez",
     "twitter": "RepGabeVasquez"
@@ -22108,6 +22364,7 @@
    "phone": "202-225-2815",
    "senateClass": null,
    "social": {
+    "bluesky": "repvindman.bsky.social",
     "facebook": "CongressmanEugeneVindman",
     "instagram": "repvindman",
     "twitter": "RepVindman"
@@ -22148,6 +22405,12 @@
    "party": "Republican",
    "phone": "202-225-2811",
    "senateClass": null,
+   "social": {
+    "facebook": "RepVanEpps",
+    "instagram": "repvaneppstn",
+    "twitter": "repvanepps",
+    "youtube_id": "UChI1UwZkFRh_Fctl9Ah5z8A"
+   },
    "state": "TN",
    "termEnd": "2027-01-03",
    "termStart": "2025-12-04",
@@ -22276,6 +22539,7 @@
    "phone": "202-224-5244",
    "senateClass": 3,
    "social": {
+    "bluesky": "wyden.senate.gov",
     "facebook": "senatorronwyden",
     "instagram": "ronwyden",
     "twitter": "RonWyden",
@@ -22321,6 +22585,7 @@
    "phone": "202-225-3801",
    "senateClass": null,
    "social": {
+    "bluesky": "repnikema.bsky.social",
     "facebook": "RepNikemaWilliams",
     "instagram": "repnikema",
     "twitter": "RepNikema",
@@ -22364,6 +22629,7 @@
    "phone": "202-224-3643",
    "senateClass": 3,
    "social": {
+    "bluesky": "warnock.senate.gov",
     "facebook": "SenatorWarnock",
     "twitter": "SenatorWarnock",
     "twitter_id": "1352287997853622273",
@@ -22452,7 +22718,7 @@
    "senateClass": null,
    "social": {
     "facebook": "RepDWS",
-    "instagram": "RepDWSTweets",
+    "instagram": "repdws",
     "twitter": "RepDWStweets",
     "twitter_id": "1140648348",
     "youtube": "RepWassermanSchultz",
@@ -22585,6 +22851,7 @@
    "phone": "202-224-2921",
    "senateClass": 1,
    "social": {
+    "bluesky": "whitehouse.senate.gov",
     "facebook": "SenatorWhitehouse",
     "instagram": "SenWhitehouse",
     "twitter": "SenWhitehouse",
@@ -22683,8 +22950,10 @@
    "phone": "202-224-2023",
    "senateClass": 2,
    "social": {
+    "bluesky": "markwarner.bsky.social",
     "facebook": "MarkRWarner",
     "instagram": "senatorwarner",
+    "mastodon": "@markwarner@mastodon.world",
     "twitter": "MarkWarner",
     "twitter_id": "7429102",
     "youtube": "SenatorMarkWarner",
@@ -22772,6 +23041,7 @@
    "phone": "202-225-4506",
    "senateClass": null,
    "social": {
+    "bluesky": "repwilson.bsky.social",
     "facebook": "RepWilson",
     "instagram": "repwilson",
     "twitter": "RepWilson",
@@ -22968,7 +23238,7 @@
    "bioguide": "W000817",
    "birthday": "1949-06-22",
    "chamber": "Senate",
-   "contactForm": "https://www.warren.senate.gov/?p=email_senator",
+   "contactForm": "https://www.warren.senate.gov/contact/",
    "district": null,
    "endType": null,
    "fec": [
@@ -22999,6 +23269,7 @@
    "phone": "202-224-4543",
    "senateClass": 1,
    "social": {
+    "bluesky": "warren.senate.gov",
     "facebook": "senatorelizabethwarren",
     "instagram": "senwarren",
     "twitter": "SenWarren",
@@ -23087,6 +23358,7 @@
    "social": {
     "facebook": "RepBonnie",
     "instagram": "repbonnie",
+    "mastodon": "@RepBonnie@mastodon.social",
     "twitter": "RepBonnie",
     "twitter_id": "2968451607",
     "youtube_id": "UCrxEaX0VKZKwg3930du2D5A"
@@ -23211,6 +23483,14 @@
    "party": "Democrat",
    "phone": "202-225-1492",
    "senateClass": null,
+   "social": {
+    "bluesky": "repwalkinshaw.bsky.social",
+    "facebook": "RepJamesWalkinshaw",
+    "instagram": "rep_walkinshaw",
+    "twitter": "Rep_Walkinshaw",
+    "youtube": "repwalkinshaw",
+    "youtube_id": "UCvpzwNyuu1xsJNpbrfB9Zrw"
+   },
    "state": "VA",
    "termEnd": "2027-01-03",
    "termStart": "2025-09-10",
@@ -23239,7 +23519,8 @@
    "name": "Aisha Wahab",
    "nameParts": {
     "first": "Aisha",
-    "last": "Wahab"
+    "last": "Wahab",
+    "official_full": "Aisha Wahab"
    },
    "office": "174 Cannon House Office Building",
    "opensecrets": null,

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-12-07",
  "current": [
   {
    "code": "01 - MA",
@@ -56,10 +56,10 @@
    "nominated": null,
    "nominee": null,
    "reason": "Senior",
-   "since": "2024-12-31",
+   "since": "2025-01-07",
    "vacatedBy": {
-    "listedAs": "Schofield,Lorna G.",
-    "name": "Lorna G. Schofield"
+    "listedAs": "Caproni,Valerie E.",
+    "name": "Valerie E. Caproni"
    }
   },
   {
@@ -81,10 +81,10 @@
    "nominated": null,
    "nominee": null,
    "reason": "Senior",
-   "since": "2025-01-07",
+   "since": "2024-12-31",
    "vacatedBy": {
-    "listedAs": "Caproni,Valerie E.",
-    "name": "Valerie E. Caproni"
+    "listedAs": "Schofield,Lorna G.",
+    "name": "Lorna G. Schofield"
    }
   },
   {
@@ -116,28 +116,13 @@
    }
   },
   {
-   "code": "05 - LA-E",
-   "court": "la-e",
-   "nominated": "2026-09-14",
-   "nominee": {
-    "listedAs": "Mansfield,Peter M.",
-    "name": "Peter M. Mansfield"
-   },
-   "reason": "Senior",
-   "since": "2024-10-01",
-   "vacatedBy": {
-    "listedAs": "Africk,Lance M.",
-    "name": "Lance M. Africk"
-   }
-  },
-  {
    "code": "05 - TX-N",
    "court": "tx-n",
    "emergency": true,
-   "nominated": "2026-11-16",
+   "nominated": "2026-11-30",
    "nominee": {
-    "listedAs": "Gaiser,T. Elliot",
-    "name": "T. Elliot Gaiser"
+    "listedAs": "Fahey,Stephen P.",
+    "name": "Stephen P. Fahey"
    },
    "reason": "Senior",
    "since": "2025-10-01",
@@ -160,21 +145,6 @@
    "vacatedBy": {
     "listedAs": "Albright,Alan D",
     "name": "Alan D Albright"
-   }
-  },
-  {
-   "code": "06 - KY-E",
-   "court": "ky-e",
-   "nominated": "2026-09-14",
-   "nominee": {
-    "listedAs": "Ballou,Daniel Lewis",
-    "name": "Daniel Lewis Ballou"
-   },
-   "reason": "Retired",
-   "since": "2026-07-19",
-   "vacatedBy": {
-    "listedAs": "Van Tatenhove,Gregory F.",
-    "name": "Gregory F. Van Tatenhove"
    }
   },
   {
@@ -232,21 +202,6 @@
    "vacatedBy": {
     "listedAs": "Traynor,Daniel Mack",
     "name": "Daniel Mack Traynor"
-   }
-  },
-  {
-   "code": "09 - AK",
-   "court": "ak",
-   "nominated": "2026-09-14",
-   "nominee": {
-    "listedAs": "Reardon,Kyle Frederick",
-    "name": "Kyle Frederick Reardon"
-   },
-   "reason": "Resigned",
-   "since": "2024-07-08",
-   "vacatedBy": {
-    "listedAs": "Kindred,Joshua M.",
-    "name": "Joshua M. Kindred"
    }
   },
   {
@@ -319,22 +274,6 @@
    }
   },
   {
-   "code": "11 - FL-M",
-   "court": "fl-m",
-   "emergency": true,
-   "nominated": "2026-09-14",
-   "nominee": {
-    "listedAs": "Long,Jr.,Robert E.",
-    "name": "Robert E. Long, Jr."
-   },
-   "reason": "Senior",
-   "since": "2024-11-02",
-   "vacatedBy": {
-    "listedAs": "Corrigan,Timothy J.",
-    "name": "Timothy J. Corrigan"
-   }
-  },
-  {
    "code": "11 - GA-N",
    "court": "ga-n",
    "emergency": true,
@@ -351,7 +290,7 @@
  "emergenciesUnmatched": [
   "10 - CO: Domenico,Daniel D. (3000-01-01)"
  ],
- "fetched": "2026-11-29T18:19:38+00:00",
+ "fetched": "2026-12-07T23:03:18+00:00",
  "future": [
   {
    "announced": "2026-07-15",
@@ -370,19 +309,6 @@
    }
   },
   {
-   "announced": "2026-07-31",
-   "code": "04 - NC-M",
-   "court": "nc-m",
-   "nominated": null,
-   "nominee": null,
-   "reason": "Senior",
-   "vacancyDate": null,
-   "vacatedBy": {
-    "listedAs": "Schroeder,Thomas D.",
-    "name": "Thomas D. Schroeder"
-   }
-  },
-  {
    "announced": "2026-03-13",
    "code": "04 - NC-M",
    "court": "nc-m",
@@ -396,6 +322,22 @@
    "vacatedBy": {
     "listedAs": "Osteen Jr.,William L.",
     "name": "William L. Osteen Jr."
+   }
+  },
+  {
+   "announced": "2026-07-31",
+   "code": "04 - NC-M",
+   "court": "nc-m",
+   "nominated": "2026-11-30",
+   "nominee": {
+    "listedAs": "O'Neill,James R.",
+    "name": "James R. O'Neill"
+   },
+   "reason": "Senior",
+   "vacancyDate": null,
+   "vacatedBy": {
+    "listedAs": "Schroeder,Thomas D.",
+    "name": "Thomas D. Schroeder"
    }
   },
   {
@@ -476,22 +418,6 @@
    }
   },
   {
-   "announced": "2026-05-11",
-   "code": "08 - MO-W",
-   "court": "mo-w",
-   "nominated": "2026-09-14",
-   "nominee": {
-    "listedAs": "Osete,Jesus A.",
-    "name": "Jesus A. Osete"
-   },
-   "reason": "Senior",
-   "vacancyDate": "2027-05-11",
-   "vacatedBy": {
-    "listedAs": "Kays,David Gregory",
-    "name": "David Gregory Kays"
-   }
-  },
-  {
    "announced": "2026-09-18",
    "code": "08 - NE",
    "court": "ne",
@@ -505,6 +431,19 @@
    "vacatedBy": {
     "listedAs": "Rossiter Jr.,Robert F.",
     "name": "Robert F. Rossiter Jr."
+   }
+  },
+  {
+   "announced": "2026-11-30",
+   "code": "09 - CA-N",
+   "court": "ca-n",
+   "nominated": null,
+   "nominee": null,
+   "reason": "Senior",
+   "vacancyDate": "2027-01-01",
+   "vacatedBy": {
+    "listedAs": "Seeborg,Richard G.",
+    "name": "Richard G. Seeborg"
    }
   },
   {
@@ -534,15 +473,15 @@
    }
   }
  ],
- "read": "2026-11-29",
+ "read": "2026-12-07",
  "sources": {
   "current": "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
   "emergencies": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",
   "future": "https://www.uscourts.gov/data-news/judicial-vacancies/future-judicial-vacancies"
  },
  "totals": {
-  "nominees": 11,
-  "vacancies": 25
+  "nominees": 7,
+  "vacancies": 21
  },
  "unplaced": []
 }
