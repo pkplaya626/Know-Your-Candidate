@@ -1937,6 +1937,21 @@ VOTING_LINKS = {
         "browser; the Secretary of State's Elections page (sos.nh.gov/elections, 'Elections | "
         "New Hampshire Secretary of State') links '2026 Election Results' here, titled '2026 "
         "Election Results | New Hampshire Secretary of State' (both opened by hand 2026-10-26)"),
+    # Florida's results archive stopped at the 2026 primary: a month after
+    # the general its picker still offered nothing later, so the link sent a
+    # reader to last summer's count. The Division of Elections links its
+    # election-night site instead, which carries the general's official
+    # results. Read as this project, so the weekly check opens it too.
+    ("FL", "results"): (
+        "https://results.elections.myflorida.com/",
+        "https://floridaelectionwatch.gov/", None,
+        "the old address's picker (ElectionRaces.asp, 'Florida Department of State - "
+        "Election Results') offers '2026 Primary Election', '2024 General Election' and "
+        "earlier elections, and no 2026 general; the Division of Elections' page "
+        "(dos.fl.gov/elections, 'Division of Elections - Florida Department of State') links "
+        "'FloridaElectionWatch.gov' here, titled 'Florida Election Watch - Home Page', with "
+        "'2026 General Election', 'November 3, 2026' and 'Official Election Results' (each "
+        "read 2026-12-07 as this project)"),
     # Ohio's address is kept, labelled for what it reached: the office now
     # sends it to its data portal, not a results page as such (NOTES.md,
     # round three), so "Official results" would promise a count the page
