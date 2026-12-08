@@ -54,7 +54,7 @@ Python 3.9+ and the standard library. Nothing to install.
 | `… disclosures` | Link members to their filed financial disclosures (House Clerk, Senate eFD) |
 | `… results` | Read each state's primary and November results from Wikipedia: who is still in, who won |
 | `… results --check` | Report the results from the committed cache; no network |
-| `… governors` | Read each 2026 race for governor's own Wikipedia article with the results reader, against the election office's list of candidates and under the office's own law, and the Northern Mariana Islands' Commission's results page; write `data/governor_results.json` (hand-editable; no page reads it yet). A call is written only where `overrides.GOVERNOR_CALLS_CHECKED` checks it against the jurisdiction's own results; any other is held "not checked". `--max-minutes N` begins no race after N minutes and the rest keep their last read; `--race G-GA-2026` reads one. Its own refresh step, allowed to fail, after the results step. See [Who was elected governor](#who-was-elected-governor) |
+| `… governors` | Read each 2026 race for governor's own Wikipedia article with the results reader, against the election office's list of candidates and under the office's own law, and the Northern Mariana Islands' Commission's results page; write `data/governor_results.json` (hand-editable; the state pages, cards, overlays and share pages read it through `stategov.js`). A call is written only where `overrides.GOVERNOR_CALLS_CHECKED` checks it against the jurisdiction's own results; any other is held "not checked". `--max-minutes N` begins no race after N minutes and the rest keep their last read; `--race G-GA-2026` reads one. Its own refresh step, allowed to fail, after the results step. See [Who was elected governor](#who-was-elected-governor) |
 | `… governors --check` | Report the committed governors' cache; no network |
 | `… campaigns` | Look up campaign websites from each candidate's FEC committee (needs `FEC_API_KEY`) |
 | `… campaigns --check` | Report campaign-site coverage from the committed cache; no network |
@@ -156,7 +156,7 @@ CI asserts that a rebuild changes nothing.
 | `profiles.py` | Assemble profiles; derive 2026 election flags and field provenance |
 | `races.py` | Group profiles into the seats they contest |
 | `election_law.py` | Who is elected to each office and how its candidates reach the ballot, keyed on the state and the office (`ELECTION_LAWS`: plurality where no entry says otherwise, a majority or a runoff with its day, ranked choice, the all-party primaries), each provision quoted; the results reader asks it by office (rule 63) |
-| `governor_results.py` | Who was elected governor on November 3, 2026, as far as the results read have called it (the `governors` command, rule 107): an adapter onto the results reader, never a second one, reading each race's article against the election office's list (tickets split and tied nominee to nominee and running mate to running mate), under `election_law`'s governor entries, and the Northern Mariana Islands' Commission's own page; writes `data/governor_results.json`, which no page reads yet |
+| `governor_results.py` | Who was elected governor on November 3, 2026, as far as the results read have called it (the `governors` command, rule 107): an adapter onto the results reader, never a second one, reading each race's article against the election office's list (tickets split and tied nominee to nominee and running mate to running mate), under `election_law`'s governor entries, and the Northern Mariana Islands' Commission's own page; writes `data/governor_results.json`, which `stategov.governor_result` reads into `stategov.js` |
 | `legislators.py` | The authoritative membership, and reconciliation against it |
 | `candidates.py` | The FEC's register of who is running in 2026 |
 | `disclosures.py` | Links to members' filed financial disclosures (House Clerk, Senate eFD) |
@@ -2136,7 +2136,7 @@ Derived in `kyc/profiles.py` and `kyc/races.py`, shipped in the data.
 | `raceId` | For a member, the seat they hold; for a challenger, the seat they filed for |
 | `contestRaceId` / `contestLabel` | A member contesting a *different* seat: a redrawn district, the other chamber. Never set for a winner seated since in the seat they won (`raceRole`); their held seat is `heldRaceId`. `contestLabel` is a label ("Senate • KY"), for a badge; a sentence says it with `KYC.seatInWords` and the seat held (`officeLabel`) with `KYC.heldSeatInWords` (rule 96) |
 | `alsoRunningId` / `incumbentId` | Cross-link between a member and a separate profile for their own candidacy, matched first by any FEC id Congress's record lists for the member, then by name and state. The member's profile links that campaign's totals, labelled with its office and FEC id; they are never folded into the member's own (rule 68) |
-| `otherOffice` | Sitting members only: `{text, source, checked}` when they are another office's November nominee ("Republican nominee for Governor of Florida"), from `overrides.OTHER_OFFICE_NOMINEES`, each the winner the election's results page marks, read on `checked`. From the day after Election Day the page says it in the past tense ("Was the ..."), since this site does not read that race's result. Dropped once the member starts a new term |
+| `otherOffice` | Sitting members only: `{text, source, checked}` when they are another office's November nominee ("Republican nominee for Governor of Florida"), from `overrides.OTHER_OFFICE_NOMINEES`, each the winner the election's results page marks, read on `checked`. From the day after Election Day the page says it in the past tense ("Was the ..."), since this site does not read that race's result - but a race for governor's result, as far as this site has checked it, names them by the list row their entry ties them to (`result`: `{text, title}`, "Elected Governor of Alabama", rule 107). Dropped once the member starts a new term |
 | `raceStatus` / `raceStatusRace` | `nominee`, `advanced`, `eliminated`, `withdrawn` or `unlisted`; `qualified` for Louisiana's open-primary House ballot before its count; a state's certified list of November candidates, where one was read, decides `nominee` and `unlisted` over the results page (`raceStatusSource: "certified"`, rule 77); after Election Day also `elected`, `defeated` or `runoff` (a general-election runoff), with `raceStatusSource: "national"` or `"national-counts"` where the national summary called the race (rule 63), or `"office"` where Louisiana's Secretary of State's own results decided it (rule 64); and the race it refers to |
 | `raceStatusDecided` | With `raceStatus` `elected` or `defeated` only: `{date, open}` when the December round decided the result - an open primary's general election (`open: true`, Louisiana's House seats on December 12) or a general election runoff (Georgia's December 1) - so the badge says it in that round's words ("Elected on December 12", "Lost the December 1 runoff"), never "in November" |
 | `ballotParty` / `fecParty` | The party the ballot lists, when it differs from the roster or FEC record |
@@ -2273,7 +2273,10 @@ for Congress includes it. Its name links to the state page's section.
 
 A candidate's card holds no money, platform or filing, and is never joined
 to a profile by a name (rule 25). After Election Day the race is in the
-past tense, links the state's results and names no winner. A candidate for
+past tense, links the state's results and says its result as far as this
+site has checked it (below, "Who was elected governor"): a call shown only
+once it is checked against the election office's own results, its winner
+and the rest badged in the status table's words. A candidate for
 governor's photograph is drawn in the governor's 72px circle, so its
 smaller copy (rule 101) is made for that box (`photocopies.BOXES`
 `"governor-candidate"`).
@@ -2853,9 +2856,13 @@ every photograph on it is.
 
 ### Who was elected governor
 
-No page shows it yet: phase 1a of the governors-elect reads the results and
-keeps them, and the state pages, cards, overlays, share pages and the map
-still say that this site names no state winner. `python build_profile_site.py
+The state pages, cards, overlays, share pages, Your ballot, the search's
+rows and the notes of the members of Congress who ran say each race's result
+as far as this site has checked it (phase 1b): "Elected: Name (Party), as
+called on Wikipedia's page for the race (read ...) and checked against the
+results published by" the office, each source linked, or that this site has
+not confirmed, or not read, a result. The map's Governors view still shows who
+governs now. `python build_profile_site.py
 governors` (`kyc/governor_results.py`, rule 107) reads each race's own
 Wikipedia article with the reader that reads Congress's November results,
 every gate of rule 63 unchanged, and writes `data/governor_results.json`:
@@ -3013,7 +3020,11 @@ On the page:
 - the map has a "2026 governor's races" view: a state electing its governor
   is drawn in the party of its current governor, every other state in the
   empty grey, and the legend says the colour is the current governor's; an
-  open seat says so in the state's label, naming the list.
+  open seat says so in the state's label, naming the list. From the day after
+  the election each race is drawn by its result as far as this site has
+  checked it: a confirmed call in the governor-elect's party, a runoff or a
+  race not yet confirmed in the not-yet-called grid, with a key for each and
+  the panel's head naming the governor-elect.
 
 ### Statewide candidates
 
@@ -4137,8 +4148,9 @@ election is held there on November 3, and the page says so.
 The address keeps a ZIP code (`ballot.html#/?zip=30303`), so a copied link
 shows the same list, and never a location. From the day after Election Day
 the page says the election has been held, shows the results the site has for
-Congress and links the state's official results for everything else; it names
-no state winner. **Print or save this list** prints the list without the
+Congress and the race for governor's result as far as the site has checked
+it, and links the state's official results for everything else; it names no
+other state winner. **Print or save this list** prints the list without the
 site's controls, in the light theme's colours whatever theme is on screen.
 
 ### Find my district

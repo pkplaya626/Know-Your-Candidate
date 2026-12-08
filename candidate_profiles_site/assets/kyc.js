@@ -1618,6 +1618,13 @@
     // 2026-10-17)" stood in the hover beside the status line.
     var read = " Source: the election's Wikipedia page, which marks the primary's winner " +
       "(read " + dateWords(other.checked) + ").";
+    // The race for governor's result as this site has checked it, where it
+    // names them (rule 107: stategov.other_office_results; share.py's
+    // other_office says the same): its words, and a hover naming what was
+    // checked and when.
+    if (past && other.result && other.result.text) {
+      return { past: true, text: other.result.text, title: other.result.title || "" };
+    }
     return past
       ? { past: true, text: "Was the " + other.text,
           title: "Was on the November 3 ballot for an office this site does not cover; this " +

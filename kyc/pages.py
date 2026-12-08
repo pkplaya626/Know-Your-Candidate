@@ -613,7 +613,8 @@ def governor_static(code, gov_state, post, pad="                "):
     candidates for governor in its own words (``governorRace``, rule 91):
     each name and party, the running mate beside the nominee, write-ins
     apart and said to be, the list cited with the day it was read, and
-    after the election in the past tense, naming no winner. ``("", "")``
+    after the election in the past tense, with the race's result as this
+    site has checked it (rule 107). ``("", "")``
     where the build lists no governor."""
     gov = (gov_state or {}).get("governor")
     if not gov:
@@ -634,11 +635,14 @@ def governor_static(code, gov_state, post, pad="                "):
     status = _holder_line(office.get("holderStatus"))
     if status and not post:
         rows.append(f"{pad}    <p>{status}</p>")
+    from .governor_share import result_sentence
     listed = office.get("candidates")
     if not listed:
         rows.append(f"{pad}    <p>" + ("Who was on the Nov 3, 2026 ballot for this office is not listed here"
                                      if post else "The candidates for this office are not listed here")
-                    + ": no election office's list of them has been read.</p>")
+                    + ": no election office's list of them has been read."
+                    + (" " + result_sentence(office, post, html=True) + "." if post else "")
+                    + "</p>")
         return "\n".join(holder), "\n".join(rows + [f"{pad}</section>"])
 
     def item(person):
@@ -682,7 +686,9 @@ def governor_static(code, gov_state, post, pad="                "):
     rows.append(f"{pad}    <p>In surname order, not ballot order. {recased}Source: "
                 f"{_out_link(listed['url'], listed['source'])} (read {time_html(listed.get('read'))})"
                 f"{write_in_credit}."
-                + (" This site does not read the election’s results and names no winner." if post else "")
+                # The race's result as this site has checked it (rule 107),
+                # in the overlay's words (KYC.stategov.resultSentence).
+                + (" " + result_sentence(office, post, html=True) + "." if post else "")
                 + "</p>")
     return "\n".join(holder), "\n".join(rows + [f"{pad}</section>"])
 

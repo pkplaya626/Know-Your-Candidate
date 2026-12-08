@@ -137,9 +137,23 @@ class TestAPlaceInASentence(unittest.TestCase):
                 (code, text))
 
     def test_the_governor_overlays_never_call_a_territory_a_state(self):
-        self.assertNotIn("state", governor_share.PAST)
-        self.assertEqual(governor_share.PAST,
-                         "This site does not read the election’s results and names no winner")
+        # The race's result as far as this site has checked it (rule 107),
+        # in each of its kinds, says "the election office", never "the
+        # state's": a territory's overlay says it too (rule 75).
+        rows = [{"id": "gov-GU-a", "name": "A B", "party": "Democratic", "result": "elected"},
+                {"id": "gov-GU-c", "name": "C D", "party": "Republican", "result": "defeated"}]
+        check = [{"office": "Guam Election Commission", "url": "https://gec.example/x"}]
+        for result in ({"kind": "called", "winner": "gov-GU-a", "round": "general",
+                        "source": "wikipedia", "url": "https://en.wikipedia.org/wiki/x",
+                        "read": "2026-12-07", "checked": check},
+                       {"kind": "runoff", "pair": ["gov-GU-a", "gov-GU-c"], "day": "2026-11-17",
+                        "source": "wikipedia", "url": "https://en.wikipedia.org/wiki/x",
+                        "read": "2026-11-05", "checked": check},
+                       {"kind": "none", "read": "2026-12-07"}, {"kind": "unread"}):
+            item = {"up": True, "result": result, "candidates": {"candidates": rows}}
+            said = governor_share.result_sentence(item, "2026-12-08")
+            self.assertTrue(said)
+            self.assertNotRegex(said, r"\bstate\b", said)
 
 
 class TestAPlaceInASentenceWhereverItIsWritten(unittest.TestCase):

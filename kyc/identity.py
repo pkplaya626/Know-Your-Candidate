@@ -375,11 +375,15 @@ def governor_role(code, gov, item=None):
                     item, governor_of(code))
 
 
-def candidate_role(code, person):
+def candidate_role(code, person, item=None):
     """A candidate on the election office's list for governor, in their
     card's badge's words (``KYC.stategov.candidateBadge``) and the office:
     "On the Nov 3, 2026 ballot for Governor of Minnesota", and from the day
-    after Election Day "Was on ...": never a winner (rule 91)."""
+    after Election Day "Was on ...", or where the race's result as this site
+    has checked it names them (*item*'s, rule 107) its words: "Elected
+    Governor of Minnesota on Nov 3, 2026" (``governor_share.result_what``),
+    never a result this site has not checked."""
+    from .governor_share import result_what
     from .pages import governor_of
 
     office = governor_of(code)
@@ -388,6 +392,7 @@ def candidate_role(code, person):
     else:
         words, after = (f"On the {ELECTION} ballot for {office}",
                         f"Was on the {ELECTION} ballot for {office}")
+    after = result_what(person, item, code, went=True) or after
     cid = person["id"]
     return {"kind": "candidate", "id": cid, "state": code, "words": words, "after": after,
             "href": f"states/{code.lower()}.html#/official/{cid}", "view": f"#/official/{cid}",
@@ -1268,7 +1273,7 @@ def build(profiles, races=None, summary=None, stategov=None, federal=None, court
                 if not person.get("id"):
                     continue
                 node = links.add(Node(f"candidate:{person['id']}", "candidate", person.get("name"),
-                                      code, person, candidate_role(code, person),
+                                      code, person, candidate_role(code, person, office),
                                       photo=_photo(person, "photo")))
                 node.add("bioguide", person.get("member"))
                 node.add("wikidata", _wikidata(person))

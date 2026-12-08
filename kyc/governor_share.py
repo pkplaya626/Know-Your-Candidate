@@ -19,8 +19,9 @@ for every governor and every candidate (``testGovernorSharePages``) and asks
 every case in ``tests/fixtures/governor_share_words.json`` of the page code.
 A candidate's page holds the list's words alone - name, party, running mate,
 the name the ballot prints - with the list cited and dated, and from the day
-after Election Day it is in the past tense beside the state's results, naming
-no winner (rule 91).
+after Election Day it is in the past tense beside the state's results, with
+the race's result as far as this site has checked it (rule 107): a call shown
+only once it is checked against the election office's own results.
 
 The image is a photograph only by a route the overlay shows it by: the
 NGA's headshot of the governor with its credit, or a candidate's photograph
@@ -48,14 +49,9 @@ WORDS_TABLE = os.path.join(os.path.dirname(__file__), "..", "tests", "fixtures",
 
 # The keys of the words table, every one "" where the overlay says none.
 KEYS = ("kind", "office", "seeking", "party", "since", "pastTerm", "mark", "holder", "status",
-        "printed", "ballotName", "surnameOnly", "runningMate", "term", "record", "past", "results",
-        "source")
+        "statusTitle", "printed", "ballotName", "surnameOnly", "runningMate", "term", "record",
+        "past", "results", "source")
 
-# The overlay's words for what this site does not read after the election
-# (rule 91: names no winner).
-# "The election’s", never "the state’s": a territory is never a state (rule 75), and
-# Guam's, the Virgin Islands' and the Northern Marianas' overlays said it.
-PAST = "This site does not read the election’s results and names no winner"
 RECORD = {"holder": "The sitting governor: see their record ›",
           "member": "A member of Congress: see their profile ›",
           # stategov's memberFormer: the membership snapshot no longer seats them.
@@ -183,8 +179,193 @@ def term_html(item, post):
     return html
 
 
-def badge_words(person, post):
-    """``textOf(KYC.stategov.candidateBadge(person))``."""
+# ------------------------------------------- who was elected governor
+
+# The months as the runoffs' badges write a day ("Dec 1"), as KYC's.
+_SHORT_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov",
+                 "Dec")
+
+
+def short_day(iso):
+    """``shortDay``: "Dec 1" for "2026-12-01", else ""."""
+    match = re.match(r"^\d{4}-(\d{2})-(\d{2})$", str(iso or ""))
+    return f"{_SHORT_MONTHS[int(match.group(1)) - 1]} {int(match.group(2))}" if match else ""
+
+
+def _today(post):
+    """The day a page is written for, where *post* names one (a
+    ``ResultsDay``, or the words table's January clock), else None: the day
+    a runoff's tense is read on, as the page reads it on the reader's."""
+    return post if isinstance(post, str) else None
+
+
+def _row(item, cid):
+    rows = (((item or {}).get("candidates") or {}).get("candidates")) or []
+    return next((r for r in rows if r.get("id") == cid), None)
+
+
+def _named(row, html=False):
+    """``named``: "Name (Party)" as the list writes them."""
+    if not row:
+        return ""
+    party = f" ({row['party']})" if row.get("party") else ""
+    return f"<strong>{_e(row['name'])}</strong>{_e(party)}" if html else row["name"] + party
+
+
+def result_credit(result, html=False):
+    """``credit``: where a shown result was called and on what day, and
+    the election offices' own results it was checked against."""
+    def a(url, words):
+        return _link(url, words) if html else words
+
+    where = (a(result.get("url"), f"the results page of the {result.get('by') or 'election office'}")
+             if result.get("source") == "office"
+             else a(result.get("url"), "Wikipedia’s page for the race"))
+    checked = [c for c in result.get("checked") or () if c.get("url") != result.get("url")]
+    read = date_words(result.get("read"))
+    out = f"as called on {where} (read {_e(read) if html else read})"
+    if checked:
+        out += " and checked against " + " and ".join(
+            a(c.get("url"), f"the results published by the {c.get('office')}") for c in checked)
+    return out
+
+
+def result_sentence(item, post, html=False):
+    """``KYC.stategov.resultSentence``: the race's result in one sentence,
+    no full stop, as this site has checked it (rule 107) - "" before
+    Election Day or for an office not on the ballot. *html* links its
+    sources."""
+    if not post or not item or not item.get("up"):
+        return ""
+    result = (item.get("result") if item.get("candidates") else None) or {"kind": "unread"}
+
+    def esc(text):
+        return _e(text) if html else text
+
+    kind = result.get("kind")
+    if kind == "called":
+        lead = (f"Elected in the {short_day(result.get('day'))} runoff: "
+                if result.get("round") == "runoff" else "Elected: ")
+        return (esc(lead) + _named(_row(item, result.get("winner")), html) + ", "
+                + result_credit(result, html))
+    if kind == "runoff":
+        two = [_named(_row(item, cid), html) for cid in result.get("pair") or ()]
+        today = _today(post)
+        held = bool(result.get("day")) and bool(today) and result["day"] < today
+        day = short_day(result.get("day"))
+        return (esc("No candidate won a majority on Nov 3: ") + esc(" and ").join(two)
+                + esc(f" went to the {day} runoff, " if held else f" go to the {day} runoff, ")
+                + result_credit(result, html)
+                + esc("; this site has not confirmed the runoff’s result" if held else ""))
+    if kind == "none":
+        return esc("This site has not confirmed a result for this race (it last read the "
+                   f"results on {date_words(result.get('read'))}): it names a winner only once a "
+                   "call is checked against the election office’s own count")
+    return esc("This site has not read this race’s result")
+
+
+def result_badge(person, item, post):
+    """``KYC.stategov.resultBadgeSpec``'s label: the status table's card
+    words (KYC.raceStatus) for where the race's result puts *person*, or
+    None where it names them nowhere."""
+    status = person.get("result")
+    result = (item or {}).get("result") or {}
+    if not post or not status or result.get("kind") not in ("called", "runoff"):
+        return None
+    own = bool(person.get("holder"))
+    day = short_day(result.get("day"))
+    december = _december(person, result)
+    if status == "elected":
+        if december:
+            return f"Re-elected {day}" if own else f"Won {day} runoff"
+        return "Re-elected" if own else "Elected"
+    if status == "defeated":
+        if december:
+            return f"Lost re-election {day}" if own else f"Lost {day} runoff"
+        return "Lost re-election" if own else "Lost in November"
+    if status == "runoff":
+        today = _today(post)
+        if result.get("day") and today and result["day"] < today:
+            return f"Awaiting the {day} runoff result"
+        return "In the runoff"
+    return None
+
+
+def _december(person, result):
+    """Whether *person*'s result is the December round's: its winner, or
+    one of its two who lost it."""
+    status = person.get("result")
+    return (result.get("round") == "runoff" and bool(result.get("day"))
+            and (status == "elected" or (status == "defeated"
+                                         and person.get("id") in (result.get("pair") or ()))))
+
+
+def result_what(person, item, code, post=True, went=False):
+    """``resultBadgeSpec``'s clause before its credit: what the race's result
+    says of *person* ("Elected Governor of Alaska on Nov 3, 2026", "Lost the
+    Nov 3, 2026 election for Governor of Alaska", "In the Dec 1 runoff for
+    Governor of Georgia: ..."), or "" where it names them nowhere. *went*
+    says a runoff as one gone to ("Went to the Dec 1 runoff for ..."), true
+    whatever the day, for words written once (rule 105's line, a member's
+    note)."""
+    status = person.get("result")
+    result = (item or {}).get("result") or {}
+    if not status or result.get("kind") not in ("called", "runoff"):
+        return ""
+    office = governor_of(code)
+    day = short_day(result.get("day"))
+    december = _december(person, result)
+    if status == "elected":
+        return (("Re-elected " if person.get("holder") else "Elected ") + office
+                + (f" in the {day} runoff" if december else " on Nov 3, 2026"))
+    if status == "defeated":
+        return (f"Lost the {day} runoff for " if december
+                else "Lost the Nov 3, 2026 election for ") + office
+    if status == "runoff":
+        if went:
+            return f"Went to the {day} runoff for {office}"
+        today = _today(post)
+        if result.get("day") and today and result["day"] < today:
+            return f"Ran in the {day} runoff for {office}; this site has not confirmed its result"
+        return f"In the {day} runoff for {office}: no candidate won a majority on Nov 3"
+    return ""
+
+
+def result_title(person, item, code, post=True):
+    """``resultBadgeSpec``'s title: the clause and the credit, or ""."""
+    what = result_what(person, item, code, post)
+    return f"{what}, {result_credit(item['result'])}." if what else ""
+
+
+def other_office_result(person, item, code):
+    """A member of Congress's note about their race for governor (rule 107;
+    ``KYC.otherOffice``), where the race's result names them: ``{"text",
+    "title"}`` - "Elected Governor of Alabama", "Lost the race for Governor
+    of Alabama" - or None. Written once, at the build, for the day after
+    Election Day on: the result exists only then."""
+    status = person.get("result")
+    result = (item or {}).get("result") or {}
+    if not status or result.get("kind") not in ("called", "runoff"):
+        return None
+    office = governor_of(code)
+    day = short_day(result.get("day"))
+    december = _december(person, result)
+    text = ((f"Elected {office} in the {day} runoff" if december else f"Elected {office}")
+            if status == "elected"
+            else (f"Lost the {day} runoff for {office}" if december else f"Lost the race for {office}")
+            if status == "defeated"
+            else f"Went to the {day} runoff for {office}" if status == "runoff" else "")
+    if not text:
+        return None
+    return {"text": text,
+            "title": f"{result_what(person, item, code, went=True)}, {result_credit(result)}."}
+
+
+def badge_words(person, post, item=None):
+    """``textOf(KYC.stategov.candidateBadge(person, code))``."""
+    said = result_badge(person, item, post)
+    if said:
+        return said
     if person.get("writeIn"):
         return "Was a write-in candidate" if post else "Write-in candidate"
     return "Was on the Nov 3, 2026 ballot" if post else "On the Nov 3, 2026 ballot"
@@ -203,7 +384,7 @@ def share_words(found, post=False, sources=None, results=None):
     item = office_item(found.get("state"))
     out = dict.fromkeys(KEYS, "")
     if post and item and item.get("up"):
-        out["past"] = PAST
+        out["past"] = result_sentence(item, post)
         out["results"] = results or ""
     if found["kind"] == "governor":
         out["kind"] = "Governor"
@@ -236,7 +417,9 @@ def share_words(found, post=False, sources=None, results=None):
     out["seeking"] = "Ran for" if post else "Running for"
     out["office"] = f"Governor • {code}"
     out["party"] = person.get("party") or ""
-    out["status"] = badge_words(person, post)
+    out["status"] = badge_words(person, post, item)
+    # The badge's hover where the race's result names them (rule 107).
+    out["statusTitle"] = result_title(person, item, code, post) if post else ""
     out["printed"] = f"The list prints: {person['printed']}" if person.get("printed") else ""
     out["ballotName"] = (f"Printed on the ballot as “{person['ballotName']}”"
                          if person.get("ballotName") else "")
@@ -348,10 +531,11 @@ def describe(found, words):
         # a glitch in an unfurl (PR #180 review). The overlay keeps its words.
         mark, _, nxt = words["mark"].partition(" Next ")
         # After Election Day an office that was on the ballot says, as the
-        # overlay does, that this site names no winner: without it the
-        # unfurl's "This office was on the Nov 3, 2026 ballot" beside a
-        # sitting governor's name left the result to be guessed (the
-        # integration of PR #180 on results-day data).
+        # overlay does, the race's result as this site has checked it (rule
+        # 107), or that it has not confirmed one: without it the unfurl's
+        # "This office was on the Nov 3, 2026 ballot" beside a sitting
+        # governor's name left the result to be guessed (the integration of
+        # PR #180 on results-day data).
         return name, sentence(f"{name}{party}, {words['office']}", words["since"],
                               words["pastTerm"], mark,
                               "Next " + nxt if nxt else "", words["past"])
@@ -416,6 +600,10 @@ def render_governor(oid, found, host, post=False, sources=None, results=None):
         body.append(f'<p class="share-holder">{holder_html(item, post)}</p>')
     if words["status"]:
         body.append(f'<p class="share-status"><strong>{_e(words["status"])}</strong></p>')
+    if words["statusTitle"]:
+        # What the race's result says of them, and what this site checked
+        # (rule 107): the badge's hover on the page.
+        body.append(f'<p class="share-status-title faint">{_e(words["statusTitle"])}</p>')
     for key, cls in (("printed", "share-printed"), ("ballotName", "share-ballot-name"),
                      ("surnameOnly", "share-surname-only")):
         if words[key]:
@@ -429,9 +617,11 @@ def render_governor(oid, found, host, post=False, sources=None, results=None):
                   else f"p/{person.get('member')}.html")
         body.append(f'<p class="share-record"><a href="../{_e(target)}">{_e(words["record"])}</a></p>')
     if words["past"]:
-        body.append(f'<p class="share-past">{_e(words["past"])}'
-                    + (f": {_link(words['results'], 'the official results')}" if words["results"] else "")
-                    + ".</p>")
+        # The overlay's line (KYC.stategov.resultLine): the result's sources
+        # linked, then the state's own results.
+        body.append(f'<p class="share-past">{result_sentence(item, post, html=True)}.'
+                    + (f" {_link(words['results'], 'See the official results')}." if words["results"]
+                       else "") + "</p>")
     # Their other roles on this site, each linked to its share page, and
     # service in Congress with no card here (rule 105).
     from .identity import congress_bio_html, share_html
@@ -624,6 +814,45 @@ def words_table():
             if item.get("up"):
                 for person in people[:2]:
                     cases.append((post, "GA", "candidate", person, state, sources, results))
+    # The race's result as this site has checked it (rule 107): a call, the
+    # holder's re-election, a December round's winner, a runoff, a race this
+    # site has not confirmed, one it has not read, and a call the
+    # Commission's own page made; on each clock, every candidate's badge and
+    # its hover, and the governor's and the candidates' line. Before the
+    # election none says anything of it.
+    wiki = "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election"
+    check = [{"office": "Georgia Secretary of State", "url": "https://results.example.gov/ga"}]
+    base = {"source": "wikipedia", "url": wiki, "read": "2026-12-07", "checked": check}
+    printed = [p["id"] for p in people if not p.get("writeIn")]
+
+    def lost(*won):
+        return {pid: ("elected" if pid in won else "defeated") for pid in printed}
+
+    outcomes = [
+        (dict(base, kind="called", winner="gov-GA-c-d", round="general"), lost("gov-GA-c-d")),
+        (dict(base, kind="called", winner="gov-GA-a-b", round="general"), lost("gov-GA-a-b")),
+        (dict(base, kind="called", winner="gov-GA-c-d", round="runoff", day="2026-12-01",
+              pair=["gov-GA-c-d", "gov-GA-h-i"]), lost("gov-GA-c-d")),
+        (dict(base, kind="runoff", pair=["gov-GA-c-d", "gov-GA-a-b"], day="2026-12-01"),
+         dict(lost(), **{"gov-GA-c-d": "runoff", "gov-GA-a-b": "runoff"})),
+        ({"kind": "none", "read": "2026-12-07"}, {}),
+        ({"kind": "unread"}, {}),
+        ({"kind": "called", "winner": "gov-GA-c-d", "round": "general", "source": "office",
+          "url": "https://results.example.gov/mp", "by": "Commonwealth Election Commission",
+          "read": "2026-12-07",
+          "checked": [{"office": "Commonwealth Election Commission",
+                       "url": "https://results.example.gov/mp"}]}, lost("gov-GA-c-d")),
+    ]
+    for post in (False, True, "2027-01-10"):
+        results = "https://results.example.gov/" if post else None
+        for result, statuses in outcomes:
+            marked = [dict(p, result=statuses[p["id"]]) if p["id"] in statuses else p
+                      for p in people]
+            state = {"governor": governor, "ballot2026": {"offices": {"governor": dict(
+                items[0], candidates=dict(listed, candidates=marked), result=result)}}}
+            cases.append((post, "GA", "governor", governor, state, sources, results))
+            for person in marked:
+                cases.append((post, "GA", "candidate", person, state, sources, results))
     out = []
     for post, code, kind, person, state, src, results in cases:
         found = {"kind": kind, "code": code, "person": person, "state": state}

@@ -3376,12 +3376,23 @@ async function testStates() {
     check("in the past tense", heads.length === 4 &&
       heads.every((t) => t === "Candidates who were on the Nov 3, 2026 ballot"), heads.join(" | "));
     const results = ((gaVoted.window.kycBuildMeta.voting || {}).GA || {}).results;
-    const source = gov.querySelector(".gov-candidates-source");
-    check("the state's own results are linked; this site names no winner",
-      /This site does not read the election’s results and names no winner/.test(source.textContent) &&
-        (!results || [...source.querySelectorAll("a")].some((a) => a.getAttribute("href") === results)) &&
-        !/\b(won|winner:|elected governor)\b/i.test(gov.textContent.replace(/names no winner/g, "")),
-      source.textContent);
+    const sources = [...gov.querySelectorAll(".gov-candidates-source")];
+    // The governor's list says the race's result as far as this site has
+    // checked it (rule 107), the other offices' that this site names no
+    // winner of them; each links the state's own results.
+    const KG = gaVoted.window.KYC.stategov;
+    const said = KG.resultSentence("GA", false);
+    const shown = /^(called|runoff)$/.test((KG.resultOf("GA") || {}).kind || "");
+    const govSource = gov.querySelector("#governor-race .gov-candidates-source, .gov-race .gov-candidates-source");
+    check("the state's own results are linked; the governor's race says its result as far as this " +
+      "site has checked it, and the other offices name no winner",
+      sources.length > 0 && sources.every((s) => (!results ||
+        [...s.querySelectorAll("a")].some((a) => a.getAttribute("href") === results)) &&
+        (s === govSource ? s.textContent.indexOf(said) !== -1
+          : /This site does not read the election’s results and names no winner/.test(s.textContent))) &&
+        !!said && (shown || !/\b(won|winner:|elected governor)\b/i.test(
+          gov.textContent.replace(/names no winner|names a winner only once/g, ""))),
+      sources.map((s) => s.textContent).join(" | "));
     check("no open-seat line: the office has a winner now", !gov.querySelector(".gov-open-seat"));
   });
 
@@ -5004,16 +5015,43 @@ async function testPeopleWording() {
     check("each profile names it, with its source", going.every((p) => opened(p, () =>
       text("profileModalStatus").includes(p.otherOffice.text) &&
       !!D.querySelector(`#profileModalStatus a[href="${p.otherOffice.source}"]`))));
-    // After Election Day this site does not know who won that race, and
-    // "Republican nominee for Governor of Alabama" would read as a race
-    // still to come for two months (rule 63).
+    // After Election Day "Republican nominee for Governor of Alabama" would
+    // read as a race still to come for two months (rule 63): it is in the
+    // past tense, and says the race's result where this site has checked it
+    // (a race for governor, rule 107), else that it does not show it.
     const after = new window.Date("2026-11-10T12:00:00");
-    check("after Election Day it is in the past tense, and says the result is not shown",
+    check("after Election Day it is in the past tense, and says the result where this site has checked " +
+      "it, else that it is not shown",
       going.every((p) => {
         const html = KYC.otherOfficeBadge(p, "", after);
-        return html.includes(KYC.escapeHtml("Was the " + p.otherOffice.text)) &&
-          /does not show that race(&#39;|')s result/.test(html) && !/On the November 3 ballot/.test(html);
+        const result = p.otherOffice.result;
+        return !/On the November 3 ballot/.test(html) && (result
+          ? html.includes(KYC.escapeHtml(result.text)) && html.includes(KYC.escapeAttr(result.title)) &&
+            !/does not show that race/.test(html)
+          : html.includes(KYC.escapeHtml("Was the " + p.otherOffice.text)) &&
+            /does not show that race(&#39;|')s result/.test(html));
       }), going.length ? KYC.otherOfficeBadge(going[0], "", after) : "");
+    // Made here, as the data need not hold one: a note whose race's result
+    // this site has checked says it, and one without says it does not.
+    if (going.length) {
+      const kept = going[0].otherOffice;
+      let said = "";
+      let unsaid = "";
+      try {
+        going[0].otherOffice = Object.assign({}, kept, { result: { text: "Elected Governor of Somewhere",
+          title: "Elected Governor of Somewhere on Nov 3, 2026, as called on ..." } });
+        said = KYC.otherOfficeBadge(going[0], "", after);
+        going[0].otherOffice = Object.assign({}, kept);
+        delete going[0].otherOffice.result;
+        unsaid = KYC.otherOfficeBadge(going[0], "", after);
+      } finally {
+        going[0].otherOffice = kept;
+      }
+      check("made here: a checked result is said, and without one the note says it is not shown",
+        said.includes("Elected Governor of Somewhere") && !/does not show/.test(said) &&
+          unsaid.includes(KYC.escapeHtml("Was the " + kept.text)) && /does not show that race/.test(unsaid),
+        said + " / " + unsaid);
+    }
     check("and on Election Day itself it is not yet", going.every((p) =>
       !/Was the/.test(KYC.otherOfficeBadge(p, "", new window.Date("2026-11-03T20:00:00")))));
   });
@@ -5221,12 +5259,15 @@ async function testPeopleWordingAfterElection() {
   suite("index.html after Election Day — what has happened is in the past tense", () => {
     check("no page errors", errors.length === 0, errors.join(" | "));
     const going = window.legislatorsData.filter((p) => KYC.seated(p) && p.otherOffice);
-    check("another office's nominee reads 'Was the ...' on the card and in the profile",
+    // Or the race's result, where this site has checked it (rule 107).
+    check("another office's nominee reads 'Was the ...', or the race's checked result, on the card and in " +
+      "the profile",
       going.length > 0 && going.every((p) => {
         const card = KYC.cards.statusBadge(p);
         const dialog = opened(p.id, () => text("profileModalStatus"));
-        return (!/other-office/.test(card) || card.includes(KYC.escapeHtml("Was the " + p.otherOffice.text))) &&
-          dialog.includes("Was the " + p.otherOffice.text) && !/On the November 3 ballot/.test(card);
+        const words = (p.otherOffice.result || {}).text || "Was the " + p.otherOffice.text;
+        return (!/other-office/.test(card) || card.includes(KYC.escapeHtml(words))) &&
+          dialog.includes(words) && !/On the November 3 ballot/.test(card);
       }), going.length ? opened(going[0].id, () => text("profileModalStatus")) : "");
     check("a member whose other run lost in November 'also ran'", !!lost && opened(lost, () =>
       /Also ran for/.test(text("profileModalCrossLink")) && !/Also running/.test(text("profileModalCrossLink"))),
@@ -18677,14 +18718,16 @@ async function testGovernorSharePages() {
           mark: text(doc, ".share-mark"),
           holder: text(doc, ".share-holder"),
           status: text(doc, ".share-status"),
+          statusTitle: text(doc, ".share-status-title"),
           printed: text(doc, ".share-printed"),
           ballotName: text(doc, ".share-ballot-name"),
           surnameOnly: text(doc, ".share-surname-only"),
           runningMate: text(doc, ".share-mate").replace(/^Running mate: /, ""),
           term: text(doc, ".share-term"),
           record: text(doc, ".share-record"),
-          past: text(doc, ".share-past").replace(/(?:: the official results)?\.$/, ""),
-          results: ((doc.querySelector(".share-past a") || { getAttribute: () => "" }).getAttribute("href")) || "",
+          past: text(doc, ".share-past").replace(/(?: See the official results)?\.$/, "").replace(/\.$/, ""),
+          results: ([...doc.querySelectorAll(".share-past a")].filter((a) =>
+            a.textContent === "See the official results")[0] || { getAttribute: () => "" }).getAttribute("href") || "",
           source: text(doc, ".share-source"),
         };
         Object.keys(words).forEach((k) => {
@@ -18715,8 +18758,12 @@ async function testGovernorSharePages() {
         }
         if (desc.indexOf(found.person.name) !== 0) wrong.push(`${id}: the description must lead with the name`);
         if (/ • /.test(desc)) wrong.push(`${id}: a card's bullet in the description`);
-        // Never a winner, and in the past tense after the election.
-        if (/\b(won|elected governor|winner:)/i.test(desc + doc.body.textContent.replace(/names no winner/g, ""))) {
+        // A winner only where the race's result as this site has checked it
+        // is shown, and in its words (rule 107); in the past tense after the
+        // election.
+        const shownHere = /^(called|runoff)$/.test((K.stategov.resultOf(found.code) || {}).kind || "");
+        if (!shownHere && /\b(won|elected governor|winner:)/i.test(desc + doc.body.textContent
+          .replace(/names no winner|names a winner only once/g, ""))) {
           wrong.push(`${id}: a winner named`);
         }
         // The picture: the overlay's, by its route, credited as it credits it, or the site's card.
@@ -18790,12 +18837,18 @@ async function testGovernorSharePages() {
       check("every case of the words table (tests/fixtures/governor_share_words.json)",
         rows.length >= (post === "2027-01-10" ? 10 : 60) && off.length === 0,
         off.slice(0, 2).map((r) => JSON.stringify([r[2], r[3].id, r[7]])).join(" | ") || `${rows.length} cases`);
-      check(post ? "after Election Day every case is in the past tense and names no winner"
-        : "before it, none is in the past tense",
+      // A winner is named only where the case's race has a result this site
+      // has checked (rule 107), and never before the election.
+      const shownIn = (r) => /^(called|runoff)$/.test(((((r[4] || {}).ballot2026 || {}).offices || {})
+        .governor || {}).result ? r[4].ballot2026.offices.governor.result.kind : "");
+      check(post ? "after Election Day every case is in the past tense and names a winner only where " +
+        "its race's checked result is shown" : "before it, none is in the past tense or names a winner",
         rows.every((r) => r[7].kind !== "Governor (Candidate)" || (r[7].seeking === "Ran for") === !!post) &&
-        rows.every((r) => (post ? !r[7].holder : !r[7].past && !r[7].results)) &&
+        rows.every((r) => (post ? !r[7].holder : !r[7].past && !r[7].results && !r[7].statusTitle)) &&
         rows.some((r) => !!post === !!r[7].past) &&
-        rows.every((r) => !/\b(won|winner|elected governor)\b/i.test(JSON.stringify(r[7]).replace(/names no winner/g, ""))));
+        rows.every((r) => (post && shownIn(r)) || !/\b(won|winner|elected governor)\b/i.test(
+          JSON.stringify(r[7]).replace(/names no winner|names a winner only once/g, ""))) &&
+        (!post || rows.some((r) => shownIn(r) && /^Elected: /.test(r[7].past))));
 
       // The law's day stands in place of "In office since" only once the
       // term has begun (the January sweep): on the January clock, for every
@@ -22619,13 +22672,18 @@ async function testBallot() {
   const after = await ballotFor("#/?zip=30009", { now: "2026-11-05T12:00:00" });
   suite("Your ballot: after Election Day", () => {
     check("it says the election has been held", /election has been held/.test(after.text));
+    // The race for governor says how far this site has checked its result
+    // (rule 107); no other state or local winner is named.
     check("and links the state's own results for state offices",
-      /does not read state or local results and names no winner/.test(after.text) &&
+      /race for governor says how far this site has checked its result\. This site does not read the other state or local results and names no winner/.test(after.text) &&
       !!after.out.querySelector('.ballot-after a[target="_blank"]'));
     const gov = contestsOf(after.out).find((c) => c.office === "Governor");
-    check("a statewide office's candidates in the past tense, no winner named",
+    const govShown = /^(called|runoff)$/.test(((after.window || {}).KYC
+      ? (after.window.KYC.stategov.resultOf("GA") || {}).kind : "") || "");
+    check("a statewide office's candidates in the past tense, its result as far as this site has " +
+      "checked it, no other winner named",
       !!gov && /Candidates who were on the Nov 3, 2026 ballot/.test(gov.li.textContent) &&
-      !/Won by|Elected/.test(gov.li.textContent));
+      (govShown || !/Won by|Elected/.test(gov.li.textContent)));
     check("the page's own words in the past tense", /What was on the ballot/.test(after.text));
     check("every federal race says its result or that none has been read",
       contestsOf(after.out).filter((c) => /ballot-federal/.test(c.li.className) && !/ballot-off/.test(c.li.className))
@@ -26031,16 +26089,21 @@ async function testGovernorCards() {
   });
 
   const after = await buildPage("states/ga.html", { now: "2026-11-05T09:00:00" });
-  suite("states/ga.html after Election Day — the race for governor in the past tense, naming no winner (rule 91)", () => {
+  suite("states/ga.html after Election Day — the race for governor in the past tense, with its result " +
+    "as far as this site has checked it (rules 91, 107)", () => {
     const race = after.D.getElementById("governor-race");
     const results = ((after.window.KYC.meta().voting || {}).GA || {}).results;
+    const KG = after.window.KYC.stategov;
+    const said = KG.resultSentence("GA", false);
+    const shown = /^(called|runoff)$/.test((KG.resultOf("GA") || {}).kind || "");
     check("the list is of who was on the ballot",
       !!race && /Candidates who were on the Nov 3, 2026 ballot/.test(race.textContent) &&
       !/Candidates on the Nov 3, 2026 ballot/.test(race.textContent));
-    check("it says this site names no winner, and links the state's results",
-      /names no winner/.test(race.textContent) &&
-      (!results || !!race.querySelector('a[href="' + results + '"]')));
-    check("no winner, no holder line", !/\b(Elected|Won|Winner)\b/.test(race.textContent) &&
+    check("it says the race's result as far as this site has checked it, and links the state's results",
+      !!said && race.textContent.indexOf(said) !== -1 &&
+      (!results || !!race.querySelector('a[href="' + results + '"]')), said);
+    check("no winner named unless that result is shown, and no holder line",
+      (shown || !/\b(Elected|Won|Winner)\b/.test(race.textContent)) &&
       !race.querySelector(".gov-holder-status"));
     // The seat's results strip (PR #187) is a race for Congress's: this
     // site reads no state results, so the race for governor has no
@@ -26298,6 +26361,91 @@ async function testGovernorCards() {
  * (rule 27). Every check makes the state it tests: the odds are
  * constructed, a market under another race's id, a governor with and
  * without an agreed date of birth and a linked record. */
+/* Rule 107, phase 1b: after the election the map's 2026 governor's races
+ * view draws each race by its result as far as this site has checked it -
+ * a confirmed call in the governor-elect's party, anything else (a runoff,
+ * a race not confirmed or not read) the not-yet-called grid, never a
+ * party's colour - with a key for each fill drawn and the panel's head
+ * naming the governor-elect. Made here over three states, whatever the
+ * data's results, and the data's own states held to their records. */
+async function testGovernorsElectedMap() {
+  const map = await buildPage("map.html", { now: "2026-12-08T12:00:00", hash: "#/?mode=governor2026" });
+  await settle(50);
+  const { window, D } = map;
+  const KYC = window.KYC;
+  const data = window.kycStateGov;
+  const shape = (c) => D.querySelector('#usMap [data-state="' + c + '"]');
+  const pending = KYC.svgFill("var(--pending-fill)");
+  const up = Object.keys(data.states).filter((c) => {
+    const item = ((data.states[c].ballot2026 || {}).offices || {}).governor;
+    return item && item.up && item.candidates && item.candidates.candidates.some((p) => !p.writeIn);
+  });
+  suite("map.html after Election Day — the 2026 governor's races by their checked results (rule 107)", () => {
+    check("no page errors", map.errors.length === 0, map.errors.join(" | "));
+    // The data's own: each state on the ballot in its governor-elect's
+    // party where its record shows a call, else the grid.
+    const off = up.filter((c) => {
+      const result = KYC.stategov.resultOf(c) || {};
+      const want = result.kind === "called" ? "var(--party-" + String(result.partyKey || "i").toLowerCase() +
+        (String(result.partyKey || "I") === "I" ? "-fill)" : ")") : pending;
+      return shape(c).style.fill !== want;
+    });
+    check("each race in the data is drawn by its own record", up.length > 0 && off.length === 0,
+      off.slice(0, 5).join(" "));
+    // Made here: a call, a runoff and a race not confirmed.
+    const [a, b, c] = up;
+    const saved = [a, b, c].map((code) => {
+      const item = data.states[code].ballot2026.offices.governor;
+      return { item, result: item.result, rows: item.candidates.candidates.map((p) => p.result) };
+    });
+    const firstOf = (code) => data.states[code].ballot2026.offices.governor.candidates.candidates
+      .filter((p) => !p.writeIn);
+    const winner = firstOf(a)[0];
+    let fills = [];
+    let legend = "";
+    let head = "";
+    let labels = [];
+    try {
+      saved[0].item.result = { kind: "called", winner: winner.id, round: "general", partyKey: "D",
+        source: "wikipedia", url: "https://en.wikipedia.org/wiki/x", read: "2026-12-07",
+        checked: [{ office: "Made Office", url: "https://results.example.gov/x" }] };
+      winner.result = "elected";
+      const two = firstOf(b).slice(0, 2);
+      saved[1].item.result = { kind: "runoff", pair: two.map((p) => p.id), day: "2026-12-01",
+        source: "wikipedia", url: "https://en.wikipedia.org/wiki/y", read: "2026-11-20",
+        checked: [{ office: "Made Office", url: "https://results.example.gov/y" }] };
+      saved[2].item.result = { kind: "none", read: "2026-12-07" };
+      D.querySelector('[data-mode="governor"]').click();
+      D.querySelector('[data-mode="governor2026"]').click();
+      fills = [a, b, c].map((code) => shape(code).style.fill);
+      labels = [a, b, c].map((code) => shape(code).getAttribute("aria-label") || "");
+      legend = D.getElementById("mapLegend").textContent;
+      shape(a).dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
+      head = (D.getElementById("panelCounts") || { textContent: "" }).textContent;
+    } finally {
+      saved.forEach((s) => {
+        s.item.result = s.result;
+        s.item.candidates.candidates.forEach((p, i) => {
+          if (s.rows[i] === undefined) delete p.result; else p.result = s.rows[i];
+        });
+      });
+      D.querySelector('[data-mode="governor"]').click();
+      D.querySelector('[data-mode="governor2026"]').click();
+    }
+    check("made here: a confirmed call is its governor-elect's party, a runoff and a race not confirmed " +
+      "the grid", fills[0] === "var(--party-d)" && fills[1] === pending && fills[2] === pending,
+      fills.join(" | "));
+    check("made here: each says so in its label",
+      labels[0].indexOf("elected " + winner.name) !== -1 && /in the Dec 1 runoff/.test(labels[1]) &&
+      /no result confirmed here yet/.test(labels[2]), labels.join(" | "));
+    check("made here: the key names each fill drawn",
+      /Elected: Democratic/.test(legend) && /No result confirmed here yet, or a runoff/.test(legend) &&
+      /No governor's election in 2026/.test(legend) && !/current governor/.test(legend), legend);
+    check("made here: the panel's head names the governor-elect", head.indexOf("Elected: " + winner.name) !== -1,
+      head);
+  });
+}
+
 async function testGovernorOverlays() {
   // A profile is linked only from the "Also on this site" line, which names
   // the person's own profile by id (rule 105); the card itself is none.
@@ -26865,15 +27013,64 @@ async function testGovernorOverlays() {
 
   const past = await buildPage("states/ga.html", { now: "2026-11-05T09:00:00", setup: withOdds });
   await settle(50);
-  suite("states/ga.html after Election Day — the overlay in the past tense, naming no winner (rules 63, 91)", () => {
+  suite("states/ga.html after Election Day — the overlay in the past tense, with the race's result as far " +
+    "as this site has checked it (rules 63, 91, 107)", () => {
     const { window, D } = past;
-    const list = window.kycStateGov.states.GA.ballot2026.offices.governor.candidates.candidates.filter((p) => !p.writeIn);
+    const KG = window.KYC.stategov;
+    const item = window.kycStateGov.states.GA.ballot2026.offices.governor;
+    const list = item.candidates.candidates.filter((p) => !p.writeIn);
     const card = D.querySelector('#governor-race .gcard-candidate[data-governor="' + list[0].id + '"]');
     card.querySelector(".gcard-open").click();
     const modal = D.getElementById("governorModal");
-    check("the badge: was on the ballot; this site names no winner",
-      /Was on the Nov 3, 2026 ballot/.test(modal.querySelector("#governorModalStatus").textContent) &&
-      /names no winner/.test(modal.textContent) && !/\b(Elected|Won|Winner)\b/.test(modal.textContent));
+    const shown = /^(called|runoff)$/.test((KG.resultOf("GA") || {}).kind || "");
+    const spec = KG.resultBadgeSpec(list[0], "GA");
+    check("the badge: was on the ballot, or the checked result's own words; the race's result line",
+      modal.querySelector("#governorModalStatus").textContent.indexOf(
+        spec ? spec.label : "Was on the Nov 3, 2026 ballot") !== -1 &&
+      modal.textContent.indexOf(KG.resultSentence("GA", false)) !== -1 &&
+      (shown || !/\b(Elected|Won|Winner)\b/.test(modal.textContent)));
+    // Made here, as the data need not hold one: a call this site has
+    // checked, laid over Georgia's race. The race's cards say it in the
+    // status table's words, the line names the winner, the page the call
+    // was read on and the office whose results it was checked against,
+    // each linked, and the overlay says the same; all put back after.
+    const savedResult = item.result;
+    const savedRows = item.candidates.candidates.map((p) => p.result);
+    item.result = { kind: "called", winner: list[0].id, round: "general", source: "wikipedia",
+      url: "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election", read: "2026-11-05",
+      checked: [{ office: "Georgia Secretary of State", url: "https://results.example.gov/ga" }] };
+    item.candidates.candidates.forEach((p) => {
+      if (!p.writeIn) p.result = p.id === list[0].id ? "elected" : "defeated";
+    });
+    let drawn = null;
+    let overlay = "";
+    try {
+      drawn = D.createElement("div");
+      drawn.innerHTML = KG.governorRace("GA", { odds: false });
+      const winnerWords = window.KYC.governor.shareWords({ kind: "candidate", code: "GA", person: list[0] });
+      overlay = JSON.stringify(winnerWords);
+    } finally {
+      item.result = savedResult;
+      item.candidates.candidates.forEach((p, i) => {
+        if (savedRows[i] === undefined) delete p.result; else p.result = savedRows[i];
+      });
+    }
+    const badges = [...drawn.querySelectorAll(".gcard-candidate")].map((c) =>
+      [c.getAttribute("data-governor"), (c.querySelector(".gcard-status") || { textContent: "" }).textContent]);
+    const winner = list[0];
+    const line = (drawn.querySelector(".gov-result") || { textContent: "" }).textContent;
+    check("made here: a checked call badges its winner and the rest in the status table's words",
+      badges.some(([id, t]) => id === winner.id && t === "Elected") &&
+      badges.filter(([id]) => id !== winner.id && list.some((p) => p.id === id))
+        .every(([, t]) => t === "Lost in November" || t === "Lost re-election"),
+      JSON.stringify(badges));
+    check("made here: its line names the winner and what was checked, each linked",
+      line.indexOf("Elected: " + winner.name) === 0 &&
+      /as called on Wikipedia’s page for the race \(read Nov\. 5, 2026\) and checked against the results published by the Georgia Secretary of State\./.test(line) &&
+      !!drawn.querySelector('.gov-result a[href="https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election"]') &&
+      !!drawn.querySelector('.gov-result a[href="https://results.example.gov/ga"]'), line);
+    check("made here: the overlay's words say the same", /"status":"Elected"/.test(overlay) &&
+      overlay.indexOf("Elected: " + winner.name) !== -1, overlay.slice(0, 300));
     check("ran for, not running for", /Ran for Governor • GA/.test(modal.querySelector("#governorModalMeta").textContent));
     check("the prices are final, not results", /Final market prices/.test(modal.textContent) &&
       /These are not results/.test(modal.textContent));
@@ -28862,6 +29059,7 @@ async function testAlsoLines() {
   if (!only || only === "states" || only === "governors" || only === "terms") await testTermsBegun();
   if (!only || only === "states" || only === "terms" || only === "legterms") await testLegislativeTerms();
   if (!only || only === "states" || only === "governors") await testGovernorOverlays();
+  if (!only || only === "map.html" || only === "governors") await testGovernorsElectedMap();
   if (!only || only === "states" || only === "governors" || only === "photos") await testGovernorPhotoCredits();
   if (!only || only === "states") await testElectionNight();
   if (!only || only === "states") await testQualifiedBallot();

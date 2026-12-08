@@ -31,7 +31,7 @@ congress_snapshot.json      ──┤
 data/fec_field.json         ──┤   (the FEC's 2026 candidate register)
 data/disclosures.json       ──┤
 data/primary_results.json   ──┤
-data/governor_results.json  ──┤   (who was elected governor, as each race's article and the CNMI Commission call it, each call checked against the office's count: governors; no page reads it yet)
+data/governor_results.json  ──┤   (who was elected governor, as each race's article and the CNMI Commission call it, each call checked against the office's count: governors; read into stategov.js, rule 107)
 data/committees.json        ──┤   (committee rosters, with rank and title)
 data/campaigns.json         ──┤
 data/enrichment.json        ──┤
@@ -154,7 +154,8 @@ data/partisan_composition.json ┴─> kyc/ ──> candidate_profiles_site/
   `partisan_composition.json`, `state_legislators.json`,
   `statewide_officers.json`, `courts.json`, `statewide_candidates.json`,
   `statewide_photos.json`, `guide_photos.json`, `photo_copies.json`,
-  `political_history.json` and `primary_results.json` (the day the results
+  `political_history.json`, `governor_results.json` (rule 107) and
+  `primary_results.json` (the day the results
   were read), with `kyc/ballot2026.py`: which state offices and legislative seats are on
   the 2026 ballot, a curated table citing each state's own record.
   `members.json` (`members`, rule 86) is a hand-editable cache too, and so
@@ -233,8 +234,8 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3848 tests, no dependencies
-npm install && npm test                       # 5415 real-DOM checks (needs jsdom)
+python -m unittest discover tests             # 3862 tests, no dependencies
+npm install && npm test                       # 5428 real-DOM checks (needs jsdom)
 ```
 
 Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
@@ -1900,7 +1901,8 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     Alabama's holder. A curated "another office's nominee"
     (`overrides.OTHER_OFFICE_NOMINEES`) is in the past tense from the day
     after Election Day (`KYC.otherOffice`), since this site does not read
-    that race's result. The render suite builds pages on a frozen
+    that race's result - but a race for governor's, as far as this site has
+    checked it (rule 107). The render suite builds pages on a frozen
     campaign-season clock (`CAMPAIGN_NOW`) and reads the data back as it
     stood then (`rewindToCampaign`), or every check that looks for a
     nominee would fail on the first called race and hold each refresh. And
@@ -3629,7 +3631,9 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     ("Joe" for "Lombardo, Joseph") is an evidenced
     `overrides.STATEWIDE_NAME_FORMS` entry, or the line says "not
     checked". After Election Day the block is in the past tense and links
-    the state's results; this site names no state winner.
+    the state's results; the race for governor says its result as far as
+    this site has checked it (rule 107), and no other office's winner is
+    named.
     The governor and the people on the ballot for governor are cards (the
     owner's request of 2026-11-02, "lets add cards for governors"), drawn by
     one module (`KYC.stategov.governorCard`, `governorRace`, rule 12): the
@@ -3728,7 +3732,8 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     address is `#/?zip=`, so a copied link shows the same list, and a
     location is never put in it: a shared link would carry the reader's
     whereabouts. From the day after the election it says the election was
-    held and links the state's results, and names no state winner. It
+    held and links the state's results, and names no state winner but the
+    governor's, as far as this site has checked it (rule 107). It
     prints in the light theme's colours whatever the reader chose: printed
     from the dark theme, its light text came out white on white paper.
     Its review found the shared split was not enough. "On your ballot"
@@ -4037,16 +4042,17 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     from one table (`KYC.governor.shareWords`, compared for every governor
     and candidate and over `tests/fixtures/governor_share_words.json` on
     both clocks), the photograph only as the card shows it, the list cited
-    and dated, after Election Day the past tense and the state's results
-    naming no winner, the view the state page's overlay; each family in
+    and dated, after Election Day the past tense, the state's results and
+    the race's result as far as this site has checked it (rule 107), the
+    view the state page's overlay; each family in
     `o/` is swept only when its own source was read. Its review found
     every write-in's page cited to the printed list, which does not hold
     their name: a write-in is cited to the office's list of write-ins
     where it keeps one apart (`listFor`, `governor_share.list_for`).
     Built first on results-day data, a sitting governor's unfurl read
     "This office was on the Nov 3, 2026 ballot." and stopped, while the
-    page and every candidate's unfurl said this site names no winner: the
-    governor's description carries those words too.
+    page and every candidate's unfurl said what this site said of the
+    result: the governor's description carries those words too.
 
 97. **The search answers what a reader types about government, from the
     data the page about it shows, and never guesses.** "governor", "Texas
@@ -4816,7 +4822,8 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     (`share`'s mirror of `KYC.standing`, rule 96), a governor's office and
     since when, a candidate for governor's "On the Nov 3, 2026 ballot for
     Governor of Minnesota" and from the day after Election Day "Was on ...",
-    never a winner (rules 63, 91), an officer's title and place in its own
+    or the race's result where this site has checked it and it names them
+    ("Elected Governor of Minnesota on Nov 3, 2026", rule 107), an officer's title and place in its own
     words (rule 75), a departed member's own row's "Former U.S. Senator from
     Ohio; congress-legislators ends the term on Jan. 9, 2025" (that day is
     the source's, said as its: "Left the U.S. Senate on Jan. 9, 2025"
@@ -5100,8 +5107,8 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     checked against the jurisdiction's own count waits.** From the day after
     Election Day every surface said "this site names no state winner" over
     39 races whose results were published, and the owner asked for the
-    governors-elect on the map. Phase 1a reads them, and no page reads what
-    it reads yet: `kyc/governor_results.py` writes `data/governor_results.json`
+    governors-elect on the map. Phase 1a reads them, and phase 1b (below)
+    shows them: `kyc/governor_results.py` writes `data/governor_results.json`
     (each race's article, its revision and timestamp, the rows read, the call
     and its route or why the race was held, refused marks and rows, the
     Commission's read for the Northern Mariana Islands, the day read), and
@@ -5385,6 +5392,41 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     runoff names, and says each kept verdict, never an error. The tests read saved revisions of real races
     (`tests/fixtures/governors/`, each naming its revision) and make the rest
     from them; each safeguard was undone in turn and a test failed.
+    - **Phase 1b: the pages say it, from the cache alone.**
+      `stategov.governor_result` writes each race's `result` into
+      `stategov.js` - "called" (the winner, the round, a December round's
+      two), "runoff" (the two, the law's day), "none" (held, uncalled, set
+      aside: nothing shown) or "unread" (no record) - and marks each list row
+      it names (`result`: elected, defeated, runoff), joined by the list's
+      own name for each id the record used (`listNames`), never by position:
+      an id another name now holds, a name the page's list gives twice, a
+      call with no article or Commission page behind it, and a call resting
+      on no election office's own results show nothing, and the build says
+      so. One set of words says it on every surface, the race's list and
+      cards, the overlay, the static state page, the share pages (rule 96,
+      the words table's results cases on its three clocks), Your ballot, the
+      search's rows, a member's note (`otherOffice.result`, the eight members
+      who ran, by the list row's `member` id; the critique's M7) and the
+      "Also on this site" line (rule 105): `KYC.stategov.resultSentence`
+      ("Elected: Name (Party), as called on Wikipedia's page for the race
+      (read Dec. 7, 2026) and checked against the results published by the
+      Alaska Division of Elections", each source linked; "This site has not
+      confirmed a result for this race ..." and "... has not read ..." in
+      rule 19's terms) and a badge in the status table's own card words
+      (`KYC.raceStatus`: "Elected", "Re-elected" for the sitting governor,
+      "Lost in November", "Won Dec 1 runoff", "In the runoff"; the critique's
+      M12), its hover the result's clause and credit
+      (`resultBadgeSpec`, `governor_share.result_what`). No possessive of
+      an office's name ("the Alaska Division of Elections's" read wrong).
+      Never before Election Day, never on the page's word alone, never a
+      projection (rule 40). The map's 2026 governor's races view, from the
+      day after the election, draws each race by that result: a confirmed
+      call in the governor-elect's party (`partyKey`, the list's words keyed
+      as the markets key them), anything else - a runoff, a race not
+      confirmed or not read - rule 104's not-yet-called grid, never a party's
+      colour, a key for each fill drawn (`electedLegend`) and the panel's head
+      naming the governor-elect; the Governors view keeps who governs now,
+      and its "as called" switch is the next phase.
 
 ## District maps
 

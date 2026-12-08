@@ -1040,7 +1040,8 @@ class TestStatePages(unittest.TestCase):
         """Rule 96: the governor's card and the race for governor's cards
         (kyc-stategov.js) are drawn by script; the page written without
         them names the governor and the election office's list in its words
-        (rule 91), and after Election Day names no winner."""
+        (rule 91), and after Election Day the race's result as far as this
+        site has checked it (rule 107): here, none read."""
         from kyc import pages
         gov = {"governor": {"name": "Pat Holder", "party": "Republican", "partyKey": "R",
                             "profile": "https://www.nga.org/governors/texas/"},
@@ -1063,7 +1064,8 @@ class TestStatePages(unittest.TestCase):
         self.assertNotIn("profile", race)
         _, past = pages.governor_static("TX", gov, "2026-11-05")
         self.assertIn("Candidates who were on the Nov 3, 2026 ballot", past)
-        self.assertIn("names no winner", past)
+        self.assertIn("This site has not read this race’s result.", past)
+        self.assertNotRegex(past, r"\b(Elected|Won|winner)\b")
         self.assertNotIn("Open seat", past)
         gov["ballot2026"]["offices"]["governor"]["up"] = False
         self.assertEqual(pages.governor_static("TX", gov, False)[1], "")

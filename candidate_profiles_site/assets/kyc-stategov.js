@@ -42,6 +42,9 @@
     disputed: "var(--text)",
     vacant: "var(--vacant-fill)",
     none: "var(--none-fill)",
+    /* A result not yet shown (rule 107): rule 104's grid of its own, never
+     * a party's colour, hatched by KYC.svgFill. */
+    pending: "var(--pending-fill)",
   };
   /* An office the state does not have is drawn like a nonpartisan body: in
    * neither party's colour, and apart from "not covered". */
@@ -220,10 +223,11 @@
    * "on 2026 sample ballot", "'Governor/Lt. Governor' one row"), which
    * stood under the mark on some 66 offices and from November 4 said
    * "last elected 2022" beside "This office was on the Nov 3, 2026 ballot".
-   * Never "elected": this site names no state winner and reads no state's
-   * result (rule 91), and a runoff decides some (Guam's and the Virgin
-   * Islands' November 17, Georgia's December 1), so "Last elected Nov 3,
-   * 2026" was an outcome it does not read (the review of PR #227). */
+   * Never "elected": the mark is the office's, who was elected is the
+   * race's result, said under the race as far as this site has checked it
+   * (rule 107), and a runoff decides some (Guam's and the Virgin Islands'
+   * November 17, Georgia's December 1), so "Last elected Nov 3, 2026" was
+   * an outcome the mark does not read (the review of PR #227). */
   function upWords(item) {
     var years = termYears(item);
     var parts = [];
@@ -479,13 +483,172 @@
   }
 
   /** Where the state's own returns are, after the election: this site does
-   *  not read state results, so it names no winner (voting.RESULTS). */
-  function resultsLine(code) {
+   *  not read the results of the statewide offices but the governor's, so
+   *  it names no winner of theirs (voting.RESULTS). The governor's list
+   *  says the race's result as this site has checked it (resultLine, rule
+   *  107). */
+  function resultsLine(code, key) {
+    if (key === "governor") return " " + resultLine(code);
     var voting = (KYC.meta && KYC.meta().voting) || {};
     var url = (voting[code] || {}).results;
     // "The election's", never "the state's": a territory is never a state (rule 75).
     return " This site does not read the election’s results and names no winner" +
       (url ? ": " + link(url, "the official results") : "") + ".";
+  }
+
+  /* ---------------------------------------- who was elected governor */
+
+  /* Who was elected governor, as far as this site has checked it (rule 107,
+   * phase 1b): the record kyc/stategov.py governor_result writes from
+   * data/governor_results.json alone - a call or a runoff shown only once
+   * it has been checked against the election office's own results and a
+   * read of the race's page confirms it, credited to both and dated; any
+   * other record shows nothing, and says that this site has not confirmed a
+   * result (rule 19: a claim about this site, never the race). Never the
+   * page's word alone, and never a projection (rule 40). The words are one
+   * set for every surface - the race's list, its cards' badges, the overlay
+   * and the share pages (kyc/governor_share.py result_words says them) - and
+   * a badge's label is the status table's own (KYC.raceStatus, rule 63's
+   * one name for one thing). */
+  function resultOf(code) {
+    var item = ballotItem(code, "governor");
+    return (item && item.up && item.candidates && item.result) || null;
+  }
+
+  var ROUND_DAYS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct",
+    "Nov", "Dec"];
+
+  /** "Dec 1" for "2026-12-01", as the runoffs' badges write a day. */
+  function shortDay(iso) {
+    var m = /^\d{4}-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+    return m ? ROUND_DAYS[+m[1] - 1] + " " + (+m[2]) : "";
+  }
+
+  /** The list's row of id *id* in *code*'s race for governor, or null. */
+  function listRow(code, id) {
+    var item = ballotItem(code, "governor");
+    var rows = (item && item.candidates && item.candidates.candidates) || [];
+    return rows.filter(function (p) { return p.id === id; })[0] || null;
+  }
+
+  /** "Name (Party)" for a row, as the list writes them. */
+  function named(row, html) {
+    if (!row) return "";
+    var party = row.party ? " (" + row.party + ")" : "";
+    return html ? "<strong>" + KYC.escapeHtml(row.name) + "</strong>" + KYC.escapeHtml(party)
+      : row.name + party;
+  }
+
+  /** The source a shown result rests on, in words: as called on the
+   *  race's page (or the Commission's own, the Northern Mariana Islands')
+   *  on the day of the read that confirms it, checked against each election
+   *  office's own results it was checked against. *html* links each. */
+  function credit(result, html) {
+    var a = function (url, words) { return html ? link(url, words) : words; };
+    // No possessive of an office's name: "the Alaska Division of
+    // Elections’s" read wrong, and rule 75's helper keeps the s.
+    var where = result.source === "office"
+      ? a(result.url, "the results page of the " + (result.by || "election office"))
+      : a(result.url, "Wikipedia’s page for the race");
+    var checked = (result.checked || []).filter(function (c) { return c.url !== result.url; });
+    var read = KYC.dateWords(result.read);
+    return "as called on " + where + " (read " + (html ? KYC.escapeHtml(read) : read) + ")" +
+      (checked.length ? " and checked against " + checked.map(function (c) {
+        return a(c.url, "the results published by the " + c.office);
+      }).join(" and ") : "");
+  }
+
+  /** The race's result in one sentence (no full stop), the result's own
+   *  words, or "" before Election Day: *html* links the sources. */
+  function resultSentence(code, html) {
+    if (!after()) return "";
+    var item = ballotItem(code, "governor");
+    if (!item || !item.up) return "";
+    // No list read, no result: a result is read against the list (rule 107).
+    var result = (item.candidates && item.result) || { kind: "unread" };
+    var esc = function (t) { return html ? KYC.escapeHtml(t) : t; };
+    if (result.kind === "called") {
+      return esc(result.round === "runoff"
+        ? "Elected in the " + shortDay(result.day) + " runoff: " : "Elected: ") +
+        named(listRow(code, result.winner), html) + ", " + credit(result, html);
+    }
+    if (result.kind === "runoff") {
+      var two = (result.pair || []).map(function (id) { return named(listRow(code, id), html); });
+      var held = result.day && result.day < localDay();
+      return esc("No candidate won a majority on Nov 3: ") + two.join(esc(" and ")) +
+        esc(held ? " went to the " + shortDay(result.day) + " runoff, "
+          : " go to the " + shortDay(result.day) + " runoff, ") + credit(result, html) +
+        esc(held ? "; this site has not confirmed the runoff’s result" : "");
+    }
+    if (result.kind === "none") {
+      return esc("This site has not confirmed a result for this race (it last read the " +
+        "results on " + KYC.dateWords(result.read) + "): it names a winner only once a call " +
+        "is checked against the election office’s own count");
+    }
+    return esc("This site has not read this race’s result");
+  }
+
+  /** The reader's calendar day as "YYYY-MM-DD", as the cards read a
+   *  runoff's day (rule 84). */
+  function localDay() {
+    var d = new Date();
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  /** The race's result, after the election, with the state's own results
+   *  linked: "Elected: ..., as called on ... . See the official results." */
+  function resultLine(code) {
+    var said = resultSentence(code, true);
+    if (!said) return "";
+    var voting = (KYC.meta && KYC.meta().voting) || {};
+    var url = (voting[code] || {}).results;
+    return '<span class="gov-result">' + said + "." +
+      (url ? " " + link(url, "See the official results") + "." : "") + "</span>";
+  }
+
+  /** A candidate's status in the race's result: the status table's badge
+   *  words (KYC.raceStatus) - "Elected", "Re-elected" for the sitting
+   *  governor, "Lost in November", the December round's own words - with a
+   *  title saying what this site checked. Null where no result names them. */
+  function resultBadgeSpec(person, code) {
+    if (!after() || !person || !person.result) return null;
+    var result = resultOf(code);
+    if (!result || (result.kind !== "called" && result.kind !== "runoff")) return null;
+    var inPair = (result.pair || []).indexOf(person.id) !== -1;
+    var december = result.round === "runoff" && result.day &&
+      (person.result === "elected" || (person.result === "defeated" && inPair));
+    var opts = { own: !!person.holder, record: false };
+    if (december) opts.decided = { date: result.day, open: false };
+    if (person.result === "runoff" && result.day) opts.runoffDay = result.day;
+    var spec = KYC.raceStatus(person.result, "card", opts);
+    if (!spec) return null;
+    return { cls: spec.cls, label: spec.label,
+      title: resultWhat(person, code) + ", " + credit(result, false) + "." };
+  }
+
+  /** What the race's result says of *person*, before its credit:
+   *  "Elected Governor of Alaska on Nov 3, 2026", "Lost the Nov 3, 2026
+   *  election for Governor of Alaska", "In the Dec 1 runoff for ...", or ""
+   *  where it names them nowhere (kyc/governor_share.py result_what). */
+  function resultWhat(person, code) {
+    if (!after() || !person || !person.result) return "";
+    var result = resultOf(code);
+    if (!result || (result.kind !== "called" && result.kind !== "runoff")) return "";
+    var inPair = (result.pair || []).indexOf(person.id) !== -1;
+    var december = result.round === "runoff" && result.day &&
+      (person.result === "elected" || (person.result === "defeated" && inPair));
+    var office = governorOf(code);
+    var day = shortDay(result.day);
+    var held = person.result === "runoff" && result.day && result.day < localDay();
+    return person.result === "elected"
+      ? (person.holder ? "Re-elected " : "Elected ") + office +
+        (december ? " in the " + day + " runoff" : " on Nov 3, 2026")
+      : person.result === "defeated"
+        ? (december ? "Lost the " + day + " runoff for " : "Lost the Nov 3, 2026 election for ") + office
+        : person.result !== "runoff" ? ""
+          : held ? "Ran in the " + day + " runoff for " + office + "; this site has not confirmed its result"
+            : "In the " + day + " runoff for " + office + ": no candidate won a majority on Nov 3";
   }
 
   /** What every view of an office's candidates says around the names, in
@@ -506,7 +669,7 @@
       out.none = '<p class="gov-candidates-none">' +
         (past ? "Who was on the Nov 3, 2026 ballot for this office is not listed here"
           : "The candidates for this office are not listed here") +
-        ": no election office's list of them has been read." + (past ? resultsLine(code) : "") + "</p>";
+        ": no election office's list of them has been read." + (past ? resultsLine(code, key) : "") + "</p>";
       return out;
     }
     out.printed = list.candidates.filter(function (p) { return !p.writeIn; });
@@ -530,7 +693,7 @@
     out.source = '<p class="faint gov-candidates-source">In surname order, not ballot order. ' +
       (recased ? "Names are written first name first, in ordinary capitals and without a " +
         "title the ballot prints; the list writes them its own way. " : "") + credit +
-      (past ? resultsLine(code) : "") + "</p>";
+      (past ? resultsLine(code, key) : "") + "</p>";
     return out;
   }
 
@@ -713,9 +876,15 @@
    *  write-in said to be one. */
   /** A candidate's status in the cards' words, as a badge: on the list for
    *  the November 3 ballot, or a write-in; after Election Day in the past
-   *  tense, and never a winner (rule 91). One implementation for the
-   *  overlay's rows and the map panel's cards (rule 12). */
-  function candidateBadge(person) {
+   *  tense, and where the race's result names them (*code*'s, rule 107)
+   *  its words: "Elected", "Lost in November", "In the runoff". One
+   *  implementation for the overlay's rows and the cards (rule 12). */
+  function candidateBadge(person, code) {
+    var spec = resultBadgeSpec(person, code);
+    if (spec) {
+      return '<span class="badge ' + spec.cls + '" title="' + KYC.escapeAttr(spec.title) + '">' +
+        KYC.escapeHtml(spec.label) + "</span>";
+    }
     var past = after();
     var text = person.writeIn
       ? (past ? "Was a write-in candidate" : "Write-in candidate")
@@ -749,8 +918,10 @@
       (person.party ? '<p class="gov-party gcard-party-words">' +
         KYC.escapeHtml(person.party) + "</p>" : "") +
       // The status badge where the caller asks for it (the map's panel, as
-      // a Senate panel's cards carry theirs); it says a write-in is one.
-      (opts.badge ? '<p class="gcard-status">' + candidateBadge(person) + "</p>"
+      // a Senate panel's cards carry theirs), and on every card the race's
+      // result names (rule 107); it says a write-in is one.
+      (opts.badge || resultBadgeSpec(person, code)
+        ? '<p class="gcard-status">' + candidateBadge(person, code) + "</p>"
         : person.writeIn ? '<p class="faint">Write-in candidate</p>' : "") +
       (person.runningMate ? '<p class="gcard-mate">With ' + KYC.escapeHtml(person.runningMate) +
         " for lieutenant governor</p>" : "") +
@@ -890,6 +1061,7 @@
   /** The legend for one of the map's state views: [[fill, label]]. "Vacant"
    * and "Sources disagree" appear only when some state is. */
   function legend(mode) {
+    if (mode === "governor2026" && after()) return electedLegend();
     var rows = (LEGENDS[mode] || []).slice();
     if (OFFICES[mode]) {
       if (any(function (s) {
@@ -915,6 +1087,25 @@
     if ((mode === "legislature" || mode === "trifecta") && any(function (s) { return lagging(s); })) {
       rows.push([FILL.vacant, "Not stated: a chamber's new term has begun and the roster may be behind it"]);
     }
+    return rows;
+  }
+
+  /** The 2026 governor's races view's key after the election (rule 107):
+   *  a key for each fill a state is drawn in, and none for one no state
+   *  takes. */
+  function electedLegend() {
+    var rows = [];
+    var fills = {};
+    gd().states && Object.keys(gd().states).forEach(function (code) {
+      if (ballot(code)) fills[look(code, "governor2026").fill] = true;
+    });
+    [[FILL.R, "Elected: Republican"], [FILL.D, "Elected: Democratic"],
+     [FILL.I, "Elected: another party"],
+     [FILL.pending, "No result confirmed here yet, or a runoff"],
+     [FILL.none, "No governor's election in 2026"]].forEach(function (row) {
+      if (fills[row[0]]) rows.push(row);
+    });
+    rows.push([FILL.nonpartisan, "D.C.: a mayor, not a governor"]);
     return rows;
   }
 
@@ -989,6 +1180,21 @@
       return { fill: FILL[gov.partyKey] || FILL.I,
                text: name + ": Gov. " + gov.name + " (" + gov.party + ")" };
     }
+    if (mode === "governor2026" && after() && ballot(code).offices.governor.up) {
+      // After the election, the race by its result as far as this site has
+      // checked it (rule 107): a confirmed call in the governor-elect's
+      // party, anything else - a runoff, a race not confirmed or not read -
+      // the not-yet-called grid, never a party's colour (rule 40).
+      var result = resultOf(code) || { kind: "unread" };
+      var winner = result.kind === "called" ? listRow(code, result.winner) : null;
+      if (winner) {
+        return { fill: FILL[result.partyKey] || FILL.I,
+                 text: name + ": elected " + winner.name + (winner.party ? " (" + winner.party + ")" : "") +
+                   ", as this site has checked it" };
+      }
+      return { fill: FILL.pending, text: name + ": " + (result.kind === "runoff" && result.day
+        ? "in the " + shortDay(result.day) + " runoff" : "no result confirmed here yet") };
+    }
     if (mode === "governor2026") {
       // An open seat, where the election office's list leaves the governor
       // off (rule 91): said in words; the colour stays the sitting
@@ -1042,6 +1248,16 @@
     if (mode === "governor") {
       return '<span class="party-' + KYC.escapeAttr(s.governor.partyKey.toLowerCase()) + '">' +
         KYC.escapeHtml(s.governor.party) + "</span>";
+    }
+    if (mode === "governor2026" && after() && ballot(code) && ballot(code).offices.governor.up) {
+      // After the election, the race's result as far as this site has
+      // checked it (rule 107), in the head of its panel.
+      var result = resultOf(code) || { kind: "unread" };
+      var winner = result.kind === "called" ? listRow(code, result.winner) : null;
+      return winner ? '<span class="party-' + KYC.escapeAttr(String(result.partyKey || "i").toLowerCase()) +
+          '">Elected: ' + KYC.escapeHtml(winner.name) + "</span>"
+        : result.kind === "runoff" && result.day ? "In the " + KYC.escapeHtml(shortDay(result.day)) + " runoff"
+        : '<span class="faint">No result confirmed here yet</span>';
     }
     if (mode === "governor2026") {
       var b = ballot(code);
@@ -1846,6 +2062,15 @@
     racePanel: racePanel,
     noGovernorRace: noGovernorRace,
     candidateBadge: candidateBadge,
+    // Who was elected governor, as far as this site has checked it (rule
+    // 107): the race's record, its sentence (text, or *html* with its
+    // sources linked), the line with the official results, and a person's
+    // badge in it - one set of words for every surface (rule 12).
+    resultOf: resultOf,
+    resultSentence: resultSentence,
+    resultLine: resultLine,
+    resultBadgeSpec: resultBadgeSpec,
+    resultWhat: resultWhat,
     cardPhoto: cardPhoto,
     // One way a photograph that failed takes its credit with it (rule 87),
     // for the overlay's header as for the cards (kyc-governor.js).
