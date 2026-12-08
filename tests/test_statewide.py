@@ -12,7 +12,7 @@ import copy
 import unittest
 from unittest import mock
 
-from kyc import ballot2026, stategov, statewide
+from kyc import ballot2026, share, stategov, statewide
 
 LIST = "https://sos.ga.gov/a-list.pdf"
 
@@ -963,7 +963,24 @@ class TestThePage(unittest.TestCase):
         self.assertTrue(rows["James"]["surnameOnly"])
 
     def test_the_build_lists_every_office_on_the_ballot(self):
-        payload, problems = stategov.build(".")
+        # The holder line is the page's only until the election
+        # (stategov.holder_line's *after*), so the build is asked as it stood
+        # before it, whatever day the data is from: read on today's, an
+        # unsettled line went unreported and the test failed the refresh of
+        # 2026-12-08, the day after Alaska's new governor, on its list but not
+        # the holder it was read for, took office.
+        with mock.patch.object(share, "post_election", return_value=None):
+            payload, problems = stategov.build(".")
+        # After the election the same line is no problem for a person to
+        # settle: nothing says "may or may not be", and no line changes.
+        with mock.patch.object(share, "post_election", return_value=True):
+            after, after_problems = stategov.build(".")
+        self.assertFalse([p for p in after_problems if "may or may not be" in p])
+        for code, state in payload["states"].items():
+            for key, item in ((state.get("ballot2026") or {}).get("offices") or {}).items():
+                self.assertEqual(item.get("holderStatus"),
+                                 after["states"][code]["ballot2026"]["offices"][key]
+                                 .get("holderStatus"), (code, key))
         for code, state in payload["states"].items():
             for key, item in ((state.get("ballot2026") or {}).get("offices") or {}).items():
                 if not item["up"]:
