@@ -4937,7 +4937,9 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     person's word" only where a person read it, and says so: Jocelyn Benson (her card's own
     item and its article give the office the item labels "Michigan
     Department of State"), Christi Jacobsen (the state's candidate list
-    prints the site her FEC committee pays for), Marty Jackley and Mike
+    prints the site her FEC committee pays for; her record came to hold the
+    office, the records joined her themselves, and the entry went on
+    2026-12-08 when the build called it stale), Marty Jackley and Mike
     Simmons (the sites their committees filed, and the office's or the
     General Assembly's own page) are one person each; Shevrin Jones and
     Angie Nixon are, but Florida's Senate and House now seat Ashley Gantt
