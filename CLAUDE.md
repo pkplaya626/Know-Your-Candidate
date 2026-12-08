@@ -5188,7 +5188,20 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       certification) and written; 24 rest on MultiState alone (Kansas also
       on NPR's report) and are held "not checked", their offices' pages
       refusing a script, drawn by one, or not yet found; Guam's official
-      summary is recorded for the day its article is read again.
+      summary is recorded for the day its article is read again. On
+      2026-12-07 twelve more were checked against their offices' own
+      results, read as this project, many from the data file the office's
+      own results app loads (Arkansas's, Colorado's, Connecticut's,
+      Florida's, Georgia's, Iowa's, Idaho's, Illinois's, Kansas's,
+      Pennsylvania's, Rhode Island's and Texas's; Idaho's, Pennsylvania's -
+      in-person ballots only - and Texas's still marked unofficial, which
+      their words say), and a read under them confirmed all twelve: 26
+      called, 13 held. Alabama's statewide figures were a reader's own sums
+      of the county files (its certification is a scan with no text) and
+      are no check; Minnesota's office answered with a bot wall, and
+      Arizona's, Maine's, Michigan's, New Hampshire's, Nevada's, New York's,
+      Ohio's, Oklahoma's, Tennessee's and Wisconsin's refuse this project's
+      reader outright: those wait for a person.
     - **The check is the verdict, and the page confirms it**
       (`governor_results.conclude`, `present`). What is shown is the verdict
       the check records (`entry_verdict`: the entry's person - in the

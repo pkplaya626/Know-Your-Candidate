@@ -4359,12 +4359,15 @@ GOVERNOR_CALLS_CHECKED = {
         ],
     },
     "G-AR-2026": {
-        "name": "Sarah Huckabee Sanders", "route": "table", "checked": "2026-11-29",
+        "name": "Sarah Huckabee Sanders", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Arkansas | Sarah Huckabee Sanders | R | Republican hold"},
+            {"kind": "office", "source": "Arkansas Secretary of State, its election night reporting's governor contest (2026 General Election & Judicial Runoff), served from its results vendor's host as its app's configuration names it, linked from https://www.sos.arkansas.gov/elections/research/election-results, opened 2026-12-07 as this project",
+             "url": "https://enr-results-api.totalresults.com/Contest/GetSingleContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide&contestID=91ed4546-acf4-4ac7-9f2c-300dcb7f2a5a",
+             "words": "Election '2026 General Election & Judical Runoff' [sic], contest 'Governor' (names from Contest/GetContestSearchList, joined by choice id): 'DEM Fred Love' totalVotes 343057, votePercent 38.63; 'LIB Colt Shelby' 67025, 7.55; 'REP Sarah Huckabee Sanders' 477996, 53.82; contest totalVotes 888078; precinctsReporting 2768, totalPrecincts 2768, precinctsPartiallyReporting 0; writeinChoices [] . Status: \"isOfficial\":true, \"lastUpdated\":\"2026-11-24T13:17:12.6324247Z\" (the app shows its configured \"officialResults\":\"Official Results\" label when isOfficial is true: https://enr-results-api.totalresults.com/Client/GetLanguageConfig?cId=arkansas)"},
         ],
     },
     "G-AZ-2026": {
@@ -4389,39 +4392,51 @@ GOVERNOR_CALLS_CHECKED = {
         ],
     },
     "G-CO-2026": {
-        "name": "Phil Weiser", "route": "table", "checked": "2026-11-29",
+        "name": "Phil Weiser", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Colorado | Phil Weiser | D | Democratic hold"},
+            {"kind": "office", "source": "Colorado Secretary of State, 2026 State General Election candidate results (XLSX), linked from https://www.coloradosos.gov/pubs/elections/Results/Archives.html, opened 2026-12-07 as this project",
+             "url": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx",
+             "words": "Governor/Lieutenant Governor rows with County 'Total' (Votes Received | Percent of Total Vote): Victor Marx / George Washington Markert, Republican Party 890538 | 0.3321; Phil Weiser / Lesley Dahlkemper, Democratic Party 1639208 | 0.6113; Stephen T. Hamilton / James K Treibert, American Constitution Party 17344 | 0.0065; Eric Mulder / Wayne Harlos, Libertarian Party 44651 | 0.0167; Jeff Peckman / T.J. Cole, Unity Party 6013 | 0.0022; Erik Underwood / Frank Atwood, Approval Voting Party 9533 | 0.0036; Greg Lopez / Taralyn Romero, Unaffiliated 74140 | 0.0276; 'Total Votes' 2681427 | 1 Status: none in the XLSX; the office's release (https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html): 'Denver, November 27, 2026 - Secretary of State Jena Griswold today certified the statewide 2026 General Election, making the results of the election official and final.'"},
         ],
     },
     "G-CT-2026": {
-        "name": "Ned Lamont", "route": "table", "checked": "2026-11-29",
+        "name": "Ned Lamont", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Connecticut | Ned Lamont | D | Democratic hold"},
+            {"kind": "office", "source": "Connecticut Secretary of the State, Elections Management System public reporting (the November 2026 State Election's state votes file), linked from https://portal.ct.gov/sots/election-services/election-results/election-results, opened 2026-12-07 as this project",
+             "url": "https://ctemspublic.tgstg.net/ng-app/data/election/108/59099/stateVotes_Electiondata.json",
+             "words": "Office 19663 'Governor and Lieutenant Governor': 'Ned Lamont and Susan Bysiewicz' (Democratic Party) V 742430, TO 57.26%; 'Ryan Fazio and Matt Corey' (Republican Party) 496466, 38.29%; 'Ned Lamont and Susan Bysiewicz' (Working Families Party) 29820, 2.30%; 'Ryan Fazio and Matt Corey' (Independent Party) 27767, 2.14%; party 'Write In': 'Zenobia Adgers and Rick Adgers' 28, 'Christian Noe and Michael S. Grant' 18, 'L. Lee Whitnum and David Spirt' 19 (each 0.00%). Election file: \"BC\":\"1,307,062\", \"PR\":\"774 of 774 (100%)\", \"T\":\"169 of 169\". Status: https://ctemspublic.tgstg.net/ng-app/data/election/108/59099/reports_Electiondata.json reads {\"IR\":\"True\",\"IO\":\"True\"}; the app's page shows 'Official Results' when reports.IO=='True' (otherwise an unofficial image)"},
         ],
     },
     "G-FL-2026": {
-        "name": "Byron Donalds", "route": "table", "checked": "2026-11-29",
+        "name": "Byron Donalds", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Florida | Byron Donalds | R | Republican hold"},
+            {"kind": "office", "source": "Florida Division of Elections, FloridaElectionWatch.gov's Governor page (2026 General Election, Official Election Results), linked from https://dos.fl.gov/elections/, opened 2026-12-07 as this project",
+             "url": "https://floridaelectionwatch.gov/StateOffices/Governor",
+             "words": "Governor - Governor and Lieutenant Governor - General - Candidate | Party | Votes Received: Byron Donalds and Bryan Avila REP 4,135,955 50%; David Jolly and Gwen Graham DEM 4,030,579 48.73%; Scott Eckhard Jewett and Nicole Skelly LPF 37,951 0.46%; Charles Burkett and Ruben A. Coto NPA 15,261 0.18%; Frank J. Russo and Rachel Rodriguez NPA 23,244 0.28%; Moliere \"Moe\" Dimanche and Benjiman Rojas NPA 7,609 0.09%; Dean Ocean Abrams and Joe Van Vactor NPA 12,568 0.15%; Jeffrey Peter \"Dr. Jeff\" Datto and Juan Santana NPA 8,331 0.1%; Kathy Anderson and Daniel Nokovich WRI 22 0%; Erik Morris and LeRoy Alaways WRI 107 0%; Total 8,271,627 Status: '2026 General Election' 'November 3, 2026' 'Official Election Results' (the page's header)"},
         ],
     },
     "G-GA-2026": {
-        "name": "Keisha Lance Bottoms", "route": "table", "checked": "2026-11-29",
+        "name": "Keisha Lance Bottoms", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Georgia | Keisha Lance Bottoms | D | Democratic flip (R → D)"},
+            {"kind": "office", "source": "Georgia Secretary of State, Election Night Reporting's data file for the November 3, 2026 General & Special Elections, linked from https://results.sos.ga.gov/results/public/Georgia, opened 2026-12-07 as this project",
+             "url": "https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data",
+             "words": "'November 3, 2026 - General & Special Elections' - 'Governor', 'Vote for 1': 'Rick Jackson (Rep)' voteCount 1910926; 'Keisha Lance Bottoms (Dem)' voteCount 2273918; voteTotal 4184844; reportingStatus reportingUnits 159, totalUnits 159. Status: \"isOfficialResults\": true, which the app shows as 'OFFICIAL RESULTS' (client text 'official-results'); \"asOf\": \"2026-11-20T15:50:56.8414116Z\""},
         ],
     },
     "G-GU-2026": {
@@ -4446,34 +4461,43 @@ GOVERNOR_CALLS_CHECKED = {
         ],
     },
     "G-IA-2026": {
-        "name": "Rob Sand", "route": "table", "checked": "2026-11-29",
+        "name": "Rob Sand", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Iowa | Rob Sand | D | Democratic flip (R → D)"},
+            {"kind": "office", "source": "Iowa Secretary of State, election night reporting's summary file for the 2026 General Election, linked from https://electionresults.iowa.gov/IA/, opened 2026-12-07 as this project",
+             "url": "https://electionresults.iowa.gov/IA/127077/387428/json/en/summary.json",
+             "words": "\"C\": \"Governor and Lt. Governor\", \"VF\": 1, \"TP\": 99, \"PR\": 96, \"CH\": [\"Zach Lahn and Derek Wulf\", \"Rob Sand and Dave Muhlbauer\", \"Write-in\"], \"P\": [\"REP\", \"DEM\", \"\"], \"PCT\": [44.4024212930067, 55.4693427762495, 0.128235930743834], \"V\": [608025, 759570, 1756], \"T\": [1369351], \"W\": [0, 1, 0]; reports/detailtxt.zip detail.txt, 'Governor and Lt. Governor ( 1)': 'Totals: 2178374 438152 169873 608025 437340 322230 759570 1332 424 1756 1369351' Status: none: the summary states no status, and the election settings (https://electionresults.iowa.gov/IA/127077/387428/json/en/electionsettings.json) leave \"status\" and \"canvassed\" empty; \"websiteupdatedat\": \"11/24/2026 10:42:57 AM CST\""},
         ],
     },
     "G-ID-2026": {
-        "name": "Brad Little", "route": "table", "checked": "2026-11-29",
+        "name": "Brad Little", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Idaho | Brad Little | R | Republican hold"},
+            {"kind": "office", "source": "Idaho Secretary of State, the Statewide Results Page's data file for the General Election of November 3, 2026, linked from https://voteidaho.gov/election-results/, opened 2026-12-07 as this project",
+             "url": "https://results.voteidaho.gov/results/public/api/elections/id/nov2026/data",
+             "words": "'General Election - November 3, 2026' - 'Governor', 'Vote for 1', reportingUnits 44, totalUnits 44: Brad Little (Republican) 408547; Terri Pickens (Democratic) 231485; John R. Stegner (Independent) 54860; Paul Sand (Libertarian) 11568; Pro-Life (Constitution) 9508; Uncertified write-ins 1645; Jacob Burnett (Write-in) (Independent) 145; voteTotal 717758. Status: \"isOfficialResults\": false, which the app shows as 'UNOFFICIAL RESULTS'; the election's public message: 'Unofficial results will be posted after the polls close statewide, no earlier than 9 PM MT/8 PM PT.'; \"asOf\": \"2026-12-04T03:20:06.5916353Z\""},
         ],
     },
     "G-IL-2026": {
-        "name": "JB Pritzker", "route": "table", "checked": "2026-11-29",
+        "name": "JB Pritzker", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Illinois | JB Pritzker | D | Democratic hold"},
+            {"kind": "office", "source": "Illinois State Board of Elections, Election Vote Totals (2026 General Election), the Board's Election Results page, opened 2026-12-07 as this project",
+             "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+             "words": "Election Results 2026 GENERAL ELECTION ... GOVERNOR AND LIEUTENANT GOVERNOR | Candidate | Party | Total Votes | Percent of Total Vote | JB Pritzker | DEMOCRATIC | 2,582,134 | 60.79% | Darren Bailey | REPUBLICAN | 1,520,909 | 35.81% | Collin Corbett | INDEPENDENT | 143,014 | 3.37% | Griselda Romero | 862 | Mike Vick | 383 | Eyde Arndell | 93 | Gary Pierce | 49 | Misty Metroz | 48 | Patricia L. Tillman | 47 | Joseph L Mosley | 16 | Richard Benedict Mayers | 9 | Rafael Varela | 7 | Elizabeth Ann Sebesta | 4 | Vote Totals | 4,247,575 Status: the page states no status; the Board's release (Dec. 4, 2026): 'The Illinois State Board of Elections today certified the official results of the Nov. 3 General Election, in which 4,283,581 of the state’s 8,305,136 registered voters cast ballots, resulting in a statewide voter turnout of 51.58 percent.'"},
         ],
     },
     "G-KS-2026": {
-        "name": "Cindy Holscher", "route": "table", "checked": "2026-11-29",
+        "name": "Cindy Holscher", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
@@ -4482,6 +4506,9 @@ GOVERNOR_CALLS_CHECKED = {
             {"kind": "news", "source": "OPB, Larry Kaplow (NPR), \"Cindy Holscher wins in Kansas, holding governor's office for Democrats\", Nov. 13, 2026, opened 2026-11-29 as this project",
              "url": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/",
              "words": "State Sen. Cindy Holscher has won the race for Kansas governor, keeping the office for Democrats in a state that leans Republican."},
+            {"kind": "office", "source": "Kansas Secretary of State, 2026 General Election Official Vote Totals (PDF), linked from https://sos.ks.gov/elections/election-results.html, opened 2026-12-07 as this project",
+             "url": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+             "words": "Race Candidate Votes Percent ... Governor / Lt. Governor D-Cindy Holscher / KC Ohaebosim 562,367 50.50% R-Ty Masterson / Jeffrey Klemp 551,225 49.50% Status: 'Kansas Secretary of State 2026 General Election Official Vote Totals' (each page's header)"},
         ],
     },
     "G-MA-2026": {
@@ -4617,21 +4644,27 @@ GOVERNOR_CALLS_CHECKED = {
         ],
     },
     "G-PA-2026": {
-        "name": "Josh Shapiro", "route": "table", "checked": "2026-11-29",
+        "name": "Josh Shapiro", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Pennsylvania | Josh Shapiro | D | Democratic hold"},
+            {"kind": "office", "source": "Pennsylvania Department of State, Pennsylvania Elections - Summary Results' data for the 2026 General Election, on https://www.electionreturns.pa.gov/, opened 2026-12-07 as this project",
+             "url": "https://www.electionreturns.pa.gov/api/ElectionReturn/GET?methodName=GetSummaryData&electionid=117&electiontype=G&isactive=1",
+             "words": "\"OfficeName\": \"Governor\": \"CandidateName\": \"JOSH SHAPIRO\", \"PartyName\": \"DEM\", \"Votes\": \"3039839\", \"Percentage\": \"60.56\", \"RunningMateName\": \"DAVIS, AUSTIN \"; \"STACY GARRITY\", \"REP\", \"1914502\", \"38.14\", \"RICHEY, JASON L\"; \"KEN KRAWCHUK\", \"LIB\", \"64994\", \"1.29\", \"THOMAS, JOHN C\". Dashboard: \" 8,932 Out of 9,065 Districts (98.53%)  - IN PERSON BALLOT REPORTING ONLY\". Status: '2026 General Election,Unofficial' (the ElectionName in https://www.electionreturns.pa.gov/api/ElectionReturn/GetOfficeNames?countyName=&methodName=GetOfficeNames&electionid=117&electiontype=G&isactive=1, shown as 'Unofficial Results'); the page: 'Counties provide these unofficial results as they tally votes cast via in-person, mail, and provisional ballots. Official results will be clearly marked as such on the site after counties complete the certification process.'"},
         ],
     },
     "G-RI-2026": {
-        "name": "Helena Buonanno Foulkes", "route": "table", "checked": "2026-11-29",
+        "name": "Helena Buonanno Foulkes", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Rhode Island | Helena Foulkes | D | Democratic hold"},
+            {"kind": "office", "source": "Rhode Island Board of Elections, election results' data file for the 2026 Statewide General Election, linked from https://elections.ri.gov/, opened 2026-12-07 as this project",
+             "url": "https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data",
+             "words": "'Statewide General Election' - 'Governor', 'Vote for 1', reportingUnits 39, totalUnits 39: Helena Buonanno Foulkes (DEM) 207600; Kenneth Block (Ind) 99835; Aaron C. Guckian (REP) 47402; C. D. Reynolds (Ind) 2050; Jasjit S. Gotra (Ind) 1674; Write-in 1148; voteTotal 359709. Status: \"isOfficialResults\": true, which the app shows as 'OFFICIAL RESULTS'; \"asOf\": \"2026-11-25T15:49:28.6342493Z\""},
         ],
     },
     "G-SC-2026": {
@@ -4668,12 +4701,15 @@ GOVERNOR_CALLS_CHECKED = {
         ],
     },
     "G-TX-2026": {
-        "name": "Gina Hinojosa", "route": "table", "checked": "2026-11-29",
+        "name": "Gina Hinojosa", "route": "table", "checked": "2026-12-07",
         "by": "this project's reader (an agent), not yet a person",
         "against": [
             {"kind": "compilation", "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
              "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
              "words": "Texas | Gina Hinojosa | D | Democratic flip (R → D)"},
+            {"kind": "office", "source": "Texas Secretary of State, its election results application's data file for the 2026 November General Election, linked as \"Official election results\" from https://www.sos.texas.gov/elections/research-election-data, opened 2026-12-07 as this project",
+             "url": "https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815",
+             "words": "StateWide (base64 JSON, decoded) 'GOVERNOR': GREG ABBOTT (I) REP V 4524527 PE 45.67; PAT DIXON LIB 148078 1.49; EDWARD EARL GILES W 449 0.0; GINA HINOJOSA DEM 5230789 52.8; JENN MACK W 2198 0.02; JINGHPAW MAJOISHINGRA W 74 0.0; MIKE MILLER W 1266 0.01; T 9907381. Home: \"CountiesReporting\": {\"CR\": 254, \"CT\": 254}, \"PollingReporting\": {\"PLR\": 5303, \"PLT\": 5303}. Status: the election's constants entry reads \"O\": \"N\" (the 2026 primaries and primary runoffs read \"Y\"); the app shows its 'Official Results' label only where O is \"Y\", else 'UNOFFICIAL RESULTS' (assets/i18n/en-US.json); Home: \"LastUpdatedTime\": \"Nov 04, 2026 22:48:37\""},
         ],
     },
     "G-VI-2026": {
