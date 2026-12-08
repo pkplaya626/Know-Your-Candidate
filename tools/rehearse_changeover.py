@@ -9,14 +9,16 @@ Three scenarios, each on its own copy of the repository under DIR:
   appointee is re-seated for the term to 2029.
 - ``december-wins``: the same with the two states' outcomes swapped.
 - ``january``: the 120th Congress, read on 2027-01-04. Each record race gets
-  one holder: its incumbent where the results make them its November
-  nominee or winner (a nominee still awaiting a result keeps it), else a
-  member who is that race's nominee from another seat, else a fictional
-  newcomer (Z9xxxxx), most carrying the FEC id of the race's leading filer
-  so the link by id is exercised and every fifth carrying none
+  one holder: a member seated in its seat since Election Day whom the results
+  make its nominee or winner, else its incumbent where the results make them
+  its November nominee or winner (a nominee still awaiting a result keeps
+  it), else a member who is that race's nominee from another seat, else a
+  fictional newcomer (Z9xxxxx), most carrying the FEC id of the race's
+  leading filer so the link by id is exercised and every fifth carrying none
   (``seated-unlinked``). Members left without a seat - those who lost,
-  withdrew, were eliminated in the primary or are not on the results' lists
-  - leave on January 3.
+  withdrew, were eliminated in the primary or are not on the results' lists,
+  and anyone seated since Election Day in a seat on the ballot who did not
+  win it - leave on January 3.
 
 On each copy it runs what the refresh would: ``congress --apply`` with the
 fictional membership, the build, ``build --check --strict`` and ``verify``.
@@ -207,6 +209,24 @@ def january(root=REPO):
         st = statuses(p, rid)
         return bool(st & set(WINS)) and "defeated" not in st
 
+    # 0. A member seated since Election Day in the seat of a race they ran in
+    #    (record.seated_since_election: a special election's winner seated
+    #    for the rest of the old term, a winner seated early) keeps it where
+    #    the results make them that race's nominee or winner. Their filing is
+    #    a member's now, so it is among no race's filers, and they are not the
+    #    seat's record incumbent: passed over, on the refresh of 2026-12-07
+    #    the fiction gave Oklahoma's Senate seat, which Kevin Hern had held
+    #    since November 30, to the best-funded filer left - one the primary
+    #    had eliminated - and archived Hern as OK-1's holder who had won
+    #    nothing, and Mark Tedford's OK-1 went to a newcomer.
+    from kyc import record as record_mod
+    early = record_mod.seat_changes(record, snap)
+    early = set(early["winners"]) | set(early["successors"])
+    for p in sorted((p for p in members.values()
+                     if record_mod.seated_since_election(p) and p.get("raceId") in record["races"]),
+                    key=lambda p: p["id"]):
+        if p["raceId"] not in holder and keeps(p, p["raceId"]):
+            holder[p["raceId"]] = ("seated", p["id"])
     # 1. A member running for another record seat whose incumbent is not
     #    that race's nominee or winner, and who is that race's nominee, takes
     #    it.
@@ -286,7 +306,10 @@ def january(root=REPO):
         log.append(["newcomer", rid, bid])
 
     # 4. Re-seat the holders; anyone holding a seat on the ballot who won
-    #    none leaves on January 3 (Ohio's appointee when the winner is seated).
+    #    none leaves on January 3 (Ohio's appointee when the winner is seated),
+    #    and so does anyone seated in one since Election Day whom step 0 did
+    #    not keep: a successor who lost the regular race leaves when its
+    #    winner is seated, a senator as much as a representative.
     seated_in = {bid: rid for rid, (_kind, bid) in holder.items()}
     gone = []
     for bid, p in list(people.items()):
@@ -315,7 +338,8 @@ def january(root=REPO):
             p["fecAll"] = every
             p["fec"] = [i for i in every if i.startswith("S" if senate else "H")]
             log.append([holder[rid][0], rid, bid])
-        elif bid in held.values() or (p["chamber"] == "House" and p["state"] != "PR"):
+        elif bid in held.values() or bid in early or (p["chamber"] == "House"
+                                                      and p["state"] != "PR"):
             left = "2026-12-08" if bid == oh else NEW_TERM
             # Their name block and article title as legislators-historical
             # holds them (the snapshot's nameParts and wikipedia), as for

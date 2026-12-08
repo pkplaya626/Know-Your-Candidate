@@ -233,7 +233,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3847 tests, no dependencies
+python -m unittest discover tests             # 3848 tests, no dependencies
 npm install && npm test                       # 5415 real-DOM checks (needs jsdom)
 ```
 
@@ -2183,7 +2183,16 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     put him under "Seat held by" and not among the people on its ballot,
     the Challengers chip's note counted neither, and every daily refresh
     from December 2 to 6 failed on a test that took a senator seated since
-    Election Day to be up in 2028.
+    Election Day to be up in 2028. The January rehearsal's fiction did not
+    know them either. Its first refresh with both seated (2026-12-07, #297)
+    failed: their filings were members' now and among no race's filers, and
+    neither was his seat's record incumbent, so the fiction gave Hern's
+    Senate seat to the best-funded filer left, one the primary had
+    eliminated, and archived Hern as OK-1's holder who had won nothing, and
+    the grid showed the eliminated filer as a senator. A member seated since
+    Election Day in the seat of a race the results make them win keeps it
+    there (`rehearse_changeover.january`, step 0), and one who lost it
+    leaves on January 3, a senator as much as a representative.
     A nominee the record seats for the term their race decided, where the
     results read marked no winner, is "Seated for the new term" ("Seated
     for the 2027–2029 term", credited to Congress's record:
@@ -5181,7 +5190,20 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       certification) and written; 24 rest on MultiState alone (Kansas also
       on NPR's report) and are held "not checked", their offices' pages
       refusing a script, drawn by one, or not yet found; Guam's official
-      summary is recorded for the day its article is read again.
+      summary is recorded for the day its article is read again. On
+      2026-12-07 twelve more were checked against their offices' own
+      results, read as this project, many from the data file the office's
+      own results app loads (Arkansas's, Colorado's, Connecticut's,
+      Florida's, Georgia's, Iowa's, Idaho's, Illinois's, Kansas's,
+      Pennsylvania's, Rhode Island's and Texas's; Idaho's, Pennsylvania's -
+      in-person ballots only - and Texas's still marked unofficial, which
+      their words say), and a read under them confirmed all twelve: 26
+      called, 13 held. Alabama's statewide figures were a reader's own sums
+      of the county files (its certification is a scan with no text) and
+      are no check; Minnesota's office answered with a bot wall, and
+      Arizona's, Maine's, Michigan's, New Hampshire's, Nevada's, New York's,
+      Ohio's, Oklahoma's, Tennessee's and Wisconsin's refuse this project's
+      reader outright: those wait for a person.
     - **The check is the verdict, and the page confirms it**
       (`governor_results.conclude`, `present`). What is shown is the verdict
       the check records (`entry_verdict`: the entry's person - in the
