@@ -1151,7 +1151,7 @@
    "url": "http://www.veterans.senate.gov/"
   }
  },
- "fetched": "2026-11-29T16:20:44+00:00",
+ "fetched": "2026-12-07T20:50:23+00:00",
  "members": {
   "A000055": [
    {
@@ -1574,32 +1574,6 @@
     "code": "SSHR11",
     "party": "minority",
     "rank": 6,
-    "title": null
-   }
-  ],
-  "A000383": [
-   {
-    "code": "SLIA",
-    "party": "majority",
-    "rank": 6,
-    "title": null
-   },
-   {
-    "code": "SSHR",
-    "party": "majority",
-    "rank": 12,
-    "title": null
-   },
-   {
-    "code": "SSHR11",
-    "party": "majority",
-    "rank": 7,
-    "title": null
-   },
-   {
-    "code": "SSHR12",
-    "party": "majority",
-    "rank": 9,
     "title": null
    }
   ],
@@ -3801,6 +3775,12 @@
     "title": null
    },
    {
+    "code": "HSFA07",
+    "party": "minority",
+    "rank": 7,
+    "title": null
+   },
+   {
     "code": "HSGO27",
     "party": "minority",
     "rank": 3,
@@ -3948,6 +3928,14 @@
     "code": "HSSM27",
     "party": "majority",
     "rank": 3,
+    "title": null
+   }
+  ],
+  "B001328": [
+   {
+    "code": "HSBA",
+    "party": "minority",
+    "rank": 24,
     "title": null
    }
   ],
@@ -4215,7 +4203,7 @@
    {
     "code": "SSAP18",
     "party": "majority",
-    "rank": 9,
+    "rank": 10,
     "title": "Ex Officio"
    },
    {
@@ -4233,13 +4221,13 @@
    {
     "code": "SSAP22",
     "party": "majority",
-    "rank": 9,
+    "rank": 10,
     "title": "Ex Officio"
    },
    {
     "code": "SSAP23",
     "party": "majority",
-    "rank": 5,
+    "rank": 6,
     "title": "Ex Officio"
    },
    {
@@ -4381,19 +4369,19 @@
    {
     "code": "SSEV08",
     "party": "majority",
-    "rank": 8,
+    "rank": 9,
     "title": "Ex Officio"
    },
    {
     "code": "SSEV09",
     "party": "majority",
-    "rank": 5,
+    "rank": 6,
     "title": "Ex Officio"
    },
    {
     "code": "SSEV10",
     "party": "majority",
-    "rank": 8,
+    "rank": 9,
     "title": "Ex Officio"
    },
    {
@@ -4881,13 +4869,13 @@
    {
     "code": "SSHR11",
     "party": "majority",
-    "rank": 8,
+    "rank": 7,
     "title": "Ex Officio"
    },
    {
     "code": "SSHR12",
     "party": "majority",
-    "rank": 10,
+    "rank": 9,
     "title": "Ex Officio"
    }
   ],
@@ -7171,7 +7159,7 @@
    {
     "code": "HSFA17",
     "party": "minority",
-    "rank": 4,
+    "rank": 3,
     "title": null
    }
   ],
@@ -9861,6 +9849,18 @@
     "party": "minority",
     "rank": 4,
     "title": null
+   },
+   {
+    "code": "HSVR03",
+    "party": "minority",
+    "rank": 5,
+    "title": null
+   },
+   {
+    "code": "HSVR11",
+    "party": "minority",
+    "rank": 2,
+    "title": null
    }
   ],
   "G000605": [
@@ -9956,6 +9956,110 @@
     "code": "HSSY",
     "party": "majority",
     "rank": 22,
+    "title": null
+   }
+  ],
+  "G000608": [
+   {
+    "code": "SSAP",
+    "party": "majority",
+    "rank": 15,
+    "title": null
+   },
+   {
+    "code": "SSBU",
+    "party": "majority",
+    "rank": 11,
+    "title": null
+   },
+   {
+    "code": "SSEV",
+    "party": "majority",
+    "rank": 10,
+    "title": null
+   },
+   {
+    "code": "SSJU",
+    "party": "majority",
+    "rank": 12,
+    "title": null
+   },
+   {
+    "code": "SSAP16",
+    "party": "majority",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP18",
+    "party": "majority",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP19",
+    "party": "majority",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP22",
+    "party": "majority",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP23",
+    "party": "majority",
+    "rank": 5,
+    "title": null
+   },
+   {
+    "code": "SSAP24",
+    "party": "majority",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSEV08",
+    "party": "majority",
+    "rank": 8,
+    "title": null
+   },
+   {
+    "code": "SSEV09",
+    "party": "majority",
+    "rank": 5,
+    "title": null
+   },
+   {
+    "code": "SSEV10",
+    "party": "majority",
+    "rank": 8,
+    "title": null
+   },
+   {
+    "code": "SSJU04",
+    "party": "majority",
+    "rank": 7,
+    "title": null
+   },
+   {
+    "code": "SSJU22",
+    "party": "majority",
+    "rank": 6,
+    "title": null
+   },
+   {
+    "code": "SSJU25",
+    "party": "majority",
+    "rank": 6,
+    "title": null
+   },
+   {
+    "code": "SSJU28",
+    "party": "majority",
+    "rank": 6,
     "title": null
    }
   ],
@@ -12103,7 +12207,7 @@
    {
     "code": "HSFA07",
     "party": "minority",
-    "rank": 3,
+    "rank": 4,
     "title": null
    },
    {
@@ -12175,6 +12279,12 @@
     "party": "minority",
     "rank": 2,
     "title": null
+   },
+   {
+    "code": "HSFA17",
+    "party": "minority",
+    "rank": 1,
+    "title": "Ranking Member"
    }
   ],
   "J000310": [
@@ -12521,7 +12631,7 @@
    {
     "code": "HSFA13",
     "party": "minority",
-    "rank": 2,
+    "rank": 5,
     "title": null
    },
    {
@@ -16497,7 +16607,7 @@
     "title": null
    },
    {
-    "code": "HSFA17",
+    "code": "HSFA13",
     "party": "minority",
     "rank": 1,
     "title": "Ranking Member"
@@ -18953,6 +19063,12 @@
     "party": "minority",
     "rank": 2,
     "title": null
+   },
+   {
+    "code": "HSFA16",
+    "party": "minority",
+    "rank": 5,
+    "title": null
    }
   ],
   "P000608": [
@@ -20647,8 +20763,8 @@
    {
     "code": "HSFA13",
     "party": "minority",
-    "rank": 1,
-    "title": "Ranking Member"
+    "rank": 2,
+    "title": null
    }
   ],
   "S000510": [
@@ -21313,9 +21429,9 @@
     "title": null
    },
    {
-    "code": "HSFA17",
+    "code": "HSFA13",
     "party": "minority",
-    "rank": 3,
+    "rank": 6,
     "title": null
    },
    {
@@ -21895,7 +22011,7 @@
    {
     "code": "HSFA07",
     "party": "minority",
-    "rank": 4,
+    "rank": 2,
     "title": null
    },
    {
@@ -23137,7 +23253,7 @@
    {
     "code": "HSFA07",
     "party": "minority",
-    "rank": 2,
+    "rank": 3,
     "title": null
    },
    {
@@ -24583,6 +24699,12 @@
     "party": "minority",
     "rank": 1,
     "title": "Ranking Member"
+   },
+   {
+    "code": "HSFA17",
+    "party": "minority",
+    "rank": 4,
+    "title": null
    }
   ],
   "W000798": [

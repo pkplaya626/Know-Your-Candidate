@@ -4791,11 +4791,6 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://candidates.radicalrelay.us/p/CAND_42.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://candidates.radicalrelay.us/p/CAND_43.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
@@ -9511,6 +9506,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://candidates.radicalrelay.us/p/FEC_H6KY05202.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_H6KY06143.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
@@ -9677,6 +9677,11 @@
   </url>
   <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_H6LA06158.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://candidates.radicalrelay.us/p/FEC_H6LA06174.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -11797,11 +11802,6 @@
   </url>
   <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_H6OK01227.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://candidates.radicalrelay.us/p/FEC_H6OK01235.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -13941,6 +13941,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://candidates.radicalrelay.us/p/FEC_H6WI06274.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_H6WI07199.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
@@ -14142,6 +14147,11 @@
   </url>
   <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_S0KY00339.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://candidates.radicalrelay.us/p/FEC_S0NJ00258.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -14806,11 +14816,6 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://candidates.radicalrelay.us/p/FEC_S6MN00556.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_S6MS00109.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
@@ -14872,6 +14877,11 @@
   </url>
   <url>
     <loc>https://candidates.radicalrelay.us/p/FEC_S6NE00152.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://candidates.radicalrelay.us/p/FEC_S6NE00202.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -16841,6 +16851,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://candidates.radicalrelay.us/p/T000493.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://candidates.radicalrelay.us/p/U000040.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
@@ -18427,6 +18442,11 @@
   </url>
   <url>
     <loc>https://candidates.radicalrelay.us/o/fjc-13762239.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://candidates.radicalrelay.us/o/fjc-13762240.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>

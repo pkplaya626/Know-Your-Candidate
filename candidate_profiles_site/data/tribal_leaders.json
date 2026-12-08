@@ -1,9 +1,9 @@
 {
  "count": 602,
- "edited": "2026-11-27",
+ "edited": "2026-12-07",
  "entries": [
   {
-   "id": "015f1f8c-5349-4a79-b0ac-f01db86dd691",
+   "id": "c305e969-1479-4966-a899-8730ff5a34ed",
    "kind": "tribe",
    "leader": "John Raymond Johnson",
    "name": "Absentee-Shawnee Tribe of Indians of Oklahoma",
@@ -12,7 +12,7 @@
    "title": "Governor"
   },
   {
-   "id": "eb297215-5176-4228-ae85-9f4cf507032c",
+   "id": "85578b56-1bbf-4776-a406-f62e0819cdf5",
    "kind": "tribe",
    "leader": "Etta P Kuzakin",
    "name": "Agdaagux Tribe of King Cove",
@@ -21,7 +21,7 @@
    "title": "President"
   },
   {
-   "id": "65ca0dc7-3b5b-471a-8c01-8fc0364027b6",
+   "id": "a62d7657-6bf4-4b36-9df2-6e4c61414364",
    "kind": "tribe",
    "leader": "Jeff L. Grubbe",
    "name": "Agua Caliente Band of Cahuilla Indians of the Agua Caliente Indian Reservation, California",
@@ -30,7 +30,7 @@
    "title": "Chairman"
   },
   {
-   "id": "077bcd0b-5d5c-47e1-85d7-91d2024e3e47",
+   "id": "61d66dde-e3e1-4a67-8dc9-43e232c9b421",
    "kind": "tribe",
    "leader": "Gabriel Lopez",
    "name": "Ak-Chin Indian Community",
@@ -39,7 +39,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c11908aa-fdf0-4e69-a3c9-1982154a4083",
+   "id": "8573a492-2728-42c2-b985-a077db19229d",
    "kind": "tribe",
    "leader": "Willie Kasayulie",
    "name": "Akiachak Native Community",
@@ -48,7 +48,7 @@
    "title": "Council Chairman"
   },
   {
-   "id": "6cb32778-8d39-4a7e-b934-4827f86479e5",
+   "id": "d9d562c2-68fd-4cfc-9d29-5a1ae586117e",
    "kind": "tribe",
    "leader": "Michael P. Williams, Sr.",
    "name": "Akiak Native Community",
@@ -57,7 +57,7 @@
    "title": "Chief"
   },
   {
-   "id": "2c09f8d6-ad73-40fc-9081-f38178ac82b6",
+   "id": "af68373a-16e3-49b4-ace5-c35291804bf7",
    "kind": "tribe",
    "leader": "Rick Sylestine",
    "name": "Alabama-Coushatta Tribe of Texas",
@@ -67,7 +67,7 @@
   },
   {
    "disputed": true,
-   "id": "4fcbc933-2166-4e2b-83b6-f6f19e199344",
+   "id": "1fa3039b-86cc-44cc-a07c-7f58049b6310",
    "kind": "tribe",
    "leader": "Wilson Yargee / Sam Marshall",
    "name": "Alabama-Quassarte Tribal Town",
@@ -76,7 +76,7 @@
    "title": "Chief"
   },
   {
-   "id": "071e243f-6d43-4118-9a87-744dbc13b21c",
+   "id": "562c4a79-945f-4fa1-9c93-170f8fa4bac2",
    "kind": "tribe",
    "leader": "Harding Sam",
    "name": "Alatna Village",
@@ -85,7 +85,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "a8d218d8-3219-43a4-973a-373f54e35ba4",
+   "id": "23dd54af-ad36-4766-8402-79197526a7af",
    "kind": "tribe",
    "leader": "John W Melovidov",
    "name": "Aleut Community of St. Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands) (previously listed as Saint Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands))",
@@ -94,7 +94,7 @@
    "title": "President"
   },
   {
-   "id": "d4390287-ea3f-4c00-95a7-50b028471399",
+   "id": "e3fc226e-0e58-4c2a-884f-4774a61970bb",
    "kind": "tribe",
    "leader": "Francis H. Thompson",
    "name": "Algaaciq Native Village (St. Mary's)",
@@ -103,7 +103,7 @@
    "title": "President"
   },
   {
-   "id": "b1b3b6cc-819f-4b3a-a105-ed4c6fd16cd1",
+   "id": "512cecaf-d537-4ea7-a690-083e4ecfc292",
    "kind": "tribe",
    "leader": "Pollack Simon, Jr.",
    "name": "Allakaket Village",
@@ -112,7 +112,7 @@
    "title": "First Chief"
   },
   {
-   "id": "13cd0046-c5a1-4b7b-9171-a66fa421cd6e",
+   "id": "3750bb69-53c2-44cf-beb9-bfeb310ba832",
    "kind": "tribe",
    "leader": "Phillip Del Rosa",
    "name": "Alturas Indian Rancheria, California",
@@ -121,7 +121,7 @@
    "title": "Chairman"
   },
   {
-   "id": "63d2f946-ec74-4786-b944-8307e9f80c52",
+   "id": "90497332-61bc-4bd1-85a6-a03bba053a8b",
    "kind": "tribe",
    "leader": "Jeffrey Peterson",
    "name": "Alutiiq Tribe of Old Harbor",
@@ -130,7 +130,7 @@
    "title": "Chief"
   },
   {
-   "id": "f408953e-74ab-4936-98c3-3d56d51f862d",
+   "id": "48c6ed77-fef1-4a10-8643-9a0948d183f7",
    "kind": "tribe",
    "leader": "Mary Jean Duncan",
    "name": "Angoon Community Association",
@@ -139,7 +139,7 @@
    "title": "President"
   },
   {
-   "id": "bc2ff247-1305-4cbf-885f-f275b7b0fd9e",
+   "id": "bc46f2a6-21b7-4f92-9bba-21a4129cc2a4",
    "kind": "tribe",
    "leader": "Nathan Elswick",
    "name": "Anvik Village",
@@ -148,7 +148,7 @@
    "title": "First Chief"
   },
   {
-   "id": "62cf6462-5ab5-4797-b2cd-db263139547c",
+   "id": "25e96e27-9262-4a7e-8107-d7177ceaf318",
    "kind": "tribe",
    "leader": "Durell Cooper III",
    "name": "Apache Tribe of Oklahoma",
@@ -157,7 +157,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b5e61e88-819d-4cdd-abec-1eda2d4018c7",
+   "id": "444836bb-e699-49b5-ad1f-384a431cd6fa",
    "kind": "tribe",
    "leader": "Galen Gilbert",
    "name": "Arctic Village (See Native Village of Venetie Tribal Government)",
@@ -166,7 +166,7 @@
    "title": "First Chief"
   },
   {
-   "id": "0deebc1b-f007-4f06-9e22-312f71a7727b",
+   "id": "c4b4c156-1e22-48c4-a92e-43bfdab96790",
    "kind": "tribe",
    "leader": "James C. Landlord",
    "name": "Asa'carsarmiut Tribe",
@@ -175,7 +175,7 @@
    "title": "First Chief"
   },
   {
-   "id": "e2d0e35a-7a0d-4ed0-bfb7-8404f7120ff2",
+   "id": "35cdf755-1961-4341-ac8e-7265d4b96785",
    "kind": "tribe",
    "leader": "Floyd Azure",
    "name": "Assiniboine and Sioux Tribes of the Fort Peck Indian Reservation, Montana",
@@ -184,7 +184,7 @@
    "title": "Chairman"
   },
   {
-   "id": "bdc048c1-5290-43cd-9df2-d3e86381ab37",
+   "id": "b8946d9b-e1d7-4f2f-8c55-fa208135c87f",
    "kind": "tribe",
    "leader": "Amanda Augustine",
    "name": "Augustine Band of Cahuilla Indians, California",
@@ -193,7 +193,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "f1f61a27-a2a8-4eb3-856e-f156a7748e1b",
+   "id": "0f713bd8-6eba-4cd5-82bc-480070144e06",
    "kind": "tribe",
    "leader": "Elizabeth Arbuckle, Phd",
    "name": "Bad River Band of the Lake Superior Tribe of Chippewa Indians of the Bad River Reservation, Wisconsin",
@@ -202,7 +202,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "18d98ce8-795f-4db9-97f1-e92454437057",
+   "id": "433fd700-3bcd-4d2b-9ea3-fc24033a69e3",
    "kind": "tribe",
    "leader": "Whitney Gravelle",
    "name": "Bay Mills Indian Community, Michigan",
@@ -211,7 +211,7 @@
    "title": "President"
   },
   {
-   "id": "638ef554-d020-40c7-803c-a5d0068ccb43",
+   "id": "bb526f8a-7517-4d5d-bcfb-7b2f349016f0",
    "kind": "tribe",
    "leader": "Josefina Frank",
    "name": "Bear River Band of the Rohnerville Rancheria, California",
@@ -220,7 +220,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "b22ec9b9-2aee-43a6-b851-9c269a185cf8",
+   "id": "287a81c3-9908-44d9-911f-9959f837a279",
    "kind": "tribe",
    "leader": "Rhonda Pitka",
    "name": "Beaver Village",
@@ -229,7 +229,7 @@
    "title": "First Chief"
   },
   {
-   "id": "9e456fe6-cec0-432d-93e3-b98ad4188830",
+   "id": "83c9db30-e598-41aa-8aba-64460ad3d37c",
    "kind": "tribe",
    "leader": "Francis Steele, Jr.",
    "name": "Berry Creek Rancheria of Maidu Indians of California",
@@ -238,7 +238,7 @@
    "title": "Chairman"
   },
   {
-   "id": "a25cdbb5-b345-43b1-9f31-c2694c804176",
+   "id": "e9c4be02-dd9c-474e-8877-233e8b3d554d",
    "kind": "tribe",
    "leader": "Virgil Moorehead",
    "name": "Big Lagoon Rancheria, California",
@@ -247,7 +247,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b3881df9-fe0b-4dc1-9e71-07f189550261",
+   "id": "0aa6700f-7cf2-4651-a1ad-c174e5a028b3",
    "kind": "tribe",
    "leader": "Cheyenne Stone",
    "name": "Big Pine Paiute Tribe of the Owens Valley",
@@ -256,7 +256,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "6063876f-db6c-4851-abe2-13bef91192ab",
+   "id": "7458edd8-a23d-4cbe-893c-4ecf3b4c0f0f",
    "kind": "tribe",
    "leader": "Elizabeth Hutchins-Kipp",
    "name": "Big Sandy Rancheria of Western Mono Indians of California",
@@ -265,7 +265,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "c9041b2e-3420-42bb-bc07-638412b1948c",
+   "id": "0200f702-25a0-472d-aa11-178bcebd8a05",
    "kind": "tribe",
    "leader": "Flaman McCloud, Jr.",
    "name": "Big Valley Band of Pomo Indians of the Big Valley Rancheria, California",
@@ -274,7 +274,7 @@
    "title": "Chairman"
   },
   {
-   "id": "34924a99-536a-419f-952d-61d439734a91",
+   "id": "6bfdd47b-d641-4391-a19d-e6eeeabd3739",
    "kind": "tribe",
    "leader": "Jacqueline Baalam",
    "name": "Birch Creek Tribe",
@@ -283,7 +283,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "37491163-d6eb-4490-97fa-e7975447ef90",
+   "id": "f89a7e89-3736-4bb9-bae9-f950e40af133",
    "kind": "tribe",
    "leader": "William Vega",
    "name": "Bishop Paiute Tribe",
@@ -292,7 +292,7 @@
    "title": "Chairman"
   },
   {
-   "id": "6756491f-187b-496b-b47d-f26231eec1e8",
+   "id": "a12f4884-9a61-4247-b024-4e0e8f1ad607",
    "kind": "tribe",
    "leader": "Terry Tatsey",
    "name": "Blackfeet Tribe of the Blackfeet Indian Reservation of Montana",
@@ -301,7 +301,7 @@
    "title": "Chairman"
   },
   {
-   "id": "712a5a92-d3fa-48bc-885c-7061d06c00a0",
+   "id": "27edc84f-7867-45cb-a4fb-18e317596105",
    "kind": "tribe",
    "leader": "Jason Ramos",
    "name": "Blue Lake Rancheria, California",
@@ -310,7 +310,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "ec604826-b066-431a-8ca9-804883d4c417",
+   "id": "b994f4b3-8051-4ab6-913b-e3c5ae0fa095",
    "kind": "tribe",
    "leader": "Kaitlin Crawford",
    "name": "Bridgeport Indian Colony",
@@ -319,7 +319,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a34729e0-9f07-4d38-bea3-bd985015fd7c",
+   "id": "71f19f87-be96-42e4-a97f-3b731bc03828",
    "kind": "tribe",
    "leader": "Jessalynn Pastran",
    "name": "Buena Vista Rancheria of Me-Wuk Indians of California",
@@ -328,7 +328,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "4668136e-b52f-4c3e-a732-6c598e9245c1",
+   "id": "0c526b3a-bd6e-4476-a50a-95d4b7fc138e",
    "kind": "tribe",
    "leader": "Kennedy Tracy",
    "name": "Burns Paiute Tribe",
@@ -337,7 +337,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "436f219d-67d6-405e-a0e1-83d5ae7e181a",
+   "id": "423a9832-c199-4d69-892e-7f2fb522f76a",
    "kind": "tribe",
    "leader": "Doug Welmas",
    "name": "Cabazon Band of Cahuilla Indians (previously listed as Cabazon Band of Mission Indians, California)",
@@ -346,7 +346,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b3b65776-1eb1-434f-a797-ede1f7f22e36",
+   "id": "191a3fd7-2059-4679-8f26-68772559837e",
    "kind": "tribe",
    "leader": "Wayne Mitchum, Jr.",
    "name": "Cachil DeHe Band of Wintun Indians of the Colusa Indian Community of the Colusa Rancheria, California",
@@ -355,7 +355,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e50b3010-5e3b-47ad-99fc-19fa6c94fdd5",
+   "id": "b39536bb-fd81-4d72-91d1-0fea0fe2bd58",
    "kind": "tribe",
    "leader": "Bobby Gonzalez",
    "name": "Caddo Nation of Oklahoma",
@@ -364,7 +364,7 @@
    "title": "Chairman"
   },
   {
-   "id": "73872ad4-bd56-4775-ab7f-5801e0ab75c1",
+   "id": "45ca6fe1-faff-4e94-800e-9f1c4fd6e1c8",
    "kind": "tribe",
    "leader": "Misty Davidson",
    "name": "Cahto Tribe of the Laytonville Rancheria",
@@ -373,7 +373,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "4f1834a9-eb3b-4dca-9e02-e69bffad845c",
+   "id": "4d6e1304-25c2-425b-b257-a5925cf08251",
    "kind": "tribe",
    "leader": "Erica Schenk",
    "name": "Cahuilla Band of Indians",
@@ -382,7 +382,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "85c72936-7b32-4c43-8b90-1480ada701d4",
+   "id": "a840a4dc-e141-4e05-acda-6ac6587d21e9",
    "kind": "tribe",
    "leader": "Antoinette Del Rio",
    "name": "California Valley Miwok Tribe, California",
@@ -391,7 +391,7 @@
    "title": "Interim Chairwoman"
   },
   {
-   "id": "58035b43-014f-46ad-85f2-5feb0440a9ba",
+   "id": "ceb65f8a-1e68-44fd-afda-106cf3b916d5",
    "kind": "tribe",
    "leader": "Marcus Cuerro",
    "name": "Campo Band of Diegueno Mission Indians of the Campo Indian Reservation, California",
@@ -400,7 +400,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d918a840-ef5c-4bd3-ba81-e4b6db879b93",
+   "id": "daf52818-7ef5-4c93-a178-e381537b66de",
    "kind": "tribe",
    "leader": null,
    "name": "Capitan Grande Band of Diegueno Mission Indians of California (Barona Group of Capitan Grande Band of Mission Indians of the Barona Reservation, California; Viejas (Baron Long) Group of Capitan Grande Band of Mission Indians of the Viejas Reservation, California)",
@@ -409,27 +409,27 @@
    "title": null
   },
   {
-   "id": "df924c4d-fc24-44cc-be34-2d8aa82bcb4f",
+   "id": "0d398a8b-a23f-4dca-9913-bece1c91fc5a",
    "kind": "affiliate",
    "leader": "Raymond Welch",
    "name": "Capitan Grande Band of Diegueno Mission Indians of California: Barona Group of Capitan Grande Band of Mission Indians of the Barona Reservation, California",
-   "parent": "d918a840-ef5c-4bd3-ba81-e4b6db879b93",
+   "parent": "daf52818-7ef5-4c93-a178-e381537b66de",
    "region": "Pacific",
    "state": "CA",
    "title": "Spokesman"
   },
   {
-   "id": "d1e25991-30fb-4a0d-ae48-fcd137ce8497",
+   "id": "ca9458be-ffb5-495e-adbb-53e25774ecac",
    "kind": "affiliate",
    "leader": "John Christman",
    "name": "Capitan Grande Band of Diegueno Mission Indians of California: Viejas (Baron Long) Group of Capitan Grande Band of Mission Indians of the Viejas Reservation, California",
-   "parent": "d918a840-ef5c-4bd3-ba81-e4b6db879b93",
+   "parent": "daf52818-7ef5-4c93-a178-e381537b66de",
    "region": "Pacific",
    "state": "CA",
    "title": "Chairman"
   },
   {
-   "id": "9ffdb1be-8cce-48a9-8f72-2a40bc97112a",
+   "id": "fcc12c47-a455-4b73-af18-05b1359b23fd",
    "kind": "tribe",
    "leader": "Brian Harris",
    "name": "Catawba Indian Nation",
@@ -438,7 +438,7 @@
    "title": "Chief"
   },
   {
-   "id": "6bd212a8-032a-4b35-b3cb-b1e0058e0140",
+   "id": "d975d8d2-ed28-4edb-b14d-287a58c1deae",
    "kind": "tribe",
    "leader": "Clint Halftown",
    "name": "Cayuga Nation",
@@ -447,7 +447,7 @@
    "title": "Nation Representative"
   },
   {
-   "id": "8860c3a9-dd6e-4fce-ae4f-aee06f178c09",
+   "id": "74f6d6c3-4f33-4630-9590-8db18a026793",
    "kind": "tribe",
    "leader": "Monique Davis",
    "name": "Cedarville Rancheria, California",
@@ -456,7 +456,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "bc6323ff-5c14-4718-b189-7374d35c383f",
+   "id": "d5e55dee-5ae9-4099-bf9d-bdf4bfbe33fd",
    "kind": "tribe",
    "leader": "Richard J. Peterson",
    "name": "Central Council of the Tlingit & Haida Indian Tribes",
@@ -465,7 +465,7 @@
    "title": "President"
   },
   {
-   "id": "86315cec-b47f-4d9a-b5fa-8e825574e925",
+   "id": "7191e235-1b68-4a18-9d80-69a7dae2d7a6",
    "kind": "tribe",
    "leader": "Stephanie Herbert",
    "name": "Chalkyitsik Village",
@@ -474,7 +474,7 @@
    "title": "First Chief"
   },
   {
-   "id": "f3e3c5d1-b6cb-439f-ad7f-07019e4b03d7",
+   "id": "0a67d957-8482-4aa1-983a-d91602e9b4c3",
    "kind": "tribe",
    "leader": "Marilyn Beeter",
    "name": "Cheesh-Na Tribe",
@@ -483,7 +483,7 @@
    "title": "President"
   },
   {
-   "id": "da493378-eea0-4e7c-a226-2e2d80b4aa42",
+   "id": "24375ea3-0e6c-4377-94e8-b9c611a7c11d",
    "kind": "tribe",
    "leader": "Daniel Leivas",
    "name": "Chemehuevi Indian Tribe of the Chemehuevi Reservation, California",
@@ -492,7 +492,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ff87500b-5280-4501-a63d-60563ac684f5",
+   "id": "ed9a8b6a-0eb2-4b64-a47a-00e109fa8414",
    "kind": "tribe",
    "leader": "Garth Sundberg, Sr.",
    "name": "Cher-Ae Heights Indian Community of the Trinidad Rancheria, California",
@@ -501,7 +501,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3bf62038-1923-4c34-b9cc-ece1fff49f2a",
+   "id": "09eb870b-5042-4b79-b034-18c4b423d1c6",
    "kind": "tribe",
    "leader": "Chuck Hoskin, Jr.",
    "name": "Cherokee Nation",
@@ -510,7 +510,7 @@
    "title": "Principal Chief"
   },
   {
-   "id": "6ca8c52d-8d02-4072-a521-48e6d9dc1e46",
+   "id": "646cb5d8-0943-44ad-9b40-e06faf7fd3c6",
    "kind": "tribe",
    "leader": "Esther Friday",
    "name": "Chevak Native Village",
@@ -519,7 +519,7 @@
    "title": "First Chief"
   },
   {
-   "id": "1672e3d5-c59b-4fd4-8ac0-f04f2b18e0a5",
+   "id": "1f0e5330-6e05-492e-be1b-9ba77282fbad",
    "kind": "tribe",
    "leader": "Reggie Wassana",
    "name": "Cheyenne and Arapaho Tribes, Oklahoma",
@@ -528,7 +528,7 @@
    "title": "Governor"
   },
   {
-   "id": "0ce18a8d-6603-4441-95c6-226fdbbcaef3",
+   "id": "f6546620-27c3-41d4-9bcd-a8228cc6f695",
    "kind": "tribe",
    "leader": "Ryman LeBeau",
    "name": "Cheyenne River Sioux Tribe of the Cheyenne River Reservation, South Dakota",
@@ -537,7 +537,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f0124df9-348e-4879-9e46-33870aa2a916",
+   "id": "37546b4d-f35f-46a1-a9c3-8bd08f0f9950",
    "kind": "tribe",
    "leader": "Stephen R, Adkins",
    "name": "Chickahominy Indian Tribe",
@@ -546,7 +546,7 @@
    "title": "Chief"
   },
   {
-   "id": "13e50a14-9f93-448d-a8e0-6799b725f97b",
+   "id": "519cdd92-2a4e-4a62-902b-04a29e13a498",
    "kind": "tribe",
    "leader": "Joanne Howard",
    "name": "Chickahominy Indian Tribe—Eastern Division",
@@ -555,7 +555,7 @@
    "title": "Chief"
   },
   {
-   "id": "e97f7ea6-ef8f-47c8-b97d-87b8ca328d72",
+   "id": "d8e714f8-0fdd-446d-b0cb-9385c0904eb1",
    "kind": "tribe",
    "leader": "Gary Harrison",
    "name": "Chickaloon Native Village",
@@ -564,7 +564,7 @@
    "title": "Chairman"
   },
   {
-   "id": "993fd8ab-2c90-4d51-ab9e-3342f670a3dd",
+   "id": "5ad5fa6a-cd1f-49b3-b53e-ba76932c303e",
    "kind": "tribe",
    "leader": "Joseph Mathiesen-Powell",
    "name": "Chicken Ranch Rancheria of Me-Wuk Indians of California",
@@ -573,7 +573,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f6bf466f-fa79-4e0f-a9a2-5efedd6b89e8",
+   "id": "6d5e65b4-0b11-46a0-bfe1-8e9d9c276607",
    "kind": "tribe",
    "leader": "Roderick Carlson",
    "name": "Chignik Bay Tribal Council",
@@ -582,7 +582,7 @@
    "title": "President"
   },
   {
-   "id": "693f476e-de08-4e76-ab8c-35774db1495c",
+   "id": "422f5c83-ef6d-46ff-9625-6c1e831d738d",
    "kind": "tribe",
    "leader": "Terry Stepanoff",
    "name": "Chignik Lake Village",
@@ -591,7 +591,7 @@
    "title": "President"
   },
   {
-   "id": "763f0d24-bda2-4b22-9868-d51b5dfffcc3",
+   "id": "2137bfbe-74dd-46fa-885f-9aaf871b6461",
    "kind": "tribe",
    "leader": "Kimberly Strong",
    "name": "Chilkat Indian Village (Klukwan)",
@@ -600,7 +600,7 @@
    "title": "President"
   },
   {
-   "id": "4a21d2f5-be59-46a8-84f4-a0e7f6f6e988",
+   "id": "2e990870-9758-4c08-9142-e02bb76f80f2",
    "kind": "tribe",
    "leader": "James Hart",
    "name": "Chilkoot Indian Association (Haines)",
@@ -609,7 +609,7 @@
    "title": "President"
   },
   {
-   "id": "8850b7e7-015d-4edf-bfe6-3210db4ad086",
+   "id": "4899b914-0369-47de-b832-3bae305fbf2b",
    "kind": "tribe",
    "leader": "Dean Peterson",
    "name": "Chinik Eskimo Community (Golovin)",
@@ -618,7 +618,7 @@
    "title": "President"
   },
   {
-   "id": "37d9c789-1966-491d-92b0-97151c36d3b1",
+   "id": "67243bd5-a7a3-4688-bac5-1f1cf1a69565",
    "kind": "tribe",
    "leader": "Harlan Baker",
    "name": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
@@ -627,7 +627,7 @@
    "title": "Chairman"
   },
   {
-   "id": "76d8ac2f-1ed8-43a3-bff7-1392b15cf07a",
+   "id": "1f783310-abea-497c-af22-79eb76b6a2da",
    "kind": "tribe",
    "leader": "Melissa M. Darden",
    "name": "Chitimacha Tribe of Louisiana",
@@ -636,7 +636,7 @@
    "title": "Chairman"
   },
   {
-   "id": "eda40779-4bec-422f-a505-169114dece7a",
+   "id": "87cde4b7-816c-402b-8859-4bc32b07fd6a",
    "kind": "tribe",
    "leader": "Thomas Myomick",
    "name": "Chuloonawick Native Village",
@@ -645,7 +645,7 @@
    "title": "President"
   },
   {
-   "id": "44dd8516-c740-4089-b9a5-6f60397764b0",
+   "id": "0bee8c2c-945b-450d-8afb-49e635b58b91",
    "kind": "tribe",
    "leader": "Dennis Carroll",
    "name": "Circle Native Community",
@@ -654,7 +654,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "67b49c67-91ac-4c00-8114-ccfce0527191",
+   "id": "28e581fb-c904-4425-9ae4-4c5c0c681964",
    "kind": "tribe",
    "leader": "John Barrett",
    "name": "Citizen Potawatomi Nation, Oklahoma",
@@ -663,7 +663,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9899d26c-93ee-49a4-8077-16195f8912bf",
+   "id": "48e8c3a8-9f5f-4144-9c6a-aa95c98ef772",
    "kind": "tribe",
    "leader": "Patricia Hermosillo",
    "name": "Cloverdale Rancheria of Pomo Indians of California",
@@ -672,7 +672,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "d099817f-1c79-4f9f-a374-f6661509e0aa",
+   "id": "79f90c23-40f4-4d86-a591-a35de39820ae",
    "kind": "tribe",
    "leader": "Sherry Cordova",
    "name": "Cocopah Tribe of Arizona",
@@ -681,7 +681,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e0840bb2-3c1c-4712-9f04-62345c5bf632",
+   "id": "a901d44f-b3ed-4192-bc28-555f135578cd",
    "kind": "tribe",
    "leader": "Chief J. Allan",
    "name": "Coeur D'Alene Tribe",
@@ -690,7 +690,7 @@
    "title": "Chairman"
   },
   {
-   "id": "641d231e-c6f0-40f4-b582-dfa48b70d574",
+   "id": "1348f9f4-daa3-4662-a3dc-874859231c23",
    "kind": "tribe",
    "leader": "Blossom Garcia",
    "name": "Cold Springs Rancheria of Mono Indians of California",
@@ -699,7 +699,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "8394c1f7-36a0-4342-9856-e156528922aa",
+   "id": "b42d2e98-870e-4825-9cfb-aeb32f44cbe0",
    "kind": "tribe",
    "leader": "Amelia Flores",
    "name": "Colorado River Indian Tribes of the Colorado River Indian Reservation, Arizona and California",
@@ -708,7 +708,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "7d62ef27-78e1-43b5-aa11-da35fa78ff9f",
+   "id": "7092feb5-a115-49c1-99fe-ac65bfec3c72",
    "kind": "tribe",
    "leader": "Forrest Tahdooahnippah",
    "name": "Comanche Nation, Oklahoma",
@@ -717,7 +717,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3c952e55-f11d-4f57-b737-14f3b91d3bb6",
+   "id": "30eb0abc-5bc8-4e43-af4e-17d39c27d8fa",
    "kind": "tribe",
    "leader": "Michael Dolson",
    "name": "Confederated Salish and Kootenai Tribes of the Flathead Reservation",
@@ -726,7 +726,7 @@
    "title": "Chairman"
   },
   {
-   "id": "4083f99d-961e-442d-aa67-03c92ec615dd",
+   "id": "a7dcea76-f422-4502-8289-813d4b858e8a",
    "kind": "tribe",
    "leader": "Gerald Lewis",
    "name": "Confederated Tribes and Bands of the Yakama Nation",
@@ -735,7 +735,7 @@
    "title": "Chairman"
   },
   {
-   "id": "99ab70a8-5515-47a0-bfc5-1ec408003e05",
+   "id": "349018bc-dc96-4fd6-b965-0f5202f005a5",
    "kind": "tribe",
    "leader": "Delores Pigsley",
    "name": "Confederated Tribes of Siletz Indians of Oregon",
@@ -744,7 +744,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9bb7dfe7-a064-4756-80ed-a5f6dd2c9543",
+   "id": "f5618bd0-5a6b-4a5f-a59f-b891d085705b",
    "kind": "tribe",
    "leader": "Leroy Boyd",
    "name": "Confederated Tribes of the Chehalis Reservation",
@@ -753,7 +753,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3a5a15b4-7502-4e12-b652-020cf80cc419",
+   "id": "77679af7-9e5b-4c09-8439-66bbcc473482",
    "kind": "tribe",
    "leader": "Cindy Marchand",
    "name": "Confederated Tribes of the Colville Reservation",
@@ -762,7 +762,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "5a380bda-ddb6-438e-b4f4-335641901dc6",
+   "id": "86550f53-c6e6-4ad6-9252-dfa6d3e44bea",
    "kind": "tribe",
    "leader": "Teresa Spangler",
    "name": "Confederated Tribes of the Coos, Lower Umpqua and Siuslaw Indians",
@@ -771,7 +771,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "555a4a69-6f33-4c1f-9c44-5f49ebf05fcf",
+   "id": "338e46c7-ef9d-4d90-a259-4d4edf30ab96",
    "kind": "tribe",
    "leader": "Amos Murphy",
    "name": "Confederated Tribes of the Goshute Reservation, Nevada and Utah",
@@ -780,7 +780,7 @@
    "title": "Chairman"
   },
   {
-   "id": "56fa68c7-2905-42c8-a0a8-05cbfc4d9dd9",
+   "id": "8566140f-5b66-4cfb-8710-e59841394c59",
    "kind": "tribe",
    "leader": "Cheryle Kennedy",
    "name": "Confederated Tribes of the Grand Ronde Community of Oregon",
@@ -789,7 +789,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "05149ec0-ef70-465f-9e2d-fd244d2d9d70",
+   "id": "87b8b711-1642-4069-b968-e745f63a4e18",
    "kind": "tribe",
    "leader": "Kathryn Brigham",
    "name": "Confederated Tribes of the Umatilla Indian Reservation",
@@ -798,7 +798,7 @@
    "title": "Board of Trustees Chair"
   },
   {
-   "id": "c4c0147a-f32b-4dab-8c6c-0d6d18820750",
+   "id": "d6a1db8c-ba51-4fc8-89ab-9e16e8cb3bc5",
    "kind": "tribe",
    "leader": "Dennis White, III",
    "name": "Confederated Tribes of the Warm Springs Reservation of Oregon",
@@ -807,7 +807,7 @@
    "title": "Chairman"
   },
   {
-   "id": "89184322-6333-45e6-80bc-02fd7cda9b91",
+   "id": "b79b9b28-3c54-4d0d-9143-fccd61fc9738",
    "kind": "tribe",
    "leader": "Brenda Meade",
    "name": "Coquille Indian Tribe",
@@ -816,7 +816,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "cde39077-b8b1-4c7c-856c-dda0983fc3da",
+   "id": "3672278a-7d51-482b-b464-1872d90cdccd",
    "kind": "tribe",
    "leader": "David Sickey",
    "name": "Coushatta Tribe of Louisiana",
@@ -825,7 +825,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f9081931-bd8c-4099-8602-9332960d7b2b",
+   "id": "7fd215df-4e3a-428c-8c7e-1a6118300752",
    "kind": "tribe",
    "leader": "Carla Keene",
    "name": "Cow Creek Band of Umpqua Tribe of Indians",
@@ -834,7 +834,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "8b8d137e-a991-4052-b98a-a25ae2f88757",
+   "id": "b990bd45-6b16-4899-aefd-76283effd5c2",
    "kind": "tribe",
    "leader": "William Iyall",
    "name": "Cowlitz Indian Tribe",
@@ -843,7 +843,7 @@
    "title": "Chairman"
   },
   {
-   "id": "88100017-d3ea-4d60-b115-eb1cfa81dbc6",
+   "id": "8a35679f-0718-4c90-bac1-b5191bd1892d",
    "kind": "tribe",
    "leader": "Jennifer Feliz",
    "name": "Coyote Valley Band of Pomo Indians of California",
@@ -852,7 +852,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "f8125132-5802-4f4c-a942-327b998acff4",
+   "id": "6e58510b-ff45-4b5c-8fce-3a431b846d26",
    "kind": "tribe",
    "leader": "Clinton E. Cook, Sr.",
    "name": "Craig Tribal Association",
@@ -861,7 +861,7 @@
    "title": "President"
   },
   {
-   "id": "2e8dd209-b01a-4673-b311-3e7215617ab0",
+   "id": "2044779c-adf6-4e15-83f8-b09eab640746",
    "kind": "tribe",
    "leader": "Peter Lengkeek",
    "name": "Crow Creek Sioux Tribe of the Crow Creek Reservation, South Dakota",
@@ -870,7 +870,7 @@
    "title": "Chairman"
   },
   {
-   "id": "8906514f-5b64-413d-941a-3c6fa03c3f6b",
+   "id": "032a3ca5-687b-46da-9265-f41d76538b5d",
    "kind": "tribe",
    "leader": "Frank Whiteclay",
    "name": "Crow Tribe of Montana",
@@ -879,7 +879,7 @@
    "title": "Chairman"
   },
   {
-   "id": "4013ffa1-399b-4bf1-9321-ae34739d1132",
+   "id": "295236ad-aa9e-4acf-85ce-49e611e470c5",
    "kind": "tribe",
    "leader": "Gayla Hoseth",
    "name": "Curyung Tribal Council",
@@ -888,7 +888,7 @@
    "title": "First Chief"
   },
   {
-   "id": "6aff05ba-efba-41f4-8b3c-9b645e84d64d",
+   "id": "00ab07b6-524e-4c0c-b3cd-c741019d07a5",
    "kind": "tribe",
    "leader": "Michael McLane",
    "name": "Delaware Nation, Oklahoma",
@@ -897,7 +897,7 @@
    "title": "President"
   },
   {
-   "id": "20e59e1d-91fe-43ce-8b82-2ca006373c79",
+   "id": "c5d3c83f-296e-4fff-8e7a-b8eee1703610",
    "kind": "tribe",
    "leader": "Brad KillsCrow",
    "name": "Delaware Tribe of Indians",
@@ -906,7 +906,7 @@
    "title": "Chief"
   },
   {
-   "id": "89290c6b-94dc-4352-bd1e-3cb39e78db93",
+   "id": "41328495-328f-423c-9282-1706171379d4",
    "kind": "tribe",
    "leader": "Clarence Laiti",
    "name": "Douglas Indian Association",
@@ -915,7 +915,7 @@
    "title": "President"
   },
   {
-   "id": "782ccc66-00ef-4936-a14f-9cbc82a4f9be",
+   "id": "163ebcd0-837f-490e-8ac4-737510aabbbf",
    "kind": "tribe",
    "leader": "Chris Wright",
    "name": "Dry Creek Rancheria Band of Pomo Indians, California",
@@ -924,7 +924,7 @@
    "title": "Chairman"
   },
   {
-   "id": "16f11a50-3f13-423b-b68d-e83275f0526f",
+   "id": "50ece2d5-d54b-4855-90d2-c9f9302af419",
    "kind": "tribe",
    "leader": "Warren Graham",
    "name": "Duckwater Shoshone Tribe (previously listed as Duckwater Shoshone Tribe of the Duckwater Reservation, Nevada)",
@@ -933,7 +933,7 @@
    "title": "Chairman"
   },
   {
-   "id": "bfdc55e0-d5c1-4fe0-be27-de1721bf3ca3",
+   "id": "f570b633-0cc2-4141-a97d-74736d262993",
    "kind": "tribe",
    "leader": "Michell Hicks",
    "name": "Eastern Band of Cherokee Indians",
@@ -942,7 +942,7 @@
    "title": "Principal Chief"
   },
   {
-   "id": "cb5afb52-032d-4f14-bc07-d82c81990faa",
+   "id": "fbdb426c-128b-43c6-b98f-2307de72350d",
    "kind": "tribe",
    "leader": "Chris Samples",
    "name": "Eastern Shawnee Tribe of Oklahoma",
@@ -951,7 +951,7 @@
    "title": "Chief"
   },
   {
-   "id": "88cbeab2-73aa-428e-8320-3f220efb775f",
+   "id": "071dc92d-d0d1-4fb1-b143-229888cc2f1b",
    "kind": "tribe",
    "leader": "Wayland Large",
    "name": "Eastern Shoshone Tribe of the Wind River Reservation, Wyoming",
@@ -960,7 +960,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1b5e95ba-308f-4d85-ae6c-856b2d493212",
+   "id": "216aecbc-1e5e-4880-9db9-72f9b04d176b",
    "kind": "tribe",
    "leader": "Justin Alto",
    "name": "Egegik Village",
@@ -969,7 +969,7 @@
    "title": "First Chief"
   },
   {
-   "id": "7ba24258-bb10-43e6-ba5f-280505884c3d",
+   "id": "21896025-6997-4ff7-8cfe-435742e4d456",
    "kind": "tribe",
    "leader": "Aaron Leggett",
    "name": "Eklutna Native Village",
@@ -978,7 +978,7 @@
    "title": "President"
   },
   {
-   "id": "4e6a2861-14b0-424e-a950-c3d138a48780",
+   "id": "819275da-f203-4351-870c-20a545f2dfc1",
    "kind": "tribe",
    "leader": "Agustin Garcia",
    "name": "Elem Indian Colony of Pomo Indians of the Sulphur Bank Rancheria, California",
@@ -987,7 +987,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b96f90d2-30be-4e31-bbff-fbadb9feac53",
+   "id": "0b4df54a-adf7-40e8-a7a4-5e9b09661d72",
    "kind": "tribe",
    "leader": "Dale Miller",
    "name": "Elk Valley Rancheria, California",
@@ -996,7 +996,7 @@
    "title": "Chairman"
   },
   {
-   "id": "eaab6bf5-d54a-44f6-b764-1947c67f9f59",
+   "id": "e54c040e-c956-427c-85b1-0dd17e944f94",
    "kind": "tribe",
    "leader": "Alvin S. Marques",
    "name": "Ely Shoshone Tribe of Nevada",
@@ -1005,7 +1005,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d3ea3940-b64f-41a1-8c62-832d1aed978e",
+   "id": "470fed70-8e49-488a-8639-645659d35a11",
    "kind": "tribe",
    "leader": "Melvin J Gregory",
    "name": "Emmonak Village",
@@ -1014,7 +1014,7 @@
    "title": "President"
   },
   {
-   "id": "841c2b7c-4112-4f0a-948a-08b8b99d21d8",
+   "id": "e0480d33-9625-4f0a-bdcc-30b95ac3e841",
    "kind": "tribe",
    "leader": "Glenda Nelson",
    "name": "Enterprise Rancheria of Maidu Indians of California",
@@ -1023,7 +1023,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "7682b83c-fd66-43ab-8250-e07053358c38",
+   "id": "1e1e7b73-d7a2-4ad2-99d2-42a9fe2aeb98",
    "kind": "tribe",
    "leader": "Frank Thompson",
    "name": "Evansville Village (aka Bettles Field)",
@@ -1032,7 +1032,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "d4ce482b-f2e1-40b9-8b2e-fb171b907b44",
+   "id": "3c9ff649-447c-491f-b557-040d123f7c7c",
    "kind": "tribe",
    "leader": "Robert Pinto, Sr.",
    "name": "Ewiiaapaayp Band of Kumeyaay Indians (previously listed as Ewiiaapaayp Band of Kumeyaay Indians, California)",
@@ -1041,7 +1041,7 @@
    "title": "Chairman"
   },
   {
-   "id": "7e69bc9d-a100-4024-9148-598f3ed681d7",
+   "id": "56af4827-a85e-4595-b968-3c24405fb0f1",
    "kind": "tribe",
    "leader": "Greg Sarris",
    "name": "Federated Indians of Graton Rancheria, California",
@@ -1050,7 +1050,7 @@
    "title": "Chairman"
   },
   {
-   "id": "5766864b-0886-4eb5-ae5a-7985698ff448",
+   "id": "6129a226-bae3-4bbe-98e0-e9009b22101a",
    "kind": "tribe",
    "leader": "Ryan Kills-A-Hundred",
    "name": "Flandreau Santee Sioux Tribe of South Dakota",
@@ -1059,7 +1059,7 @@
    "title": "President"
   },
   {
-   "id": "c8cf4d7b-626f-4460-90fd-25c9ddf5f7d9",
+   "id": "ca6f5030-8fc7-40ab-9c17-dfef87e23b0e",
    "kind": "tribe",
    "leader": "Brooks Boyd, Sr.",
    "name": "Forest County Potawatomi Community, Wisconsin",
@@ -1068,7 +1068,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9388d637-bfa5-4451-8e03-548b1ab00934",
+   "id": "2c28034c-3fcf-476b-8c21-76f57a6297e1",
    "kind": "tribe",
    "leader": "Randall Werk, Sr.",
    "name": "Fort Belknap Indian Community of the Fort Belknap Reservation of Montana",
@@ -1077,7 +1077,7 @@
    "title": "President"
   },
   {
-   "id": "5fcd46cb-e809-427a-96f4-dd30786f4c05",
+   "id": "7ce8a6c2-e7d2-44e5-bfcf-9ee1ea419132",
    "kind": "tribe",
    "leader": "Dean Townsend",
    "name": "Fort Bidwell Indian Community of the Fort Bidwell Reservation of California",
@@ -1086,7 +1086,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9ed25868-8dd5-4edd-99cf-6fd559380af5",
+   "id": "e066dac1-aff7-462a-b7e1-0697d57a379f",
    "kind": "tribe",
    "leader": "Carl Dahlberg",
    "name": "Fort Independence Indian Community of Paiute Indians of the Fort Independence Reservation, California",
@@ -1095,7 +1095,7 @@
    "title": "Chairman"
   },
   {
-   "id": "db887549-7ac7-41ff-8bcd-b3a1f6d24359",
+   "id": "eb452bad-011f-4acb-8084-908d44be5819",
    "kind": "tribe",
    "leader": "David Hinkey",
    "name": "Fort McDermitt Paiute and Shoshone Tribes of the Fort McDermitt Indian Reservation, Nevada and Oregon",
@@ -1104,7 +1104,7 @@
    "title": "Chairman"
   },
   {
-   "id": "07efd1e0-b855-48e7-8bad-c1cef710c40b",
+   "id": "63d4ee39-69a5-49e8-956e-16fd4797b2e4",
    "kind": "tribe",
    "leader": "Sandra Pattea",
    "name": "Fort McDowell Yavapai Nation, Arizona",
@@ -1113,7 +1113,7 @@
    "title": "President"
   },
   {
-   "id": "de3380e3-cae7-4388-8431-3bac4df1ef56",
+   "id": "fd0fab31-4430-40aa-ac0a-8b6e22d4fa9c",
    "kind": "tribe",
    "leader": "Timothy Williams",
    "name": "Fort Mojave Indian Tribe of Arizona, California & Nevada",
@@ -1122,7 +1122,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e2ae071b-2beb-40c5-8e5a-83f90e12e32f",
+   "id": "23f0ddc5-ce38-4644-b119-af4d4afc4f3e",
    "kind": "tribe",
    "leader": "Jennifer Heminokeky",
    "name": "Fort Sill—Chiricahua—Warm Springs—Apache Tribe (previously listed as Fort Sill Apache Tribe of Oklahoma)",
@@ -1131,7 +1131,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "c38f4375-5de3-42d3-af28-b731e105df62",
+   "id": "c8c69e4e-e8af-45bf-bf10-051fdaf7fa35",
    "kind": "tribe",
    "leader": "Stephen R. Lewis",
    "name": "Gila River Indian Community of the Gila River Indian Reservation, Arizona",
@@ -1140,7 +1140,7 @@
    "title": "Governor"
   },
   {
-   "id": "3ff723f6-3ac8-4863-946d-23485265c14f",
+   "id": "5bd6be97-355e-49e7-88d5-ae50aa7b7265",
    "kind": "tribe",
    "leader": "Sandra Witherspoon",
    "name": "Grand Traverse Band of Ottawa and Chippewa Indians, Michigan",
@@ -1149,7 +1149,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "9aa4b929-b5bb-46aa-97c8-a51e1cf17fd2",
+   "id": "f3c9029e-79bc-42c4-a140-52bdffe3f9c6",
    "kind": "tribe",
    "leader": "Kyle Self",
    "name": "Greenville Rancheria",
@@ -1158,7 +1158,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f3d234c0-119a-413f-86ac-f74bf2c52c82",
+   "id": "64839c3a-1caa-449b-a5e9-c89f7cc47a83",
    "kind": "tribe",
    "leader": "Ronald Kirk",
    "name": "Grindstone Indian Rancheria of Wintun-Wailaki Indians of California",
@@ -1167,7 +1167,7 @@
    "title": "Chairman"
   },
   {
-   "id": "77d6c7e3-3f35-423f-a0ea-97e2ecfdfa97",
+   "id": "e9cbe5e8-06e9-41db-b402-518f088905cb",
    "kind": "tribe",
    "leader": "Donald Duncan",
    "name": "Guidiville Rancheria of California",
@@ -1176,7 +1176,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "3cedf020-ab39-43ef-a465-8191bc40b82e",
+   "id": "cfd8e334-78dd-4002-a893-de80ee9323b5",
    "kind": "tribe",
    "leader": "Eileen L. Ewan",
    "name": "Gulkana Village Council",
@@ -1185,7 +1185,7 @@
    "title": "President"
   },
   {
-   "id": "06afaff9-f9c2-4743-ab5e-a81ac7a85853",
+   "id": "eef2f34b-b33e-412a-83e1-ff13c54e6f72",
    "kind": "tribe",
    "leader": "Danielle Cirelli",
    "name": "Habematolel Pomo of Upper Lake, California",
@@ -1194,7 +1194,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "4056141b-56d8-4ea9-8af0-068cf15c30b1",
+   "id": "2d0e4b24-585a-4740-a983-788d385cbe01",
    "kind": "tribe",
    "leader": "Kenneth Meshigaud",
    "name": "Hannahville Indian Community, Michigan",
@@ -1203,7 +1203,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "eb7f60af-2408-4539-8a26-238e1a7508f7",
+   "id": "6c90e410-9522-4ae4-82b1-c5e1b0ca2584",
    "kind": "tribe",
    "leader": "Melinda Yaiva",
    "name": "Havasupai Tribe of the Havasupai Reservation, Arizona",
@@ -1212,7 +1212,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "d5f6d00a-a1f1-4bb2-99e3-c15c3be718d3",
+   "id": "f8a0e4af-fe30-4ae8-af0b-8b3d145ef323",
    "kind": "tribe",
    "leader": "Alissa Perez",
    "name": "Healy Lake Village",
@@ -1221,7 +1221,7 @@
    "title": "President"
   },
   {
-   "id": "d9e1dd72-4d0c-42de-9911-527e12b8e62c",
+   "id": "b5ebcb59-be01-42b7-b351-23e3089ad128",
    "kind": "tribe",
    "leader": "Jon Greendeer",
    "name": "Ho-Chunk Nation of Wisconsin",
@@ -1230,7 +1230,7 @@
    "title": "President"
   },
   {
-   "id": "36b48117-6272-4138-b414-fb48d41b0171",
+   "id": "38fe8225-ae3e-4530-b7aa-cc02fd8c3f2d",
    "kind": "tribe",
    "leader": "Darlene Hollum",
    "name": "Hoh Indian Tribe",
@@ -1239,7 +1239,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "7b27cd30-8cc9-4236-8e98-36e0eb6e8edc",
+   "id": "e47eda99-3503-4974-8101-8499d5d2777c",
    "kind": "tribe",
    "leader": "David J. Turner",
    "name": "Holy Cross Tribe",
@@ -1248,7 +1248,7 @@
    "title": "First Chief"
   },
   {
-   "id": "b75cc04d-6940-47f2-bdfc-bfae89400b53",
+   "id": "f19f7ff2-63a3-4c53-afe0-fb2b55fe2461",
    "kind": "tribe",
    "leader": "Frank Wright, Jr.",
    "name": "Hoonah Indian Association",
@@ -1257,7 +1257,7 @@
    "title": "President"
   },
   {
-   "id": "bae775ee-ce9f-4496-baf3-1213100a0c40",
+   "id": "057a1c9e-f91c-4c18-a3d3-2ee7ae1fbd05",
    "kind": "tribe",
    "leader": "Joe Davis",
    "name": "Hoopa Valley Tribe, California",
@@ -1266,7 +1266,7 @@
    "title": "Chairman"
   },
   {
-   "id": "723cdf11-fc30-438c-9fce-71d645ab7fca",
+   "id": "25a5093a-dab4-4ec6-8ead-6c0d674dc1af",
    "kind": "tribe",
    "leader": "Lamar Keevama",
    "name": "Hopi Tribe of Arizona",
@@ -1275,7 +1275,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1450b69a-d472-44ec-a5cb-8f87668ba00e",
+   "id": "d7e8ec6c-02b0-46b6-81a2-3d1443f8fe15",
    "kind": "tribe",
    "leader": "Sonny Elliot",
    "name": "Hopland Band of Pomo Indians, California",
@@ -1284,7 +1284,7 @@
    "title": "Chairman"
   },
   {
-   "id": "381fa1a8-8e41-46c8-945f-32d48c9dca95",
+   "id": "5a191945-ca73-454f-9eb4-74a8eb354c2f",
    "kind": "tribe",
    "leader": "Clarissa Sabattis",
    "name": "Houlton Band of Maliseet Indians",
@@ -1293,7 +1293,7 @@
    "title": "Tribal Chief"
   },
   {
-   "id": "8bf70506-b0c5-4d99-bcad-b9cdffc96f2f",
+   "id": "72a1bd47-93bc-4a61-ae12-b94c33984c0d",
    "kind": "tribe",
    "leader": "Duane Clarke",
    "name": "Hualapai Indian Tribe of the Hualapai Indian Reservation, Arizona",
@@ -1302,7 +1302,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "692dcc5e-39e7-49ae-b260-d5217a93b366",
+   "id": "38245178-1651-4b00-bb94-1a517ba1a02e",
    "kind": "tribe",
    "leader": "Thelma Nicholia",
    "name": "Hughes Village",
@@ -1311,7 +1311,7 @@
    "title": "First Chief"
   },
   {
-   "id": "7e0c4cbc-6912-43fe-974a-b5496a47db76",
+   "id": "f3b62456-cf87-477a-94c7-997a54ed7553",
    "kind": "tribe",
    "leader": "Dereck Starr, Sr.",
    "name": "Huslia Village",
@@ -1320,7 +1320,7 @@
    "title": "First Chief"
   },
   {
-   "id": "021abe0a-cee2-49e0-8917-0a024fe6f3bf",
+   "id": "7d3323e6-2703-442a-8482-ecd3ec90cc6f",
    "kind": "tribe",
    "leader": "Sidney Edenshaw",
    "name": "Hydaburg Cooperative Association",
@@ -1329,7 +1329,7 @@
    "title": "President"
   },
   {
-   "id": "8d20c1c7-a1be-4f97-a411-e9a75b273bd3",
+   "id": "c8a6fa90-c53f-4bf1-bd3b-eb933e793952",
    "kind": "tribe",
    "leader": "AlexAnna Salmon",
    "name": "Igiugig Village",
@@ -1338,7 +1338,7 @@
    "title": "President"
   },
   {
-   "id": "eecfcee0-418a-49af-98a9-15fcb28c8753",
+   "id": "85cf8f6c-ac10-42ce-8fff-c1a27e00cf67",
    "kind": "tribe",
    "leader": "Kevin Osuna",
    "name": "Iipay Nation of Santa Ysabel, California",
@@ -1347,7 +1347,7 @@
    "title": "Chairman"
   },
   {
-   "id": "33091da6-e0f0-4a08-b31d-a7bb7e7fafcf",
+   "id": "2c71ead5-783b-4e55-8077-6b975940c827",
    "kind": "tribe",
    "leader": "Rebecca Osuna",
    "name": "Inaja Band of Diegueno Mission Indians of the Inaja and Cosmit Reservation, California",
@@ -1356,7 +1356,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "17a9d4fc-e8ad-4296-9a49-56f21617f0ab",
+   "id": "c96e090c-394a-45e7-9027-2059daa7ee67",
    "kind": "tribe",
    "leader": "Nicole Wojciechowski",
    "name": "Inupiat Community of the Arctic Slope",
@@ -1365,7 +1365,7 @@
    "title": "President"
   },
   {
-   "id": "59fef699-12f7-4fd6-85e2-e2cc0b1d0277",
+   "id": "a1ab1be2-37cc-46b2-b927-d3a51bd75a35",
    "kind": "tribe",
    "leader": "Sara Dutschke",
    "name": "Ione Band of Miwok Indians of California",
@@ -1374,7 +1374,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "3ed69e7d-7fc7-46f7-827c-41ebb2982616",
+   "id": "89e0e51d-25b4-4613-b6df-efeeddaeeabc",
    "kind": "tribe",
    "leader": "Missty Slater",
    "name": "Iowa Tribe of Kansas and Nebraska",
@@ -1383,7 +1383,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "a7690785-91b9-4df2-8a34-f5858112e5fd",
+   "id": "1e772e78-8c49-4a63-9264-1ed4e1e352f2",
    "kind": "tribe",
    "leader": "Jacob Keyes",
    "name": "Iowa Tribe of Oklahoma",
@@ -1392,7 +1392,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b37a9195-1c3d-4260-92d4-2595d52f6e53",
+   "id": "713be170-2695-409d-9e0c-944450583f79",
    "kind": "tribe",
    "leader": "Wassily Alexie",
    "name": "Iqugmiut Traditional Council",
@@ -1401,7 +1401,7 @@
    "title": "President"
   },
   {
-   "id": "640d4bc5-51b0-4b12-a1f4-f7a2a1c32a1e",
+   "id": "61d9d007-daef-42f4-9d0b-db0d14193463",
    "kind": "tribe",
    "leader": "Edgar John Shangin",
    "name": "Ivanof Bay Tribe",
@@ -1410,7 +1410,7 @@
    "title": "President"
   },
   {
-   "id": "c365d270-f90d-4dbb-b29d-08537cc5cb86",
+   "id": "d93127ff-6698-45c5-851e-d9dc888d349d",
    "kind": "tribe",
    "leader": "Adam Dalton",
    "name": "Jackson Band of Miwuk Indians",
@@ -1419,7 +1419,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b1bd08f5-2815-4955-8989-1a90910542cf",
+   "id": "b069976d-67dd-4dcf-9d71-b5453de0edd6",
    "kind": "tribe",
    "leader": "W. Ron Allen",
    "name": "Jamestown S'Klallam Tribe",
@@ -1428,7 +1428,7 @@
    "title": "Chairman"
   },
   {
-   "id": "32f3e776-775c-44d4-9c12-e3dbe51be3eb",
+   "id": "939a010e-05d7-4c6d-9151-8d496cacba03",
    "kind": "tribe",
    "leader": "Erica Pinto",
    "name": "Jamul Indian Village of California",
@@ -1437,7 +1437,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "4e3eaae7-b6ea-409b-9835-0ff1f4b29eaf",
+   "id": "a09e8e68-e7f5-4aa8-b7c2-d380a54ea7b7",
    "kind": "tribe",
    "leader": "B. Cheryl Smith",
    "name": "Jena Band of Choctaw Indians",
@@ -1446,7 +1446,7 @@
    "title": "Tribal Chief"
   },
   {
-   "id": "3cf548e5-111f-4630-bccc-857ef0ef1ebf",
+   "id": "1cd5c7ad-a7e2-43b5-a5bf-f659dc942acb",
    "kind": "tribe",
    "leader": "Adrian Notsinneh",
    "name": "Jicarilla Apache Nation, New Mexico",
@@ -1455,7 +1455,7 @@
    "title": "President"
   },
   {
-   "id": "e8b7b84d-da0d-45df-9918-0ae0e17ea4cf",
+   "id": "c3fb90bb-909a-49fd-b67e-cf65021ebf4b",
    "kind": "tribe",
    "leader": "Phyllis Amodo",
    "name": "Kaguyak Village",
@@ -1464,7 +1464,7 @@
    "title": "President"
   },
   {
-   "id": "9edaba29-979e-491d-b674-8dcae7fadd11",
+   "id": "77f3f53a-86aa-4bc4-89b3-d46c3eb262df",
    "kind": "tribe",
    "leader": "Roland Maldonado",
    "name": "Kaibab Band of Paiute Indians of the Kaibab Indian Reservation, Arizona",
@@ -1473,7 +1473,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d47a11de-ade1-4d0b-92df-6c3b02f7a7d2",
+   "id": "105a837e-eb26-46c6-9106-ffdf06829652",
    "kind": "tribe",
    "leader": "George Kaleak, Sr.",
    "name": "Kaktovik Village (aka Barter Island)",
@@ -1482,7 +1482,7 @@
    "title": "President"
   },
   {
-   "id": "169c6a7a-2e7c-4590-93d5-9adf8bdef477",
+   "id": "c35af192-704a-4623-8c78-ecb2a55f7570",
    "kind": "tribe",
    "leader": "Glen Nenema",
    "name": "Kalispel Indian Community of the Kalispel Reservation",
@@ -1491,7 +1491,7 @@
    "title": "Chairman"
   },
   {
-   "id": "11c7a515-02f4-4ccc-905b-5a58fb29f250",
+   "id": "e821ceb2-c020-4cdd-b99b-a8810621f969",
    "kind": "tribe",
    "leader": "Russell Attebery",
    "name": "Karuk Tribe",
@@ -1500,7 +1500,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ac8e3fc2-73dc-4f72-93e8-a50c665f0f90",
+   "id": "c60d88d2-62f0-469a-ba1f-c7f3ffb14b97",
    "kind": "tribe",
    "leader": "Kim Gentry",
    "name": "Kashia Band of Pomo Indians of the Stewarts Point Rancheria, California",
@@ -1509,7 +1509,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "04ea6374-c019-42b7-99f1-dd24eb1e8669",
+   "id": "9066c428-934d-42b2-bd7b-665361553084",
    "kind": "tribe",
    "leader": "Sam Tinker, Sr.",
    "name": "Kasigluk Traditional Elders Council",
@@ -1518,7 +1518,7 @@
    "title": "President"
   },
   {
-   "id": "d6a18c19-661e-45fb-8ebe-f3a38b8dd4f1",
+   "id": "241bfe00-4116-472b-a807-362f1de2da60",
    "kind": "tribe",
    "leader": "James \"Jim\" Pepper Henry",
    "name": "Kaw Nation, Oklahoma",
@@ -1527,7 +1527,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ac3a244b-327c-4c7f-9853-25fcca89122e",
+   "id": "af3d0558-8e5e-455b-b582-73ef794ddf1c",
    "kind": "tribe",
    "leader": "Bernadine Atchison",
    "name": "Kenaitze Indian Tribe",
@@ -1536,7 +1536,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "966c07fc-c3d4-49d6-b1c0-0dde8b65372d",
+   "id": "91de2b8d-9851-421a-82b1-5676e1d19c76",
    "kind": "tribe",
    "leader": "Norman Skan",
    "name": "Ketchikan Indian Community",
@@ -1545,7 +1545,7 @@
    "title": "President"
   },
   {
-   "id": "e8019f69-358e-4b3b-9882-186e4e09b2c4",
+   "id": "2b1bf30e-441a-4040-8fc7-00e5bc4ac789",
    "kind": "tribe",
    "leader": "Everett Ekdahl, Jr.",
    "name": "Keweenaw Bay Indian Community, Michigan",
@@ -1554,7 +1554,7 @@
    "title": "President"
   },
   {
-   "id": "dc136edd-f1b9-4746-a40b-250e168a4758",
+   "id": "2c1b3cbb-480c-4534-98f7-0a7e730d2b27",
    "kind": "tribe",
    "leader": "Stephanie Yahola",
    "name": "Kialegee Tribal Town",
@@ -1563,7 +1563,7 @@
    "title": "Town King"
   },
   {
-   "id": "96cb27d8-5087-492a-a824-ec6d0204174c",
+   "id": "621ecb97-e28f-4dd4-938a-ff4e8ecb8f40",
    "kind": "tribe",
    "leader": "Estavio Elizondo, Sr.",
    "name": "Kickapoo Traditional Tribe of Texas",
@@ -1572,7 +1572,7 @@
    "title": "Chairman"
   },
   {
-   "id": "dde1a950-1529-4f4b-b6ce-ecfe3bb43592",
+   "id": "ca44feb2-2587-4aed-baf6-34236eca5b15",
    "kind": "tribe",
    "leader": "Priscilla Wakole",
    "name": "Kickapoo Tribe of Indians of the Kickapoo Reservation in Kansas",
@@ -1581,7 +1581,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "b0e21592-4de5-407e-b446-fdd43be8e066",
+   "id": "c6585661-9ae2-431b-8dc4-2369152428dd",
    "kind": "tribe",
    "leader": "Darwin Kaskaske",
    "name": "Kickapoo Tribe of Oklahoma",
@@ -1590,7 +1590,7 @@
    "title": "Chairman"
   },
   {
-   "id": "6a5faffc-2aa6-4a9c-880d-44a288ab38bf",
+   "id": "49a106a3-d01f-4ff0-b110-e3b353dc5ca1",
    "kind": "tribe",
    "leader": "Megan Onders",
    "name": "King Island Native Community",
@@ -1599,7 +1599,7 @@
    "title": "Chief"
   },
   {
-   "id": "840d0902-436f-417d-8df4-5edb8c80ed77",
+   "id": "4ebc49c0-f132-421c-aedb-61bca32a0886",
    "kind": "tribe",
    "leader": "Ralph Angasan, Sr.",
    "name": "King Salmon Tribe",
@@ -1608,7 +1608,7 @@
    "title": "President"
   },
   {
-   "id": "cfdafd74-8db1-4fbb-8389-db8a69403720",
+   "id": "c8c8f593-992c-43fa-9590-24a67c444c27",
    "kind": "tribe",
    "leader": "David Sullivan",
    "name": "Kiowa Tribe (previously listed as Kiowa Indian Tribe of Oklahoma)",
@@ -1617,7 +1617,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cdde2f7b-394a-4732-96af-2ab0ba042b9a",
+   "id": "8cb1824f-cafd-4799-987f-f66f8fdddc2e",
    "kind": "tribe",
    "leader": "William E Ray, Jr.",
    "name": "Klamath Tribes",
@@ -1626,7 +1626,7 @@
    "title": "Chairman"
   },
   {
-   "id": "7ac0846a-2ad6-484e-90be-645f4a1e70f0",
+   "id": "055e49a6-7a26-4dd1-a446-b7dea6120a40",
    "kind": "tribe",
    "leader": "Anna Keene",
    "name": "Klawock Cooperative Association",
@@ -1635,7 +1635,7 @@
    "title": "President"
   },
   {
-   "id": "adfbceb3-f1d3-4b07-b83f-0cfaa8d50c7d",
+   "id": "2e3deb81-00cb-4479-80dd-c846c596f699",
    "kind": "tribe",
    "leader": "Charlie Wright",
    "name": "Kletsel Dehe Wintun Nation of the Cortina Rancheria (previously listed as Kletsel Dehe Band of Wintun Indians)",
@@ -1644,7 +1644,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3af64ee2-3771-4ae6-9942-7bd06cd6dbc0",
+   "id": "cf9381f8-0c07-4dab-882c-d776ac1beaa2",
    "kind": "tribe",
    "leader": "Alfred Tellman",
    "name": "Knik Tribe",
@@ -1653,7 +1653,7 @@
    "title": "President"
   },
   {
-   "id": "7a4bf54e-dbf8-4186-98df-c8a1433ee100",
+   "id": "c3fc5354-55ce-4423-ba91-4edc1b66a5e0",
    "kind": "tribe",
    "leader": "Darin Beltran",
    "name": "Koi Nation of Northern California",
@@ -1662,7 +1662,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f7c1b208-5a75-49a6-abac-22ea0f6a3f02",
+   "id": "cf3180d8-cae1-4b57-8614-82947063dcb6",
    "kind": "tribe",
    "leader": "Nathan Hill",
    "name": "Kokhanok Village",
@@ -1671,7 +1671,7 @@
    "title": "President"
   },
   {
-   "id": "5d0bbfe1-0e77-43ca-80e7-9003b6b819b1",
+   "id": "946bd210-b0d5-400e-b771-c8a32aaf9c91",
    "kind": "tribe",
    "leader": "Jennifer Porter",
    "name": "Kootenai Tribe of Idaho",
@@ -1680,7 +1680,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "d6fb688c-330e-4922-a5bf-55e890a97b3e",
+   "id": "018ccfeb-84f6-43d2-b328-8e8d17593a4d",
    "kind": "tribe",
    "leader": "Percy Lolnitz",
    "name": "Koyukuk Native Village",
@@ -1689,7 +1689,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "42172fe9-b282-4dea-8392-337bca22b121",
+   "id": "3af8ae08-22ff-47e6-81cd-13e1896bb9a1",
    "kind": "tribe",
    "leader": "Wesley Ruise, Jr.",
    "name": "La Jolla Band of Luiseno Indians, California",
@@ -1698,7 +1698,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "8950f584-c9c7-414e-a2cb-9bc887085b26",
+   "id": "cd7d9190-9fd6-4af5-b330-49718b7d120f",
    "kind": "tribe",
    "leader": "Eric La Chappa",
    "name": "La Posta Band of Diegueno Mission Indians of the La Posta Indian Reservation, California",
@@ -1707,7 +1707,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "40f3805a-762b-4623-b6df-9060a4d2a5ba",
+   "id": "47bd11d6-ce15-4c34-94e8-a90f725faf1e",
    "kind": "tribe",
    "leader": "Gary Clause",
    "name": "Lac Courte Oreilles Band of Lake Superior Chippewa Indians of Wisconsin",
@@ -1716,7 +1716,7 @@
    "title": "Chairman"
   },
   {
-   "id": "fab6a4a7-938a-4bcc-ad0c-fedd2c4914eb",
+   "id": "8fa4f264-035d-488c-b796-96f06ef9872c",
    "kind": "tribe",
    "leader": "John D. Johnson, Sr.",
    "name": "Lac du Flambeau Band of Lake Superior Chippewa Indians of the Lac du Flambeau Reservation of Wisconsin",
@@ -1725,7 +1725,7 @@
    "title": "President"
   },
   {
-   "id": "713b048a-3098-48ac-9dc7-cb9bafeb7c18",
+   "id": "d5d6acaa-6ff1-4518-93d3-368fcd09475b",
    "kind": "tribe",
    "leader": "James Williams, Jr.",
    "name": "Lac Vieux Desert Band of Lake Superior Chippewa Indians of Michigan",
@@ -1734,7 +1734,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9b24cd09-2f74-4d25-8867-1175c39af0e6",
+   "id": "c549588a-eae1-4f77-86f0-f3226ac07fd4",
    "kind": "tribe",
    "leader": "Benny Tso",
    "name": "Las Vegas Tribe of Paiute Indians of the Las Vegas Indian Colony, Nevada",
@@ -1743,7 +1743,7 @@
    "title": "Chairman"
   },
   {
-   "id": "8560ee1c-ae08-40c7-9370-2ee68f93b8e6",
+   "id": "3fe1fabb-26f0-48ba-8a69-13f71c5e737b",
    "kind": "tribe",
    "leader": "Alexander Tallekpalek",
    "name": "Levelock Village",
@@ -1752,7 +1752,7 @@
    "title": "President"
   },
   {
-   "id": "8c430f7c-14ca-4c0c-8e61-8cbb793024ba",
+   "id": "d3451e95-b44a-4b83-8401-16368b4b6964",
    "kind": "tribe",
    "leader": "Travis Bobby",
    "name": "Lime Village",
@@ -1761,7 +1761,7 @@
    "title": "President"
   },
   {
-   "id": "ff7493bc-844a-4efc-af2e-8bfa76beaeb2",
+   "id": "b767cc81-21d8-4ada-a868-fff5969785e9",
    "kind": "tribe",
    "leader": "Larry Romanelli",
    "name": "Little River Band of Ottawa Indians, Michigan",
@@ -1770,7 +1770,7 @@
    "title": "Ogema"
   },
   {
-   "id": "ea8fd9d1-dcc9-4e56-a935-3e22a0038d86",
+   "id": "201aea00-cfda-46e5-ae6c-504a2db2f1de",
    "kind": "tribe",
    "leader": "Gerald Gray",
    "name": "Little Shell Tribe of Chippewa Indians of Montana",
@@ -1779,7 +1779,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f61cee3f-0a4a-4a3c-bf5e-fb4741757fb8",
+   "id": "9384b1ce-7c73-4675-85d0-fb32c8417342",
    "kind": "tribe",
    "leader": "Winnay J Wemigwase",
    "name": "Little Traverse Bay Bands of Odawa Indians, Michigan",
@@ -1788,7 +1788,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a2f432e0-9637-4ddd-aa6d-c70e617015cb",
+   "id": "a1314282-b834-450c-82dd-edbb9ad7d28b",
    "kind": "tribe",
    "leader": "Thomas Swab, Jr.",
    "name": "Lone Pine Paiute-Shoshone Tribe",
@@ -1797,7 +1797,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e0662130-9daa-4235-b96e-3906399fd338",
+   "id": "f8e667b8-43d6-4225-abbe-468445334880",
    "kind": "tribe",
    "leader": "Ray Chapparosa",
    "name": "Los Coyotes Band of Cahuilla and Cupeno Indians, California",
@@ -1806,7 +1806,7 @@
    "title": "Spokesperson"
   },
   {
-   "id": "6b23acc1-f22e-4518-8bc9-dc51f16605b2",
+   "id": "5bb73b63-2b6c-4dfb-982d-1ff71620d927",
    "kind": "tribe",
    "leader": "Charlie Green",
    "name": "Louden Tribe (previously listed as Galena Village (aka Louden Village))",
@@ -1815,7 +1815,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "e665dc6c-6213-4b3a-b4a5-4c241b7f8624",
+   "id": "19a389af-2720-4f85-876c-6ba0a3bdbadc",
    "kind": "tribe",
    "leader": "Tia Happy",
    "name": "Lovelock Paiute Tribe of the Lovelock Indian Colony, Nevada",
@@ -1824,7 +1824,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "681b679d-2fc8-4afe-a0ef-005976694e26",
+   "id": "fed47e8d-f4ec-4158-a342-6d524b46b8ac",
    "kind": "tribe",
    "leader": "Boyd I. Gourneau",
    "name": "Lower Brule Sioux Tribe of the Lower Brule Reservation, South Dakota",
@@ -1833,7 +1833,7 @@
    "title": "Chairman"
   },
   {
-   "id": "2bfb7402-3289-4487-957f-ab47242092be",
+   "id": "633466a9-f11f-4066-ac25-359117d1697e",
    "kind": "tribe",
    "leader": "Melissa Gilman",
    "name": "Lower Elwha Tribal Community",
@@ -1842,7 +1842,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "6bc91255-2cd5-45c0-b984-2cb847c4f70d",
+   "id": "6c97f042-ab14-40a3-bed7-3818e1fab8b3",
    "kind": "tribe",
    "leader": "Joseph O'Brien",
    "name": "Lower Sioux Indian Community in the State of Minnesota",
@@ -1851,7 +1851,7 @@
    "title": "President"
   },
   {
-   "id": "03a5cebd-7ee6-474f-8b98-13c49cb8f9c4",
+   "id": "68ddcf44-7222-4801-b9a1-cdda2445d5ec",
    "kind": "tribe",
    "leader": "John L. Lowery",
    "name": "Lumbee Tribe of North Carolina",
@@ -1860,7 +1860,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f2ec5ca1-2e4d-45ae-891a-2e82967074cc",
+   "id": "e63d80cb-ad8a-49ed-bf36-d1171465a2ff",
    "kind": "tribe",
    "leader": "Anthony Hillaire",
    "name": "Lummi Tribe of the Lummi Reservation",
@@ -1869,7 +1869,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c85fb96d-069b-4ef1-abcf-44d64f052d06",
+   "id": "5d36fc6e-579d-44db-b573-387e53a85c0f",
    "kind": "tribe",
    "leader": "Andrew Mejia",
    "name": "Lytton Rancheria of California",
@@ -1878,7 +1878,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e499588c-1ab8-4293-b03a-64bcc0a32220",
+   "id": "35e4c714-1c4d-4ee5-8ca6-99565e379bfe",
    "kind": "tribe",
    "leader": "Timothy J. Greene, Sr.",
    "name": "Makah Indian Tribe of the Makah Indian Reservation",
@@ -1887,7 +1887,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c0ce812d-9de2-47c0-958f-cf25ed80981b",
+   "id": "b7ddd247-3e06-4e84-b756-3b216e76feee",
    "kind": "tribe",
    "leader": "Tisha Jones",
    "name": "Manchester Band of Pomo Indians of the Manchester Rancheria, California",
@@ -1896,7 +1896,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "bd5bacff-2ea2-415f-8593-bdc1ccf6ed48",
+   "id": "e81bf5c5-bb2f-48e4-9d09-7ab248fe2066",
    "kind": "tribe",
    "leader": "Raymond P. Woods",
    "name": "Manley Hot Springs Village",
@@ -1905,7 +1905,7 @@
    "title": "Chief"
   },
   {
-   "id": "a72197c7-711b-409f-ad1c-d440e4aaddb4",
+   "id": "c726d982-5c69-441d-9451-fb62c09996a5",
    "kind": "tribe",
    "leader": "Diane Mochin",
    "name": "Manokotak Village",
@@ -1914,7 +1914,7 @@
    "title": "President"
   },
   {
-   "id": "952bd04c-ba47-47ca-a3fc-c3506543c1dc",
+   "id": "03e2dc50-0cbe-4c00-90ab-fe8d2141553a",
    "kind": "tribe",
    "leader": "Angela Santos",
    "name": "Manzanita Band of Diegueno Mission Indians of the Manzanita Reservation, California",
@@ -1923,7 +1923,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "91f5942e-69c3-4ca2-bdb7-0cdba5923e84",
+   "id": "a47eb1cf-512d-454c-8bc1-2628cd3221c1",
    "kind": "tribe",
    "leader": "Rodney A. Butler",
    "name": "Mashantucket Pequot Indian Tribe",
@@ -1932,7 +1932,7 @@
    "title": "Chairman"
   },
   {
-   "id": "bcf07a49-2ee2-4689-8f82-69bf0ee35100",
+   "id": "8f2e95de-9caa-417c-a17a-a30deca9a247",
    "kind": "tribe",
    "leader": "Brian M. Weeden",
    "name": "Mashpee Wampanoag Tribe",
@@ -1941,7 +1941,7 @@
    "title": "Chairman"
   },
   {
-   "id": "aa277e3b-6e87-4da2-bdb8-df13f01f9ec0",
+   "id": "03fafbc3-8139-435f-910a-6a2a03195fe2",
    "kind": "tribe",
    "leader": "Jodie Palmer",
    "name": "Match-E-Be-Nash-She-Wish Band of Pottawatomi (previously listed as Match-E-Be-Nash-She-Wish Band of Pottawatomi Indians of Michigan)",
@@ -1950,7 +1950,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "90950777-063f-40e4-9fa2-6a5a862a6574",
+   "id": "c20848f9-e494-4ec4-a877-a68c818e0e79",
    "kind": "tribe",
    "leader": "Alice Dale",
    "name": "McGrath Native Village",
@@ -1959,7 +1959,7 @@
    "title": "First Chief"
   },
   {
-   "id": "09723e56-8cb2-4bdf-a21d-ea3483ab2eb8",
+   "id": "a0116963-3ecc-4057-b9f9-f0ba7a02bb0f",
    "kind": "tribe",
    "leader": "Dennis Ramirez",
    "name": "Mechoopda Indian Tribe of Chico Rancheria, California",
@@ -1968,7 +1968,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e81bb66d-e9b6-47b2-93d6-71932a966642",
+   "id": "36eb9c1d-9405-4d26-bc84-ec64b30fe39a",
    "kind": "tribe",
    "leader": "Joey Awonohopay",
    "name": "Menominee Indian Tribe of Wisconsin",
@@ -1977,7 +1977,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "0edd64c4-8f96-4325-acd3-9d72a91f0623",
+   "id": "db745841-df35-418e-b58d-821b6fc8d0ab",
    "kind": "tribe",
    "leader": "Susie Martin",
    "name": "Mentasta Traditional Council",
@@ -1986,7 +1986,7 @@
    "title": "First Chief"
   },
   {
-   "id": "b68c6477-828a-4a62-89f8-160063ff3857",
+   "id": "97d75269-5c80-4f44-8ac3-61f728139403",
    "kind": "tribe",
    "leader": "Curtis La Chusa",
    "name": "Mesa Grande Band of Diegueno Mission Indians of the Mesa Grande Reservation, California",
@@ -1995,7 +1995,7 @@
    "title": "Chairman"
   },
   {
-   "id": "0c6327a7-955c-4403-b343-947054015e5c",
+   "id": "ad4d8854-bbdd-45fd-a34a-b54e22125646",
    "kind": "tribe",
    "leader": "Duane Duffy",
    "name": "Mescalero Apache Tribe of the Mescalero Reservation, New Mexico",
@@ -2004,7 +2004,7 @@
    "title": "President"
   },
   {
-   "id": "0462ce7e-ecbd-43dc-8367-5957006e220c",
+   "id": "25442a0f-e9be-4f4e-86c8-053c4914b24b",
    "kind": "tribe",
    "leader": "Albert G. Smith",
    "name": "Metlakatla Indian Community, Annette Island Reserve",
@@ -2013,7 +2013,7 @@
    "title": "Mayor"
   },
   {
-   "id": "0b4f45cd-7048-4efa-abd5-450af125824c",
+   "id": "8244aef3-0ce0-49f7-a590-4cd73fcc02dd",
    "kind": "tribe",
    "leader": "Sheila McCormack",
    "name": "Mi'kmaq Nation (previously listed as Aroostook Band of Micmacs)",
@@ -2022,7 +2022,7 @@
    "title": "Chief"
   },
   {
-   "id": "89416a0b-edd6-4892-8447-d6f1d4e6b4a5",
+   "id": "cc25edb2-1e3e-446c-9715-5b311f3a9987",
    "kind": "tribe",
    "leader": "Douglas G. Lankford",
    "name": "Miami Tribe of Oklahoma",
@@ -2031,7 +2031,7 @@
    "title": "Chief"
   },
   {
-   "id": "9eed2854-c792-40f7-8467-d292c53d968d",
+   "id": "b3e3e387-6fd7-41f1-b7ea-7a6b26137da2",
    "kind": "tribe",
    "leader": "Talbert Cypress",
    "name": "Miccosukee Tribe of Indians",
@@ -2040,7 +2040,7 @@
    "title": "Chairman"
   },
   {
-   "id": "6ff378f1-7986-42a3-b4d8-0d57266daf10",
+   "id": "eff4d58d-fb52-4d59-aa19-2ce08852a0bd",
    "kind": "tribe",
    "leader": "Jose Simon III",
    "name": "Middletown Rancheria of Pomo Indians of California",
@@ -2049,57 +2049,57 @@
    "title": "Chairman"
   },
   {
-   "id": "391fc3d7-7a66-45ff-b4b3-13f0ed3298a0",
+   "id": "68d272ec-fdb6-4bd8-982a-37a32331f5a1",
    "kind": "affiliate",
    "leader": "Catherine J Chavers",
    "name": "Minnesota Chippewa Tribe, Minnesota (Bois Forte Band (Nett Lake))",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chairperson"
   },
   {
-   "id": "bdcf0895-d7e7-4ef1-a124-8d887df07d80",
+   "id": "d1c13a5d-6dcf-4b5f-8955-d73fc003304c",
    "kind": "affiliate",
    "leader": "Bruce Savage",
    "name": "Minnesota Chippewa Tribe, Minnesota (Fond du Lac Band)",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chairman"
   },
   {
-   "id": "b277d686-c410-4c9f-85d5-87e0cef67626",
+   "id": "4965cd43-7e3e-43a2-9d8e-498bda9aa10b",
    "kind": "affiliate",
    "leader": "Robert Deschampe",
    "name": "Minnesota Chippewa Tribe, Minnesota (Grand Portage Band)",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chairman"
   },
   {
-   "id": "052a8412-8f9d-45a2-9d27-2b1461148b5b",
+   "id": "a26eb4d1-0c02-4d49-bfee-c6d5f955b95b",
    "kind": "affiliate",
    "leader": "Faron Jackson, Sr.",
    "name": "Minnesota Chippewa Tribe, Minnesota (Leech Lake Band)",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chairman"
   },
   {
-   "id": "f093447b-e5bf-4d38-9f87-7f5f703f32dd",
+   "id": "d93a8632-2cfc-47ba-afbd-dc54a1c78ec3",
    "kind": "affiliate",
    "leader": "Virgil Wind",
    "name": "Minnesota Chippewa Tribe, Minnesota (Mille Lacs Band)",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chief Executive"
   },
   {
-   "id": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "id": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "kind": "tribe",
    "leader": "Michael LaRoque",
    "name": "Minnesota Chippewa Tribe, Minnesota (Six component reservations: Bois Forte Band (Nett Lake); Fond du Lac Band; Grand Portage Band; Leech Lake Band; Mille Lacs Band; White Earth Band)",
@@ -2108,17 +2108,17 @@
    "title": "President"
   },
   {
-   "id": "3508cbdf-61c9-4719-acae-da53399d8824",
+   "id": "43d18bce-ab9a-498b-81c7-51b758e16ca3",
    "kind": "affiliate",
    "leader": "Michael A. Fairbanks",
    "name": "Minnesota Chippewa Tribe, Minnesota (White Earth Band)",
-   "parent": "ec256ae9-1d68-4a76-b6b9-13630a689246",
+   "parent": "2ca093fe-aaf0-4dce-9b2f-9413263d6509",
    "region": "Midwest",
    "state": "MN",
    "title": "Chairman"
   },
   {
-   "id": "a514f571-e91b-46f9-81fa-688b8d59455d",
+   "id": "2e6672f6-c558-428c-badd-a6b8927baece",
    "kind": "tribe",
    "leader": "Cyrus Ben",
    "name": "Mississippi Band of Choctaw Indians",
@@ -2127,7 +2127,7 @@
    "title": "Chief"
   },
   {
-   "id": "627c4013-5c9d-4bde-8ba8-21e1b6af5fbd",
+   "id": "8b239810-af96-47bc-bb0f-b6df44bbe4bf",
    "kind": "tribe",
    "leader": "Janet Myers",
    "name": "Moapa Band of Paiute Indians of the Moapa River Indian Reservation, Nevada",
@@ -2136,7 +2136,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "d7ddcf6a-de6e-42bb-a28f-f6069b8a2187",
+   "id": "b0895393-7237-4112-a453-1d2ba4ea75f7",
    "kind": "tribe",
    "leader": "Robert Burkybile III",
    "name": "Modoc Nation",
@@ -2145,7 +2145,7 @@
    "title": "Chief"
   },
   {
-   "id": "1639a6f5-99e0-4bec-8f90-0cf34fd1cbef",
+   "id": "ae5a4e29-5f8b-4f09-9150-367944e4118b",
    "kind": "tribe",
    "leader": "R. James Gessner, Jr.",
    "name": "Mohegan Tribe of Indians of Connecticut",
@@ -2154,7 +2154,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c027a9c6-f0d9-430e-80c0-38c6a4ec840d",
+   "id": "35916f8e-0b56-4271-9ecb-edbb11997a78",
    "kind": "tribe",
    "leader": "Diane Shields",
    "name": "Monacan Indian Nation",
@@ -2163,7 +2163,7 @@
    "title": "Chief"
   },
   {
-   "id": "f99c9b94-385e-41eb-8f86-7320e65d093e",
+   "id": "be0eff25-c346-4d5d-b4ef-94d4d0eb2a19",
    "kind": "tribe",
    "leader": "Benjamin Clark",
    "name": "Mooretown Rancheria of Maidu Indians of California",
@@ -2172,7 +2172,7 @@
    "title": "Chairman"
   },
   {
-   "id": "493226f2-c257-42df-a9df-e449677dc3ca",
+   "id": "e6fa063c-7dc7-4ad5-bc85-6f5481f1a80c",
    "kind": "tribe",
    "leader": "Charles Martin",
    "name": "Morongo Band of Mission Indians, California",
@@ -2181,7 +2181,7 @@
    "title": "Chairman"
   },
   {
-   "id": "667dae82-33eb-4824-ac86-31e237bf1811",
+   "id": "c75e339e-dde0-445b-953f-bece56d7d821",
    "kind": "tribe",
    "leader": "Donald Stevenson",
    "name": "Muckleshoot Indian Tribe",
@@ -2190,7 +2190,7 @@
    "title": "Chairman"
   },
   {
-   "id": "57e1830b-dbec-4bf0-a019-25bf0e6b7488",
+   "id": "9836d5dc-ce3b-45e7-a414-124997d03e8d",
    "kind": "tribe",
    "leader": "Judy Jo Matson",
    "name": "Naknek Native Village",
@@ -2199,7 +2199,7 @@
    "title": "President"
   },
   {
-   "id": "d04ff44c-f377-458d-9220-fe76a4eb6d65",
+   "id": "3d08bdce-b98c-40a8-b356-5112befbe9c7",
    "kind": "tribe",
    "leader": "Keith F. Anderson",
    "name": "Nansemond Indian Nation",
@@ -2208,7 +2208,7 @@
    "title": "Chief"
   },
   {
-   "id": "4b503e03-69b4-4a59-94dc-7f9a0ea85ae5",
+   "id": "9690af18-f534-45d0-ab55-0e39477d1547",
    "kind": "tribe",
    "leader": "Anthony Dean Stanton",
    "name": "Narragansett Indian Tribe",
@@ -2217,7 +2217,7 @@
    "title": "Chief Sachem"
   },
   {
-   "id": "b1980349-30cd-4abd-8504-f87dbb7a7ec2",
+   "id": "31aa50b0-0889-4d8e-b1bd-35d8bbef5138",
    "kind": "tribe",
    "leader": "Meagan Christiansen",
    "name": "Native Village of Afognak",
@@ -2226,7 +2226,7 @@
    "title": "Chairman"
   },
   {
-   "id": "be19fb0f-4022-4321-b57f-8628c605201e",
+   "id": "d0328079-51e0-41d6-b508-2e5a144c8ff0",
    "kind": "tribe",
    "leader": "Speridon Simeonoff, Jr.",
    "name": "Native Village of Akhiok",
@@ -2236,7 +2236,7 @@
    "title": "President"
   },
   {
-   "id": "1ee4bf70-5fc3-4162-9bd6-5b8a54b85930",
+   "id": "a6a505de-da84-4fa9-bfb9-45f55098b819",
    "kind": "tribe",
    "leader": "Joseph Bereskin, Sr.",
    "name": "Native Village of Akutan",
@@ -2245,7 +2245,7 @@
    "title": "President"
   },
   {
-   "id": "04a1e610-546b-4dbf-87a9-5a3d14fdce47",
+   "id": "845fd127-da2e-4375-bb92-9ba783fdd1c7",
    "kind": "tribe",
    "leader": "Gusty Ilutsik, Jr.",
    "name": "Native Village of Aleknagik",
@@ -2254,7 +2254,7 @@
    "title": "President"
   },
   {
-   "id": "6d840145-5b0d-4fc7-97a5-98b8f9d8a9d2",
+   "id": "f4cd3768-5bf4-492c-b2a3-61ee553971b7",
    "kind": "tribe",
    "leader": "Molly Brown",
    "name": "Native Village of Ambler",
@@ -2263,7 +2263,7 @@
    "title": "First Chief"
   },
   {
-   "id": "4d7d33fe-8db1-490c-949d-cfa1a8193de1",
+   "id": "458dc03e-c28a-463c-89f0-70569b44962f",
    "kind": "tribe",
    "leader": "Crystal Dushkin",
    "name": "Native Village of Atka",
@@ -2272,7 +2272,7 @@
    "title": "President"
   },
   {
-   "id": "b0678cee-2c27-4ecc-8c7d-1ded1cfd5a3a",
+   "id": "1f1a9537-083d-4302-9b29-ca7c09421e97",
    "kind": "tribe",
    "leader": "Michelle Bordeaux",
    "name": "Native Village of Atqasuk",
@@ -2281,7 +2281,7 @@
    "title": "President"
   },
   {
-   "id": "d932cdb2-4329-41e9-80be-2a733390aebf",
+   "id": "f272c050-7dc3-4fc3-8ded-36fcea69e976",
    "kind": "tribe",
    "leader": "Esther Evikana",
    "name": "Native Village of Barrow Inupiat Traditional Government",
@@ -2290,7 +2290,7 @@
    "title": "President"
   },
   {
-   "id": "70333567-e36e-4dc3-8222-f5d6c014a9db",
+   "id": "36d2393b-59f5-4634-a160-e062da25bbc9",
    "kind": "tribe",
    "leader": "Lynn Farr",
    "name": "Native Village of Belkofski",
@@ -2299,7 +2299,7 @@
    "title": "President"
   },
   {
-   "id": "20324fd4-6a17-4ff7-8162-b50ed9902074",
+   "id": "8df3268b-2371-424e-9bdb-495afd03c375",
    "kind": "tribe",
    "leader": "Gilbert Tocktoo",
    "name": "Native Village of Brevig Mission",
@@ -2308,7 +2308,7 @@
    "title": "President"
   },
   {
-   "id": "17f8357f-e9bb-4de9-a484-3a6eac306163",
+   "id": "7ee5174b-8aad-4780-96ba-6f136e896c44",
    "kind": "tribe",
    "leader": "Percy Ballot, Sr.",
    "name": "Native Village of Buckland",
@@ -2317,7 +2317,7 @@
    "title": "President"
   },
   {
-   "id": "43c99582-ed72-49ba-90b3-3584f09be807",
+   "id": "35120118-b039-4ca3-8842-c4f74f810ce0",
    "kind": "tribe",
    "leader": "Rene Nicklie",
    "name": "Native Village of Cantwell",
@@ -2326,7 +2326,7 @@
    "title": "President"
   },
   {
-   "id": "08e90a13-808a-44ec-9042-bd5039b24c17",
+   "id": "7b91e98e-0570-4894-b7f7-257205c7e304",
    "kind": "tribe",
    "leader": "Charles W. Totemoff",
    "name": "Native Village of Chenega",
@@ -2335,7 +2335,7 @@
    "title": "President"
   },
   {
-   "id": "86c56656-b3dc-4e60-98db-a626b1be558d",
+   "id": "669de31f-5624-4862-9b20-ccaaf10b5d3e",
    "kind": "tribe",
    "leader": "Daniel Grunert",
    "name": "Native Village of Chignik Lagoon",
@@ -2344,7 +2344,7 @@
    "title": "President"
   },
   {
-   "id": "66ae923d-8e6a-49c8-82f4-5401f656bc39",
+   "id": "c16db093-df61-42dd-a346-db820cd5f4a7",
    "kind": "tribe",
    "leader": "Corina Ewan",
    "name": "Native Village of Chitina",
@@ -2353,7 +2353,7 @@
    "title": "President"
   },
   {
-   "id": "bbf91967-dcfd-4c34-8731-29810de89c8d",
+   "id": "409ce054-6b02-4b74-ab8f-13f520184335",
    "kind": "tribe",
    "leader": "Teresa Simeon-Hunter",
    "name": "Native Village of Chuathbaluk (Russian Mission, Kuskokwim)",
@@ -2362,7 +2362,7 @@
    "title": "Chairman"
   },
   {
-   "id": "5c9428ba-e506-48db-98a5-42dcae3bd58a",
+   "id": "dc20d08c-1874-43dd-9e70-cfe59a76974e",
    "kind": "tribe",
    "leader": "Barbara Gray",
    "name": "Native Village of Council",
@@ -2371,7 +2371,7 @@
    "title": "Chairman"
   },
   {
-   "id": "8c2b48ee-0da5-432b-92cd-d5dfac884922",
+   "id": "3843c77b-e978-4542-ad37-73fcb0096e79",
    "kind": "tribe",
    "leader": "Bobbie Sue Thomas",
    "name": "Native Village of Deering",
@@ -2380,7 +2380,7 @@
    "title": "President"
   },
   {
-   "id": "fbee627b-2f0e-4068-bef7-87171733dc55",
+   "id": "17e7109a-6cff-49bc-b366-e37a4627c955",
    "kind": "tribe",
    "leader": "Samantha Ozenna",
    "name": "Native Village of Diomede (aka Inalik)",
@@ -2389,7 +2389,7 @@
    "title": "President"
   },
   {
-   "id": "226c6767-20d0-4082-acaa-3eab4d3270cc",
+   "id": "4cb2f03e-0cbd-4c89-9ec1-8c63a37098ab",
    "kind": "tribe",
    "leader": "Karma Ulvi",
    "name": "Native Village of Eagle",
@@ -2398,7 +2398,7 @@
    "title": "First Chief"
   },
   {
-   "id": "e64f8200-d5c8-428c-a288-e9ddd00bfe47",
+   "id": "6b53521f-6e38-4680-a722-24f285d2f79d",
    "kind": "tribe",
    "leader": "Annie M. Pete",
    "name": "Native Village of Eek",
@@ -2407,7 +2407,7 @@
    "title": "President"
   },
   {
-   "id": "d262e1d5-8892-4e38-b6d6-056dc777e4a5",
+   "id": "bb4b7bd1-e1be-4f8c-aaca-d279b6fa7c9c",
    "kind": "tribe",
    "leader": "Robert Heyano",
    "name": "Native Village of Ekuk",
@@ -2416,7 +2416,7 @@
    "title": "President"
   },
   {
-   "id": "a7846b0d-e260-452e-8c3f-81bc155167c9",
+   "id": "45f66381-b1b9-4e02-a194-cc091044745b",
    "kind": "tribe",
    "leader": "Luki Akelkok, Sr.",
    "name": "Native Village of Ekwok",
@@ -2425,7 +2425,7 @@
    "title": "President"
   },
   {
-   "id": "6ea7f8b6-768f-41a6-901c-a8ee0810e78c",
+   "id": "4043d563-969a-42ed-8001-1aa98bb74bbe",
    "kind": "tribe",
    "leader": "Robert A. Keith",
    "name": "Native Village of Elim",
@@ -2434,7 +2434,7 @@
    "title": "President"
   },
   {
-   "id": "694f91e3-edb1-4baa-bc2b-1889d4925c3f",
+   "id": "e878f94b-c3ec-4c7f-a2b7-6c695711fa32",
    "kind": "tribe",
    "leader": "Brooke Mallory",
    "name": "Native Village of Eyak (Cordova)",
@@ -2443,7 +2443,7 @@
    "title": "Chairman"
   },
   {
-   "id": "a3a8fcc5-6ee9-4e13-8619-fc6ebc2b999d",
+   "id": "63871bb7-d8f6-4c54-9958-86fd2d8a17e9",
    "kind": "tribe",
    "leader": "Travis Hoblet",
    "name": "Native Village of False Pass",
@@ -2452,7 +2452,7 @@
    "title": "President"
   },
   {
-   "id": "9741f20f-a117-4c58-b2a5-bb4b1c4a7621",
+   "id": "e6f91b3f-2b9a-4c61-bb96-5dac51c32de8",
    "kind": "tribe",
    "leader": "Nancy James",
    "name": "Native Village of Fort Yukon",
@@ -2461,7 +2461,7 @@
    "title": "First Chief"
   },
   {
-   "id": "bff50326-7a8c-40ad-bcdf-4e806590ba57",
+   "id": "c9a02402-e39b-41c4-934d-b363e1a2e8a4",
    "kind": "tribe",
    "leader": "Linda Tyone",
    "name": "Native Village of Gakona",
@@ -2470,7 +2470,7 @@
    "title": "President"
   },
   {
-   "id": "f84d87b9-23db-4c87-a109-421c16042273",
+   "id": "6bacd038-bf46-4396-9b96-d33c40fd2687",
    "kind": "tribe",
    "leader": "Jill Campbell",
    "name": "Native Village of Gambell",
@@ -2479,7 +2479,7 @@
    "title": "President"
   },
   {
-   "id": "3a619c0a-a2e9-4a85-a77a-1337e47e3573",
+   "id": "c0c36827-b7b8-418e-823e-ac531d6e52b9",
    "kind": "tribe",
    "leader": "Jonathan Samuelson",
    "name": "Native Village of Georgetown",
@@ -2488,7 +2488,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a67d7b61-75f8-40ea-a7f7-a2a2bb3529cf",
+   "id": "d509392a-8130-4821-b6cf-9123476ba290",
    "kind": "tribe",
    "leader": "Brian Barnes",
    "name": "Native Village of Goodnews Bay",
@@ -2497,7 +2497,7 @@
    "title": "President"
   },
   {
-   "id": "93931607-f6ae-4c01-8209-37d0ed63a635",
+   "id": "16a74d38-676a-4afc-a592-1a986885713c",
    "kind": "tribe",
    "leader": "Richard Kamkoff",
    "name": "Native Village of Hamilton",
@@ -2506,7 +2506,7 @@
    "title": "President"
   },
   {
-   "id": "648d3a27-0e44-4e1e-a7c0-aa1641dbd341",
+   "id": "a62fd365-88c6-480f-9b21-c95db53d9b2f",
    "kind": "tribe",
    "leader": "Edgar I Tall, Sr.",
    "name": "Native Village of Hooper Bay",
@@ -2515,7 +2515,7 @@
    "title": "Tribal Chief"
   },
   {
-   "id": "015e0634-d3a1-4c01-afb3-6bf090dc8415",
+   "id": "56a5c2b6-e2c6-4908-adbb-9e80a8f7ffe3",
    "kind": "tribe",
    "leader": "Henry F. Forshey",
    "name": "Native Village of Kanatak",
@@ -2524,7 +2524,7 @@
    "title": "President"
   },
   {
-   "id": "18fc95d4-a9d8-49a0-b17b-b3c2f919322e",
+   "id": "5ad4f17c-f51b-443c-9c79-8b42e7683e52",
    "kind": "tribe",
    "leader": "Alicia Andrew",
    "name": "Native Village of Karluk",
@@ -2533,7 +2533,7 @@
    "title": "Tribal Chief"
   },
   {
-   "id": "31c9296c-9c6b-49fc-8a86-517beff9438d",
+   "id": "a9867961-57e5-4d6d-bf5d-3fc9edf931a6",
    "kind": "tribe",
    "leader": "Lorena Walker",
    "name": "Native Village of Kiana",
@@ -2542,7 +2542,7 @@
    "title": "President"
   },
   {
-   "id": "95458ec1-7922-430f-8a01-70eba4d67d25",
+   "id": "ee209eb4-54de-4bf4-8f06-03c07d97c720",
    "kind": "tribe",
    "leader": "Daniel Paul",
    "name": "Native Village of Kipnuk",
@@ -2551,7 +2551,7 @@
    "title": "President"
   },
   {
-   "id": "11cfa9aa-6e10-47d1-9dbe-bfb06a43a9df",
+   "id": "1146d07b-be09-4f46-8ce4-0e6f4d639044",
    "kind": "tribe",
    "leader": "Enoch Adams, Jr.",
    "name": "Native Village of Kivalina",
@@ -2560,7 +2560,7 @@
    "title": "President"
   },
   {
-   "id": "fb2c55f8-4f4d-4f25-addd-3ca3319acbbd",
+   "id": "586e4477-0a06-48c5-94a4-5f0ac137c8db",
    "kind": "tribe",
    "leader": "Katherine McConkey",
    "name": "Native Village of Kluti Kaah (aka Copper Center)",
@@ -2569,7 +2569,7 @@
    "title": "President"
   },
   {
-   "id": "9a70d5da-c837-417f-aaee-efbd6826052e",
+   "id": "60aaefe7-0357-4468-b157-6dadbb9b9bbe",
    "kind": "tribe",
    "leader": "Johnetta Horner",
    "name": "Native Village of Kobuk",
@@ -2578,7 +2578,7 @@
    "title": "President"
   },
   {
-   "id": "b0395b18-2fbd-4a52-945e-579be0665eeb",
+   "id": "4ad64866-95e0-420a-8677-78273f744f1f",
    "kind": "tribe",
    "leader": "Daniel Azean, Sr.",
    "name": "Native Village of Kongiganak",
@@ -2587,7 +2587,7 @@
    "title": "President"
   },
   {
-   "id": "fa0a5290-62b2-43bd-8329-2ec9f4408db0",
+   "id": "1bde38cb-6ffb-4011-945d-fa7bd9a17cf4",
    "kind": "tribe",
    "leader": "Toni Raye Bergan",
    "name": "Native Village of Kotzebue",
@@ -2596,7 +2596,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "34cd45b1-ae42-4cc0-9c54-a066017261eb",
+   "id": "9e539778-564a-4334-a872-3d1e7339d564",
    "kind": "tribe",
    "leader": "Lola C. Hannon",
    "name": "Native Village of Koyuk",
@@ -2605,7 +2605,7 @@
    "title": "President"
   },
   {
-   "id": "20e02c9c-744f-4289-9e1e-39ca518ce7ba",
+   "id": "8cfbc614-0227-42f2-a393-8a0d5ecdf0e6",
    "kind": "tribe",
    "leader": "William Igkurak",
    "name": "Native Village of Kwigillingok",
@@ -2614,7 +2614,7 @@
    "title": "President"
   },
   {
-   "id": "f41b4fef-bfe9-4bd9-8d98-ec6c52262a3a",
+   "id": "bd26bdc7-6665-4e6b-a40e-d73deb922142",
    "kind": "tribe",
    "leader": "Jacqueline Cleveland",
    "name": "Native Village of Kwinhagak (aka Quinhagak)",
@@ -2623,7 +2623,7 @@
    "title": "President"
   },
   {
-   "id": "e0365aae-beaa-4e02-8616-e342f65ea88c",
+   "id": "394922e7-627b-4117-9ff4-1b5d6ec37542",
    "kind": "tribe",
    "leader": "Richard Henson",
    "name": "Native Village of Larsen Bay",
@@ -2632,7 +2632,7 @@
    "title": "President"
   },
   {
-   "id": "a4d9e85c-9f6c-442c-99ce-bc41f18168ca",
+   "id": "9e2920c0-d54b-4bf2-9fa4-0afbf91eae91",
    "kind": "tribe",
    "leader": "John Tikiun, Jr.",
    "name": "Native Village of Marshall (aka Fortuna Ledge)",
@@ -2641,7 +2641,7 @@
    "title": "Tribal President"
   },
   {
-   "id": "cd839282-a83c-4b94-8a28-81bd6663ef01",
+   "id": "297d349f-3f49-436b-8676-d27a02489d5d",
    "kind": "tribe",
    "leader": "Iris D. Topkok",
    "name": "Native Village of Mary's Igloo",
@@ -2650,7 +2650,7 @@
    "title": "President"
   },
   {
-   "id": "ca361146-e855-43aa-892b-05391fa0bb44",
+   "id": "5f0006f0-8851-47b8-8c5f-274b75318a3f",
    "kind": "tribe",
    "leader": "Edward I. Kiokun",
    "name": "Native Village of Mekoryuk",
@@ -2659,7 +2659,7 @@
    "title": "President"
   },
   {
-   "id": "0db38ce6-ce3b-470b-9205-14c9d45f9697",
+   "id": "f84a49c6-1c03-430a-9f2d-8312649ae192",
    "kind": "tribe",
    "leader": "Lori Baker",
    "name": "Native Village of Minto",
@@ -2668,7 +2668,7 @@
    "title": "Chief"
   },
   {
-   "id": "3e7a26b2-a19b-4643-9f88-2b76a32640c7",
+   "id": "9bb839e7-e287-4e28-aa72-2af8ccc939a1",
    "kind": "tribe",
    "leader": "Larissa Jimmy",
    "name": "Native Village of Nanwalek (aka English Bay)",
@@ -2677,7 +2677,7 @@
    "title": "First Chief"
   },
   {
-   "id": "8b0f0e63-2f80-4580-a193-259f2c009c5b",
+   "id": "b82a4c36-660b-4f4d-ba29-ebf5cd9e4cf9",
    "kind": "tribe",
    "leader": "Shelly Leary",
    "name": "Native Village of Napaimute",
@@ -2686,7 +2686,7 @@
    "title": "Acting President"
   },
   {
-   "id": "8e4e4673-9ae5-475b-9140-fdeb3531f9fd",
+   "id": "2b594727-0122-4691-b9bc-c8bb5fb494af",
    "kind": "tribe",
    "leader": "Robert N. Ayagalria, Jr.",
    "name": "Native Village of Napakiak",
@@ -2695,7 +2695,7 @@
    "title": "President"
   },
   {
-   "id": "a748d2a4-5a12-400f-9a78-15e7b6e85016",
+   "id": "55b05389-8bb2-4d45-9872-c473f4da9848",
    "kind": "tribe",
    "leader": "Sharon Williams",
    "name": "Native Village of Napaskiak",
@@ -2704,7 +2704,7 @@
    "title": "Chief"
   },
   {
-   "id": "94d712e1-e26e-41a6-80dd-e98ca312adfb",
+   "id": "35ffaffa-d823-4ddf-ad78-9ac6cf9dcfd8",
    "kind": "tribe",
    "leader": "Angela Johnson",
    "name": "Native Village of Nelson Lagoon",
@@ -2713,7 +2713,7 @@
    "title": "President"
   },
   {
-   "id": "9b189998-cabe-402f-ad5c-98af9ad9ea02",
+   "id": "6f8956f9-66cc-4fb4-9051-c315284141c3",
    "kind": "tribe",
    "leader": "Simeon Tulik",
    "name": "Native Village of Nightmute",
@@ -2722,7 +2722,7 @@
    "title": "President"
   },
   {
-   "id": "a9ed0d03-dd42-4ba9-83f5-59bbf0b68ef0",
+   "id": "8a4afcbd-73c1-44c1-86bb-9e37375f9250",
    "kind": "tribe",
    "leader": "Arnold Dushkin",
    "name": "Native Village of Nikolski",
@@ -2731,7 +2731,7 @@
    "title": "President"
   },
   {
-   "id": "6b16214c-50d0-4733-8d74-c68da75eba40",
+   "id": "f26835b9-9c79-4a3c-81c3-a27f05e61883",
    "kind": "tribe",
    "leader": "Noah Penn, Sr.",
    "name": "Native Village of Noatak",
@@ -2740,7 +2740,7 @@
    "title": "President"
   },
   {
-   "id": "b171978b-76bb-4a43-ad79-cb4c9af2b26a",
+   "id": "58758c23-a8b4-44ef-97d5-0854c6ac1522",
    "kind": "tribe",
    "leader": "Vernon Bennet",
    "name": "Native Village of Nuiqsut (aka Nooiksut)",
@@ -2749,7 +2749,7 @@
    "title": "President"
   },
   {
-   "id": "afbba7fa-da43-4272-af39-2bdd898dcdcb",
+   "id": "d5bb83c2-ec4b-472f-933e-002ec40cd23a",
    "kind": "tribe",
    "leader": "Alan Peter",
    "name": "Native Village of Nunam Iqua",
@@ -2758,7 +2758,7 @@
    "title": "President"
   },
   {
-   "id": "1e2c327a-d024-46f0-9f6c-b06ae73478e7",
+   "id": "1e517c4a-53b5-486d-a8b5-51c750c950c2",
    "kind": "tribe",
    "leader": "Wassilie Pleasant",
    "name": "Native Village of Nunapitchuk",
@@ -2767,7 +2767,7 @@
    "title": "President"
   },
   {
-   "id": "18db634c-7cff-47d3-80b9-c478137c088d",
+   "id": "f36c2d72-b901-4af7-bce9-90231ac07d9a",
    "kind": "tribe",
    "leader": "Robert Boskofsky, Sr.",
    "name": "Native Village of Ouzinkie",
@@ -2776,7 +2776,7 @@
    "title": "President"
   },
   {
-   "id": "fcd9e5d6-a241-4ca3-b4ca-bd77f2244d69",
+   "id": "00d703f2-634f-4b19-b4a0-c41bb31c0dde",
    "kind": "tribe",
    "leader": "Estelle Thomson",
    "name": "Native Village of Paimiut",
@@ -2785,7 +2785,7 @@
    "title": "President"
   },
   {
-   "id": "f1c9ecca-a7ea-4391-b796-09cf14fac5f1",
+   "id": "af8d6118-a605-421b-b12b-11af5ba7eab2",
    "kind": "tribe",
    "leader": "Gerald B. Kosbruk",
    "name": "Native Village of Perryville",
@@ -2794,7 +2794,7 @@
    "title": "President"
   },
   {
-   "id": "dd326626-9a57-4c56-8cc5-2602a3dd91d5",
+   "id": "abfdc635-30d8-4d46-b5b3-617e6be601c4",
    "kind": "tribe",
    "leader": "Victor Seybert",
    "name": "Native Village of Pilot Point",
@@ -2803,7 +2803,7 @@
    "title": "President"
   },
   {
-   "id": "d514e61d-0494-4ff9-a9bb-d22e248188b7",
+   "id": "96440e41-c9b1-47d9-bc10-1797ab756fa8",
    "kind": "tribe",
    "leader": "Adela Lane",
    "name": "Native Village of Point Hope",
@@ -2812,7 +2812,7 @@
    "title": "President"
   },
   {
-   "id": "7142e2e5-119e-475d-904c-b691a89a0627",
+   "id": "e725fc42-cb1e-48aa-ba5c-024f72daa2d8",
    "kind": "tribe",
    "leader": "Leo Ferreira III",
    "name": "Native Village of Point Lay",
@@ -2821,7 +2821,7 @@
    "title": "President"
   },
   {
-   "id": "7f4795d4-ecf3-4cdd-9bce-a24c2bda0f5c",
+   "id": "5693189c-b317-4767-8056-dceadd3e6f0e",
    "kind": "tribe",
    "leader": "Patrick N. Norman",
    "name": "Native Village of Port Graham",
@@ -2830,7 +2830,7 @@
    "title": "First Chief"
   },
   {
-   "id": "d3cd835a-0e48-4d71-a03c-9180a1ba3ad9",
+   "id": "9eb2af31-bb76-4603-b9b2-0deec5656404",
    "kind": "tribe",
    "leader": "John Christensen, Jr.",
    "name": "Native Village of Port Heiden",
@@ -2839,7 +2839,7 @@
    "title": "President"
   },
   {
-   "id": "93653dee-5a3e-4fa9-bed1-39e573c20fd0",
+   "id": "377fbf02-764e-4f6d-a7d9-935c343b1c96",
    "kind": "tribe",
    "leader": "Charlea Kewan-Bartleson",
    "name": "Native Village of Port Lions",
@@ -2848,7 +2848,7 @@
    "title": "President"
   },
   {
-   "id": "48d23e9e-dd74-4adf-a335-4d04c07d6e44",
+   "id": "eea6bd51-a516-4f23-b538-67bab74b688f",
    "kind": "tribe",
    "leader": "Katherine Dozette",
    "name": "Native Village of Ruby",
@@ -2857,7 +2857,7 @@
    "title": "First Chief"
   },
   {
-   "id": "a39af951-be7d-41ca-916a-220503ce921f",
+   "id": "cd9fb52d-623c-476a-8dec-d3efbdeb9adf",
    "kind": "tribe",
    "leader": "Theresa Kobuk",
    "name": "Native Village of Saint Michael",
@@ -2866,7 +2866,7 @@
    "title": "President"
   },
   {
-   "id": "f5746f4c-012c-4bee-a95d-1b38fd0ad54f",
+   "id": "741cc279-63e6-4a05-85a1-db9efa95939a",
    "kind": "tribe",
    "leader": "Bengamin Pungowiyi",
    "name": "Native Village of Savoonga",
@@ -2875,7 +2875,7 @@
    "title": "President"
   },
   {
-   "id": "783292c0-d2c2-4898-bea9-c7b2d9c54ca6",
+   "id": "b50bf350-052e-455b-8118-3059572bad70",
    "kind": "tribe",
    "leader": "Anthony Ulak",
    "name": "Native Village of Scammon Bay",
@@ -2884,7 +2884,7 @@
    "title": "President"
   },
   {
-   "id": "2e871f02-5579-452b-93b6-b020c1794bc7",
+   "id": "8ac1a91d-7c3a-445c-8547-05b893635e90",
    "kind": "tribe",
    "leader": "Allen Ticket, Sr.",
    "name": "Native Village of Selawik",
@@ -2893,7 +2893,7 @@
    "title": "President"
   },
   {
-   "id": "2043b108-8207-403f-895c-1c373a6cab12",
+   "id": "e5e0a6fa-6c79-45e0-801f-ed5c894ad07f",
    "kind": "tribe",
    "leader": "Axel W. Jackson",
    "name": "Native Village of Shaktoolik",
@@ -2902,7 +2902,7 @@
    "title": "President"
   },
   {
-   "id": "551092a7-d172-4100-8c97-decf8b0a2183",
+   "id": "df5278cf-fd81-461e-bf27-5e7862506b96",
    "kind": "tribe",
    "leader": "Nancy Kokeok",
    "name": "Native Village of Shishmaref",
@@ -2911,7 +2911,7 @@
    "title": "President"
   },
   {
-   "id": "24de1ee3-018e-49e0-9f46-4531c60cf385",
+   "id": "33bb4097-4df4-44dc-9bf7-34c177c7cff8",
    "kind": "tribe",
    "leader": "Frederick Sun, Sr.",
    "name": "Native Village of Shungnak",
@@ -2920,7 +2920,7 @@
    "title": "President"
   },
   {
-   "id": "de8e31f1-4562-4dda-90f0-4cf93202bdc2",
+   "id": "5fdbafbc-2c84-4ea5-9d87-b4e127835d31",
    "kind": "tribe",
    "leader": "Fred T. Angasan, Sr.",
    "name": "Native Village of South Naknek (previously listed as South Naknek Village)",
@@ -2929,7 +2929,7 @@
    "title": "President"
   },
   {
-   "id": "76537850-923a-4df2-8494-3945f0736af9",
+   "id": "1b7d6a7b-e2d7-4054-9394-bb095add1243",
    "kind": "tribe",
    "leader": "David Kriska",
    "name": "Native Village of Stevens",
@@ -2938,7 +2938,7 @@
    "title": "First Chief"
   },
   {
-   "id": "f3e52daf-28e4-4570-9856-9e6f4ba56ada",
+   "id": "514957d2-ba4d-4af9-a14c-351528c2b731",
    "kind": "tribe",
    "leader": "Herbert F. Demit",
    "name": "Native Village of Tanacross",
@@ -2947,7 +2947,7 @@
    "title": "President"
   },
   {
-   "id": "7b6b0ee9-9eb8-44a2-891c-825f74c8fa48",
+   "id": "9d15c212-004b-447c-b51b-3f68f1aa7120",
    "kind": "tribe",
    "leader": "Julie Roberts-Hyslop",
    "name": "Native Village of Tanana",
@@ -2956,7 +2956,7 @@
    "title": "First Chief"
   },
   {
-   "id": "be2fff09-d00b-47d3-8215-054a6f5aabd9",
+   "id": "4f403334-bc33-4f88-8c56-fe755fa0af24",
    "kind": "tribe",
    "leader": "Nanci Robart",
    "name": "Native Village of Tatitlek",
@@ -2965,7 +2965,7 @@
    "title": "President"
   },
   {
-   "id": "a0d58ae1-241c-4635-997b-048005c052f2",
+   "id": "4d0f31dc-4b31-41c1-91ef-07ab4df618d7",
    "kind": "tribe",
    "leader": "Gloria Stickwan",
    "name": "Native Village of Tazlina",
@@ -2974,7 +2974,7 @@
    "title": "President"
   },
   {
-   "id": "3f785cc1-8166-4ba2-880e-629878d25235",
+   "id": "f9828f8b-36ac-46a9-b3c9-cc972d55240a",
    "kind": "tribe",
    "leader": "Kacey Okbaok",
    "name": "Native Village of Teller",
@@ -2983,7 +2983,7 @@
    "title": "President"
   },
   {
-   "id": "a8ea3adb-2427-41ad-8312-932e6e982ec0",
+   "id": "88ce70c9-e4fc-45b0-8361-de8dd39d7ceb",
    "kind": "tribe",
    "leader": "Michael Sam",
    "name": "Native Village of Tetlin",
@@ -2992,7 +2992,7 @@
    "title": "President"
   },
   {
-   "id": "8b03e70b-c044-45b7-998f-c22b67cc10ce",
+   "id": "10d4708a-0919-40ca-a684-2bddedf3e1fd",
    "kind": "tribe",
    "leader": "Robert Enoch",
    "name": "Native Village of Tuntutuliak",
@@ -3001,7 +3001,7 @@
    "title": "President"
   },
   {
-   "id": "17d3e785-fc75-41cd-ba48-dc3543d53fe3",
+   "id": "5f8cf54f-a805-4ac8-b94f-ccc0ed43b50a",
    "kind": "tribe",
    "leader": "Susie Walter",
    "name": "Native Village of Tununak",
@@ -3010,7 +3010,7 @@
    "title": "President"
   },
   {
-   "id": "8d3049dc-7b7e-4d3f-ad58-86824a46ff79",
+   "id": "d277e314-f0c1-4f14-9d5b-72f93b3c4223",
    "kind": "tribe",
    "leader": "Robert Stephan, Sr.",
    "name": "Native Village of Tyonek",
@@ -3019,7 +3019,7 @@
    "title": "President"
   },
   {
-   "id": "1a247809-8189-4621-9ef2-582104df208c",
+   "id": "53f6eed8-a159-4a62-8506-02d0201f67a1",
    "kind": "tribe",
    "leader": "Frank Katchatag",
    "name": "Native Village of Unalakleet",
@@ -3028,7 +3028,7 @@
    "title": "President"
   },
   {
-   "id": "53a51d15-0038-4f74-8481-397e1bfb557f",
+   "id": "140c7a97-ed53-4bf5-b4f2-9ead4f827b9a",
    "kind": "tribe",
    "leader": "John A. Foster",
    "name": "Native Village of Unga",
@@ -3037,7 +3037,7 @@
    "title": "President"
   },
   {
-   "id": "a5fcb8e1-d34f-497c-af1d-fd83bcdd3103",
+   "id": "70ca098e-f9ea-4efd-ab6f-d79dc93445cc",
    "kind": "tribe",
    "leader": "Raeann Garnett",
    "name": "Native Village of Venetie Tribal Government (Arctic Village and Village of Venetie)",
@@ -3046,7 +3046,7 @@
    "title": "First Chief"
   },
   {
-   "id": "71cf00ed-e195-4d08-8f91-40c10447211c",
+   "id": "f2903d6b-2c06-49d2-83b6-2e8f5779c631",
    "kind": "tribe",
    "leader": "Anna M. Oxereok",
    "name": "Native Village of Wales",
@@ -3055,7 +3055,7 @@
    "title": "President"
   },
   {
-   "id": "da4a7b5f-df93-49f5-ae05-c728b27623a0",
+   "id": "ace5d0c5-4511-45e9-9cda-d22ec32b335a",
    "kind": "tribe",
    "leader": "Mary D. Charles",
    "name": "Native Village of White Mountain",
@@ -3064,7 +3064,7 @@
    "title": "President"
   },
   {
-   "id": "918e970b-8958-4b2b-ae57-484a93675f28",
+   "id": "b3b47988-d7ff-4d3e-b4e2-8f370b1d09b3",
    "kind": "tribe",
    "leader": "Buu Nygren",
    "name": "Navajo Nation, Arizona, New Mexico, & Utah",
@@ -3073,7 +3073,7 @@
    "title": "President"
   },
   {
-   "id": "1cb3ddfa-6c93-441c-98a4-5ffcd109e30d",
+   "id": "d3d70e50-039d-42c0-b55f-64ca70d4fbda",
    "kind": "tribe",
    "leader": "Caroline Ketzler",
    "name": "Nenana Native Association",
@@ -3082,7 +3082,7 @@
    "title": "First Chief"
   },
   {
-   "id": "d208ebfc-195b-4d35-aeed-2b7247c38a25",
+   "id": "8bd64f0a-63b4-470c-8ac6-19fc7ec0ddc3",
    "kind": "tribe",
    "leader": "Gust Tunguing, Jr.",
    "name": "New Koliganek Village Council",
@@ -3091,7 +3091,7 @@
    "title": "President"
   },
   {
-   "id": "145de8c6-2669-4065-b18e-c2146ac11c4e",
+   "id": "b40e181a-7809-49e6-9174-1e664aa60b54",
    "kind": "tribe",
    "leader": "Lucy Weedman",
    "name": "New Stuyahok Village",
@@ -3100,7 +3100,7 @@
    "title": "President"
   },
   {
-   "id": "e66938a6-f1e8-4d46-a9d4-6b13c1268389",
+   "id": "95f556e8-9e07-45f7-ba2c-aadf7f077904",
    "kind": "tribe",
    "leader": "Henry Olympic",
    "name": "Newhalen Village",
@@ -3109,7 +3109,7 @@
    "title": "President"
   },
   {
-   "id": "690d9fcf-298e-43af-82cc-c0f8dd2345c7",
+   "id": "4d7541fa-325c-4002-9834-6b171814f632",
    "kind": "tribe",
    "leader": "Simeon Fairbanks, Jr.",
    "name": "Newtok Village",
@@ -3118,7 +3118,7 @@
    "title": "President"
   },
   {
-   "id": "a9780016-39c7-434e-89c1-e8dd69bdf4e3",
+   "id": "f5d32889-32c4-43c2-8870-9db43a810669",
    "kind": "tribe",
    "leader": "Samuel N Penney",
    "name": "Nez Perce Tribe",
@@ -3127,7 +3127,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d9f9ea6a-313d-420d-8caf-6c6ec4effd89",
+   "id": "4ebf58ea-983d-40cf-a108-b8fd66dbeee0",
    "kind": "tribe",
    "leader": "Phillip Runkle",
    "name": "Nikolai Village",
@@ -3136,7 +3136,7 @@
    "title": "First Chief"
   },
   {
-   "id": "e1f98e6b-369f-430f-8059-9e0bd6a125e5",
+   "id": "4faada68-4434-42f4-b5eb-bc42143e5af8",
    "kind": "tribe",
    "leader": "Richard G. Encelewski",
    "name": "Ninilchik Village",
@@ -3145,7 +3145,7 @@
    "title": "President"
   },
   {
-   "id": "18d101ac-2fa0-4069-bdc4-89b8e0f2f2a3",
+   "id": "fa24af7a-1824-4182-9cd0-8384b04f15af",
    "kind": "tribe",
    "leader": "James Slape, Jr.",
    "name": "Nisqually Indian Tribe",
@@ -3154,7 +3154,7 @@
    "title": "Chairman"
   },
   {
-   "id": "967e092b-8dd8-4a15-b1ec-ea71c701be66",
+   "id": "ee94173d-8799-4097-88a0-2afedc666b7e",
    "kind": "tribe",
    "leader": "Becka Baker",
    "name": "Nome Eskimo Community",
@@ -3163,7 +3163,7 @@
    "title": "President"
   },
   {
-   "id": "50a863a3-306e-4b99-962a-e03b56cb87ae",
+   "id": "ab54a280-e792-4ea4-8555-eab944e52a59",
    "kind": "tribe",
    "leader": "George Alexie",
    "name": "Nondalton Tribe (previously listed as Nondalton Village)",
@@ -3172,7 +3172,7 @@
    "title": "Vice-President"
   },
   {
-   "id": "fbb510d6-ef4e-465f-bc2b-db25122b37d6",
+   "id": "45670f87-5510-4b2a-80e2-81c04d1912a0",
    "kind": "tribe",
    "leader": "Roswell Cline, Sr.",
    "name": "Nooksack Indian Tribe",
@@ -3181,7 +3181,7 @@
    "title": "Chairman"
   },
   {
-   "id": "2d67b90f-9a93-47cc-8088-1fd7aa4118ca",
+   "id": "4547703e-773f-49e5-a528-28a767bf58a5",
    "kind": "tribe",
    "leader": "Elmer Armstrong",
    "name": "Noorvik Native Community",
@@ -3190,7 +3190,7 @@
    "title": "President"
   },
   {
-   "id": "c45ec6f7-6184-4300-8500-bdb01cee559c",
+   "id": "cee8b8f3-0636-4901-b59b-78cf4477c177",
    "kind": "tribe",
    "leader": "Keenan Groesbeck",
    "name": "Northern Arapaho Tribe of the Wind River Reservation, Wyoming",
@@ -3199,7 +3199,7 @@
    "title": "Chairman"
   },
   {
-   "id": "83f2d3dc-09c5-41d7-a707-cba066f07897",
+   "id": "b20d6222-e5be-4fde-af6a-5a35dd10d93b",
    "kind": "tribe",
    "leader": "Gene Small",
    "name": "Northern Cheyenne Tribe of the Northern Cheyenne Indian Reservation, Montana",
@@ -3208,7 +3208,7 @@
    "title": "President"
   },
   {
-   "id": "a92d7d39-48b7-4b34-93ad-62365095afdf",
+   "id": "0e4a2a1a-a324-4932-bc64-7138c276a2b8",
    "kind": "tribe",
    "leader": "Fred Beihn",
    "name": "Northfork Rancheria of Mono Indians of California",
@@ -3217,7 +3217,7 @@
    "title": "Chairman"
   },
   {
-   "id": "85eb2ec2-42d5-432e-9b0c-d18349bfb1e0",
+   "id": "fd680f9f-1649-4984-8d02-b7706966f898",
    "kind": "tribe",
    "leader": "William Chaaiy Albert",
    "name": "Northway Village",
@@ -3226,7 +3226,7 @@
    "title": "President"
   },
   {
-   "id": "2f7ce037-9de2-416a-bd58-7cc912a6f189",
+   "id": "b3baedd8-34c7-4433-9dd5-62224f1c6216",
    "kind": "tribe",
    "leader": "Jason Walker",
    "name": "Northwestern Band of the Shoshone Nation",
@@ -3235,7 +3235,7 @@
    "title": "Chairman"
   },
   {
-   "id": "86aaddd1-ce5d-4cbe-b379-5f7572fdcd55",
+   "id": "0f83b1d3-d92d-42b6-a479-c96b116a8e85",
    "kind": "tribe",
    "leader": "Homer A. Mandoka",
    "name": "Nottawaseppi Huron Band of the Potawatomi, Michigan",
@@ -3244,7 +3244,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "05ecf9fe-aa65-42c5-88d7-df7695c59906",
+   "id": "5b96a462-4c73-4113-bb8d-65cb9c933a0c",
    "kind": "tribe",
    "leader": "Gloria Patsy",
    "name": "Nulato Village",
@@ -3253,7 +3253,7 @@
    "title": "1st Chief"
   },
   {
-   "id": "5b532a7e-5802-4a20-b445-ce2c45399c4e",
+   "id": "fa4c0856-063b-413a-9742-47e5a1781a2e",
    "kind": "tribe",
    "leader": "Charles J. Moses",
    "name": "Nunakauyarmiut Tribe",
@@ -3262,7 +3262,7 @@
    "title": "President"
   },
   {
-   "id": "c7d547b5-192d-4133-899e-e05d39058396",
+   "id": "cd02c15a-5d17-4c0b-b412-65831e8d7ef8",
    "kind": "tribe",
    "leader": "Frank Star Comes Out",
    "name": "Oglala Sioux Tribe",
@@ -3271,7 +3271,7 @@
    "title": "President"
   },
   {
-   "id": "fdfaeecc-cc4b-4c89-a1e7-8b1ed7c37df2",
+   "id": "40507d61-3715-4f3e-8e11-a85f394dd7b3",
    "kind": "tribe",
    "leader": "Benny Lujan",
    "name": "Ohkay Owingeh, New Mexico",
@@ -3280,7 +3280,7 @@
    "title": "Governor"
   },
   {
-   "id": "393813a1-0b0c-41f6-8021-d810073b40ee",
+   "id": "9ac7c619-02ff-49f4-b871-0bae354e139e",
    "kind": "tribe",
    "leader": "Jeffery Gilpin",
    "name": "Omaha Tribe of Nebraska",
@@ -3289,7 +3289,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ace9ad4d-d629-4551-97ed-271b3ee44fd3",
+   "id": "c502f750-c647-4a57-a3d2-68bc7ed83a8e",
    "kind": "tribe",
    "leader": "Ray Halbritter",
    "name": "Oneida Indian Nation",
@@ -3298,7 +3298,7 @@
    "title": "Nation Representative"
   },
   {
-   "id": "fba74b2f-f758-4f17-a803-b204bca49f88",
+   "id": "53afdf30-622f-469e-8812-cc65bdb3cb3e",
    "kind": "tribe",
    "leader": "Tehassi Hill",
    "name": "Oneida Nation",
@@ -3307,7 +3307,7 @@
    "title": "Chairman"
   },
   {
-   "id": "2cc093eb-fb25-46b5-af86-78a3ea26e908",
+   "id": "a2631bb7-430f-4bcf-83a6-056c23ea4be8",
    "kind": "tribe",
    "leader": "Spencer Lyons; Alson Gibson; Shannon Booth",
    "name": "Onondaga Nation",
@@ -3316,7 +3316,7 @@
    "title": "Chiefs (3)"
   },
   {
-   "id": "5e469a06-2b55-4062-8fb5-40a5a9c75bda",
+   "id": "699f167e-d8cd-47d2-b32a-05479bbfe02f",
    "kind": "tribe",
    "leader": "Ivan Demientiff",
    "name": "Organized Village of Grayling (aka Holikachuk)",
@@ -3325,7 +3325,7 @@
    "title": "First Chief"
   },
   {
-   "id": "e6d7694a-c482-4dcb-9c95-164de5dd1c30",
+   "id": "c0cf19d9-f64f-4500-853a-e8d70df40211",
    "kind": "tribe",
    "leader": "Joel M. Jackson",
    "name": "Organized Village of Kake",
@@ -3334,7 +3334,7 @@
    "title": "President"
   },
   {
-   "id": "7f16beb1-c8eb-4697-9f17-6947d47db3fb",
+   "id": "6ef37a53-01d0-4261-a1cc-e3e86252626e",
    "kind": "tribe",
    "leader": "Michael Jones",
    "name": "Organized Village of Kasaan",
@@ -3343,7 +3343,7 @@
    "title": "President"
   },
   {
-   "id": "fd045f77-4db1-4030-ba0e-5f3a3258a92c",
+   "id": "4e37b674-ab0d-4d73-bbfc-7bf126037052",
    "kind": "tribe",
    "leader": "Mary K. Nicolai",
    "name": "Organized Village of Kwethluk",
@@ -3352,7 +3352,7 @@
    "title": "President"
   },
   {
-   "id": "f6af1aa1-0bc0-4974-b3fd-6095ad93a921",
+   "id": "82042db7-0cb6-49d2-a897-c4b8c265a884",
    "kind": "tribe",
    "leader": "Joseph Williams, Jr.",
    "name": "Organized Village of Saxman",
@@ -3361,7 +3361,7 @@
    "title": "President"
   },
   {
-   "id": "24ff73d5-1b37-4989-86cb-c55d0c74f338",
+   "id": "7078c34e-8352-45b1-a1ee-de11319890c7",
    "kind": "tribe",
    "leader": "Valerie Davidson",
    "name": "Orutsararmiut Traditional Native Council",
@@ -3370,7 +3370,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d080ff4c-ce17-467a-bf49-206727695530",
+   "id": "0d46df1d-f237-4c49-9589-0aed0ffc1130",
    "kind": "tribe",
    "leader": "Nicolai M. Steven",
    "name": "Oscarville Traditional Village",
@@ -3379,7 +3379,7 @@
    "title": "President"
   },
   {
-   "id": "53d7b7d1-8d53-4e5e-9811-135d94863968",
+   "id": "ee2a3b5f-eada-4c39-935d-56603d113139",
    "kind": "tribe",
    "leader": "John R. Shotton",
    "name": "Otoe-Missouria Tribe of Indians, Oklahoma",
@@ -3388,7 +3388,7 @@
    "title": "Chairman"
   },
   {
-   "id": "a79490ba-8da6-4711-8263-df57274ccda3",
+   "id": "a6858bc1-fbf3-42e1-9111-5cf285bb9d1b",
    "kind": "tribe",
    "leader": "Cody Hollenbeck",
    "name": "Ottawa Tribe of Oklahoma",
@@ -3397,18 +3397,18 @@
    "title": "Chief"
   },
   {
-   "id": "f83fff46-5e02-4781-a663-ac0b43539384",
+   "id": "a307b61d-b26a-4f77-936f-2c008c3d4dec",
    "kind": "affiliate",
    "leader": "Betty Cuch",
    "name": "Paiute Indian Tribe of Utah (Cedar Band of Paiutes)",
-   "parent": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "parent": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "region": "Western",
    "state": "UT",
    "stateFrom": "mailing",
    "title": "Chairperson"
   },
   {
-   "id": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "id": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "kind": "tribe",
    "leader": "Laurel Yellowhorse",
    "name": "Paiute Indian Tribe of Utah (Cedar Band of Paiutes, Kanosh Band of Paiutes, Koosharem Band of Paiutes, Indian Peaks Band of Paiutes, and Shivwits Band of Paiutes)",
@@ -3417,47 +3417,47 @@
    "title": "Chairwoman"
   },
   {
-   "id": "f4872e13-b754-4641-bfb3-40a93c47a866",
+   "id": "7137138a-4cef-45b2-a1bb-a96b08d6254d",
    "kind": "affiliate",
    "leader": "Tami Slayton",
    "name": "Paiute Indian Tribe of Utah (Indian Peaks Band of Paiutes)",
-   "parent": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "parent": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "region": "Western",
    "state": null,
    "title": "Chairperson"
   },
   {
-   "id": "49886397-1e8e-4259-b50e-61394f5536ae",
+   "id": "0534bf1b-d141-4142-9310-38ee7d2a0561",
    "kind": "affiliate",
    "leader": "Gari Lafferty",
    "name": "Paiute Indian Tribe of Utah (Kanosh Band of Paiutes)",
-   "parent": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "parent": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "region": "Western",
    "state": null,
    "title": "Chairperson"
   },
   {
-   "id": "31f0e360-913c-4386-aefb-3df225696698",
+   "id": "c62ee9b1-07a5-4df3-9f74-6a449f81dfd2",
    "kind": "affiliate",
    "leader": "Heather John",
    "name": "Paiute Indian Tribe of Utah (Koosharem Band of Paiutes)",
-   "parent": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "parent": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "region": "Western",
    "state": null,
    "title": "Chairperson"
   },
   {
-   "id": "ecb93b9b-590b-4472-8ea9-fd8e563d161e",
+   "id": "8e3d7ac3-8df5-4b30-aca0-86fd4b7ac6f9",
    "kind": "affiliate",
    "leader": null,
    "name": "Paiute Indian Tribe of Utah (Shivwits Band of Paiutes)",
-   "parent": "a40e7d9f-ade2-44a4-9ffc-ede86b5f3d37",
+   "parent": "b50a511d-3068-4f39-a292-10a9d1374dc3",
    "region": "Western",
    "state": null,
    "title": null
   },
   {
-   "id": "5e4e226d-15f5-4f70-a4d0-db3f14d0a048",
+   "id": "50938b0e-adce-4c0d-b70b-06566f2e0516",
    "kind": "tribe",
    "leader": "Catherine Williams-Tuni",
    "name": "Paiute-Shoshone Tribe of the Fallon Reservation and Colony, Nevada",
@@ -3466,7 +3466,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "2e4d0c79-01ab-4b3e-a89d-07681ae66bd8",
+   "id": "1d9c9d14-c9dd-41fb-9079-e588750be4d5",
    "kind": "tribe",
    "leader": "Robert Smith",
    "name": "Pala Band of Mission Indians",
@@ -3475,7 +3475,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cac4b3dd-98b1-46cf-84e6-1a6d6f05faff",
+   "id": "4e5a0ba5-04ed-40bb-a04f-62e011818a9c",
    "kind": "tribe",
    "leader": "Kevin Brown",
    "name": "Pamunkey Indian Tribe",
@@ -3484,7 +3484,7 @@
    "title": "Chief"
   },
   {
-   "id": "b1ee06d4-9300-4de1-b5a6-b8d570eb1604",
+   "id": "645ab718-b35f-4040-a3ce-9b28ff39455d",
    "kind": "tribe",
    "leader": "Julian Hernandez",
    "name": "Pascua Yaqui Tribe of Arizona",
@@ -3493,7 +3493,7 @@
    "title": "Chairman"
   },
   {
-   "id": "0eddc039-3c54-4093-8233-0f729a5d40b3",
+   "id": "dbcadde9-b30e-4873-8b37-1f9fa21d506c",
    "kind": "tribe",
    "leader": "Brandin Paya",
    "name": "Paskenta Band of Nomlaki Indians of California",
@@ -3502,7 +3502,7 @@
    "title": "Chairman"
   },
   {
-   "id": "e2ac246e-13ed-4dfa-bbd3-9a86d582ed38",
+   "id": "39c607e4-e090-4bff-a701-1cf25b5e707d",
    "kind": "tribe",
    "leader": null,
    "name": "Passamaquoddy Tribe",
@@ -3511,27 +3511,27 @@
    "title": null
   },
   {
-   "id": "a7501dbb-1665-4dd4-8356-5066168629a0",
+   "id": "e27351b9-4ecd-4f01-9af0-995abd5bd5ef",
    "kind": "affiliate",
    "leader": "William Nicholas, Sr.",
    "name": "Passamaquoddy Tribe - Indian Township",
-   "parent": "e2ac246e-13ed-4dfa-bbd3-9a86d582ed38",
+   "parent": "39c607e4-e090-4bff-a701-1cf25b5e707d",
    "region": "Eastern",
    "state": "ME",
    "title": "Chief"
   },
   {
-   "id": "b0ca8d1b-6a71-4073-ada5-751f4be04144",
+   "id": "68616d89-732a-40b2-8bde-d174314b2202",
    "kind": "affiliate",
    "leader": "Amkuwiposohehs \"Pos\" Bassett",
    "name": "Passamaquoddy Tribe - Pleasant Point",
-   "parent": "e2ac246e-13ed-4dfa-bbd3-9a86d582ed38",
+   "parent": "39c607e4-e090-4bff-a701-1cf25b5e707d",
    "region": "Eastern",
    "state": "ME",
    "title": "Chief"
   },
   {
-   "id": "ad9521d3-8430-4764-831c-b5a3f3a0272d",
+   "id": "b6731278-77de-4a18-bfb3-f841b92c29bf",
    "kind": "tribe",
    "leader": "George P. Gunderson",
    "name": "Pauloff Harbor Village",
@@ -3540,7 +3540,7 @@
    "title": "President"
   },
   {
-   "id": "fc5b53be-1777-47ba-b2aa-4acd63dc6176",
+   "id": "2a4767a1-356f-42d9-bb40-54c345b19346",
    "kind": "tribe",
    "leader": "Temet Majel",
    "name": "Pauma Band of Luiseno Mission Indians of the Pauma & Yuima Reservation, California",
@@ -3549,7 +3549,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d0415fc3-4e34-4dd0-a89a-498331c2d040",
+   "id": "84165a58-e226-4a43-911b-fb656e9ba395",
    "kind": "tribe",
    "leader": "Misty M Nuttle",
    "name": "Pawnee Nation of Oklahoma",
@@ -3558,7 +3558,7 @@
    "title": "President"
   },
   {
-   "id": "c6068dcb-b881-44fd-87e4-840493c83bce",
+   "id": "8bbb0af3-329b-4084-83b7-2f830c9fa871",
    "kind": "tribe",
    "leader": "Mark Macarro",
    "name": "Pechanga Band of Indians (previously listed as Pechanga Band of Luiseno Mission Indians of the Pechanga Reservation, California)",
@@ -3567,7 +3567,7 @@
    "title": "Chairman"
   },
   {
-   "id": "0d98a391-62d9-45d7-b1a6-a85e744fd42c",
+   "id": "2808bdeb-9422-4b37-8cc8-b85a428dd953",
    "kind": "tribe",
    "leader": "Keith Jensen",
    "name": "Pedro Bay Village",
@@ -3576,7 +3576,7 @@
    "title": "President"
   },
   {
-   "id": "54205ac7-8650-46e4-bb3c-7a9dd39ff468",
+   "id": "d449fc02-d1d7-43bd-82eb-ca592af4ba36",
    "kind": "tribe",
    "leader": "Kirk Francis",
    "name": "Penobscot Nation",
@@ -3585,7 +3585,7 @@
    "title": "Chief"
   },
   {
-   "id": "885d8875-c331-4db1-93d4-dd8dc5c15d29",
+   "id": "d597db46-2ae3-4392-9ee9-9ff8f109a62e",
    "kind": "tribe",
    "leader": "Rosanna Dobbs",
    "name": "Peoria Tribe of Indians of Oklahoma",
@@ -3594,7 +3594,7 @@
    "title": "Chief"
   },
   {
-   "id": "c8715c04-17e2-43ca-bd99-76d33af55e7a",
+   "id": "8595f4b3-0830-45bb-a3d9-904dd07f392b",
    "kind": "tribe",
    "leader": "Carol Martinez",
    "name": "Petersburg Indian Association",
@@ -3603,7 +3603,7 @@
    "title": "President"
   },
   {
-   "id": "f76bf923-676c-49e5-a320-359d1acd2402",
+   "id": "5c0910d3-bd65-4740-a39b-480086edc5be",
    "kind": "tribe",
    "leader": "Tracey Hopkins",
    "name": "Picayune Rancheria of Chukchansi Indians of California",
@@ -3612,7 +3612,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "8c51eb76-9f7a-4938-bd8b-64d123d2ad04",
+   "id": "21f41461-e06c-448f-87a7-06fe460cbf46",
    "kind": "tribe",
    "leader": "Cynthia Fancyboy",
    "name": "Pilot Station Traditional Village",
@@ -3621,7 +3621,7 @@
    "title": "President"
   },
   {
-   "id": "58699184-2631-4fc5-bfa5-3f096a457aec",
+   "id": "97c173fa-cbf0-4327-af7f-fedae610e468",
    "kind": "tribe",
    "leader": "Leona Williams",
    "name": "Pinoleville Pomo Nation, California",
@@ -3630,7 +3630,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "6654c5c7-7db3-405a-95c0-4524ba0b6824",
+   "id": "eed31a9f-850e-41f0-a059-45e5de738280",
    "kind": "tribe",
    "leader": "Yatch Bamford",
    "name": "Pit River Tribe, California (includes XL Ranch, Big Bend, Likely, Lookout, Montgomery Creek, and Roaring Creek Rancherias)",
@@ -3639,7 +3639,7 @@
    "title": "Chairman"
   },
   {
-   "id": "61814e26-436a-442b-8dc4-fea9fc9ff712",
+   "id": "0eb82c92-9035-49b5-9eef-dba93ee45a83",
    "kind": "tribe",
    "leader": "William Riley, Jr.",
    "name": "Pitka's Point Traditional Council",
@@ -3648,7 +3648,7 @@
    "title": "President"
   },
   {
-   "id": "4ced7d06-95d3-4a02-8021-d5dda51d41f7",
+   "id": "8daa7639-331f-4d4c-83e0-7eaf625e9006",
    "kind": "tribe",
    "leader": "Anna M Fox",
    "name": "Platinum Traditional Village",
@@ -3657,7 +3657,7 @@
    "title": "President"
   },
   {
-   "id": "11654d1b-29c9-4449-939a-3b7f7987a09a",
+   "id": "3187d52b-e836-46a6-8780-408c97fc998b",
    "kind": "tribe",
    "leader": "Stephanie Bryan",
    "name": "Poarch Band of Creek Indians",
@@ -3666,7 +3666,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "f02e91b4-330d-434a-9f98-41434021e782",
+   "id": "9750ecda-452a-484b-8e16-c61130c547b3",
    "kind": "tribe",
    "leader": "Matthew J. Wesaw",
    "name": "Pokagon Band of Potawatomi Indians, Michigan and Indiana",
@@ -3675,7 +3675,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a5f95cf6-d000-4007-9c3a-0a9b2195deda",
+   "id": "ff620d55-76e7-49dd-ab21-d695961b65f0",
    "kind": "tribe",
    "leader": "Trey Howe",
    "name": "Ponca Tribe of Indians of Oklahoma",
@@ -3684,7 +3684,7 @@
    "title": "Chairman"
   },
   {
-   "id": "942b66ef-b26b-4d23-a597-f75d46a15983",
+   "id": "4abda484-4808-4f2e-9a6e-ef932009563d",
    "kind": "tribe",
    "leader": "Candace Schmidt",
    "name": "Ponca Tribe of Nebraska",
@@ -3693,7 +3693,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a50339aa-9de9-46c7-998f-075a159762d4",
+   "id": "31df89e6-fa57-4b6e-9c05-9c0e5caaa0d6",
    "kind": "tribe",
    "leader": "Amber Caldera",
    "name": "Port Gamble S'Klallam Tribe",
@@ -3702,7 +3702,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "028ad44e-05b8-4905-9ae9-ce54d542629e",
+   "id": "fa240bf1-f813-4f6d-b376-abd7eae16f91",
    "kind": "tribe",
    "leader": "Charlie J. Johnson",
    "name": "Portage Creek Village (aka Ohgsenakale)",
@@ -3711,7 +3711,7 @@
    "title": "President"
   },
   {
-   "id": "f9e1f292-fa70-494b-a8d0-d4a6d9ea7fac",
+   "id": "112dde87-c283-4a80-b572-df918189e2e4",
    "kind": "tribe",
    "leader": "Salvador Rosales",
    "name": "Potter Valley Tribe, California",
@@ -3720,7 +3720,7 @@
    "title": "Chairman"
   },
   {
-   "id": "db6dd895-1a76-4648-a4f8-eee0956d08d2",
+   "id": "4dc6cc6d-0bed-4970-bda7-cbf63cb77280",
    "kind": "tribe",
    "leader": "Joseph Rupnick",
    "name": "Prairie Band Potawatomi Nation",
@@ -3729,7 +3729,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ded4c1c5-ec6a-4566-a131-d7dfe91bf6c0",
+   "id": "0ec81a1d-b610-48f5-899b-0224e3e8d16f",
    "kind": "tribe",
    "leader": "Grant Johnson",
    "name": "Prairie Island Indian Community in the State of Minnesota",
@@ -3738,7 +3738,7 @@
    "title": "President"
   },
   {
-   "id": "1cee3176-a31d-40fe-8d5f-eb1303df5841",
+   "id": "f18ec8ac-0029-4768-9ca2-ab81e7d880c4",
    "kind": "tribe",
    "leader": null,
    "name": "Pribilof Islands Aleut Communities of St. Paul & St. George Islands (St. George Island and Saint Paul Island)",
@@ -3748,7 +3748,7 @@
    "title": null
   },
   {
-   "id": "e3138a07-772d-4ccc-96be-198053f3f39c",
+   "id": "0cb87988-2635-45c6-a600-f1441e000a27",
    "kind": "tribe",
    "leader": "Charles P. Riley",
    "name": "Pueblo of Acoma, New Mexico",
@@ -3757,7 +3757,7 @@
    "title": "Governor"
   },
   {
-   "id": "38f54a90-35bb-4683-9de3-c45f73b88d79",
+   "id": "45a76f7c-7390-4995-a223-3f72a3b42dd7",
    "kind": "tribe",
    "leader": "Phillip Quintana",
    "name": "Pueblo of Cochiti, New Mexico",
@@ -3766,7 +3766,7 @@
    "title": "Governor"
   },
   {
-   "id": "310d02db-21f2-4acc-aad9-e31a5ed5892e",
+   "id": "df749fbb-61a0-42d9-bac8-fdf99d70b64f",
    "kind": "tribe",
    "leader": "Eugene Jiron",
    "name": "Pueblo of Isleta, New Mexico",
@@ -3775,7 +3775,7 @@
    "title": "Governor"
   },
   {
-   "id": "ca2b8795-65ea-4633-8b4e-31e2573a617e",
+   "id": "436bcf35-432f-421c-92bf-b39b74aaf7f4",
    "kind": "tribe",
    "leader": "John Galvan",
    "name": "Pueblo of Jemez, New Mexico",
@@ -3784,7 +3784,7 @@
    "title": "Governor"
   },
   {
-   "id": "33c1a659-8c3d-4b55-9a4d-50a3314b982c",
+   "id": "f9459cb7-4ae9-4dbb-8136-7d3020abc7ae",
    "kind": "tribe",
    "leader": "Harry Antonio, Jr.",
    "name": "Pueblo of Laguna, New Mexico",
@@ -3793,7 +3793,7 @@
    "title": "Governor"
   },
   {
-   "id": "949b0435-2035-4916-92f5-3eae58c9a41f",
+   "id": "8db81a08-435d-44f6-b07c-3c4f0ea9f699",
    "kind": "tribe",
    "leader": "Nathaniel S. Porter",
    "name": "Pueblo of Nambe, New Mexico",
@@ -3802,7 +3802,7 @@
    "title": "Governor"
   },
   {
-   "id": "f09c0c91-d451-4b13-b0a1-d84c3313565b",
+   "id": "e56fb742-c056-4f77-95e1-fb6723b7250d",
    "kind": "tribe",
    "leader": "Craig Quanchello",
    "name": "Pueblo of Picuris, New Mexico",
@@ -3811,7 +3811,7 @@
    "title": "Governor"
   },
   {
-   "id": "77460517-7acc-4b8f-ad19-b8b7af5ba4da",
+   "id": "43ff6541-16e6-40f3-b304-fc69f936511e",
    "kind": "tribe",
    "leader": "Jenelle Roybal",
    "name": "Pueblo of Pojoaque, New Mexico",
@@ -3820,7 +3820,7 @@
    "title": "Governor"
   },
   {
-   "id": "b2ddec33-6f82-441e-bfc2-7e068114fbb1",
+   "id": "b3f2559b-a0aa-4aaf-8d32-3b680851ce7f",
    "kind": "tribe",
    "leader": "Mark Calabaza",
    "name": "Pueblo of San Felipe, New Mexico",
@@ -3829,7 +3829,7 @@
    "title": "Governor"
   },
   {
-   "id": "7c2d790c-4ac1-46d1-9199-6e4d0a4a89bd",
+   "id": "2cd67f8c-1e0d-4bad-acc8-5eace1006096",
    "kind": "tribe",
    "leader": "Christopher Moquino",
    "name": "Pueblo of San Ildefonso, New Mexico",
@@ -3838,7 +3838,7 @@
    "title": "Governor"
   },
   {
-   "id": "85824ee9-70ce-45d1-a599-a6dbe22c9e66",
+   "id": "f6081c9b-2a01-48d2-ab4a-d09a740156ad",
    "kind": "tribe",
    "leader": "Stuart Paisano",
    "name": "Pueblo of Sandia, New Mexico",
@@ -3847,7 +3847,7 @@
    "title": "Governor"
   },
   {
-   "id": "26c8e84b-e956-4807-b4de-7febc2de838b",
+   "id": "98591bef-43c8-4488-aa54-188d7d529e34",
    "kind": "tribe",
    "leader": "Myron Armijo",
    "name": "Pueblo of Santa Ana, New Mexico",
@@ -3856,7 +3856,7 @@
    "title": "Governor"
   },
   {
-   "id": "01da20e9-8241-4b05-bdd7-4779a345a1b4",
+   "id": "0dc6e353-8a32-4d9b-8228-a8160638a473",
    "kind": "tribe",
    "leader": "James A. Naranjo",
    "name": "Pueblo of Santa Clara, New Mexico",
@@ -3865,7 +3865,7 @@
    "title": "Governor"
   },
   {
-   "id": "e9c9f644-b0d3-43d7-957d-29d9e66c6a4f",
+   "id": "20d7a6ff-aa71-4ba4-b640-8cd6608dc5fe",
    "kind": "tribe",
    "leader": "Michael E. Martinez",
    "name": "Pueblo of Taos, New Mexico",
@@ -3874,7 +3874,7 @@
    "title": "Governor"
   },
   {
-   "id": "cdcf3b41-00eb-438f-8136-ca91f85c85cd",
+   "id": "ad227ed8-6ac1-4116-9e98-649da0439a85",
    "kind": "tribe",
    "leader": "Mark Mitchell",
    "name": "Pueblo of Tesuque, New Mexico",
@@ -3883,7 +3883,7 @@
    "title": "Governor"
   },
   {
-   "id": "f53c6a34-92c5-43bd-a6a6-6decff5da7b1",
+   "id": "7155208f-0bca-48c8-b248-f48f2c6777f2",
    "kind": "tribe",
    "leader": "Boyd Toribio",
    "name": "Pueblo of Zia, New Mexico",
@@ -3892,7 +3892,7 @@
    "title": "Governor"
   },
   {
-   "id": "d1030e72-d115-4315-a3d4-f58e23959435",
+   "id": "591f935f-bf1b-4a8a-9bdd-2231acc1d146",
    "kind": "tribe",
    "leader": "Fawn Murphy",
    "name": "Pulikla Tribe of Yurok People (previously listed as Resighini Rancheria, California)",
@@ -3901,7 +3901,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "cb692adf-e8ee-4553-9d44-cd915ad8c6de",
+   "id": "5d469993-fcdd-4ed4-8767-396407aa0db5",
    "kind": "tribe",
    "leader": "Bill Sterud",
    "name": "Puyallup Tribe of the Puyallup Reservation",
@@ -3910,7 +3910,7 @@
    "title": "Chairman"
   },
   {
-   "id": "a9e7a39d-8ac4-4497-8bfa-6be32d8edd8d",
+   "id": "ebeee669-4e69-458c-98dd-b309f2e79493",
    "kind": "tribe",
    "leader": "Steven Wadsworth",
    "name": "Pyramid Lake Paiute Tribe of the Pyramid Lake Reservation, Nevada",
@@ -3919,7 +3919,7 @@
    "title": "Chairman"
   },
   {
-   "id": "2ec83cd6-cb0d-4b80-ae4b-8aa73cd6da76",
+   "id": "c8c5d2c1-1c2e-44c7-886d-ab8a1588c845",
    "kind": "tribe",
    "leader": "Jason Bjornstad",
    "name": "Qagan Tayagungin Tribe of Sand Point",
@@ -3928,7 +3928,7 @@
    "title": "President"
   },
   {
-   "id": "8fea971c-44f4-47f1-97cc-44ca80899558",
+   "id": "f99b8db3-212a-4c6e-8e90-8705fbff7d45",
    "kind": "tribe",
    "leader": "Shayla Shaishnikoff",
    "name": "Qawalangin Tribe of Unalaska",
@@ -3937,7 +3937,7 @@
    "title": "President"
   },
   {
-   "id": "d55762b3-2758-4847-9553-9e9f450138f2",
+   "id": "7feafbb6-ef4c-4432-8108-0c765f8f57f8",
    "kind": "tribe",
    "leader": "Jesse Manz McKibben II",
    "name": "Quapaw Nation",
@@ -3946,7 +3946,7 @@
    "title": "Chair"
   },
   {
-   "id": "5ef2d471-9137-4788-b242-5084d08a9f13",
+   "id": "ca623dd5-1f09-47e7-9fde-26b90aba7128",
    "kind": "tribe",
    "leader": "Leonard Lincoln",
    "name": "Quartz Valley Indian Community of the Quartz Valley Reservation of California",
@@ -3955,7 +3955,7 @@
    "title": "Chairman"
   },
   {
-   "id": "9e1a3083-0501-4a15-b187-f528c884760e",
+   "id": "5fb45882-1ae0-40c6-a26c-89f0515b820b",
    "kind": "tribe",
    "leader": "Jonathan E. Koteen",
    "name": "Quechan Tribe of the Fort Yuma Indian Reservation, California & Arizona",
@@ -3964,7 +3964,7 @@
    "title": "President"
   },
   {
-   "id": "cdb65f8f-db38-46bc-a37f-2867071d5351",
+   "id": "3424f6b6-9b45-4085-8c14-bfd6732b07c9",
    "kind": "tribe",
    "leader": "Justin \"Rio\" Jaime, Jr.",
    "name": "Quileute Tribe of the Quileute Reservation",
@@ -3973,7 +3973,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c61e2189-a664-4cda-ae2d-b3dca2617e4a",
+   "id": "4bcf241c-0187-4e58-bee4-09ac1682a99d",
    "kind": "tribe",
    "leader": "Guy Capoeman",
    "name": "Quinault Indian Nation",
@@ -3982,7 +3982,7 @@
    "title": "President"
   },
   {
-   "id": "cbe3bce5-d698-4a67-841d-9c0dd9709baa",
+   "id": "6689d8ba-0eaa-432a-9ff6-dfaf152d477a",
    "kind": "affiliate",
    "leader": "Martha Garcia",
    "name": "Ramah Navajo Chapter of the Navajo Nation",
@@ -3991,7 +3991,7 @@
    "title": "President"
   },
   {
-   "id": "aee8c3ad-859b-4c8c-95e1-112bdb80e3b0",
+   "id": "65d4a248-575e-47e7-a880-cf2ba2741872",
    "kind": "tribe",
    "leader": "Danae Hamilton Vega",
    "name": "Ramona Band of Cahuilla, California",
@@ -4000,7 +4000,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "2d633218-d884-4361-9a9b-eaa53028fce5",
+   "id": "e98d03f7-b150-472f-b4d5-cc13904f1db2",
    "kind": "tribe",
    "leader": "Dawn Newman",
    "name": "Rampart Village",
@@ -4009,7 +4009,7 @@
    "title": "First Chief"
   },
   {
-   "id": "3ff514ab-64d9-4c18-8daf-52403d48732b",
+   "id": "7cab106c-b02d-470b-af10-92099118f473",
    "kind": "tribe",
    "leader": "G. Anne Richardson",
    "name": "Rappahannock Tribe, Inc.",
@@ -4018,7 +4018,7 @@
    "title": "Chief"
   },
   {
-   "id": "495193e1-ea77-4df4-a9c0-3007df4b4707",
+   "id": "1e176c20-6aef-495b-bf47-86081b1a71b0",
    "kind": "tribe",
    "leader": "Nicole L Boyd",
    "name": "Red Cliff Band of Lake Superior Chippewa Indians of Wisconsin",
@@ -4027,7 +4027,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "dae16175-c0f8-4086-a780-86321ca05386",
+   "id": "e20e7308-bdbc-48f9-bf2c-6fa049ebc0e9",
    "kind": "tribe",
    "leader": "Darrell G. Seki, Sr.",
    "name": "Red Lake Band of Chippewa Indians, Minnesota",
@@ -4036,7 +4036,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1e94fd94-f29c-4ca4-bf89-6b473ced7c99",
+   "id": "24e2020a-2ac1-478b-9844-df4b573af3e7",
    "kind": "tribe",
    "leader": "Jack Potter, Jr.",
    "name": "Redding Rancheria, California",
@@ -4045,7 +4045,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ccbfb269-afc2-4471-93d5-2f876f08bc87",
+   "id": "296f5ec3-c75a-495f-862f-d628a4bcc24a",
    "kind": "tribe",
    "leader": "Debra Ramirez",
    "name": "Redwood Valley or Little River Band of Pomo Indians of the Redwood Valley Rancheria California",
@@ -4054,7 +4054,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "3f4c1ca8-0261-4fd6-856b-0cd9a6cca7f9",
+   "id": "fd7621d7-3f76-45ba-b485-eb72d3c47286",
    "kind": "tribe",
    "leader": "Daryl D. Gardipe",
    "name": "Reno-Sparks Indian Colony, Nevada",
@@ -4063,7 +4063,7 @@
    "title": "Chairman"
   },
   {
-   "id": "b254bc04-97de-4d77-9dd9-843c1d524c51",
+   "id": "74d535a3-0c44-4896-8138-5f4da5c04d6c",
    "kind": "tribe",
    "leader": "Steve Stallings",
    "name": "Rincon Band of Luiseno Indians (previously listed as Rincon Band of Luiseno Mission Indians of Rincon Reservation, California)",
@@ -4072,7 +4072,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3690dfd2-5a41-4229-8720-f5470bd9e2e2",
+   "id": "f630f19c-2ca7-46d3-822a-f046c376fb68",
    "kind": "tribe",
    "leader": "Sonja Poe",
    "name": "Robinson Rancheria",
@@ -4081,7 +4081,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "a5bf23c2-da64-4cf2-bd9e-0ede91d21967",
+   "id": "e73f5cdb-4c96-4b3f-9fae-48541d14ed45",
    "kind": "tribe",
    "leader": "Kathleen Wooden Knife",
    "name": "Rosebud Sioux Tribe of the Rosebud Indian Reservation, South Dakota",
@@ -4090,7 +4090,7 @@
    "title": "President"
   },
   {
-   "id": "d5b0ba97-1485-43e5-bf4d-59accdcb7453",
+   "id": "e5e7853f-7fb8-4707-9b14-f5cefcc4be4a",
    "kind": "tribe",
    "leader": "Joseph Parker",
    "name": "Round Valley Indian Tribes, Round Valley Reservation, California",
@@ -4099,7 +4099,7 @@
    "title": "President"
   },
   {
-   "id": "9e01531a-fad0-41a7-9322-7f113d18bb1c",
+   "id": "9f36895f-d075-4bab-9fe2-eb706c84fd7f",
    "kind": "tribe",
    "leader": "Tiauna Carnes",
    "name": "Sac & Fox Nation of Missouri in Kansas and Nebraska",
@@ -4108,7 +4108,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "eab4ea2a-156a-4e3e-ad07-49aa7f4303f3",
+   "id": "2de8f012-e57c-4916-8326-acd1ceb8f3d8",
    "kind": "tribe",
    "leader": "Audrey R. Lee",
    "name": "Sac & Fox Nation, Oklahoma",
@@ -4117,7 +4117,7 @@
    "title": "Principal Chief"
   },
   {
-   "id": "824b14ac-230a-4b80-8712-cb98bf3c2cb1",
+   "id": "389c8d05-077a-4e8c-990a-335d9dfd4f48",
    "kind": "tribe",
    "leader": "Lucie Roberts",
    "name": "Sac & Fox Tribe of the Mississippi in Iowa",
@@ -4126,7 +4126,7 @@
    "title": "Chair"
   },
   {
-   "id": "9207fd77-0968-4037-a7da-09f4dedcbf79",
+   "id": "9ea0732f-c70e-4ce4-8cd5-1e10c3ae9e3d",
    "kind": "tribe",
    "leader": "Lucas Sprague",
    "name": "Saginaw Chippewa Indian Tribe of Michigan",
@@ -4135,7 +4135,7 @@
    "title": "Chief"
   },
   {
-   "id": "854f4b54-c868-4182-9720-417910431ebd",
+   "id": "31c54d1b-562d-4494-bdea-957a0b764fa7",
    "kind": "tribe",
    "leader": "Michael Conners, Donald Thompson, Jr.; Ross Garrow",
    "name": "Saint Regis Mohawk Tribe",
@@ -4144,7 +4144,7 @@
    "title": "Chiefs (3)"
   },
   {
-   "id": "44e50360-8391-4aeb-9029-8cfc3da71105",
+   "id": "f4fa3333-3bb2-437d-8471-41d628f88357",
    "kind": "tribe",
    "leader": "Chris Monfor",
    "name": "Salamatof Tribe",
@@ -4153,7 +4153,7 @@
    "title": "Chairman"
   },
   {
-   "id": "fef06597-6a7a-43f3-a12b-91b62b8bae80",
+   "id": "dcc755ad-69cb-4a65-8f0b-f75f59ce53df",
    "kind": "tribe",
    "leader": "Martin Harvier",
    "name": "Salt River Pima-Maricopa Indian Community of the Salt River Reservation, Arizona",
@@ -4162,7 +4162,7 @@
    "title": "President"
   },
   {
-   "id": "ddbe3efb-1b2d-4f15-b146-1db99a2d78b9",
+   "id": "fa84c7de-fef1-4e71-b43f-85e7431fe0ca",
    "kind": "tribe",
    "leader": "Tom Wooten",
    "name": "Samish Indian Nation",
@@ -4171,7 +4171,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ae5bb998-0db8-42ca-80b5-97265f15da35",
+   "id": "03696533-e154-4c65-81ed-9197b084c6fd",
    "kind": "tribe",
    "leader": "Terry Rambler",
    "name": "San Carlos Apache Tribe of the San Carlos Reservation, Arizona",
@@ -4180,7 +4180,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1d84fb1a-e864-409b-8ee5-cf51e50409aa",
+   "id": "c05267b2-7ff9-45c2-94b0-c2e42a7b546a",
    "kind": "tribe",
    "leader": "Carlene Yellowhair",
    "name": "San Juan Southern Paiute Tribe of Arizona",
@@ -4189,7 +4189,7 @@
    "title": "President"
   },
   {
-   "id": "6ead341c-1bdb-4093-86f5-4ddb818e8fd5",
+   "id": "5078d101-3fd9-48c4-a830-15ca3bc2158b",
    "kind": "tribe",
    "leader": "Stephen W. Cope",
    "name": "San Pasqual Band of Diegueno Mission Indians of California",
@@ -4198,7 +4198,7 @@
    "title": "Spokesman"
   },
   {
-   "id": "4f0e9477-5022-46d4-ae10-df4d49056888",
+   "id": "85d8c7c9-9473-424e-9f7c-f840646e1052",
    "kind": "tribe",
    "leader": "Steven Estrada",
    "name": "Santa Rosa Band of Cahuilla Indians, California",
@@ -4207,7 +4207,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1b90da67-a65d-426e-bab6-a1fdd9cb8b76",
+   "id": "97dae08a-cb46-49d9-95b2-9f1f55a8be31",
    "kind": "tribe",
    "leader": "Leo Sisco",
    "name": "Santa Rosa Indian Community of the Santa Rosa Rancheria, California",
@@ -4216,7 +4216,7 @@
    "title": "Chairman"
   },
   {
-   "id": "1da7b75e-0a49-4275-8b5f-c10f25154f7b",
+   "id": "3b831e4b-e976-4f9f-8a69-551108364ac6",
    "kind": "tribe",
    "leader": "Kenneth Khan",
    "name": "Santa Ynez Band of Chumash Mission Indians of the Santa Ynez Reservation, California",
@@ -4225,7 +4225,7 @@
    "title": "Chairman"
   },
   {
-   "id": "25726e48-adbe-4996-b6f8-214b96be5c22",
+   "id": "27629c1d-93f2-45ea-8bf3-ce5ae0f80f3e",
    "kind": "tribe",
    "leader": "Alonzo Denney",
    "name": "Santee Sioux Nation, Nebraska",
@@ -4234,7 +4234,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f11b55b0-dbeb-4989-bed5-0ea1cbdb4dc6",
+   "id": "004f8209-3ad0-4c31-84e9-62003d94a2b7",
    "kind": "tribe",
    "leader": "Raymond Aguilar, Jr.",
    "name": "Santo Domingo Pueblo",
@@ -4243,7 +4243,7 @@
    "title": "Governor"
   },
   {
-   "id": "3e6e24b7-ce4e-424c-830d-ad61de5ee793",
+   "id": "99989760-f800-432f-81a8-87ab809deec1",
    "kind": "tribe",
    "leader": "Nino Maltos II",
    "name": "Sauk-Suiattle Indian Tribe",
@@ -4252,7 +4252,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cfbc3159-fd6b-45af-a52d-3aa1318e001b",
+   "id": "c6386225-076c-4365-ba88-b7247d1df742",
    "kind": "tribe",
    "leader": "Austin Lowes",
    "name": "Sault Ste. Marie Tribe of Chippewa Indians, Michigan",
@@ -4261,7 +4261,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "51f04c89-f527-4826-9e4c-42a9ea1d6c66",
+   "id": "edbdcd0c-008d-416d-acbb-70d9377294a4",
    "kind": "tribe",
    "leader": "Shawn Davis",
    "name": "Scotts Valley Band of Pomo Indians of California",
@@ -4270,7 +4270,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3904a3bb-391a-4e1f-a70b-3b7bb199a8b2",
+   "id": "45a074aa-fc3b-4687-aff3-28074bf0f4e6",
    "kind": "tribe",
    "leader": "Crystal Collier",
    "name": "Seldovia Village Tribe",
@@ -4279,7 +4279,7 @@
    "title": "President/CEO"
   },
   {
-   "id": "caec7ee3-753e-4104-8c56-2d2bd75b72ce",
+   "id": "83fc8d5d-d7d5-446d-b0a7-35a9339c2b2d",
    "kind": "tribe",
    "leader": "Marcellus W. Osceola, Jr.",
    "name": "Seminole Tribe of Florida",
@@ -4288,7 +4288,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cfa75694-6ffd-46a0-9981-7cb97d1ed6a9",
+   "id": "3473e35f-b686-4d38-9aa6-6ebe85c67f0a",
    "kind": "tribe",
    "leader": "J. Conrad Seneca",
    "name": "Seneca Nation of Indians",
@@ -4297,7 +4297,7 @@
    "title": "President"
   },
   {
-   "id": "a9142f2d-df8d-4dcd-9e13-ceb9badf95b6",
+   "id": "be81eeec-8934-4a0a-9794-a71005d26d60",
    "kind": "tribe",
    "leader": "Charles Diebold",
    "name": "Seneca-Cayuga Nation",
@@ -4306,7 +4306,7 @@
    "title": "Chief"
   },
   {
-   "id": "e88d327b-6038-4e7b-92bb-d9adca35cf78",
+   "id": "c6521c19-70a2-4874-84cd-05b015ae5dc2",
    "kind": "tribe",
    "leader": "Keith Workman",
    "name": "Shageluk Native Village",
@@ -4315,7 +4315,7 @@
    "title": "Chief"
   },
   {
-   "id": "2ae04483-14ff-4782-a54b-92448cd0e749",
+   "id": "e1ab645b-1828-4e08-aa37-2ffb2f8ea33c",
    "kind": "tribe",
    "leader": "Cole Miller",
    "name": "Shakopee Mdewakanton Sioux Community of Minnesota",
@@ -4324,7 +4324,7 @@
    "title": "Chairman"
   },
   {
-   "id": "68d14795-3379-4407-8b6f-909eebe215ba",
+   "id": "979e08e6-e30e-4e16-ad24-2fac5c332241",
    "kind": "tribe",
    "leader": "Benjamin Joseph Barnes",
    "name": "Shawnee Tribe",
@@ -4333,7 +4333,7 @@
    "title": "Chief"
   },
   {
-   "id": "d70818dd-8c76-4894-8c08-ac610d42787e",
+   "id": "d32579f8-9d10-432e-a078-fdb025a17990",
    "kind": "tribe",
    "leader": "Hazel Ramirez",
    "name": "Sherwood Valley Rancheria of Pomo Indians of California",
@@ -4342,7 +4342,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "d08e36c3-7496-41a8-9394-56e091e74cea",
+   "id": "2dd2f612-387c-4df7-b0ab-6ea6d8fa43a5",
    "kind": "tribe",
    "leader": "Regina Cuellar",
    "name": "Shingle Springs Band of Miwok Indians, Shingle Springs Rancheria (Verona Tract), California",
@@ -4351,7 +4351,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "07ac1648-48f0-4d7c-bdd0-118368de2d73",
+   "id": "f64aafc7-1730-4d64-b339-ef20d8a8f92b",
    "kind": "tribe",
    "leader": "Lisa Goree, Lance Gumbs, Daniel Collins",
    "name": "Shinnecock Indian Nation",
@@ -4360,7 +4360,7 @@
    "title": "Council of Trustees"
   },
   {
-   "id": "a83f03ba-c085-409a-881b-6cbd60ac5514",
+   "id": "5bc9f968-49bb-4938-b267-5e445a215d09",
    "kind": "tribe",
    "leader": "Quintin Swanson",
    "name": "Shoalwater Bay Indian Tribe of the Shoalwater Bay Indian Reservation",
@@ -4369,7 +4369,7 @@
    "title": "Chairman"
   },
   {
-   "id": "84a6010b-bcec-415f-8099-93851042413c",
+   "id": "000fbca4-3c8f-4e0b-905f-b0de934b8753",
    "kind": "tribe",
    "leader": "Donna Thompson",
    "name": "Shoshone-Bannock Tribes of the Fort Hall Reservation",
@@ -4378,7 +4378,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "ee8c651b-a2c7-4cd9-8f86-a5fdc67f16d3",
+   "id": "31a840af-41b4-488c-b338-b0c52aa8c668",
    "kind": "tribe",
    "leader": "Brian Mason",
    "name": "Shoshone-Paiute Tribes of the Duck Valley Reservation, Nevada",
@@ -4387,7 +4387,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ee50942e-6a43-4219-bfaf-63c4ac2046b2",
+   "id": "8e30492a-5eca-424f-b91e-5ed70659b509",
    "kind": "tribe",
    "leader": "J. Garret Renville",
    "name": "Sisseton-Wahpeton Oyate of the Lake Traverse Reservation, South Dakota",
@@ -4396,7 +4396,7 @@
    "title": "Tribal Chairman"
   },
   {
-   "id": "0e050545-304f-484d-92ed-3c8ebbb96c9d",
+   "id": "d47f5473-eb86-4654-93fd-9331bbad6b3d",
    "kind": "tribe",
    "leader": "Yeidikook'aa Dionne Brady-Howard",
    "name": "Sitka Tribe of Alaska",
@@ -4405,7 +4405,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "9a95307e-731e-48df-8a17-28822c585596",
+   "id": "db18cfe5-8dd5-4cf0-b9c7-d40cc6313991",
    "kind": "tribe",
    "leader": "Jaime Bricker",
    "name": "Skagway Village",
@@ -4414,7 +4414,7 @@
    "title": "President"
   },
   {
-   "id": "3d3e9762-4960-448f-8e1a-de1e9bd12125",
+   "id": "b7af64a5-cedb-4156-8872-1fc00285ac8e",
    "kind": "tribe",
    "leader": "Charles Strong",
    "name": "Skokomish Indian Tribe",
@@ -4423,7 +4423,7 @@
    "title": "Chairman"
   },
   {
-   "id": "4ae676f7-b9b3-4f21-bbdf-f1f31bf0bf70",
+   "id": "c37a7df9-0370-4b4c-8eee-6f97fc493ace",
    "kind": "tribe",
    "leader": null,
    "name": "Skull Valley Band of Goshute Indians of Utah",
@@ -4432,7 +4432,7 @@
    "title": null
   },
   {
-   "id": "b32ab67d-e948-453d-97a7-afd11509eea9",
+   "id": "76f5090d-5e32-4d56-a4b0-3a904eaeeb3e",
    "kind": "tribe",
    "leader": "Robert de los Angeles",
    "name": "Snoqualmie Indian Tribe",
@@ -4441,7 +4441,7 @@
    "title": "Chairman"
   },
   {
-   "id": "92d3aa89-bda0-4c21-8a50-573a7693279e",
+   "id": "69137df0-a281-4b99-aca8-da12851f5d3e",
    "kind": "tribe",
    "leader": "Isaiah Vivanco",
    "name": "Soboba Band of Luiseno Indians, California",
@@ -4450,7 +4450,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "115f301b-9e90-4ef2-8d68-4c622c86196c",
+   "id": "ce3b3e41-054c-4bb0-84ad-0e53aa96b8cd",
    "kind": "tribe",
    "leader": "Robert VanZile, Jr.",
    "name": "Sokaogon Chippewa Community, Wisconsin",
@@ -4459,7 +4459,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cb701fcc-3998-441d-a8c4-b04ca1cbcdba",
+   "id": "c450e94e-c802-4a64-8d29-7d8fd4391f9f",
    "kind": "tribe",
    "leader": "Christine Sage",
    "name": "Southern Ute Indian Tribe of the Southern Ute Reservation, Colorado",
@@ -4468,7 +4468,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "5441166e-c887-4951-a350-21ee0ae17777",
+   "id": "860a56ee-7ce4-4950-b00b-0a55099e5f18",
    "kind": "tribe",
    "leader": "Lonna Street",
    "name": "Spirit Lake Tribe, North Dakota",
@@ -4477,7 +4477,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "e760e1a9-b422-42ae-a246-e56bd29fbf2a",
+   "id": "44af5834-2943-471b-8b5c-d2aa9583e54c",
    "kind": "tribe",
    "leader": "Greg Abrahamson",
    "name": "Spokane Tribe of the Spokane Reservation",
@@ -4486,7 +4486,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f0f5c5d7-ac03-4428-bad5-d3a740bb71e9",
+   "id": "f210d20b-08d2-46fa-a811-4a4d933e4d34",
    "kind": "tribe",
    "leader": "Kristopher Peters",
    "name": "Squaxin Island Tribe of the Squaxin Island Reservation",
@@ -4495,7 +4495,7 @@
    "title": "Chairman"
   },
   {
-   "id": "15683dd4-e5c3-437c-a10a-e0d66659778a",
+   "id": "f122abac-01c1-4d56-a007-fd076cddcf17",
    "kind": "tribe",
    "leader": "Conrad St. John",
    "name": "St. Croix Chippewa Indians of Wisconsin",
@@ -4504,7 +4504,7 @@
    "title": "Chairman"
   },
   {
-   "id": "530bf30e-d86a-4e5b-b6df-59f9b1bea37c",
+   "id": "0dc37163-f0d0-4b63-9987-0b3e3fc00226",
    "kind": "tribe",
    "leader": "Darlene Lekanof",
    "name": "St. George Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands)",
@@ -4513,7 +4513,7 @@
    "title": "President"
   },
   {
-   "id": "163bd448-4316-4a2c-972b-43f923e30682",
+   "id": "0f182ac4-cf55-4ffe-9254-4fe76e8e9176",
    "kind": "tribe",
    "leader": "Steve Sitting Bear",
    "name": "Standing Rock Sioux Tribe of North & South Dakota",
@@ -4522,7 +4522,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "28b20a74-ff4a-49f7-8e78-5414e86e1aee",
+   "id": "3fb00c7b-ea0f-4072-a446-7d0a17c39f23",
    "kind": "tribe",
    "leader": "Nora C. Tom",
    "name": "Stebbins Community Association",
@@ -4531,7 +4531,7 @@
    "title": "President"
   },
   {
-   "id": "3afe2222-aec6-4488-889f-2633182e1222",
+   "id": "8c6a0dc3-f9a4-4471-9ecf-16a88f6c0ab6",
    "kind": "tribe",
    "leader": "Eric White",
    "name": "Stillaguamish Tribe of Indians of Washington",
@@ -4540,7 +4540,7 @@
    "title": "Chairman"
   },
   {
-   "id": "5822319e-56e9-4a6f-9e38-36b80c1fd226",
+   "id": "a30c1aa3-f517-450c-9271-7671018254ea",
    "kind": "tribe",
    "leader": "Shannon Holsey",
    "name": "Stockbridge Munsee Community, Wisconsin",
@@ -4549,7 +4549,7 @@
    "title": "President"
   },
   {
-   "id": "4342abc8-6406-40e1-ac07-1deb82f453f0",
+   "id": "35c705f8-e5df-4b58-ac55-878abe3c9eb8",
    "kind": "tribe",
    "leader": "Randi Lone Eagle",
    "name": "Summit Lake Paiute Tribe of Nevada",
@@ -4558,7 +4558,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "574a5e8e-5c14-4594-87c5-8519c208f0b7",
+   "id": "45ee57bb-516a-4a6e-ad5d-062f6d175da3",
    "kind": "tribe",
    "leader": "Christopher Pruitt",
    "name": "Sun'aq Tribe of Kodiak",
@@ -4567,7 +4567,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "6e952370-ac36-469a-9cae-e3d0a7039287",
+   "id": "8f645d88-0109-4ce1-a69b-9d4eea54c492",
    "kind": "tribe",
    "leader": "Leonard Forsman",
    "name": "Suquamish Indian Tribe of the Port Madison Reservation",
@@ -4576,7 +4576,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d0526d45-bba6-4681-8f0e-fe9d533511e6",
+   "id": "d23fbbad-b380-44bf-a776-d4404e83c862",
    "kind": "tribe",
    "leader": "Arian Hart",
    "name": "Susanville Indian Rancheria, California",
@@ -4585,7 +4585,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "36017ec6-dce9-4d84-a589-107243742160",
+   "id": "d7d2be0a-a047-4fed-9698-7aa073b4c95f",
    "kind": "tribe",
    "leader": "Steve Edwards",
    "name": "Swinomish Indian Tribal Community",
@@ -4594,7 +4594,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ba854c81-d276-461b-907f-1482b08c9304",
+   "id": "cfc839a8-8c88-4057-baee-16a79111f55a",
    "kind": "tribe",
    "leader": "Cody Martinez",
    "name": "Sycuan Band of the Kumeyaay Nation",
@@ -4603,7 +4603,7 @@
    "title": "Chairman"
   },
   {
-   "id": "d1848f42-703d-42e1-a6ee-3f18cf29be2a",
+   "id": "2518b499-d6d5-4f4a-ba5b-3c337aeb7635",
    "kind": "tribe",
    "leader": "Michelle Heredia-Cordova",
    "name": "Table Mountain Rancheria",
@@ -4612,7 +4612,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "34dfe6c4-7001-4101-8d9c-0b8e43e9829f",
+   "id": "d9ffeafd-67ae-4537-bdfd-e42515d74c73",
    "kind": "tribe",
    "leader": "Thomas S. Abraham",
    "name": "Takotna Village",
@@ -4621,7 +4621,7 @@
    "title": "First Chief"
   },
   {
-   "id": "ecd1a73b-866b-4f01-b624-5319ca212ddf",
+   "id": "afcb4548-105d-402c-a45d-62eb739dff13",
    "kind": "tribe",
    "leader": "Debbie Lukin",
    "name": "Tangirnaq Native Village",
@@ -4630,27 +4630,27 @@
    "title": "President"
   },
   {
-   "id": "fffe30bf-73f0-4663-a683-cae27c58d2a0",
+   "id": "cc42509a-f1f7-482b-9c4c-2dc112c521dc",
    "kind": "affiliate",
    "leader": "Evan Jim",
    "name": "Te-Moak Tribe of Western Shoshone Indians of Nevada (Battle Mountain Band)",
-   "parent": "3de40867-d6d0-4cf3-837d-5169ca74a008",
+   "parent": "4495c406-e2ac-42ea-8ff2-047cd47bd5e1",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "de96b642-6147-4174-9d34-239d36152911",
+   "id": "051ab694-ff84-4780-a35a-ccab9db8f238",
    "kind": "affiliate",
    "leader": "Raquel Yepez",
    "name": "Te-Moak Tribe of Western Shoshone Indians of Nevada (Elko Band)",
-   "parent": "3de40867-d6d0-4cf3-837d-5169ca74a008",
+   "parent": "4495c406-e2ac-42ea-8ff2-047cd47bd5e1",
    "region": "Western",
    "state": null,
    "title": "Chairwoman"
   },
   {
-   "id": "3de40867-d6d0-4cf3-837d-5169ca74a008",
+   "id": "4495c406-e2ac-42ea-8ff2-047cd47bd5e1",
    "kind": "tribe",
    "leader": "Suzanna Sandoval",
    "name": "Te-Moak Tribe of Western Shoshone Indians of Nevada (Four constituent bands: Battle Mountain Band; Elko Band; South Fork Band; and Wells Band)",
@@ -4659,27 +4659,27 @@
    "title": "Chairperson"
   },
   {
-   "id": "12d6c3b1-33f6-41f9-b8ed-09df7eb7cce6",
+   "id": "407e8ce8-70f4-490d-9518-bda21c778c12",
    "kind": "affiliate",
    "leader": "Ronnie Woods",
    "name": "Te-Moak Tribe of Western Shoshone Indians of Nevada (South Fork Band)",
-   "parent": "3de40867-d6d0-4cf3-837d-5169ca74a008",
+   "parent": "4495c406-e2ac-42ea-8ff2-047cd47bd5e1",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "baa762ac-8afb-44a5-95bc-0bf0bcbcd1a5",
+   "id": "4364a422-bd60-4ea2-a397-18bfe0f2ff16",
    "kind": "affiliate",
    "leader": "Casey Franco",
    "name": "Te-Moak Tribe of Western Shoshone Indians of Nevada (Wells Band)",
-   "parent": "3de40867-d6d0-4cf3-837d-5169ca74a008",
+   "parent": "4495c406-e2ac-42ea-8ff2-047cd47bd5e1",
    "region": "Western",
    "state": null,
    "title": "Chairperson"
   },
   {
-   "id": "7729f57d-5eaf-466f-93b9-96570e9e9b31",
+   "id": "57b07e45-945a-402f-bcfe-256f49101265",
    "kind": "tribe",
    "leader": "Octavio Escobedo III",
    "name": "Tejon Indian Tribe",
@@ -4688,7 +4688,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "c93d7bdf-2733-46b2-a521-3305c79a4ee8",
+   "id": "017dd2c2-121f-4c67-8eb7-3bd6b9add5de",
    "kind": "tribe",
    "leader": "Oline Ticknor",
    "name": "Telida Village",
@@ -4697,7 +4697,7 @@
    "title": "First Chief"
   },
   {
-   "id": "bf4291fb-ca4d-49c0-ae59-d25e0581ba24",
+   "id": "536ef56c-2b21-4b0e-bb26-6ffd0a24d6b7",
    "kind": "tribe",
    "leader": "Chris Anoatubby",
    "name": "The Chickasaw Nation",
@@ -4706,7 +4706,7 @@
    "title": "Governor"
   },
   {
-   "id": "0e1bd80b-7d8d-4a21-83b9-5e3bf471d2dd",
+   "id": "d43cc69a-cdef-447f-8035-23f6e08b0aaa",
    "kind": "tribe",
    "leader": "Gary Batton",
    "name": "The Choctaw Nation of Oklahoma",
@@ -4715,7 +4715,7 @@
    "title": "Chief"
   },
   {
-   "id": "1cec502e-9c76-460b-8851-f82db9e0d085",
+   "id": "1b9a81ef-6eca-4e88-bbbb-be017e86dd31",
    "kind": "tribe",
    "leader": "David Hill",
    "name": "The Muscogee (Creek) Nation",
@@ -4724,7 +4724,7 @@
    "title": "Principal Chief"
   },
   {
-   "id": "8b339373-8578-4ea7-a03c-b954b26c5895",
+   "id": "9945fc08-ad7c-4cef-98ef-cfab22d5d53a",
    "kind": "tribe",
    "leader": "Joe Tillman",
    "name": "The Osage Nation",
@@ -4733,7 +4733,7 @@
    "title": "Principal Chief"
   },
   {
-   "id": "17514150-2bf8-4bbb-8343-ffa0c4e98933",
+   "id": "89d0ba5f-b87a-4021-88c1-7d6a6597a77d",
    "kind": "tribe",
    "leader": "Sena M. Yesslith",
    "name": "The Seminole Nation of Oklahoma",
@@ -4743,7 +4743,7 @@
   },
   {
    "disputed": true,
-   "id": "41695cdb-becd-410b-b95c-ec1c8b190b80",
+   "id": "e53e93c6-58ce-4ee9-83fb-fc9c61ef96d5",
    "kind": "tribe",
    "leader": "Brent Brown/Nathan Anderson/Brent Smith",
    "name": "Thlopthlocco Tribal Town",
@@ -4752,7 +4752,7 @@
    "title": "Town King"
   },
   {
-   "id": "f5426c71-5e46-40ec-8b42-aa7152150c76",
+   "id": "9f1ea3be-2dee-41bb-bfec-990c6cbb12fe",
    "kind": "tribe",
    "leader": "Darwin Williams",
    "name": "Three Affiliated Tribes of the Fort Berthold Reservation, North Dakota",
@@ -4761,7 +4761,7 @@
    "title": "Chairman"
   },
   {
-   "id": "78d8cf34-2a6c-443c-a40b-d189dc091bbc",
+   "id": "9542c260-d602-44ba-bd02-107e556d169b",
    "kind": "tribe",
    "leader": "Margaret Cortez",
    "name": "Timbisha Shoshone Tribe",
@@ -4770,7 +4770,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "1ccfe86d-8b60-45c3-a3c8-098856ca949f",
+   "id": "ed28a08f-4bfa-4776-a252-22eadff2bc32",
    "kind": "tribe",
    "leader": "Verlon Jose",
    "name": "Tohono O'odham Nation of Arizona",
@@ -4779,7 +4779,7 @@
    "title": "Chairman"
   },
   {
-   "id": "a987ec4c-019a-4c39-84c3-10251c493ff5",
+   "id": "07a090bf-e079-4d81-8725-e7056d1cd68e",
    "kind": "tribe",
    "leader": "Debbie Boardman",
    "name": "Tolowa Dee-ni' Nation",
@@ -4788,7 +4788,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "5014a615-2c73-409e-b2f7-6e40aa0b2056",
+   "id": "f7b0eb91-a5c2-45b6-adcf-09eb14a46003",
    "kind": "tribe",
    "leader": "Roger Hill",
    "name": "Tonawanda Band of Seneca",
@@ -4797,7 +4797,7 @@
    "title": "Chief"
   },
   {
-   "id": "f9555d77-27f6-4f36-9f3e-9abe479587a8",
+   "id": "1c250976-73c5-4d12-98f1-8099fdeffc7a",
    "kind": "tribe",
    "leader": "Russell Martin",
    "name": "Tonkawa Tribe of Indians of Oklahoma",
@@ -4806,7 +4806,7 @@
    "title": "President"
   },
   {
-   "id": "7b498f8f-555e-4e40-9e3a-2fe9028bb8c8",
+   "id": "2810bfe1-e219-41c8-b65a-b14cdcf37358",
    "kind": "tribe",
    "leader": "Calvin Johnson",
    "name": "Tonto Apache Tribe of Arizona",
@@ -4815,7 +4815,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c0b75940-17dc-48ff-98c1-5a17dcbceee9",
+   "id": "2d964374-b9c9-4d4e-9499-93a0994b0e15",
    "kind": "tribe",
    "leader": "Joseph Mirelez",
    "name": "Torres Martinez Desert Cahuilla Indians, California",
@@ -4824,16 +4824,16 @@
    "title": "Chairman"
   },
   {
-   "id": "1eff232b-6d7f-4634-87aa-f1808d0abeb4",
+   "id": "1f62be3a-fce3-4c07-9f61-ac4691b7babe",
    "kind": "tribe",
-   "leader": "Anecia Krtiz",
+   "leader": "Teo Pauk",
    "name": "Traditional Village of Togiak",
    "region": "Alaska",
    "state": "AK",
    "title": "President"
   },
   {
-   "id": "203fb351-6aad-411f-bf40-abc3c721f676",
+   "id": "d35892cd-893b-4785-bc16-451cbb79ba8a",
    "kind": "tribe",
    "leader": "Hazen Shopbell",
    "name": "Tulalip Tribes of Washington",
@@ -4842,7 +4842,7 @@
    "title": "Chairman"
   },
   {
-   "id": "c13dd5a8-9495-4f57-90f2-2695f63121d9",
+   "id": "59d51377-a1be-4782-b8f1-9680d880601d",
    "kind": "tribe",
    "leader": "Neil Peyron",
    "name": "Tule River Indian Tribe of the Tule River Reservation, California",
@@ -4851,7 +4851,7 @@
    "title": "Chairman"
   },
   {
-   "id": "467e1870-bfde-4494-a1a1-a6abdf127034",
+   "id": "c1c998ed-85c9-442f-a800-63aaec86287d",
    "kind": "tribe",
    "leader": "Mike Lott",
    "name": "Tuluksak Native Community",
@@ -4860,7 +4860,7 @@
    "title": "President"
   },
   {
-   "id": "07099325-7850-4cfc-adec-36b80da1fe52",
+   "id": "71e93d71-2ecf-4f0d-a056-65a1995a09c5",
    "kind": "tribe",
    "leader": "Marshall Pierite",
    "name": "Tunica-Biloxi Indian Tribe",
@@ -4869,7 +4869,7 @@
    "title": "Chairman"
   },
   {
-   "id": "994bc97f-36eb-4901-8880-160f0b7f24f3",
+   "id": "19c368b8-98e5-48fc-ac19-20f0c41f856d",
    "kind": "tribe",
    "leader": "Kevin Day",
    "name": "Tuolumne Band of Me-Wuk Indians of the Tuolumne Rancheria of California",
@@ -4878,7 +4878,7 @@
    "title": "Chairman"
   },
   {
-   "id": "7041d195-1069-42df-bef5-bf8d39eee1b3",
+   "id": "afbaacb2-98e1-4a3e-b4f6-82e727d5ac1d",
    "kind": "tribe",
    "leader": "Jamie Azure",
    "name": "Turtle Mountain Band of Chippewa Indians of North Dakota",
@@ -4887,7 +4887,7 @@
    "title": "Chairman"
   },
   {
-   "id": "0f921021-f13c-4044-a634-099f4220d8a7",
+   "id": "3cfab971-7fa1-468e-bc60-df985756b297",
    "kind": "tribe",
    "leader": "Tom Jonathan, Brennen Ferguson",
    "name": "Tuscarora Nation",
@@ -4896,7 +4896,7 @@
    "title": "Chief's"
   },
   {
-   "id": "dfc75dcb-c28e-4b10-88fd-e725ee4beb1c",
+   "id": "160c9589-034f-446f-8197-d176dfd3c57c",
    "kind": "tribe",
    "leader": "Darrell Mike",
    "name": "Twenty-Nine Palms Band of Mission Indians of California",
@@ -4905,7 +4905,7 @@
    "title": "Chairman"
   },
   {
-   "id": "89eb42c8-835f-4bbe-ab8a-eb8117234714",
+   "id": "444aa812-6953-4840-81bf-c11178e6e35b",
    "kind": "tribe",
    "leader": "John W. Sharp",
    "name": "Twin Hills Village",
@@ -4914,7 +4914,7 @@
    "title": "President"
   },
   {
-   "id": "e7d09f77-c781-477c-9736-5c7f1dd3e22f",
+   "id": "b9a98199-e0d2-4e32-828f-a6ee70456be6",
    "kind": "tribe",
    "leader": "Fred Matsuno",
    "name": "Ugashik Village",
@@ -4923,7 +4923,7 @@
    "title": "President"
   },
   {
-   "id": "862493bc-0a9d-4afd-bd71-17cefadf1026",
+   "id": "1102f0b8-92af-4aa0-8810-296c4b31a468",
    "kind": "tribe",
    "leader": "Noah I Agnus",
    "name": "Umkumiut Native Village",
@@ -4932,7 +4932,7 @@
    "title": "President"
   },
   {
-   "id": "af6dd996-5507-48e3-bce6-0089c8f68c6f",
+   "id": "05c4f0fd-a27c-40f6-a8e0-ca39449e6c69",
    "kind": "tribe",
    "leader": "John Williams",
    "name": "United Auburn Indian Community of the Auburn Rancheria of California",
@@ -4941,7 +4941,7 @@
    "title": "Chairman"
   },
   {
-   "id": "08064fe7-1f15-46fb-ad18-cedee3595f49",
+   "id": "95d90207-4220-4ac7-94eb-2cf04d95c127",
    "kind": "tribe",
    "leader": "Jeffrey Wacoche",
    "name": "United Keetoowah Band of Cherokee Indians in Oklahoma",
@@ -4950,7 +4950,7 @@
    "title": "Chief"
   },
   {
-   "id": "07988ddf-620e-43a1-9e4d-ebb4ea0329dc",
+   "id": "a70243a7-2589-485c-8b45-b646797fe034",
    "kind": "tribe",
    "leader": "W. Frank Adams",
    "name": "Upper Mattaponi Tribe",
@@ -4959,7 +4959,7 @@
    "title": "Chief"
   },
   {
-   "id": "f34c3d9e-ef33-4d79-ace0-978441166622",
+   "id": "44b6dbd2-b310-4ad6-9e42-608809f9785c",
    "kind": "tribe",
    "leader": "Kevin Jensvold",
    "name": "Upper Sioux Community, Minnesota",
@@ -4968,7 +4968,7 @@
    "title": "Chairman"
   },
   {
-   "id": "33f7b6c2-1ddb-4e23-8a57-d5a2a3fcaad1",
+   "id": "0ccd3e41-0e81-4866-b38e-0742b5b8c348",
    "kind": "tribe",
    "leader": "Jennifer R Washington",
    "name": "Upper Skagit Indian Tribe",
@@ -4977,7 +4977,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "8feda222-d002-47e6-98ba-ea43d83fc714",
+   "id": "6bcd1beb-25b9-43ab-b642-d668252ba6d8",
    "kind": "tribe",
    "leader": "Shaun Chapoose",
    "name": "Ute Indian Tribe of the Uintah & Ouray Reservation, Utah",
@@ -4986,7 +4986,7 @@
    "title": "Chairman"
   },
   {
-   "id": "3aa5d93d-adc4-4b7f-995d-a86bdf65400e",
+   "id": "f5188992-0ff1-4782-aa1e-858fb8cfe9f7",
    "kind": "tribe",
    "leader": "Selwyn Whiteskunk",
    "name": "Ute Mountain Ute Tribe",
@@ -4995,7 +4995,7 @@
    "title": "Chairman"
   },
   {
-   "id": "642efbb1-6e07-43aa-b078-a026a34b90f9",
+   "id": "6fd091a9-3e9a-494b-99cd-ec15e0de5ff8",
    "kind": "tribe",
    "leader": "Shane Saulque",
    "name": "Utu Utu Gwaitu Paiute Tribe of the Benton Paiute Reservation, California",
@@ -5004,7 +5004,7 @@
    "title": "Chairman"
   },
   {
-   "id": "48a7e165-ed1e-427a-a8e8-512d5c952a13",
+   "id": "d12679e8-2048-49ec-9cce-4e9b4a62bdc3",
    "kind": "tribe",
    "leader": "Raymond J. Oney",
    "name": "Village of Alakanuk",
@@ -5013,7 +5013,7 @@
    "title": "President"
   },
   {
-   "id": "af4965c1-75c0-43ef-8f80-fed172652033",
+   "id": "a434f2a7-7935-4272-8bfa-29570297fdcc",
    "kind": "tribe",
    "leader": "Charles Hugo",
    "name": "Village of Anaktuvuk Pass",
@@ -5022,7 +5022,7 @@
    "title": "President"
   },
   {
-   "id": "de335124-b2dc-4904-ae3c-ddc6af4af1c5",
+   "id": "cc70a657-24f5-42f5-907a-591026dfff63",
    "kind": "tribe",
    "leader": "Jeanette Hoffman",
    "name": "Village of Aniak",
@@ -5031,7 +5031,7 @@
    "title": "Chief"
   },
   {
-   "id": "8848a5ea-76d9-44ff-953c-0758d763765f",
+   "id": "fd93bbe8-65a8-4b59-b2a4-b32a7218fbb9",
    "kind": "tribe",
    "leader": "Pauline Waska",
    "name": "Village of Atmautluak",
@@ -5040,7 +5040,7 @@
    "title": "President"
   },
   {
-   "id": "44f106b2-22b1-455e-8def-7e17faa603ea",
+   "id": "813ee39d-c161-4089-bf49-454bb9aba5a3",
    "kind": "tribe",
    "leader": "Wayne A. Okitkun",
    "name": "Village of Bill Moore's Slough",
@@ -5049,7 +5049,7 @@
    "title": "President"
   },
   {
-   "id": "d4b7f291-55b5-4c9b-9eaf-ee9939a1cefd",
+   "id": "ea9c2fef-7b81-403a-938a-656dab0b49c6",
    "kind": "tribe",
    "leader": "Janet Erik",
    "name": "Village of Chefornak",
@@ -5058,7 +5058,7 @@
    "title": "President"
   },
   {
-   "id": "cb4605bd-7bc1-4d0f-9893-2eae2b01d16b",
+   "id": "72138498-ce91-4b55-ac65-67501ede78c9",
    "kind": "tribe",
    "leader": "Henry Wassily, Sr.",
    "name": "Village of Clarks Point",
@@ -5067,7 +5067,7 @@
    "title": "President"
   },
   {
-   "id": "a33d5bd7-5f3c-4fb3-bb79-a56d6d6df60d",
+   "id": "31ef0945-e943-4bc5-8cfc-c47df8644295",
    "kind": "tribe",
    "leader": "Ronald N. Underwood, Sr.",
    "name": "Village of Crooked Creek",
@@ -5076,7 +5076,7 @@
    "title": "President"
   },
   {
-   "id": "040f7b03-158d-4717-906a-b92f01270f6d",
+   "id": "47ff5df2-06ef-4e64-997c-1bf978f21c9a",
    "kind": "tribe",
    "leader": "Tracy Charles-Smith",
    "name": "Village of Dot Lake",
@@ -5085,7 +5085,7 @@
    "title": "President"
   },
   {
-   "id": "374cdd6f-1b0a-46b8-89cb-3c8f876000dc",
+   "id": "ceadaf6b-34c9-46a5-b39f-aa5ca3f5f977",
    "kind": "tribe",
    "leader": "Timothy Anelon, Sr.",
    "name": "Village of Iliamna",
@@ -5094,7 +5094,7 @@
    "title": "President"
   },
   {
-   "id": "dee0e08c-3d15-486f-9f41-f2685c03ce84",
+   "id": "f67aaa0f-cf5a-4771-8e1c-f2aedc4583a0",
    "kind": "tribe",
    "leader": "Julia Dorris",
    "name": "Village of Kalskag",
@@ -5103,7 +5103,7 @@
    "title": "President"
   },
   {
-   "id": "809b924c-48c6-44f2-9f11-b8a791c23880",
+   "id": "b842201c-d91f-471e-a224-18e53debc278",
    "kind": "tribe",
    "leader": "Calvin McGinty",
    "name": "Village of Kaltag",
@@ -5112,7 +5112,7 @@
    "title": "First Chief"
   },
   {
-   "id": "3d714df5-acec-4d22-ac1d-b44c8e60ffdf",
+   "id": "36aad09c-c596-4b35-9528-51935cd8737c",
    "kind": "tribe",
    "leader": "Theresa M. Prince",
    "name": "Village of Kotlik",
@@ -5121,7 +5121,7 @@
    "title": "Tribal President"
   },
   {
-   "id": "c26ad76b-ff39-40c4-b060-419e3f13ef63",
+   "id": "aea201de-a554-4dd5-8fd6-8df15af13c66",
    "kind": "tribe",
    "leader": "Sarah Levi",
    "name": "Village of Lower Kalskag",
@@ -5130,7 +5130,7 @@
    "title": "Vice-President"
   },
   {
-   "id": "430899fa-2078-4b5a-b336-379d6116fa49",
+   "id": "ed732065-bf72-4398-99ba-02eac1a6cdc1",
    "kind": "tribe",
    "leader": "William Andrew",
    "name": "Village of Ohogamiut",
@@ -5139,7 +5139,7 @@
    "title": "President"
   },
   {
-   "id": "2d662cbf-475c-45fb-a113-bcfd56152bc1",
+   "id": "e51413b5-dc7e-468c-8fa1-6022b9017386",
    "kind": "tribe",
    "leader": "Christine Dixon Vice-President",
    "name": "Village of Red Devil",
@@ -5148,7 +5148,7 @@
    "title": "Secretary"
   },
   {
-   "id": "d6c6f5c6-5975-4474-92a8-62793ddb36b0",
+   "id": "0f5d0498-dd8b-4f36-b0aa-837d8e2eb0ac",
    "kind": "tribe",
    "leader": "Marie Yako",
    "name": "Village of Sleetmute",
@@ -5157,7 +5157,7 @@
    "title": "President"
   },
   {
-   "id": "60eb2bad-fc19-4a4f-90a7-6a8eb017c000",
+   "id": "b45fa1a5-f505-4756-84ad-606f02610585",
    "kind": "tribe",
    "leader": "Kirsten Timbers",
    "name": "Village of Solomon",
@@ -5166,7 +5166,7 @@
    "title": "President"
   },
   {
-   "id": "c90a1b5c-7f16-4495-ba2f-4230a8097410",
+   "id": "845d8ac2-f4d3-48c9-964d-250255829d62",
    "kind": "tribe",
    "leader": "Sheila Willis",
    "name": "Village of Stony River",
@@ -5175,7 +5175,7 @@
    "title": "President"
   },
   {
-   "id": "16da0301-3873-4d9a-a840-1746bfed8fa4",
+   "id": "dfbe389b-6e79-4e02-8705-41a1e217a3f6",
    "kind": "tribe",
    "leader": "Karlas Norman",
    "name": "Village of Venetie (See Native Village of Venetie Tribal Government)",
@@ -5184,7 +5184,7 @@
    "title": "First Chief"
   },
   {
-   "id": "7f37eb28-f2b2-4d8c-a69f-57f58bd069f5",
+   "id": "83c268e2-fcdc-4770-b028-9bc512a12643",
    "kind": "tribe",
    "leader": "John Hopson, Jr.",
    "name": "Village of Wainwright",
@@ -5193,7 +5193,7 @@
    "title": "President"
   },
   {
-   "id": "44e1b719-a3d3-43fd-baef-de2bbff6ee46",
+   "id": "2b05af32-dc97-4646-83d0-91ffbd752460",
    "kind": "tribe",
    "leader": "Melanie McFalls",
    "name": "Walker River Paiute Tribe of the Walker River Reservation, Nevada",
@@ -5202,7 +5202,7 @@
    "title": "Chairwoman"
   },
   {
-   "id": "8c2c9ce5-bc94-4f18-a743-5715def5aa73",
+   "id": "6e30a20f-c405-4c11-b702-38e70a0cd185",
    "kind": "tribe",
    "leader": "Kevin Devine",
    "name": "Wampanoag Tribe of Gay Head (Aquinnah)",
@@ -5211,17 +5211,17 @@
    "title": "Chairman"
   },
   {
-   "id": "7aab99ca-fdd9-44af-adc3-741a9aabbde3",
+   "id": "787500a4-eac5-4df9-98ed-43b1fe18d5c4",
    "kind": "affiliate",
    "leader": "Gary Nevers",
    "name": "Washoe Tribe of Nevada & California (Carson Colony)",
-   "parent": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "parent": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "id": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "kind": "tribe",
    "leader": "Serrell Smokey",
    "name": "Washoe Tribe of Nevada & California (Carson Colony, Dresslerville Colony, Woodfords Community, Stewart Community, & Washoe Ranches)",
@@ -5230,47 +5230,47 @@
    "title": "Chairman"
   },
   {
-   "id": "c44f059d-d833-4dd1-bd33-266df4eada1d",
+   "id": "5f44377d-1835-4084-a001-04c0a2c2f9da",
    "kind": "affiliate",
    "leader": "Patrick Burtt",
    "name": "Washoe Tribe of Nevada & California (Dresslerville Colony)",
-   "parent": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "parent": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "708e9bf4-e477-495d-8627-70b263b2e4c7",
+   "id": "bb45bb26-69be-4d85-a21d-a7d25b45f68f",
    "kind": "affiliate",
    "leader": "Darienne Tenorio",
    "name": "Washoe Tribe of Nevada & California (Stewart Community)",
-   "parent": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "parent": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "4a47fa66-d05e-4a16-b359-477a87c71215",
+   "id": "46592a73-db50-450b-bdd2-addad8ad2754",
    "kind": "affiliate",
    "leader": null,
    "name": "Washoe Tribe of Nevada & California (Washoe Ranches)",
-   "parent": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "parent": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "region": "Western",
    "state": null,
    "title": null
   },
   {
-   "id": "ecd89f46-0d06-4d42-bb8b-cabdf65ce5a6",
+   "id": "43033901-9839-42e9-9e41-7e597e4d108a",
    "kind": "affiliate",
    "leader": "Geoff Ellis",
    "name": "Washoe Tribe of Nevada & California (Woodfords Community)",
-   "parent": "b397f9b9-1ffe-4c05-b38d-88ff9feea1ee",
+   "parent": "783d1412-7e7f-47bb-ba19-a8833c33bf46",
    "region": "Western",
    "state": null,
    "title": "Chairman"
   },
   {
-   "id": "f39c7efa-7655-467c-b0ac-ad262f37fef1",
+   "id": "a930f203-211c-4c18-9492-cd0c93bdb343",
    "kind": "tribe",
    "leader": "Orlando Carroll",
    "name": "White Mountain Apache Tribe of the Fort Apache Reservation, Arizona",
@@ -5279,7 +5279,7 @@
    "title": "Chairman"
   },
   {
-   "id": "001bcaa9-3ddb-4391-959e-673385474f17",
+   "id": "e82cc5ca-a44f-443a-8f4b-e0cccc776c8d",
    "kind": "tribe",
    "leader": "Amber Silverhorn-Wolfe",
    "name": "Wichita and Affiliated Tribes (Wichita, Keechi, Waco, & Tawakonie), Oklahoma",
@@ -5288,7 +5288,7 @@
    "title": "President"
   },
   {
-   "id": "532184ea-3a57-4f38-91d5-98f9036ad9cd",
+   "id": "a2997e36-da67-4989-bbec-5e0065cd002e",
    "kind": "tribe",
    "leader": "Jesus Tarango, Jr.",
    "name": "Wilton Rancheria, California",
@@ -5297,7 +5297,7 @@
    "title": "Chairman"
   },
   {
-   "id": "360d6077-92c8-4174-bdf1-f4a3c35ae795",
+   "id": "d870961a-89bd-44cb-bc27-49119b42d0d7",
    "kind": "tribe",
    "leader": "Coly Brown",
    "name": "Winnebago Tribe of Nebraska",
@@ -5306,7 +5306,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "7d4d87ca-ebc7-46b2-b6eb-6e7a5b937729",
+   "id": "795249da-acf8-4dab-a25b-5320d0db1e08",
    "kind": "tribe",
    "leader": "Eric Magiera",
    "name": "Winnemucca Indian Colony of Nevada",
@@ -5315,7 +5315,7 @@
    "title": "Chairman"
   },
   {
-   "id": "cafdfe0b-6b91-4a2f-93de-4010c9d60750",
+   "id": "e4b9a6e5-ce59-4101-8466-97360bcaac25",
    "kind": "tribe",
    "leader": "Brian Mead",
    "name": "Wiyot Tribe, California",
@@ -5324,7 +5324,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "0fad1c63-99fe-4a3d-afa0-1dc6b22815ad",
+   "id": "5d0996e5-23ab-4f3d-979b-3359cca08974",
    "kind": "tribe",
    "leader": "Edward Rilatos",
    "name": "Wrangell Cooperative Association",
@@ -5333,7 +5333,7 @@
    "title": "President"
   },
   {
-   "id": "c148b002-36b2-4587-b6e6-78e307fc50dc",
+   "id": "4e97f67b-5ed8-42b1-a089-6c79632977b8",
    "kind": "tribe",
    "leader": "Billy Friend",
    "name": "Wyandotte Nation",
@@ -5342,7 +5342,7 @@
    "title": "Chief"
   },
   {
-   "id": "5bcb6bfc-c570-4191-ac5a-16d2ea6786bb",
+   "id": "22b0adf2-2ced-4e53-8505-83de489f9347",
    "kind": "tribe",
    "leader": "Cynthia Petersen",
    "name": "Yakutat Tlingit Tribe",
@@ -5351,7 +5351,7 @@
    "title": "President"
   },
   {
-   "id": "67494a86-40d8-444c-8e65-e670c54dd730",
+   "id": "c0a9969f-2269-4cf5-a533-84cf9b1b4111",
    "kind": "tribe",
    "leader": "Chelaine Knudsen",
    "name": "Yankton Sioux Tribe of South Dakota",
@@ -5360,7 +5360,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "712c1175-edc9-4cfe-9bff-cc59e2dd8645",
+   "id": "e546f63d-59a4-42f1-b611-b9a324f4a57c",
    "kind": "tribe",
    "leader": "Buddy Jr. Rocha",
    "name": "Yavapai-Apache Nation of the Camp Verde Indian Reservation, Arizona",
@@ -5369,7 +5369,7 @@
    "title": "Chairman"
   },
   {
-   "id": "f0a6dfe9-e9d1-4109-b0bd-45638898ec86",
+   "id": "e432ee30-deb0-40df-9cfe-27637b1b24e2",
    "kind": "tribe",
    "leader": "Robert Ogo",
    "name": "Yavapai-Prescott Indian Tribe",
@@ -5378,7 +5378,7 @@
    "title": "President"
   },
   {
-   "id": "adff7c85-e3b8-4ebc-9499-b060f7bb675e",
+   "id": "9bd7bb47-b290-499e-bb13-c076b74635a9",
    "kind": "tribe",
    "leader": "Ginny Hatch",
    "name": "Yerington Paiute Tribe of the Yerington Colony & Campbell Ranch, Nevada",
@@ -5387,7 +5387,7 @@
    "title": "Chairman"
   },
   {
-   "id": "15286094-8f6b-447a-b19d-4d6e1501ff53",
+   "id": "3c6639ee-6af8-4b41-858e-648cf584e254",
    "kind": "tribe",
    "leader": "Anthony Roberts",
    "name": "Yocha Dehe Wintun Nation, California",
@@ -5396,7 +5396,7 @@
    "title": "Chairman"
   },
   {
-   "id": "ce032fe0-ed3b-4e8d-bce2-0dfcc957f1b0",
+   "id": "4c90e6f3-b8ef-4eb0-ab09-8b31926fb92b",
    "kind": "tribe",
    "leader": null,
    "name": "Yomba Shoshone Tribe of the Yomba Reservation, Nevada",
@@ -5405,7 +5405,7 @@
    "title": null
   },
   {
-   "id": "c1ca6a5a-8e04-4964-b1bd-a364b1fcf97a",
+   "id": "9a26d101-880d-4822-9165-862999de6808",
    "kind": "tribe",
    "leader": "E. Michael Silvas",
    "name": "Ysleta del Sur Pueblo",
@@ -5414,7 +5414,7 @@
    "title": "Governor"
   },
   {
-   "id": "b16f9bda-e5e5-4417-8c3d-62a97cac4c0c",
+   "id": "2c7ffb84-6d90-4ff4-a09c-12701da5069e",
    "kind": "tribe",
    "leader": "Lynn Valbuena",
    "name": "Yuhaaviatam of San Manuel Nation (previously listed as San Manuel Band of Mission Indians, California)",
@@ -5423,7 +5423,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "2c3bb17d-91d7-4506-8ee7-e51006585349",
+   "id": "612624aa-ecb5-4752-9e90-3c2c2663fb86",
    "kind": "tribe",
    "leader": "Geraldine Beans, Sr.",
    "name": "Yupiit of Andreafski",
@@ -5432,7 +5432,7 @@
    "title": "President"
   },
   {
-   "id": "1137cf12-813a-409b-9001-229a3b44e87a",
+   "id": "07bfb6e8-bfbe-47a1-8634-56804f36680a",
    "kind": "tribe",
    "leader": "Joseph L. James",
    "name": "Yurok Tribe of the Yurok Reservation, California",
@@ -5441,7 +5441,7 @@
    "title": "Chairperson"
   },
   {
-   "id": "0e3eb595-7d2b-4276-822c-5f91c117346b",
+   "id": "e8131aeb-c3ee-4571-96ba-935d08586530",
    "kind": "tribe",
    "leader": "Arden L. Kucate",
    "name": "Zuni Tribe of the Zuni Reservation, New Mexico",
@@ -5450,7 +5450,7 @@
    "title": "Governor"
   }
  ],
- "fetched": "2026-11-29T18:27:16+00:00",
+ "fetched": "2026-12-07T23:10:54+00:00",
  "service": "https://services1.arcgis.com/UxqqIfhng71wUT9x/arcgis/rest/services/TribalLeadership_Directory/FeatureServer/0",
  "source": "https://www.bia.gov/service/tribal-leaders-directory"
 }

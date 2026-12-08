@@ -1,5 +1,5 @@
 {
- "asked": 2629,
+ "asked": 2632,
  "candidates": {
   "H0AL01055": {
    "oppose": [],
@@ -888,6 +888,12 @@
      "committeeId": "C00879510",
      "count": 4,
      "total": 72582.68
+    },
+    {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 3,
+     "total": 70751.0
     }
    ]
   },
@@ -1497,6 +1503,12 @@
      "committeeId": "C90023581",
      "count": 4,
      "total": 47812.58
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 5125.0
     }
    ],
    "support": [
@@ -1672,6 +1684,12 @@
      "total": 552500.0
     },
     {
+     "committee": "CHC BOLD PAC",
+     "committeeId": "C00365536",
+     "count": 4,
+     "total": 338112.43
+    },
+    {
      "committee": "UNITE HERE PAC",
      "committeeId": "C00627372",
      "count": 1,
@@ -1712,6 +1730,12 @@
      "committeeId": "C00832493",
      "count": 1,
      "total": 6476.0
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 5125.0
     },
     {
      "committee": "INDIVISIBLE PROJECT INC.",
@@ -1756,6 +1780,12 @@
      "committeeId": "C00960443",
      "count": 1,
      "total": 208333.5
+    },
+    {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 3,
+     "total": 73091.0
     },
     {
      "committee": "SPECIAL OPERATIONS FOR AMERICA",
@@ -1822,6 +1852,12 @@
      "committeeId": "C00853770",
      "count": 5,
      "total": 362646.41
+    },
+    {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 3,
+     "total": 68057.0
     },
     {
      "committee": "REFORM LEADERS PAC",
@@ -2020,6 +2056,12 @@
      "total": 133446.81
     },
     {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 5,
+     "total": 71491.0
+    },
+    {
      "committee": "CLEARPATH ACTION FUND, INC.",
      "committeeId": "C00608943",
      "count": 1,
@@ -2030,12 +2072,6 @@
      "committeeId": "C00890335",
      "count": 3,
      "total": 13260.36
-    },
-    {
-     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-     "committeeId": "C00030718",
-     "count": 2,
-     "total": 11361.0
     },
     {
      "committee": "REFORM LEADERS PAC",
@@ -3591,6 +3627,12 @@
      "total": 6062.99
     },
     {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 311.85
+    },
+    {
      "committee": "BUILDING TOGETHER",
      "committeeId": "C00955138",
      "count": 1,
@@ -4414,6 +4456,12 @@
      "committeeId": "C00495028",
      "count": 6,
      "total": 765554.64
+    },
+    {
+     "committee": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+     "committeeId": "C00012476",
+     "count": 1,
+     "total": 340498.0
     },
     {
      "committee": "RETIRED AMERICANS ACTION",
@@ -5980,6 +6028,12 @@
      "total": 329500.0
     },
     {
+     "committee": "CHC BOLD PAC",
+     "committeeId": "C00365536",
+     "count": 2,
+     "total": 250000.0
+    },
+    {
      "committee": "MAINSTREAM COLORADO FUND",
      "committeeId": "C00885707",
      "count": 22,
@@ -6008,6 +6062,12 @@
      "committeeId": "C00633248",
      "count": 1,
      "total": 54218.08
+    },
+    {
+     "committee": "BACK THE BOLD",
+     "committeeId": "C00771113",
+     "count": 2,
+     "total": 44002.91
     },
     {
      "committee": "LGBTQ CONNECTION PAC",
@@ -6082,6 +6142,12 @@
      "committeeId": "C00608943",
      "count": 5,
      "total": 113950.0
+    },
+    {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 3,
+     "total": 61793.0
     },
     {
      "committee": "SPECIAL OPERATIONS FOR AMERICA",
@@ -7169,6 +7235,12 @@
      "committeeId": "C00958603",
      "count": 1,
      "total": 10625.0
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 5125.0
     },
     {
      "committee": "RURAL FREEDOM NETWORK",
@@ -8571,6 +8643,12 @@
      "committeeId": "C90023474",
      "count": 2,
      "total": 400000.0
+    },
+    {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 4,
+     "total": 66661.0
     },
     {
      "committee": "WE VOTE - NOSOTROS VOTAMOS - PPAMM COMMITTEE",
@@ -14914,8 +14992,8 @@
     {
      "committee": "SURJ PAC",
      "committeeId": "C00742205",
-     "count": 6,
-     "total": 911.67
+     "count": 14,
+     "total": 2060.34
     },
     {
      "committee": "FIELD TEAM 6, INC.",
@@ -16004,6 +16082,12 @@
   "H6NM02127": {
    "oppose": [
     {
+     "committee": "CHC BOLD PAC",
+     "committeeId": "C00365536",
+     "count": 4,
+     "total": 785938.36
+    },
+    {
      "committee": "BOLD AMERICA",
      "committeeId": "C00854299",
      "count": 2,
@@ -16094,6 +16178,12 @@
      "committeeId": "C00612820",
      "count": 2,
      "total": 15512.0
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 2,
+     "total": 612.75
     },
     {
      "committee": "SIERRA CLUB INDEPENDENT ACTION",
@@ -19214,6 +19304,12 @@
      "committeeId": "C00738039",
      "count": 4,
      "total": 26762.87
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 2,
+     "total": 8259.0
     }
    ]
   },
@@ -19756,6 +19852,12 @@
   "H6TX28124": {
    "oppose": [
     {
+     "committee": "CHC BOLD PAC",
+     "committeeId": "C00365536",
+     "count": 4,
+     "total": 510036.01
+    },
+    {
      "committee": "HMP",
      "committeeId": "C00495028",
      "count": 8,
@@ -19888,6 +19990,12 @@
      "committeeId": "C00854299",
      "count": 2,
      "total": 675514.02
+    },
+    {
+     "committee": "CHC BOLD PAC",
+     "committeeId": "C00365536",
+     "count": 1,
+     "total": 500000.0
     },
     {
      "committee": "BUILDING TOGETHER",
@@ -21056,8 +21164,8 @@
     {
      "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
      "committeeId": "C00030718",
-     "count": 4,
-     "total": 51293.0
+     "count": 8,
+     "total": 115157.0
     },
     {
      "committee": "NEW LEADERSHIP NOW",
@@ -21285,16 +21393,16 @@
      "total": 290053.55
     },
     {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 6,
+     "total": 132710.0
+    },
+    {
      "committee": "CFF",
      "committeeId": "C00927426",
      "count": 1,
      "total": 65780.82
-    },
-    {
-     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-     "committeeId": "C00030718",
-     "count": 3,
-     "total": 56993.0
     }
    ]
   },
@@ -21966,6 +22074,12 @@
      "total": 5083.74
     },
     {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 311.94
+    },
+    {
      "committee": "BUILDING TOGETHER",
      "committeeId": "C00955138",
      "count": 1,
@@ -22284,6 +22398,12 @@
      "committeeId": "C90023599",
      "count": 11,
      "total": 5779.12
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 5125.0
     },
     {
      "committee": "RURAL FREEDOM NETWORK",
@@ -25576,6 +25696,12 @@
      "total": 349406.46
     },
     {
+     "committee": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+     "committeeId": "C00030718",
+     "count": 3,
+     "total": 75475.0
+    },
+    {
      "committee": "THE CONSERVATIVE CAUCUS DBA AMERICANS FOR CONSTITUTIONAL LIBERTY",
      "committeeId": "C90018904",
      "count": 20,
@@ -25729,6 +25855,12 @@
      "committeeId": "C00580068",
      "count": 1,
      "total": 14535.38
+    },
+    {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 13356.0
     },
     {
      "committee": "FIELD TEAM 6, INC.",
@@ -26563,36 +26695,6 @@
     }
    ]
   },
-  "S6MN00556": {
-   "oppose": [
-    {
-     "committee": "SHEEPDOG PAC",
-     "committeeId": "C00896548",
-     "count": 17,
-     "total": 444287.13
-    },
-    {
-     "committee": "WORKING AMERICA",
-     "committeeId": "C90011156",
-     "count": 7,
-     "total": 1632.25
-    },
-    {
-     "committee": "BUILDING TOGETHER",
-     "committeeId": "C00955138",
-     "count": 1,
-     "total": 1362.9
-    }
-   ],
-   "support": [
-    {
-     "committee": "MINNESOTA FORWARD",
-     "committeeId": "C00935999",
-     "count": 4,
-     "total": 19684.32
-    }
-   ]
-  },
   "S6MS00133": {
    "oppose": [],
    "support": [
@@ -26921,6 +27023,12 @@
      "total": 20300.0
     },
     {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 1,
+     "total": 16035.0
+    },
+    {
      "committee": "MODSQUAD ACTION",
      "committeeId": "C90023284",
      "count": 1,
@@ -27007,8 +27115,8 @@
     {
      "committee": "SURJ PAC",
      "committeeId": "C00742205",
-     "count": 6,
-     "total": 303.89
+     "count": 14,
+     "total": 686.78
     },
     {
      "committee": "RED WINE AND BLUE",
@@ -28627,6 +28735,12 @@
      "total": 45559.38
     },
     {
+     "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+     "committeeId": "C00004036",
+     "count": 3,
+     "total": 36688.0
+    },
+    {
      "committee": "LUPE VOTES FEDERAL SUPER PAC, INC.",
      "committeeId": "C00959973",
      "count": 41,
@@ -29114,6 +29228,12 @@
      "total": 1907.64
     },
     {
+     "committee": "SURJ PAC",
+     "committeeId": "C00742205",
+     "count": 9,
+     "total": 1830.09
+    },
+    {
      "committee": "PLANNED PARENTHOOD VOTES",
      "committeeId": "C00489799",
      "count": 3,
@@ -29124,12 +29244,6 @@
      "committeeId": "C00669259",
      "count": 1,
      "total": 1300.0
-    },
-    {
-     "committee": "SURJ PAC",
-     "committeeId": "C00742205",
-     "count": 6,
-     "total": 1176.42
     },
     {
      "committee": "JDCA PAC",
@@ -29258,5 +29372,5 @@
   }
  },
  "cycle": 2026,
- "read": "2026-11-29"
+ "read": "2026-12-07"
 }

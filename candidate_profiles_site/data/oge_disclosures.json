@@ -25,6 +25,7 @@
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf": "unreadable",
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BFB742EED1C86DA85258CC8002C8F28/$FILE/Lee-Zeldin-06.17.2025-278T.pdf": "named",
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2C89623DC721F62585258D430031A32A/$FILE/Donald%20J.%20Trump%2010.20.2025%20278-T.pdf": "unreadable",
+  "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf": "named",
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/322B8A28DB21CC9285258CFD002C0D0B/$FILE/Donald%20J.%20Trump%209.3.25%20278-T.pdf": "unreadable",
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf": "named",
   "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3743C3A1AEA32F4385258C150032F2B6/$FILE/Wright%2C%20Christopher%20Allen%20%20final278.pdf": "named",
@@ -367,6 +368,18 @@
    "documents": [
     {
      "amended": false,
+     "check": "named",
+     "date": "2026-12-03",
+     "kind": "transaction",
+     "label": "278 Transaction",
+     "office": true,
+     "request": false,
+     "title": "Director",
+     "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+     "year": null
+    },
+    {
+     "amended": false,
      "date": "2026-11-04",
      "kind": "certification",
      "label": "Certification of Ethics Agreement Compliance",
@@ -498,6 +511,17 @@
   "energy": {
    "agency": "Department of Energy",
    "documents": [
+    {
+     "amended": false,
+     "date": "2026-12-07",
+     "kind": "annual",
+     "label": "Annual (2026) (Pending Final OGE Disposition)",
+     "office": true,
+     "request": true,
+     "title": "Secretary",
+     "url": null,
+     "year": 2026
+    },
     {
      "amended": false,
      "check": "named",
@@ -2097,6 +2121,6 @@
   "Doug Burgum: 278 Transaction of 2026-11-26 names Burgum, Doug, not Burgum, Douglas J; not linked",
   "Doug Collins: Annual (2026) of 2026-06-25 names Collins, Douglas A, not Collins, Doug; not linked"
  ],
- "read": "2026-11-28",
+ "read": "2026-12-07",
  "source": "https://extapps2.oge.gov/201/Presiden.nsf/"
 }

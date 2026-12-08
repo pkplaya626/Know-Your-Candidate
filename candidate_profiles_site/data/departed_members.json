@@ -1,6 +1,6 @@
 {
  "congress": 119,
- "fetched": "2026-11-29T16:20:44+00:00",
+ "fetched": "2026-12-07T20:50:23+00:00",
  "members": [
   {
    "aliases": [
@@ -192,8 +192,22 @@
    "state": "SC",
    "termStart": "2021-01-03",
    "wikidata": "Q22212"
+  },
+  {
+   "aliases": [
+    "Alan S. Armstrong"
+   ],
+   "bioguide": "A000383",
+   "chamber": "Senate",
+   "left": "2026-11-30",
+   "name": "Alan Armstrong",
+   "party": "Republican",
+   "senateClass": 2,
+   "state": "OK",
+   "termStart": "2026-03-24",
+   "wikidata": "Q138781196"
   }
  ],
- "membershipRead": "2026-11-29",
+ "membershipRead": "2026-12-07",
  "source": "https://unitedstates.github.io/congress-legislators/legislators-historical.json"
 }
