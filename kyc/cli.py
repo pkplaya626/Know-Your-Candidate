@@ -2858,6 +2858,13 @@ def _executives(args):
         except stategov.StateGovError as exc:
             print(f"[error] {exc}", file=sys.stderr)
             return 2
+        # A table re-dated after the election is kept apart until a person
+        # adopts it (rule 54; the incoming-states critique, M10).
+        from .cycle import CYCLE, general_election_day
+        table, held = stategov.hold_post_election(table, stategov.load_ncsl(args.root),
+                                                  general_election_day(CYCLE))
+        if held:
+            print(f"  [warn] {held}")
         print(f"[ok] wrote {executives.save_cache(governors, args.root)}")
         print(f"[ok] wrote {stategov.save_ncsl(table, args.root)} (NCSL, updated {table['updated']})")
     try:

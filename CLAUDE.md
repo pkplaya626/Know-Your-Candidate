@@ -234,7 +234,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3863 tests, no dependencies
+python -m unittest discover tests             # 3866 tests, no dependencies
 npm install && npm test                       # 5444 real-DOM checks (needs jsdom)
 ```
 
@@ -1328,6 +1328,15 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     "Democratic/Working Families" as Democratic with its line named apart,
     and draw one square per seat, since an area map gives a chamber of
     dense city districts to its rural party (Minnesota's tied House).
+    NCSL re-dates its table after an election, and may then count the
+    members elected that day rather than those who sit: compared with Open
+    States' sitting members, every chamber that changed hands would read
+    "The sources disagree" months before its new members sit (the
+    incoming-states critique, M10). So `executives` keeps a table dated
+    after the election, or undated, apart from a cached one dated before it
+    (`postElection`, `stategov.hold_post_election`); the earlier table stays
+    the one compared, and every build says so until a person adopts the
+    later one by hand, once it is seen to count the members who sit.
 
 55. **An association's roster is the authority on its members, and only
     on them.** NASS's member for Alaska, Hawaii and Utah is the lieutenant
