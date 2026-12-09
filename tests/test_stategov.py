@@ -426,6 +426,55 @@ class TestNcsl(unittest.TestCase):
             stategov.parse_ncsl(page)
         self.assertIn("AK", str(caught.exception))
 
+    # The incoming-states critique, M10: NCSL re-dates its table after an
+    # election, and compared with Open States' sitting members every chamber
+    # that changed hands would read "The sources disagree".
+    ELECTION = datetime.date(2026, 11, 3)
+    BEFORE = {"updated": "October 06, 2026", "states": {"MI": {"control": "S"}}}
+    AFTER = {"updated": "December 01, 2026", "states": {"MI": {"control": "D"}}}
+
+    def test_a_table_dated_after_the_election_is_kept_apart(self):
+        table, note = stategov.hold_post_election(self.AFTER, self.BEFORE, self.ELECTION)
+        self.assertEqual((table["updated"], table["states"]), ("October 06, 2026", self.BEFORE["states"]))
+        self.assertEqual(table["postElection"], self.AFTER)
+        self.assertIn("kept apart", note)
+        # Read again the next day: still kept, the later table refreshed.
+        again, _ = stategov.hold_post_election(dict(self.AFTER, updated="December 02, 2026"), table,
+                                               self.ELECTION)
+        self.assertEqual(again["updated"], "October 06, 2026")
+        self.assertEqual(again["postElection"]["updated"], "December 02, 2026")
+        # A table whose words no longer give a day is kept apart too.
+        undated, note = stategov.hold_post_election(dict(self.AFTER, updated=""), self.BEFORE,
+                                                    self.ELECTION)
+        self.assertEqual(undated["updated"], "October 06, 2026")
+        self.assertIn("with no day", note)
+
+    def test_otherwise_a_table_is_saved_as_read(self):
+        adopted = dict(self.AFTER)              # a person adopted the later table
+        for table, previous in ((self.BEFORE, {"updated": "September 01, 2026", "states": {}}),
+                                (dict(self.AFTER, updated="December 05, 2026"), adopted),
+                                (self.AFTER, None)):
+            self.assertEqual(stategov.hold_post_election(table, previous, self.ELECTION), (table, ""))
+
+    def test_a_table_kept_apart_is_said_and_compares_nothing(self):
+        from unittest import mock
+        real = stategov.load_ncsl(ROOT)
+        later = {"updated": "December 01, 2026",
+                 "states": {code: dict(row, control="X") for code, row in real["states"].items()}}
+        before, problems = stategov.build(ROOT)
+        with mock.patch.object(stategov, "load_ncsl", return_value=dict(real, postElection=later)):
+            held, held_problems = stategov.build(ROOT)
+        said = [p for p in held_problems if "kept apart" in p]
+        self.assertEqual(len(said), 1)
+        self.assertIn("December 01, 2026", said[0])
+        self.assertFalse([p for p in problems if "kept apart" in p])
+        self.assertEqual(sorted(held_problems), sorted(problems + said))
+        for code in STATES:
+            self.assertEqual(held["states"][code].get("legislature"),
+                             before["states"][code].get("legislature"), code)
+            self.assertEqual(held["states"][code].get("trifecta"),
+                             before["states"][code].get("trifecta"), code)
+
 
 class TestCommitted(unittest.TestCase):
 

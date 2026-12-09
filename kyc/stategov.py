@@ -153,6 +153,39 @@ def load_ncsl(root="."):
         return json.load(handle)
 
 
+def ncsl_day(text):
+    """The date in NCSL's "Updated October 06, 2026", or None."""
+    try:
+        return datetime.datetime.strptime(text or "", "%B %d, %Y").date()
+    except ValueError:
+        return None
+
+
+def hold_post_election(table, previous, election_day):
+    """``(table, note)``: what the NCSL step saves, and a line saying why.
+    NCSL re-dates its table after an election, and then may count the
+    members elected that day rather than those who sit, or only re-date it
+    for a vacancy (the incoming-states critique, M10). Compared with Open
+    States' sitting members (rule 54), every chamber that changed hands
+    would then read "The sources disagree" months before its new members
+    sit. So where the cache holds a table dated on or before
+    *election_day*, a table read dated after it - or undated, its words no
+    longer giving a day - is kept apart as ``postElection``, and the
+    cache's own table stays the one the Now views compare, until a person
+    adopts it by hand (the cache is hand-editable); every build says so
+    (``build``). Otherwise the table is saved as read, and a
+    ``postElection`` the cache held goes with the old table."""
+    kept = ncsl_day((previous or {}).get("updated"))
+    day = ncsl_day(table.get("updated"))
+    if kept is None or kept > election_day or (day is not None and day <= election_day):
+        return table, ""
+    held = {"updated": previous["updated"], "states": previous["states"],
+            "postElection": {"updated": table.get("updated", ""), "states": table["states"]}}
+    return held, (f"NCSL's table is dated {table.get('updated') or 'with no day'}, after the "
+                  f"election: kept apart; the Now views go on comparing the sitting members "
+                  f"with its table of {previous['updated']} until a person adopts it")
+
+
 # ----------------------------------------------------------------- counting
 
 def majority(counts, seats):
@@ -829,6 +862,15 @@ def build(root="."):
     governors = exec_cache["governors"]
     legislators = leg_cache["states"]
     problems = []
+    # NCSL's table re-dated after the election, kept apart (hold_post_election):
+    # said by every build until a person adopts it.
+    later = ncsl.get("postElection")
+    if later:
+        problems.append(f"NCSL's table of {later.get('updated') or 'no stated day'}, read after the "
+                        f"election, is kept apart ({NCSL_CACHE}'s postElection): the legislature and "
+                        f"trifecta views compare the sitting members with its table of "
+                        f"{ncsl.get('updated')}. Adopt it by hand once it is seen to count the "
+                        f"members who sit, its chambers' new terms begun (rule 54)")
     disputes = officers.overlaps(officer_cache["sos"], officer_cache["lt"])
     # The courts' cache is optional: a state whose court was never read
     # simply has no court block, rather than the build failing.
