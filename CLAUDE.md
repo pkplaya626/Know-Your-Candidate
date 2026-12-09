@@ -234,7 +234,7 @@ python tools/fetch_local_maps.py              # every incorporated place and cou
 python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, for "Find who represents you" (Census, network)
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
-python -m unittest discover tests             # 3862 tests, no dependencies
+python -m unittest discover tests             # 3863 tests, no dependencies
 npm install && npm test                       # 5444 real-DOM checks (needs jsdom)
 ```
 
@@ -5425,7 +5425,10 @@ Each of these was a shipped defect found by measurement. Do not undo them.
       cards, the overlay, the static state page, the share pages (rule 96,
       the words table's results cases on its three clocks), Your ballot, the
       search's rows, a member's note (`otherOffice.result`, the eight members
-      who ran, by the list row's `member` id; the critique's M7) and the
+      who ran, by the list row's `member` id; the critique's M7: the build's
+      `other-office-after-election` warning, asked once the results are
+      joined, lists only a member whose note has none,
+      `validate.check_other_office_after`) and the
       "Also on this site" line (rule 105): `KYC.stategov.resultSentence`
       ("Elected: Name (Party), as called on Wikipedia's page for the race
       (read Dec. 7, 2026) and checked against the results published by the
