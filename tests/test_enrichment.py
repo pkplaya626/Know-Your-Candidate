@@ -2774,17 +2774,26 @@ class TestPeopleDataAudit(unittest.TestCase):
         self.assertEqual(channel, {"youtube_id": "UCjy0W7sksMz37IYY27tAZNQ"})
         self.assertEqual(social_handles({"youtube": "@RepAlford"}, "A000379"),
                          {"youtube": "@RepAlford"})
-        # Legacy names as checked: a handle now, still /user/, or gone.
-        self.assertEqual(social_handles({"youtube": "repcarbajal"}, "C001112"),
-                         {"youtube": "@repcarbajal"})
-        self.assertEqual(social_handles({"youtube": "adamschiff"}, "S001150"),
-                         {"youtube": "adamschiff"})
-        self.assertEqual(social_handles({"youtube": "RepJackBergman"}, "B001301"), {})
-        # An @handle YouTube answers 404 for: the one the member's office links.
-        self.assertEqual(social_handles({"youtube": "@RepJeffHurd03"}, "H001100"),
-                         {"youtube": "@RepJeffHurd"})
-        self.assertEqual(social_handles({"youtube": "@RepJeffHurd03"}, "X000000"),
-                         {"youtube": "@RepJeffHurd03"})
+        # Legacy names as checked: a handle now, still /user/, or gone. The
+        # entries are made here: one goes from the tables once the source
+        # moves past it (Jack Bergman's and Jeff Hurd's did by 2026-12-08).
+        from kyc import overrides
+        with mock.patch.dict(overrides.YOUTUBE_LEGACY_NAMES, {
+                "C001112": ("repcarbajal", "handle", "made"),
+                "S001150": ("adamschiff", "user", "made"),
+                "B001301": ("RepJackBergman", None, "made")}),                 mock.patch.dict(overrides.YOUTUBE_HANDLE_CORRECTIONS, {
+                    "H001100": ("@RepJeffHurd03", "@RepJeffHurd", "2026-10-17", "made")}):
+            self.assertEqual(social_handles({"youtube": "repcarbajal"}, "C001112"),
+                             {"youtube": "@repcarbajal"})
+            self.assertEqual(social_handles({"youtube": "adamschiff"}, "S001150"),
+                             {"youtube": "adamschiff"})
+            self.assertEqual(social_handles({"youtube": "RepJackBergman"}, "B001301"), {})
+            # An @handle YouTube answers 404 for: the one the member's office
+            # links.
+            self.assertEqual(social_handles({"youtube": "@RepJeffHurd03"}, "H001100"),
+                             {"youtube": "@RepJeffHurd"})
+            self.assertEqual(social_handles({"youtube": "@RepJeffHurd03"}, "X000000"),
+                             {"youtube": "@RepJeffHurd03"})
 
     def test_an_x_account_is_linked_by_its_id_and_a_dead_handle_dropped(self):
         from kyc.profiles import social_handles
@@ -2826,7 +2835,9 @@ class TestPeopleDataAudit(unittest.TestCase):
         codes = [i.code for i in validate.check_member_link_overrides(moved)]
         self.assertIn("stale-link-override", codes)
         fixed = {"legislators": [{"bioguide": "H001100", "social": {"youtube": "@RepJeffHurd"}}]}
-        issues = validate.check_member_link_overrides(fixed)
+        with mock.patch.dict(overrides.YOUTUBE_HANDLE_CORRECTIONS, {
+                "H001100": ("@RepJeffHurd03", "@RepJeffHurd", "2026-10-17", "made")}):
+            issues = validate.check_member_link_overrides(fixed)
         self.assertTrue(any("YOUTUBE_HANDLE_CORRECTIONS H001100" in line
                             for i in issues for line in i.detail))
 

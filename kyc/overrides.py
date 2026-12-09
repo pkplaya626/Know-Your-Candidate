@@ -1410,13 +1410,11 @@ _SENATE_2026 = "https://en.wikipedia.org/wiki/2026_United_States_Senate_election
 # case-insensitive substring of the member's name, which only worked while the
 # roster spelled every name the way the table did. Each value is (status line,
 # source). A member who is leaving the seat needs a NOT_SEEKING_MARKERS phrase
-# in the status line; the two special-election notes are for members who are
-# on the ballot.
+# in the status line; the special-election note is for a member who is on the
+# ballot (Ashley Moody's went with her seat, which Florida's special filled).
 MEMBER_STATUS_BY_ID = {
-    # Interim appointees running in the specials (the article's seat count
+    # The interim appointee running in Ohio's special (the article's seat count
     # footnote: "the interim appointees from Florida and Ohio running").
-    "M001244": ("2026 special election for final two years of Marco Rubio's term",
-                _SENATE_2026 + "#Seats"),                                   # Ashley Moody, FL
     "H001104": ("2026 special election for final two years of JD Vance's term",
                 _SENATE_2026 + "#Seats"),                                   # Jon Husted, OH
     # Listed in the article's Retirements table.
@@ -1512,23 +1510,6 @@ IDENTITY_JOINS = {
             "ticket\". The office's own page, "
             "https://www.michigan.gov/sos/resources/the-secretary-of-state, answered this "
             "reader 403 \"Access Denied\" and concludes nothing."),
-        "read": "2026-11-17",
-    },
-    ("officer:MT:sos", "profile:FEC_H6MT01160"): {
-        "same": True,
-        "evidence": (
-            "The profile's FEC id H6MT01160 has the principal campaign committee C00941583 "
-            "\"CHRISTI JACOBSEN FOR CONGRESS\" (OpenFEC /candidate/H6MT01160/committees/, first "
-            "filed 2026-03-03). The Montana Secretary of State's \"FEDERAL PRIMARY 2026 "
-            "Candidate List\", https://candidatefiling.mt.gov/candidatefiling/CandidateList."
-            "aspx?e=450002928 , prints for \"1ST CONGRESSIONAL UNITED STATES REPRESENTATIVE "
-            "... CHRISTI JACOBSEN\" the website \"CHRISTIJACOBSEN.COM\", filed \"3/3/2026 "
-            "11:23:45 AM REP\" (its post office box, the committee's too, is not copied). "
-            "That site, https://christijacobsen.com/about/ : \"Christi Jacobsen is running "
-            "for Congress ... She currently serves as Montana’s Secretary of State\", and "
-            "\"PAID FOR BY CHRISTI JACOBSEN FOR CONGRESS\", the committee's name. The "
-            "office's own site, https://sosmt.gov/, answered this reader 403 \"Just a "
-            "moment...\", a challenge page that concludes nothing."),
         "read": "2026-11-17",
     },
     ("officer:SD:ag", "profile:FEC_H6SD01109"): {
@@ -1838,14 +1819,6 @@ RESULT_NAMES = {
 # override can go. Checked 2026-10-14, every replacement found on the
 # state's own election site and answering 200.
 VOTING_LINKS = {
-    ("IA", "absentee"): (
-        "https://sos.iowa.gov/elections/electioninfo/absenteeinfo.html",
-        "https://sos.iowa.gov/voters/absentee-voting", None,
-        "NASS's page answers 404 'Page not found'; sos.iowa.gov links Absentee Voting here"),
-    ("IN", "absentee"): (
-        "http://www.in.gov/sos/elections/2402.htm",
-        "https://www.in.gov/sos/elections/voter-information/ways-to-vote/absentee-voting", None,
-        "NASS's page answers 404; in.gov/sos/elections links absentee voting here"),
     ("MD", "polling"): (
         "http://www.elections.state.md.us/voting/where.html",
         "https://voterservices.elections.maryland.gov/VoterSearch", None,
@@ -1937,6 +1910,21 @@ VOTING_LINKS = {
         "browser; the Secretary of State's Elections page (sos.nh.gov/elections, 'Elections | "
         "New Hampshire Secretary of State') links '2026 Election Results' here, titled '2026 "
         "Election Results | New Hampshire Secretary of State' (both opened by hand 2026-10-26)"),
+    # Florida's results archive stopped at the 2026 primary: a month after
+    # the general its picker still offered nothing later, so the link sent a
+    # reader to last summer's count. The Division of Elections links its
+    # election-night site instead, which carries the general's official
+    # results. Read as this project, so the weekly check opens it too.
+    ("FL", "results"): (
+        "https://results.elections.myflorida.com/",
+        "https://floridaelectionwatch.gov/", None,
+        "the old address's picker (ElectionRaces.asp, 'Florida Department of State - "
+        "Election Results') offers '2026 Primary Election', '2024 General Election' and "
+        "earlier elections, and no 2026 general; the Division of Elections' page "
+        "(dos.fl.gov/elections, 'Division of Elections - Florida Department of State') links "
+        "'FloridaElectionWatch.gov' here, titled 'Florida Election Watch - Home Page', with "
+        "'2026 General Election', 'November 3, 2026' and 'Official Election Results' (each "
+        "read 2026-12-07 as this project)"),
     # Ohio's address is kept, labelled for what it reached: the office now
     # sends it to its data portal, not a results page as such (NOTES.md,
     # round three), so "Official results" would promise a count the page
@@ -2590,8 +2578,6 @@ MEMBER_CONTACT_FORMS = {
 # value is not a name at all. validate lists any legacy name not here.
 YOUTUBE_LEGACY_NAMES = {
     "A000148": ("RepAuchincloss", "handle", "/user/ 404; /@ is 'Rep. Auchincloss'"),
-    "B001301": ("RepJackBergman", None, "/user/ and /@ both 404"),
-    "B001318": ("YouTubeChannelID", None, "placeholder text upstream, not a channel"),
     "C001055": ("RepEdCase", "handle", "/user/ 404; /@ is 'Congressman Ed Case'"),
     "C001112": ("repcarbajal", "handle", "/user/ 404; /@ is 'Congressman Salud Carbajal'"),
     "C001115": ("RepCloudTX", "handle", "/user/ 404; /@ is 'Rep. Michael Cloud'"),
@@ -2615,9 +2601,6 @@ YOUTUBE_LEGACY_NAMES = {
 # only while the source holds exactly that value; validate reports an entry
 # the source has moved past.
 YOUTUBE_HANDLE_CORRECTIONS = {
-    "H001100": ("@RepJeffHurd03", "@RepJeffHurd", "2026-10-17",
-                "youtube.com/@RepJeffHurd03 answers 404; hurd.house.gov links "
-                "youtube.com/@RepJeffHurd, which answers 200 with his floor speeches"),
 }
 
 # X handles in congress-legislators that X answers "User Profile Not Found"

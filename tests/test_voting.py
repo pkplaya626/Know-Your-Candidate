@@ -146,6 +146,26 @@ class TestLiveness(unittest.TestCase):
 
 
 class TestOverrides(unittest.TestCase):
+    # Iowa's and Indiana's absentee entries as they stood until NASS listed
+    # the very pages they replaced its links with (removed 2026-12-08): the
+    # tests make them, as an entry goes once the source moves past it.
+    MADE = {
+        ("IA", "absentee"): (
+            "https://sos.iowa.gov/elections/electioninfo/absenteeinfo.html",
+            "https://sos.iowa.gov/voters/absentee-voting", None,
+            "NASS's page answers 404 'Page not found'; sos.iowa.gov links Absentee Voting here"),
+        ("IN", "absentee"): (
+            "http://www.in.gov/sos/elections/2402.htm",
+            "https://www.in.gov/sos/elections/voter-information/ways-to-vote/absentee-voting",
+            None, "NASS's page answers 404; in.gov/sos/elections links absentee voting here"),
+    }
+
+    def setUp(self):
+        from unittest import mock
+        patch = mock.patch.dict(overrides.VOTING_LINKS, self.MADE)
+        patch.start()
+        self.addCleanup(patch.stop)
+
     def test_a_dead_nass_link_is_replaced_and_kept_replaced(self):
         nass, url, _label, _why = overrides.VOTING_LINKS[("IA", "absentee")]
         shown = voting.effective(cache_of(IA={"absentee": nass}))["IA"]["absentee"]

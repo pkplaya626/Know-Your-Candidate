@@ -235,7 +235,7 @@ python tools/fetch_lookup_maps.py             # ZIP code areas and finer lines, 
 python tools/fetch_court_districts.py         # which federal district court covers each county (28 U.S.C. 81-131, govinfo, network)
 python tools/rehearse_changeover.py --out DIR # December's specials and January 3, on a copy outside the repo (CI runs it)
 python -m unittest discover tests             # 3862 tests, no dependencies
-npm install && npm test                       # 5428 real-DOM checks (needs jsdom)
+npm install && npm test                       # 5444 real-DOM checks (needs jsdom)
 ```
 
 Only `fetch`, `portraits`, `finance`, `field`, `disclosures`, `results`,
@@ -4870,7 +4870,24 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     (`ended`: "Was Attorney General of Texas, until the term the 2026
     election chose began on Jan. 1, 2027"), read on the reader's day by
     `KYC.alsoHtml` and on the share pages' day as the governor's share page
-    reads its own.
+    reads its own. The map is held to the same rule. An office whose new term
+    has begun on the reader's day while the roster still names the holder
+    who was not on the ballot for it is drawn "not stated" in the vacant grey
+    in the Governors and the officers' views. Its hover is that view's words
+    and `pastTermText`'s sentence, its badge is the legislatures' short words,
+    and a key row explains it (`KYC.stategov.look`, `rosterBehind`); it is
+    never drawn in the outgoing holder's party. On 2026-12-07 Alaska's
+    governorship passed to the governor the 2026 election chose, and the
+    Governors view, reading the National Governors Association's roster of
+    that day, still drew it Republican under "Gov. Mike Dunleavy". So no
+    party's hold on both branches is stated from such a governor either
+    (`trifectaWithheld`): the Trifectas view draws the state in the same grey,
+    its hover saying whether one party holds the governorship and the
+    legislature is not stated here, with `pastTermText`'s sentence; the state
+    page's paragraph and its glance box say it in words, and the glance box's
+    governor line carries `pastTermBrief`, never the roster's name alone as
+    who governs. A chamber's own lag is said first (rule 106), and the key's
+    one grey row names whichever roster may be behind, or both.
     Its re-read found more, each now refused or said, each with a check made
     by undoing it. In the record phase a candidate's open offices are said
     to have been open when the record was read (`openWhenRead`, rule 69),
@@ -4926,7 +4943,9 @@ Each of these was a shipped defect found by measurement. Do not undo them.
     person's word" only where a person read it, and says so: Jocelyn Benson (her card's own
     item and its article give the office the item labels "Michigan
     Department of State"), Christi Jacobsen (the state's candidate list
-    prints the site her FEC committee pays for), Marty Jackley and Mike
+    prints the site her FEC committee pays for; her record came to hold the
+    office, the records joined her themselves, and the entry went on
+    2026-12-08 when the build called it stale), Marty Jackley and Mike
     Simmons (the sites their committees filed, and the office's or the
     General Assembly's own page) are one person each; Shevrin Jones and
     Angie Nixon are, but Florida's Senate and House now seat Ashley Gantt

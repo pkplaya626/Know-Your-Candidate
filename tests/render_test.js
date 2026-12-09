@@ -25867,6 +25867,88 @@ async function testTermsBegun() {
       // One sentence, the share page's and the overlay's.
       check("the overlay's words are the card's", K.stategov.pastTermText("MI", "governor") ===
         (begunJan ? note.textContent : ""), K.stategov.pastTermText("MI", "governor"));
+      // The map's Governors and attorneys general views: an office whose new
+      // term has begun while the roster still names the holder who was not
+      // on the ballot is drawn as not stated, never in that holder's party
+      // (Alaska's governorship on 2026-12-07, drawn Republican under "Gov.
+      // Mike Dunleavy"), and the key says what the grey means.
+      for (const [key, begun, who] of [["governor", begunJan, "who governs"],
+                                       ["ag", begunDec, "the attorney general"]]) {
+        const look = K.stategov.look("MI", key);
+        const badge = K.stategov.badge("MI", key);
+        const keyRow = K.stategov.legend(key).some((r) => /new term has begun and the roster may be behind/.test(r[1]));
+        check(begun ? `the map's ${key} view draws it as not stated, in the card's words`
+          : `before its term begins, the map's ${key} view draws the holder in their party`,
+          begun ? look.fill === "var(--vacant-fill)" &&
+            look.text === "Michigan: " + who + " is not stated here. " + K.stategov.pastTermText("MI", key) &&
+            /Not stated: a new term has begun/.test(badge) && keyRow
+            : look.fill !== "var(--vacant-fill)" && !/not stated/i.test(look.text + badge) && !keyRow,
+          look.fill + " | " + look.text + " | " + badge);
+      }
+      // The Trifectas view, the state page's paragraph and its glance box:
+      // with the governors' roster behind the governor's new term, the
+      // governorship's party may be the outgoing governor's, so no party's
+      // hold on both branches is stated, and the glance box's governor line
+      // carries the card's finding; a chamber's own lag is said first (rule
+      // 106). Every chamber is made current, and every other state's
+      // governor too, for the key, since the day's data may lag on any
+      // clock (Alaska's roster on December 15).
+      const chambers = Object.values(W.kycStateGov.states).flatMap((st) => [st.upper, st.lower])
+        .filter(Boolean);
+      const behindBefore = chambers.map((c) => c.rosterBehind);
+      chambers.forEach((c) => { c.rosterBehind = false; });
+      const governors = Object.entries(W.kycStateGov.states).filter(([c]) => c !== "MI")
+        .map(([, st]) => ((st.ballot2026 || {}).offices || {}).governor).filter((g) => g && g.outgoing);
+      const outgoingBefore = governors.map((g) => g.outgoing);
+      governors.forEach((g) => { delete g.outgoing; });
+      const trifecta = () => {
+        const g = box(K.stategov.glance("MI"));
+        return { look: K.stategov.look("MI", "trifecta"), badge: K.stategov.badge("MI", "trifecta"),
+          key: K.stategov.legend("trifecta").filter((r) => /new term has begun/.test(r[1])).map((r) => r[1]),
+          line: (box(K.stategov.render("MI")).querySelector(".gov-trifecta") || {}).textContent || "",
+          control: (g.querySelector(".glance-control") || {}).textContent || "",
+          note: [...g.querySelectorAll(".glance-box .faint")].map((e) => e.textContent)
+            .find((t) => /roster/.test(t)) || "" };
+      };
+      const t = trifecta();
+      check(begunJan ? "the Trifectas view draws it as not stated, with the governor's card's sentence"
+        : "before the governor's term begins, the Trifectas view states the trifecta",
+        begunJan ? t.look.fill === "var(--vacant-fill)" &&
+          t.look.text === "Michigan: whether one party holds the governorship and the legislature is " +
+            "not stated here. " + K.stategov.pastTermText("MI", "governor") &&
+          t.badge === "Not stated: a new term has begun" && t.key.length === 1 &&
+          t.key[0] === "Not stated: the governor's new term has begun and the roster may be behind it"
+          : t.look.fill !== "var(--vacant-fill)" && !/not stated/i.test(t.look.text + t.badge) && !t.key.length,
+        t.look.text + " | " + t.badge + " | " + t.key.join(" / "));
+      check(begunJan ? "the state page's paragraph and the glance box state no trifecta, and the glance box gives the roster's word"
+        : "before it, the paragraph and the glance box state the trifecta, and nothing of a new term",
+        begunJan ? t.line === "Whether one party holds the governorship and the legislature is not stated " +
+            "here: the governor's new term has begun and the roster this site reads may still list the " +
+            "governor whose term ended." && t.control === "Not stated: a new term has begun" &&
+          t.note === "The National Governors Association’s roster, read Nov. 10, 2026, lists them, though " +
+            "the term the 2026 election chose began on Jan. 1, 2027."
+          : !!t.line && !/not stated/i.test(t.line + t.control) && !t.note,
+        t.line + " | " + t.control + " | " + t.note);
+      if (begunJan) {
+        // A chamber's own lag is said first, and the key's one grey row names
+        // both rosters.
+        const keepTerm = s.upper.termBegins;
+        s.upper.termBegins = { day: "2027-01-01", from: "2027-01-01", kind: "on", counted: false,
+          words: "noon on the first day of January", cite: "Made Const. art. IV, s.2",
+          source: "https://law.example.gov/legislature", read: "2026-11-11" };
+        s.upper.rosterBehind = true;
+        const both = trifecta();
+        check("a chamber's lag beside the governor's: the chamber's words, and one key row for both",
+          both.line === "Whether one party holds the governorship and the legislature is not stated here: " +
+            "the roster may still list members whose terms ended when a chamber's new term began." &&
+            both.look.fill === "var(--vacant-fill)" && /a chamber's new term began$/.test(both.look.text) &&
+            both.key.length === 1 && both.key[0] === "Not stated: a new term has begun and a roster may be behind it" &&
+            both.control === "Not stated: a new term has begun",
+          both.line + " | " + both.look.text + " | " + both.key.join(" / "));
+        s.upper.termBegins = keepTerm;
+      }
+      chambers.forEach((c, i) => { c.rosterBehind = behindBefore[i]; });
+      governors.forEach((g, i) => { g.outgoing = outgoingBefore[i]; });
       const words = K.governor.shareWords({ kind: "governor", code: "MI", person: s.governor });
       check("the share words carry it, and no \"In office since\" beside it",
         begunJan ? words.pastTerm === note.textContent && words.since === ""
@@ -25890,6 +25972,8 @@ async function testTermsBegun() {
       check("a holder on the ballot keeps \"In office since\" on every clock",
         /In office since January 1, 2019/.test(box(K.stategov.governorCard("MI")).textContent) &&
           !K.stategov.pastTermText("MI", "governor"), clock);
+      check("and the map draws them in their party", K.stategov.look("MI", "governor").fill !== "var(--vacant-fill)" &&
+        /^Michigan: Gov\. Pat Example/.test(K.stategov.look("MI", "governor").text), K.stategov.look("MI", "governor").text);
       // A gap (no day read) says nothing of a new term on any clock.
       offices.governor.outgoing = leaving("Pat Example", "term-limit");
       delete offices.governor.termBegins;

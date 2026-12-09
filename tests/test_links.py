@@ -148,8 +148,9 @@ class TestMemberProfile(unittest.TestCase):
         self.assertTrue(_build_member(other, 1)["seekingReelection2026"])
 
     # Members whose note says they are on the ballot, not leaving the seat:
-    # the special elections for the rest of Rubio's and Vance's terms.
-    ON_THE_BALLOT = {"M001244", "H001104"}
+    # the special election for the rest of Vance's term (Ashley Moody's, for
+    # the rest of Rubio's, went with her seat).
+    ON_THE_BALLOT = {"H001104"}
 
     def test_every_id_keyed_status_is_sourced_and_parses(self):
         for member_id, (status, source) in overrides.MEMBER_STATUS_BY_ID.items():
