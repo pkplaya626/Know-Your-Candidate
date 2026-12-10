@@ -7,20 +7,21 @@
    "party": "R",
    "partyKey": "R",
    "selection": "Appointed by the governor",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "unreadable": true
   },
   "AL": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Steve Marshall",
    "office": "https://www.alabamaag.gov/",
    "party": "R",
    "partyKey": "R",
-   "photo": "https://www.alabamaag.gov/wp-content/uploads/2023/04/Steve-Marshall-headshot-283x300.jpg",
+   "photo": "https://live-al-ago.pantheonsite.io/wp-content/uploads/2023/04/Steve-Marshall-headshot-283x300.jpg",
    "photoPage": "https://www.alabamaag.gov/",
    "photoWeight": {
-    "bytes": 8784,
+    "bytes": 10190,
     "height": 300,
     "width": 283
    },
@@ -28,7 +29,7 @@
   },
   "AR": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Tim Griffin",
    "office": "https://arkansasag.gov/",
@@ -38,7 +39,7 @@
   },
   "AZ": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Kris Mayes",
    "office": "https://www.azag.gov/",
@@ -62,7 +63,7 @@
   },
   "CA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Rob Bonta",
    "office": "https://www.oag.ca.gov/",
@@ -104,7 +105,7 @@
   },
   "CT": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "William Tong",
    "office": "https://portal.ct.gov/ag",
@@ -121,7 +122,7 @@
   },
   "DE": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Kathy Jennings",
    "office": "https://attorneygeneral.delaware.gov/",
@@ -156,7 +157,7 @@
   },
   "GA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Chris Carr",
    "office": "https://law.georgia.gov/",
@@ -172,33 +173,17 @@
    "title": "Attorney General"
   },
   "HI": {
-   "alsoListed": [],
-   "confirmedOn": "2026-12-07",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Anne Lopez",
    "office": "https://ag.hawaii.gov/",
    "party": "D",
    "partyKey": "D",
-   "photo": "https://i0.wp.com/ag.hawaii.gov/wp-content/uploads/2025/08/AG-Anne-Lopez-scaled.jpg?w=500&ssl=1",
-   "photoHeavy": [
-    {
-     "kept": false,
-     "url": "https://ag.hawaii.gov/wp-content/uploads/2025/08/AG-Anne-Lopez-scaled.jpg",
-     "why": "1922x2560px, over 1200px"
-    }
-   ],
-   "photoPage": "https://ag.hawaii.gov/contact-us/",
-   "photoWeight": {
-    "bytes": 19114,
-    "height": 665,
-    "width": 500
-   },
    "selection": "Appointed by the governor",
-   "title": "Attorney General"
+   "unconfirmed": true
   },
   "IA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Brenna Bird",
    "office": "https://www.iowaattorneygeneral.gov/",
@@ -208,7 +193,7 @@
   },
   "ID": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Raúl Labrador",
    "office": "https://www.ag.idaho.gov/",
@@ -218,7 +203,7 @@
   },
   "IL": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Kwame Raoul",
    "office": "https://www.illinoisattorneygeneral.gov/",
@@ -228,7 +213,7 @@
   },
   "IN": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Todd Rokita",
    "office": "https://www.in.gov/attorneygeneral/",
@@ -245,7 +230,7 @@
   },
   "KS": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Kris Kobach",
    "office": "https://www.ag.ks.gov/",
@@ -255,7 +240,7 @@
   },
   "KY": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Russell Coleman",
    "office": "https://www.ag.ky.gov/Pages/default.aspx",
@@ -272,7 +257,7 @@
   },
   "LA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Liz Murrill",
    "office": "https://www.ag.state.la.us/",
@@ -289,7 +274,7 @@
   },
   "MA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Andrea Campbell",
    "office": "https://www.mass.gov/orgs/office-of-the-attorney-general",
@@ -299,6 +284,7 @@
   },
   "MD": {
    "alsoListed": [],
+   "confirmationKept": true,
    "confirmedOn": "2026-12-07",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Anthony Brown",
@@ -346,7 +332,7 @@
   },
   "MN": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Keith Ellison",
    "office": "https://www.ag.state.mn.us/",
@@ -363,7 +349,7 @@
   },
   "MO": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Catherine Hanaway",
    "office": "https://ago.mo.gov/",
@@ -380,7 +366,7 @@
   },
   "MS": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Lynn Fitch",
    "office": "https://ago.ms.gov/",
@@ -390,7 +376,7 @@
   },
   "MT": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Austin Knudsen",
    "office": "https://dojmt.gov/attorney-generals-office/",
@@ -409,7 +395,7 @@
    "alsoListed": [
     "Dan Bishop (R)"
    ],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Jeff Jackson",
    "office": "https://ncdoj.gov/",
@@ -419,7 +405,7 @@
   },
   "ND": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Drew Wrigley",
    "office": "https://attorneygeneral.nd.gov/",
@@ -436,7 +422,7 @@
   },
   "NE": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Mike Hilgers",
    "office": "https://ago.nebraska.gov/",
@@ -446,7 +432,7 @@
   },
   "NH": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "John Formella",
    "office": "https://www.doj.nh.gov/",
@@ -464,7 +450,7 @@
   },
   "NJ": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Jennifer Davenport",
    "office": "https://www.njoag.gov/",
@@ -489,7 +475,7 @@
   },
   "NM": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Raúl Torrez",
    "office": "https://nmdoj.gov/",
@@ -506,7 +492,7 @@
   },
   "NV": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Aaron Ford",
    "office": "https://ag.nv.gov/",
@@ -523,7 +509,7 @@
   },
   "NY": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Letitia James",
    "office": "https://ag.ny.gov/",
@@ -533,7 +519,7 @@
   },
   "OH": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Andy Wilson",
    "office": "https://www.ohioattorneygeneral.gov/",
@@ -550,7 +536,7 @@
   },
   "OK": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Gentner Drummond",
    "office": "https://oklahoma.gov/oag.html",
@@ -560,7 +546,7 @@
   },
   "OR": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Dan Rayfield",
    "office": "https://www.doj.state.or.us/",
@@ -577,7 +563,7 @@
   },
   "PA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Dave Sunday",
    "office": "https://www.attorneygeneral.gov/",
@@ -601,7 +587,7 @@
   },
   "RI": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Peter Neronha",
    "office": "https://riag.ri.gov/",
@@ -618,7 +604,7 @@
   },
   "SC": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Alan Wilson",
    "office": "https://www.scag.gov/",
@@ -628,6 +614,7 @@
   },
   "SD": {
    "alsoListed": [],
+   "confirmationKept": true,
    "confirmedOn": "2026-12-07",
    "listedBy": "Republican Attorneys General Association",
    "name": "Marty Jackley",
@@ -652,8 +639,7 @@
   },
   "TN": {
    "alsoListed": [],
-   "confirmationKept": true,
-   "confirmedOn": "2026-11-26",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Jonathan Skrmetti",
    "office": "https://www.tn.gov/attorneygeneral.html",
@@ -671,7 +657,7 @@
   },
   "TX": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Ken Paxton",
    "office": "https://www.texasattorneygeneral.gov/",
@@ -688,7 +674,7 @@
   },
   "UT": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Derek Brown",
    "office": "https://attorneygeneral.utah.gov/",
@@ -698,7 +684,7 @@
   },
   "VA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Jay Jones",
    "office": "https://www.oag.state.va.us/",
@@ -708,7 +694,7 @@
   },
   "VT": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Charity Clark",
    "office": "https://ago.vermont.gov/",
@@ -725,7 +711,7 @@
   },
   "WA": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Nick Brown",
    "office": "https://www.atg.wa.gov/",
@@ -749,7 +735,7 @@
   },
   "WI": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Democratic Attorneys General Association",
    "name": "Josh Kaul",
    "office": "https://www.doj.state.wi.us/",
@@ -759,7 +745,7 @@
   },
   "WV": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "J.B. McCuskey",
    "office": "https://ago.wv.gov/",
@@ -783,7 +769,7 @@
   },
   "WY": {
    "alsoListed": [],
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "listedBy": "Republican Attorneys General Association",
    "name": "Keith Kautz",
    "office": "https://ag.wyo.gov/",
@@ -793,13 +779,13 @@
    "title": "Attorney General"
   }
  },
- "fetched": "2026-12-07T21:29:15+00:00",
+ "fetched": "2026-12-09T23:16:03+00:00",
  "lt": {
   "AK": {
-   "name": "Nancy Dahlstrom",
-   "party": "R",
-   "partyKey": "R",
-   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2025/04/nancy-dahlstrom-e1682539253223.png?resize=150%2C150&ssl=1",
+   "name": "Zac Johnson",
+   "party": "I",
+   "partyKey": "I",
+   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2026/12/zac-johnson-e1796748620987.jpg?resize=150%2C150&ssl=1",
    "title": "Lieutenant Governor",
    "website": "https://ltgov.alaska.gov/"
   },
@@ -892,11 +878,12 @@
    "website": "https://governor.guam.gov/about-the-lieutenant-governor/"
   },
   "HI": {
-   "name": "Keith Regan",
+   "name": "Derek Kawakami",
    "party": "D",
    "partyKey": "D",
-   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2026/04/keith-regan-e1777477648669.jpg?resize=150%2C150&ssl=1",
-   "title": "Acting Lieutenant Governor"
+   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2026/12/derek-kawakami-e1796748705895.jpg?resize=150%2C150&ssl=1",
+   "title": "Lieutenant Governor",
+   "website": "https://ltgov.hawaii.gov/"
   },
   "IA": {
    "name": "Chris Cournoyer",
@@ -1051,12 +1038,12 @@
    "website": "https://ltgov.nebraska.gov/about-lt-governor-joe-kelly"
   },
   "NH": {
-   "name": "Sharon Carson",
-   "party": "R",
-   "partyKey": "R",
-   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2025/04/sharon-carson-e1745695190535.jpg?resize=150%2C150&ssl=1",
+   "name": "Rebecca Perkins Kwoka",
+   "party": "D",
+   "partyKey": "D",
+   "photo": "https://i0.wp.com/nlga.us/wp-content/uploads/2026/12/Rebecca-Perkins-Kwoka-e1796749796683.jpg?resize=150%2C150&ssl=1",
    "title": "Senate President",
-   "website": "https://gc.nh.gov/senate/members/webpages/district14.aspx"
+   "website": "https://gc.nh.gov/senate/members/webpages/district21.aspx"
   },
   "NJ": {
    "name": "Shirley Emehelu",
@@ -1238,14 +1225,14 @@
  "sos": {
   "AK": {
    "address": "550 W. 7th, Ste. 1700 Anchorage, AK 99501",
-   "bio": "https://ltgov.alaska.gov/meet-lt-governor-nancy-dahlstrom/",
+   "bio": "https://ltgov.alaska.gov/meet-lt-governor-zac-johnson/",
    "electionChief": true,
    "email": "lt.governor@alaska.gov",
-   "name": "Nancy Dahlstrom",
-   "party": "R",
-   "partyKey": "R",
+   "name": "Zac Johnson",
+   "party": "I",
+   "partyKey": "I",
    "phone": "(907) 269-7460",
-   "photo": "https://www.nass.org/sites/default/files/styles/secretary/public/2022-12/AK-Nancy-Dahlstrom.png?itok=iTmaALGH",
+   "photo": "https://www.nass.org/sites/default/files/styles/secretary/public/2026-12/AK-ZJohnson.jpg?itok=ih6OaF4p",
    "selection": "Elected",
    "title": "Lieutenant Governor",
    "website": "https://ltgov.alaska.gov/"
@@ -1380,7 +1367,7 @@
   "FL": {
    "address": "R.A. Gray Bldg. 500 S. Bronough, Ste. 100 Tallahassee, FL 32399",
    "bio": "https://dos.fl.gov/about-the-department/about-the-secretary/",
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "electionChief": true,
    "email": "SecretaryofState@dos.fl.gov",
    "member": false,
@@ -1425,15 +1412,15 @@
   },
   "HI": {
    "address": "Exec. Chambers, State Capitol Honolulu, HI 96813",
-   "bio": "https://ltgov.hawaii.gov/lg-luke/",
+   "bio": "https://ltgov.hawaii.gov/lg-kawakami/",
    "electionChief": false,
    "email": "ltgov@hawaii.gov",
    "member": false,
-   "name": "Sylvia Luke",
+   "name": "Derek Kawakami",
    "party": "D",
    "partyKey": "D",
    "phone": "(808) 586-0255",
-   "photo": "https://www.nass.org/sites/default/files/styles/secretary/public/2023-09/HI-Sylvia-Luke.jpg?itok=qQ6MxFok",
+   "photo": "https://www.nass.org/sites/default/files/styles/secretary/public/2026-12/HI-DKawakami.jpg?itok=jkztI3QZ",
    "selection": "Elected",
    "title": "Lieutenant Governor",
    "website": "https://ltgov.hawaii.gov/"
@@ -1919,7 +1906,7 @@
   "VA": {
    "address": "PO Box 1475 Richmond, VA 23218",
    "bio": "https://www.commonwealth.virginia.gov/about-us/",
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "electionChief": false,
    "email": "soc@governor.virginia.gov",
    "member": false,
@@ -1978,7 +1965,7 @@
   "WI": {
    "address": "PO Box 7848 Madison, WI 53707-7848",
    "bio": "https://sos.wi.gov",
-   "confirmedOn": "2026-12-07",
+   "confirmedOn": "2026-12-09",
    "electionChief": false,
    "email": "statesec@wisconsin.gov",
    "member": false,

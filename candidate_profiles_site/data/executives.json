@@ -1,33 +1,36 @@
 {
- "fetched": "2026-12-07T21:25:20+00:00",
+ "fetched": "2026-12-09T23:09:04+00:00",
  "governors": {
   "AK": {
    "address": "Office of the Governor, P.O. Box 110001, Juneau, AK 99811-0001",
-   "born": "May 5, 1961",
-   "headshot": "https://www.nga.org/wp-content/uploads/2019/09/Gov_Dunleavy_Sep2023_square-scaled.jpg",
-   "headshotBytes": 530764,
-   "headshotSmall": "https://i0.wp.com/www.nga.org/wp-content/uploads/2019/09/Gov_Dunleavy_Sep2023_square-scaled.jpg?w=500&ssl=1",
+   "born": "February 7, 1989",
+   "headshot": "https://www.nga.org/wp-content/uploads/2026/12/Jonathan-Kreiss-Tomkins-in-Sitka2.jpg",
+   "headshotBytes": 546983,
+   "headshotSmall": "https://i0.wp.com/www.nga.org/wp-content/uploads/2026/12/Jonathan-Kreiss-Tomkins-in-Sitka2.jpg?w=500&ssl=1",
    "headshotSmallWeight": {
-    "bytes": 27882,
-    "height": 500,
+    "bytes": 54194,
+    "height": 404,
     "width": 500
    },
    "headshotWeight": {
-    "bytes": 530764,
-    "height": 2560,
-    "width": 2560
+    "bytes": 546983,
+    "height": 1213,
+    "width": 1500
    },
-   "name": "Mike Dunleavy",
-   "party": "Republican",
-   "partyKey": "R",
+   "name": "Jonathan Kreiss-Tomkins",
+   "party": "Democratic",
+   "partyKey": "D",
    "phone": "907-465-3500",
    "profile": "https://www.nga.org/governors/alaska/",
    "state": "AK",
    "terms": [
-    "December 3, 2018 - December 5, 2022",
-    "December 5, 2022 - Current"
+    "December 7, 2026 - Current"
    ],
-   "website": "https://gov.alaska.gov/"
+   "website": "https://gov.alaska.gov/",
+   "wikidata": "Q6273609",
+   "wikidataStarts": [
+    "2026-12-07"
+   ]
   },
   "AL": {
    "address": "600 Dexter Avenue, Montgomery, AL 36130",
@@ -356,7 +359,8 @@
    "profile": "https://www.nga.org/governors/hawaii/",
    "state": "HI",
    "terms": [
-    "December 5, 2022 - Current"
+    "December 5, 2022 - December 7, 2026",
+    "December 7, 2026 - Current"
    ],
    "website": "https://governor.hawaii.gov/",
    "wikidata": "Q16224583",
