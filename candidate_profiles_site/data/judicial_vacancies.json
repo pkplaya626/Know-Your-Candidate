@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-09",
  "current": [
   {
    "code": "01 - MA",
@@ -290,7 +290,7 @@
  "emergenciesUnmatched": [
   "10 - CO: Domenico,Daniel D. (3000-01-01)"
  ],
- "fetched": "2026-12-07T23:03:18+00:00",
+ "fetched": "2026-12-09T23:41:58+00:00",
  "future": [
   {
    "announced": "2026-07-15",
@@ -473,7 +473,7 @@
    }
   }
  ],
- "read": "2026-12-07",
+ "read": "2026-12-09",
  "sources": {
   "current": "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
   "emergencies": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",

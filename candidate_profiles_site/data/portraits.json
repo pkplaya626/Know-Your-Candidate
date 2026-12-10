@@ -7295,7 +7295,7 @@
   "name": "Adrian Boafo",
   "original": "https://mgaleg.maryland.gov/2026RS/images/boafo01.jpg",
   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/0/09/Adrian_Boafo_Feb2023.jpg"
   ],
@@ -7465,6 +7465,11 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/AlexBoresAssemblyHeadshot.jpg/960px-AlexBoresAssemblyHeadshot.jpg",
   "via": "wikipedia",
   "width": 1080
+ },
+ "person:alex pereszlenyi|NV|H": {
+  "name": "Alex Pereszlenyi",
+  "url": null,
+  "via": "unresolved"
  },
  "person:alex vindman|FL|S": {
   "credit": {
@@ -9096,6 +9101,11 @@
   "via": "wikipedia",
   "width": 185
  },
+ "person:carleigh beriont|NH|H": {
+  "name": "Carleigh Beriont",
+  "url": null,
+  "via": "unresolved"
+ },
  "person:carlos de la cruz jr.|TX|H": {
   "bytes": 25107,
   "credit": {
@@ -9205,7 +9215,7 @@
    "width": 2964
   },
   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/5",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "state": "NV",
   "url": "https://i0.wp.com/leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Buck.Carrie.387.jpg?w=500&ssl=1",
   "via": "state-legislature",
@@ -11330,9 +11340,51 @@
   "width": 700
  },
  "person:eric jones|CA|H": {
+  "bytes": 21310,
+  "credit": {
+   "attribution": false,
+   "by": "House Creative Services",
+   "file": "https://commons.wikimedia.org/wiki/File:Rep-elect_Eric_Jones,_New_Member_Orientation_(2026).jpg",
+   "form": 4,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "nonFree": false,
+   "year": 2026
+  },
+  "evidence": "Wikidata Q142154239 (\"Eric Jones\") carries FEC candidate id H6CA04222 (P1839) and the image File:Rep-elect Eric Jones, New Member Orientation (2026).jpg (P18); its English article is the one their ballot page links, \"Eric Jones (American politician)\"",
+  "fec": "H6CA04222",
+  "file": "File:Rep-elect Eric Jones, New Member Orientation (2026).jpg",
+  "height": 822,
+  "item": "Q142154239",
+  "label": "Eric Jones",
   "name": "Eric Jones",
-  "url": null,
-  "via": "unresolved"
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg",
+  "page": "https://www.wikidata.org/wiki/Q142154239",
+  "read": "2026-12-09",
+  "set": [
+   [
+    120,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/120px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg"
+   ],
+   [
+    250,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/250px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg"
+   ],
+   [
+    330,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/330px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg"
+   ],
+   [
+    500,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/500px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg"
+   ]
+  ],
+  "shownHeight": 437,
+  "shownWidth": 330,
+  "tie": "its English article is the one their ballot page links, \"Eric Jones (American politician)\"",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/330px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg",
+  "via": "wikidata-fec",
+  "width": 621
  },
  "person:eric pratt|MN|H": {
   "credit": {
@@ -11558,7 +11610,7 @@
   "name": "Fred Wellman",
   "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Fred_Wellman%2C_August_2025.png",
   "page": "https://www.wikidata.org/wiki/Q131344046",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "set": [
    [
     120,
@@ -12249,28 +12301,12 @@
   "width": 2133
  },
  "person:jacqui v irwin|CA|H": {
-  "bytes": 285049,
-  "chamber": "lower",
-  "credit": {
-   "by": "California Legislature",
-   "page": "https://www.assembly.ca.gov/assemblymembers/42"
-  },
-  "district": "42",
-  "evidence": "the file Open States lists for Jacqui Irwin (ocd-person/e7ad99fd-fda5-4114-af3e-320f5be9be3c), served by the California Legislature",
-  "height": 500,
-  "legislator": "ocd-person/e7ad99fd-fda5-4114-af3e-320f5be9be3c",
-  "legislatorName": "Jacqui Irwin",
   "name": "Jacqui V Irwin",
-  "original": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_42.jpg",
-  "page": "https://www.assembly.ca.gov/assemblymembers/42",
-  "read": "2026-12-07",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/6/62/Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
   ],
-  "state": "CA",
-  "url": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_42.jpg",
-  "via": "state-legislature",
-  "width": 500
+  "url": null,
+  "via": "unresolved"
  },
  "person:jake johnson|MN|H": {
   "credit": {
@@ -12430,7 +12466,7 @@
   "name": "James Talarico",
   "original": "https://house.texas.gov/images/members/3685.jpg?v=1",
   "page": "https://house.texas.gov/members/3685",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/7/70/James_Talarico_Press_Conference_(cropped).jpg",
    "https://upload.wikimedia.org/wikipedia/commons/8/8b/James_Talarico_Press_Conference.jpg"
@@ -13064,7 +13100,7 @@
    "width": 1500
   },
   "page": "https://senatedems.com/moss",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "replaces": [
    "https://upload.wikimedia.org/wikipedia/commons/2/22/Michigan_Senator_Jeremy_Moss_2019.jpg"
   ],
@@ -13532,7 +13568,7 @@
   "name": "John Andrew Williams",
   "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/John_Drew_Williams_Headshot.jpg",
   "page": "https://www.wikidata.org/wiki/Q136086044",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "set": [
    [
     120,
@@ -15859,7 +15895,7 @@
   "name": "Martin R Zamora",
   "original": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
   "page": "https://www.nmlegis.gov/Members/Legislator?SponCode=HZAMO",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "state": "NM",
   "url": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
   "via": "state-legislature",
@@ -18089,7 +18125,7 @@
   "name": "Rebecca Bennett",
   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Rebecca_Bennett_and_Andy_Kim_Nov_2026_%28cropped1%29.jpeg",
   "page": "https://www.wikidata.org/wiki/Q141373045",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "set": [
    [
     120,
@@ -18331,7 +18367,7 @@
   "name": "Rick Brattin",
   "original": "https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Brattin31.jpg",
   "page": "https://www.senate.mo.gov/Senators/Member?id=5",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "state": "MO",
   "url": "https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Brattin31.jpg",
   "via": "state-legislature",
@@ -19297,7 +19333,7 @@
   "name": "Sean McCann",
   "original": "https://senatedems.com/mccann/wp-content/uploads/sites/20/2022/12/MDS_McCann_DSC5430.jpg",
   "page": "https://senatedems.com/mccann",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "state": "MI",
   "url": "https://senatedems.com/mccann/wp-content/uploads/sites/20/2022/12/MDS_McCann_DSC5430.jpg",
   "via": "state-legislature",
@@ -20460,7 +20496,7 @@
   "name": "Victoria Broderick",
   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Victoria_Broderick_%283x4%29.jpg",
   "page": "https://www.wikidata.org/wiki/Q141992951",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "set": [
    [
     120,
@@ -20769,7 +20805,7 @@
   "name": "Yolanda Rena Prince",
   "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Yolanda_Prince.jpg",
   "page": "https://www.wikidata.org/wiki/Q139698851",
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "set": [
    [
     120,

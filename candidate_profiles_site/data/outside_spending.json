@@ -531,6 +531,12 @@
    "oppose": [],
    "support": [
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
+    },
+    {
      "committee": "BUILDING TOGETHER",
      "committeeId": "C00955138",
      "count": 1,
@@ -1788,6 +1794,12 @@
      "total": 73091.0
     },
     {
+     "committee": "CHARTER SCHOOLS ACTION PAC",
+     "committeeId": "C00576215",
+     "count": 5,
+     "total": 49200.12
+    },
+    {
      "committee": "SPECIAL OPERATIONS FOR AMERICA",
      "committeeId": "C00523241",
      "count": 4,
@@ -2636,6 +2648,12 @@
      "total": 154.03
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 100.5
+    },
+    {
      "committee": "TOGETHER WE ELECT PAC",
      "committeeId": "C00812479",
      "count": 1,
@@ -2656,6 +2674,12 @@
      "committeeId": "C00011114",
      "count": 2,
      "total": 604500.0
+    },
+    {
+     "committee": "ELECT DEMOCRATIC WOMEN",
+     "committeeId": "C00685297",
+     "count": 2,
+     "total": 248488.05
     },
     {
      "committee": "NRDC ACTION VOTES",
@@ -2788,6 +2812,12 @@
      "committeeId": "C00848440",
      "count": 2,
      "total": 83860.34
+    },
+    {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
     }
    ]
   },
@@ -4626,6 +4656,12 @@
      "committeeId": "C00882381",
      "count": 19,
      "total": 498.56
+    },
+    {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
     },
     {
      "committee": "RED WINE AND BLUE",
@@ -7485,6 +7521,12 @@
      "total": 228.91
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
+    },
+    {
      "committee": "API PA VOTES",
      "committeeId": "C00761064",
      "count": 1,
@@ -7954,6 +7996,12 @@
      "committeeId": "C00626036",
      "count": 2,
      "total": 29.51
+    },
+    {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 16.75
     },
     {
      "committee": "TOGETHER WE ELECT PAC",
@@ -11064,6 +11112,12 @@
      "total": 512585.0
     },
     {
+     "committee": "ELECT DEMOCRATIC WOMEN",
+     "committeeId": "C00685297",
+     "count": 2,
+     "total": 349300.0
+    },
+    {
      "committee": "CONSERVATIVE SOLUTIONS FOR AMERICA",
      "committeeId": "C00950717",
      "count": 11,
@@ -13112,6 +13166,12 @@
   "H6MD05339": {
    "oppose": [],
    "support": [
+    {
+     "committee": "PEOPLE'S ACTION POWER",
+     "committeeId": "C00738237",
+     "count": 4,
+     "total": 2490.0
+    },
     {
      "committee": "UNITY & JUSTICE FUND",
      "committeeId": "C00881011",
@@ -17912,6 +17972,12 @@
      "total": 187.51
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
+    },
+    {
      "committee": "BUILDING TOGETHER",
      "committeeId": "C00955138",
      "count": 1,
@@ -18144,6 +18210,12 @@
      "committeeId": "C00802389",
      "count": 10,
      "total": 232.03
+    },
+    {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
     },
     {
      "committee": "BUILDING TOGETHER",
@@ -20325,6 +20397,12 @@
    "oppose": [],
    "support": [
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
+    },
+    {
      "committee": "SIERRA CLUB INDEPENDENT ACTION",
      "committeeId": "C00483693",
      "count": 1,
@@ -20463,6 +20541,12 @@
      "total": 180.11
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 167.5
+    },
+    {
      "committee": "MOMSRISING PAC",
      "committeeId": "C00878025",
      "count": 3,
@@ -20506,8 +20590,8 @@
     {
      "committee": "RURAL AMERICA RISING",
      "committeeId": "C00893529",
-     "count": 2,
-     "total": 2400.0
+     "count": 3,
+     "total": 4809.0
     }
    ]
   },
@@ -25035,6 +25119,12 @@
      "total": 334.81
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 134.0
+    },
+    {
      "committee": "MOMSRISING PAC",
      "committeeId": "C00878025",
      "count": 5,
@@ -27800,6 +27890,12 @@
      "total": 125.0
     },
     {
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "committeeId": "C00003590",
+     "count": 1,
+     "total": 67.0
+    },
+    {
      "committee": "SIERRA CLUB INDEPENDENT ACTION",
      "committeeId": "C00483693",
      "count": 1,
@@ -28783,6 +28879,12 @@
      "total": 15988.27
     },
     {
+     "committee": "ASIANS FOR PROGRESS",
+     "committeeId": "C00958280",
+     "count": 9,
+     "total": 15676.25
+    },
+    {
      "committee": "WINSENATE",
      "committeeId": "C00865444",
      "count": 1,
@@ -29372,5 +29474,5 @@
   }
  },
  "cycle": 2026,
- "read": "2026-12-07"
+ "read": "2026-12-09"
 }

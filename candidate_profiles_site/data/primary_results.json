@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-09",
  "calendarNotes": [
   {
    "kind": "open-primary",
@@ -10,7 +10,7 @@
  "certified": {
   "AK": {
    "complete": true,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-09",
    "races": {
     "H-AK-00-2026": [
      {
@@ -77,7 +77,7 @@
   },
   "AS": {
    "complete": true,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-09",
    "races": {
     "H-AS-00-2026": [
      {
@@ -112,7 +112,7 @@
   },
   "CO": {
    "complete": true,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-09",
    "races": {
     "H-CO-01-2026": [
      {
@@ -373,7 +373,7 @@
   },
   "FL": {
    "complete": true,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-09",
    "races": {
     "H-FL-01-2026": [
      {
@@ -1689,7 +1689,7 @@
   },
   "TX": {
    "complete": true,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-09",
    "races": {
     "H-TX-01-2026": [
      {
@@ -2609,9 +2609,9 @@
  "fetchFailed": [],
  "missingPages": [],
  "national": {
-  "revid": 1390149450,
+  "revid": 1390534344,
   "title": "2026 United States House of Representatives elections",
-  "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1390149450"
+  "url": "https://en.wikipedia.org/w/index.php?title=2026_United_States_House_of_Representatives_elections&oldid=1390534344"
  },
  "nationalDropped": {},
  "nationalRefused": {},
@@ -3008,13 +3008,13 @@
     }
    }
   },
-  "read": "2026-12-07",
+  "read": "2026-12-09",
   "source": "the Louisiana Secretary of State's election results"
  },
  "pending": [],
  "qualified": {
   "election": "11/03/2026",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "races": [
    "H-LA-01-2026",
    "H-LA-02-2026",
@@ -3627,7 +3627,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "American Samoa Election Office, Candidates for the 2026 Midterm Election",
     "url": "https://www.aselectionoffice.gov/candidates-information/candidates-for-the-2026-midterm-election"
    },
@@ -6530,7 +6530,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6617,7 +6617,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6679,7 +6679,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6750,7 +6750,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6819,7 +6819,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6895,7 +6895,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -6966,7 +6966,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -7037,7 +7037,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -7478,7 +7478,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7545,7 +7545,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7640,7 +7640,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7713,7 +7713,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7786,7 +7786,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7857,7 +7857,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -7949,7 +7949,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8028,7 +8028,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8081,7 +8081,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8157,7 +8157,7 @@
    "calledBy": "infobox",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8211,7 +8211,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8298,7 +8298,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8362,7 +8362,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8440,7 +8440,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8533,7 +8533,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8594,7 +8594,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8679,7 +8679,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8740,7 +8740,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8797,7 +8797,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -8909,7 +8909,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9006,7 +9006,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9070,7 +9070,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9158,7 +9158,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9234,7 +9234,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9319,7 +9319,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9401,7 +9401,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9458,7 +9458,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -9525,7 +9525,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -12703,7 +12703,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -12743,7 +12743,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -12784,7 +12784,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -12827,7 +12827,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -12868,7 +12868,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -12919,7 +12919,7 @@
    "label": {},
    "office": {
     "official": true,
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "rounds": [
      "2026-11-03"
     ],
@@ -22290,7 +22290,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22354,7 +22354,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22419,7 +22419,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22476,7 +22476,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22534,7 +22534,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22594,7 +22594,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22653,7 +22653,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22719,7 +22719,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22792,7 +22792,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22887,7 +22887,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -22983,7 +22983,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23038,7 +23038,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23093,7 +23093,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23148,7 +23148,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23213,7 +23213,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23268,7 +23268,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23338,7 +23338,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23400,7 +23400,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23466,7 +23466,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23540,7 +23540,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23598,7 +23598,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23690,7 +23690,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23761,7 +23761,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23840,7 +23840,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23899,7 +23899,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -23955,7 +23955,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24019,7 +24019,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24085,7 +24085,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24157,7 +24157,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24217,7 +24217,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24291,7 +24291,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24380,7 +24380,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24466,7 +24466,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24541,7 +24541,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24628,7 +24628,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24719,7 +24719,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24778,7 +24778,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -24844,7 +24844,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },
@@ -26958,7 +26958,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Alaska Division of Elections, 2026 General Election candidate list",
     "url": "https://www.elections.alaska.gov/candidates/?election=26genr"
    },
@@ -27200,7 +27200,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Colorado Secretary of State, 2026 General Election Official Candidate List",
     "url": "https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html"
    },
@@ -27368,7 +27368,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Florida Division of Elections, candidate listing for the 2026 General Election",
     "url": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN&OfficeGroup=FED"
    },
@@ -29394,7 +29394,7 @@
    "calledBy": "table",
    "certified": {
     "complete": true,
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-09",
     "source": "Texas Secretary of State, qualified candidates for the 2026 November General Election (federal offices)",
     "url": "https://goelect.txelections.civixapps.com/ivis-cbp-ui/candidate-information"
    },

@@ -1,6 +1,6 @@
 {
  "congress": 119,
- "fetched": "2026-12-07T20:50:23+00:00",
+ "fetched": "2026-12-09T22:31:48+00:00",
  "members": [
   {
    "aliases": [
@@ -208,6 +208,6 @@
    "wikidata": "Q138781196"
   }
  ],
- "membershipRead": "2026-12-07",
+ "membershipRead": "2026-12-09",
  "source": "https://unitedstates.github.io/congress-legislators/legislators-historical.json"
 }

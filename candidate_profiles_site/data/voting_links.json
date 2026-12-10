@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T23:10:52+00:00",
+ "fetched": "2026-12-09T23:49:29+00:00",
  "links": {
   "http://pollfinder.sos.state.mn.us/": "live",
   "http://registration.elections.myflorida.com/": "live",
@@ -40,9 +40,9 @@
   "https://elections.delaware.gov/voter/votereg.shtml#how": "live",
   "https://elections.hawaii.gov/election-results/": "live",
   "https://elections.hawaii.gov/voting/voting-in-hawaii/": "live",
-  "https://elections.maryland.gov/elections/2026/index.html": "live",
-  "https://elections.maryland.gov/elections/2026/index.html#ballot_cert": "live",
-  "https://elections.maryland.gov/voting/absentee.html": "live",
+  "https://elections.maryland.gov/elections/2026/index.html": "unknown",
+  "https://elections.maryland.gov/elections/2026/index.html#ballot_cert": "unknown",
+  "https://elections.maryland.gov/voting/absentee.html": "unknown",
   "https://elections.sos.idaho.gov/ElectionLink/ElectionLink/ApplicationInstructions.aspx": "live",
   "https://elections.sos.idaho.gov/ElectionLink/ElectionLink/ViewPollingLocation.aspx": "live",
   "https://elections.sos.idaho.gov/ElectionLink/ElectionLink/VoterSearch.aspx": "live",
@@ -50,6 +50,7 @@
   "https://elections.wi.gov/node/1103": "unknown",
   "https://electionstats.state.ma.us/": "live",
   "https://enr.indianavoters.in.gov/site/index.html": "live",
+  "https://floridaelectionwatch.gov/": "live",
   "https://gec.guam.gov/2026-general-election-info/": "unknown",
   "https://gis.elections.delaware.gov/apps/c10cf595f3614d9886927b7d396b2c87/explore": "unknown",
   "https://goelect.txelections.civixapps.com/ivis-enr-ui/races": "live",
@@ -99,7 +100,6 @@
   "https://registertovoteflorida.gov/home": "live",
   "https://registration.elections.myflorida.com/CheckVoterStatus": "live",
   "https://results.arizona.vote/": "unknown",
-  "https://results.elections.myflorida.com/": "live",
   "https://results.sos.ga.gov/results/public/Georgia": "live",
   "https://s1.sos.mo.gov/elections/voterlookup/": "live",
   "https://scvotes.gov/elections-statistics/election-results/": "live",
@@ -251,7 +251,7 @@
   "https://www.elections.alaska.gov/voter-information/#Reg": "live",
   "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx": "live",
   "https://www.elections.il.gov/electionoperations/votingbymail.aspx": "live",
-  "https://www.elections.maryland.gov/voter_registration/index.html": "live",
+  "https://www.elections.maryland.gov/voter_registration/index.html": "unknown",
   "https://www.elections.virginia.gov/casting-a-ballot/polling-place-lookup/": "live",
   "https://www.elections.virginia.gov/registration/how-to-register/": "live",
   "https://www.elections.virginia.gov/resultsreports/election-results/": "live",
@@ -334,7 +334,7 @@
   "https://www1.maine.gov/portal/government/edemocracy/voter_lookup.php": "live",
   "https://www2.alabamavotes.gov/electionnight/statewideresultsbycontest.aspx": "live"
  },
- "linksChecked": "2026-12-07",
+ "linksChecked": "2026-12-09",
  "pages": {
   "absentee": "https://www.nass.org/can-i-vote/absentee-early-voting",
   "polling": "https://www.nass.org/can-i-vote/find-your-polling-place",

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-09",
  "races": {
   "G-AK-2026": {
    "call": {
@@ -43,7 +43,7 @@
      "share": 0.510858,
      "votes": 145546
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-AK-2026:2"
@@ -65,7 +65,7 @@
      "share": 0.510858,
      "votes": 145546
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-AK-2026:2"
@@ -88,7 +88,7 @@
     "title": "2026 Alaska gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389814171"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -148,7 +148,7 @@
      "share": 0.517832,
      "votes": 872910
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-AL-2026:2"
@@ -156,7 +156,7 @@
     "names": [
      "Tommy Tuberville"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -167,7 +167,7 @@
     "title": "2026 Alabama gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389986293"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -192,6 +192,52 @@
    ]
   },
   "G-AR-2026": {
+   "call": {
+    "id": "G-AR-2026:1",
+    "name": "Sarah Huckabee Sanders",
+    "party": "Republican",
+    "round": "general",
+    "route": "table"
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Arkansas | Sarah Huckabee Sanders | R | Republican hold"
+     },
+     {
+      "kind": "office",
+      "source": "Arkansas Secretary of State, its election night reporting's governor contest (2026 General Election & Judicial Runoff), served from its results vendor's host as its app's configuration names it, linked from https://www.sos.arkansas.gov/elections/research/election-results, opened 2026-12-07 as this project",
+      "url": "https://enr-results-api.totalresults.com/Contest/GetSingleContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide&contestID=91ed4546-acf4-4ac7-9f2c-300dcb7f2a5a",
+      "words": "Election '2026 General Election & Judical Runoff' [sic], contest 'Governor' (names from Contest/GetContestSearchList, joined by choice id): 'DEM Fred Love' totalVotes 343057, votePercent 38.63; 'LIB Colt Shelby' 67025, 7.55; 'REP Sarah Huckabee Sanders' 477996, 53.82; contest totalVotes 888078; precinctsReporting 2768, totalPrecincts 2768, precinctsPartiallyReporting 0; writeinChoices [] . Status: \"isOfficial\":true, \"lastUpdated\":\"2026-11-24T13:17:12.6324247Z\" (the app shows its configured \"officialResults\":\"Official Results\" label when isOfficial is true: https://enr-results-api.totalresults.com/Client/GetLanguageConfig?cId=arkansas)"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Sarah Huckabee Sanders",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-AR-2026:1",
+     "name": "Sarah Huckabee Sanders",
+     "party": "Republican",
+     "round": "general",
+     "route": "table"
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-AR-2026:1"
+    ],
+    "names": [
+     "Sarah Huckabee Sanders"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-AR-2026:1",
@@ -200,7 +246,7 @@
      "round": "general",
      "route": "table"
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-AR-2026:1"
@@ -208,20 +254,23 @@
     "names": [
      "Sarah Huckabee Sanders"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Sarah Huckabee Sanders (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
+   "listNames": {
+    "G-AR-2026:1": "Sarah Huckabee Sanders",
+    "G-AR-2026:2": "Fred Love",
+    "G-AR-2026:3": "Colt Shelby"
+   },
    "page": {
     "revid": 1389413735,
     "timestamp": "2026-12-03T15:22:45Z",
     "title": "2026 Arkansas gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389413735"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-AR-2026:1",
@@ -250,7 +299,12 @@
      "share": 7.55,
      "votes": 67025
     }
-   ]
+   ],
+   "status": {
+    "G-AR-2026:1": "elected",
+    "G-AR-2026:2": "defeated",
+    "G-AR-2026:3": "defeated"
+   }
   },
   "G-AZ-2026": {
    "decided": {
@@ -264,7 +318,7 @@
      "share": 0.556692,
      "votes": 1434824
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-AZ-2026:2"
@@ -272,18 +326,18 @@
     "names": [
      "Katie Hobbs"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Katie Hobbs (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1389988180,
-    "timestamp": "2026-12-06T22:06:32Z",
+    "revid": 1390462545,
+    "timestamp": "2026-12-09T13:34:34Z",
     "title": "2026 Arizona gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389988180"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390462545"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -367,7 +421,7 @@
      "share": 0.656608,
      "votes": 8746865
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-CA-2026:1"
@@ -389,7 +443,7 @@
      "share": 0.656608,
      "votes": 8746865
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-CA-2026:1"
@@ -410,7 +464,7 @@
     "title": "2026 California gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389961317"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -439,6 +493,58 @@
    }
   },
   "G-CO-2026": {
+   "call": {
+    "id": "G-CO-2026:2",
+    "name": "Phil Weiser",
+    "of": 2681427,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.611319,
+    "votes": 1639208
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Colorado | Phil Weiser | D | Democratic hold"
+     },
+     {
+      "kind": "office",
+      "source": "Colorado Secretary of State, 2026 State General Election candidate results (XLSX), linked from https://www.coloradosos.gov/pubs/elections/Results/Archives.html, opened 2026-12-07 as this project",
+      "url": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx",
+      "words": "Governor/Lieutenant Governor rows with County 'Total' (Votes Received | Percent of Total Vote): Victor Marx / George Washington Markert, Republican Party 890538 | 0.3321; Phil Weiser / Lesley Dahlkemper, Democratic Party 1639208 | 0.6113; Stephen T. Hamilton / James K Treibert, American Constitution Party 17344 | 0.0065; Eric Mulder / Wayne Harlos, Libertarian Party 44651 | 0.0167; Jeff Peckman / T.J. Cole, Unity Party 6013 | 0.0022; Erik Underwood / Frank Atwood, Approval Voting Party 9533 | 0.0036; Greg Lopez / Taralyn Romero, Unaffiliated 74140 | 0.0276; 'Total Votes' 2681427 | 1 Status: none in the XLSX; the office's release (https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html): 'Denver, November 27, 2026 - Secretary of State Jena Griswold today certified the statewide 2026 General Election, making the results of the election official and final.'"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Phil Weiser",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-CO-2026:2",
+     "name": "Phil Weiser",
+     "of": 2681427,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.611319,
+     "votes": 1639208
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-CO-2026:2"
+    ],
+    "names": [
+     "Phil Weiser"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-CO-2026:2",
@@ -450,7 +556,7 @@
      "share": 0.611319,
      "votes": 1639208
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-CO-2026:2"
@@ -458,20 +564,27 @@
     "names": [
      "Phil Weiser"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Phil Weiser (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1390134647,
-    "timestamp": "2026-12-07T18:50:33Z",
-    "title": "2026 Colorado gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390134647"
+   "listNames": {
+    "G-CO-2026:1": "Victor Marx",
+    "G-CO-2026:2": "Phil Weiser",
+    "G-CO-2026:3": "Stephen T. Hamilton",
+    "G-CO-2026:4": "Eric Mulder",
+    "G-CO-2026:5": "Jeff Peckman",
+    "G-CO-2026:6": "Erik Underwood",
+    "G-CO-2026:7": "Greg Lopez"
    },
-   "read": "2026-12-07",
+   "page": {
+    "revid": 1390440658,
+    "timestamp": "2026-12-09T10:04:13Z",
+    "title": "2026 Colorado gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390440658"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-CO-2026:2",
@@ -536,9 +649,70 @@
      "share": 0.22,
      "votes": 6013
     }
-   ]
+   ],
+   "status": {
+    "G-CO-2026:1": "defeated",
+    "G-CO-2026:2": "elected",
+    "G-CO-2026:3": "defeated",
+    "G-CO-2026:4": "defeated",
+    "G-CO-2026:5": "defeated",
+    "G-CO-2026:6": "defeated",
+    "G-CO-2026:7": "defeated"
+   }
   },
   "G-CT-2026": {
+   "call": {
+    "id": "G-CT-2026:1",
+    "name": "Ned Lamont",
+    "of": 1296548,
+    "party": "Democratic; Working Families Party",
+    "round": "general",
+    "route": "table",
+    "share": 0.59562,
+    "votes": 772250
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Connecticut | Ned Lamont | D | Democratic hold"
+     },
+     {
+      "kind": "office",
+      "source": "Connecticut Secretary of the State, Elections Management System public reporting (the November 2026 State Election's state votes file), linked from https://portal.ct.gov/sots/election-services/election-results/election-results, opened 2026-12-07 as this project",
+      "url": "https://ctemspublic.tgstg.net/ng-app/data/election/108/59099/stateVotes_Electiondata.json",
+      "words": "Office 19663 'Governor and Lieutenant Governor': 'Ned Lamont and Susan Bysiewicz' (Democratic Party) V 742430, TO 57.26%; 'Ryan Fazio and Matt Corey' (Republican Party) 496466, 38.29%; 'Ned Lamont and Susan Bysiewicz' (Working Families Party) 29820, 2.30%; 'Ryan Fazio and Matt Corey' (Independent Party) 27767, 2.14%; party 'Write In': 'Zenobia Adgers and Rick Adgers' 28, 'Christian Noe and Michael S. Grant' 18, 'L. Lee Whitnum and David Spirt' 19 (each 0.00%). Election file: \"BC\":\"1,307,062\", \"PR\":\"774 of 774 (100%)\", \"T\":\"169 of 169\". Status: https://ctemspublic.tgstg.net/ng-app/data/election/108/59099/reports_Electiondata.json reads {\"IR\":\"True\",\"IO\":\"True\"}; the app's page shows 'Official Results' when reports.IO=='True' (otherwise an unofficial image)"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Ned Lamont",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-CT-2026:1",
+     "name": "Ned Lamont",
+     "of": 1296548,
+     "party": "Democratic; Working Families Party",
+     "round": "general",
+     "route": "table",
+     "share": 0.59562,
+     "votes": 772250
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-CT-2026:1"
+    ],
+    "names": [
+     "Ned Lamont"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-CT-2026:1",
@@ -550,7 +724,7 @@
      "share": 0.59562,
      "votes": 772250
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-CT-2026:1"
@@ -558,20 +732,22 @@
     "names": [
      "Ned Lamont"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Ned Lamont (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
+   "listNames": {
+    "G-CT-2026:1": "Ned Lamont",
+    "G-CT-2026:2": "Ryan Fazio"
+   },
    "page": {
     "revid": 1389792077,
     "timestamp": "2026-12-05T18:54:26Z",
     "title": "2026 Connecticut gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389792077"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-CT-2026:1",
@@ -627,9 +803,65 @@
      "share": 40.43,
      "votes": 524233
     }
-   ]
+   ],
+   "status": {
+    "G-CT-2026:1": "elected",
+    "G-CT-2026:2": "defeated"
+   }
   },
   "G-FL-2026": {
+   "call": {
+    "id": "G-FL-2026:1",
+    "name": "Byron Donalds",
+    "of": 8271627,
+    "party": "Republican",
+    "round": "general",
+    "route": "table",
+    "share": 0.500017,
+    "votes": 4135955
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Florida | Byron Donalds | R | Republican hold"
+     },
+     {
+      "kind": "office",
+      "source": "Florida Division of Elections, FloridaElectionWatch.gov's Governor page (2026 General Election, Official Election Results), linked from https://dos.fl.gov/elections/, opened 2026-12-07 as this project",
+      "url": "https://floridaelectionwatch.gov/StateOffices/Governor",
+      "words": "Governor - Governor and Lieutenant Governor - General - Candidate | Party | Votes Received: Byron Donalds and Bryan Avila REP 4,135,955 50%; David Jolly and Gwen Graham DEM 4,030,579 48.73%; Scott Eckhard Jewett and Nicole Skelly LPF 37,951 0.46%; Charles Burkett and Ruben A. Coto NPA 15,261 0.18%; Frank J. Russo and Rachel Rodriguez NPA 23,244 0.28%; Moliere \"Moe\" Dimanche and Benjiman Rojas NPA 7,609 0.09%; Dean Ocean Abrams and Joe Van Vactor NPA 12,568 0.15%; Jeffrey Peter \"Dr. Jeff\" Datto and Juan Santana NPA 8,331 0.1%; Kathy Anderson and Daniel Nokovich WRI 22 0%; Erik Morris and LeRoy Alaways WRI 107 0%; Total 8,271,627 Status: '2026 General Election' 'November 3, 2026' 'Official Election Results' (the page's header)"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Byron Donalds",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-FL-2026:1",
+     "name": "Byron Donalds",
+     "of": 8271627,
+     "party": "Republican",
+     "round": "general",
+     "route": "table",
+     "share": 0.500017,
+     "votes": 4135955
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-FL-2026:1"
+    ],
+    "names": [
+     "Byron Donalds"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-FL-2026:1",
@@ -641,7 +873,7 @@
      "share": 0.500017,
      "votes": 4135955
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-FL-2026:1"
@@ -649,20 +881,28 @@
     "names": [
      "Byron Donalds"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Byron Donalds (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1389849247,
-    "timestamp": "2026-12-06T01:49:27Z",
-    "title": "2026 Florida gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389849247"
+   "listNames": {
+    "G-FL-2026:1": "Byron Donalds",
+    "G-FL-2026:2": "David Jolly",
+    "G-FL-2026:3": "Scott Eckhard Jewett",
+    "G-FL-2026:4": "Charles Burkett",
+    "G-FL-2026:5": "Frank J. Russo",
+    "G-FL-2026:6": "Moliere \"Moe\" Dimanche",
+    "G-FL-2026:7": "Dean Ocean Abrams",
+    "G-FL-2026:8": "Jeffrey Peter \"Dr. Jeff\" Datto"
    },
-   "read": "2026-12-07",
+   "page": {
+    "revid": 1390495772,
+    "timestamp": "2026-12-09T16:47:31Z",
+    "title": "2026 Florida gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390495772"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-FL-2026:1",
@@ -736,9 +976,71 @@
      "share": 0.09,
      "votes": 7609
     }
-   ]
+   ],
+   "status": {
+    "G-FL-2026:1": "elected",
+    "G-FL-2026:2": "defeated",
+    "G-FL-2026:3": "defeated",
+    "G-FL-2026:4": "defeated",
+    "G-FL-2026:5": "defeated",
+    "G-FL-2026:6": "defeated",
+    "G-FL-2026:7": "defeated",
+    "G-FL-2026:8": "defeated"
+   }
   },
   "G-GA-2026": {
+   "call": {
+    "id": "G-GA-2026:2",
+    "name": "Keisha Lance Bottoms",
+    "of": 4185654,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.543265,
+    "votes": 2273918
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Georgia | Keisha Lance Bottoms | D | Democratic flip (R → D)"
+     },
+     {
+      "kind": "office",
+      "source": "Georgia Secretary of State, Election Night Reporting's data file for the November 3, 2026 General & Special Elections, linked from https://results.sos.ga.gov/results/public/Georgia, opened 2026-12-07 as this project",
+      "url": "https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data",
+      "words": "'November 3, 2026 - General & Special Elections' - 'Governor', 'Vote for 1': 'Rick Jackson (Rep)' voteCount 1910926; 'Keisha Lance Bottoms (Dem)' voteCount 2273918; voteTotal 4184844; reportingStatus reportingUnits 159, totalUnits 159. Status: \"isOfficialResults\": true, which the app shows as 'OFFICIAL RESULTS' (client text 'official-results'); \"asOf\": \"2026-11-20T15:50:56.8414116Z\""
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Keisha Lance Bottoms",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-GA-2026:2",
+     "name": "Keisha Lance Bottoms",
+     "of": 4185654,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.543265,
+     "votes": 2273918
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-GA-2026:2"
+    ],
+    "names": [
+     "Keisha Lance Bottoms"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-GA-2026:2",
@@ -750,7 +1052,7 @@
      "share": 0.543265,
      "votes": 2273918
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-GA-2026:2"
@@ -758,20 +1060,22 @@
     "names": [
      "Keisha Lance Bottoms"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Keisha Lance Bottoms (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1390128788,
-    "timestamp": "2026-12-07T18:16:31Z",
-    "title": "2026 Georgia gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390128788"
+   "listNames": {
+    "G-GA-2026:1": "Rick Jackson",
+    "G-GA-2026:2": "Keisha Lance Bottoms"
    },
-   "read": "2026-12-07",
+   "page": {
+    "revid": 1390184129,
+    "timestamp": "2026-12-08T00:27:37Z",
+    "title": "2026 Georgia gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390184129"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-GA-2026:2",
@@ -791,7 +1095,11 @@
      "share": 45.65,
      "votes": 1910926
     }
-   ]
+   ],
+   "status": {
+    "G-GA-2026:1": "defeated",
+    "G-GA-2026:2": "elected"
+   }
   },
   "G-GU-2026": {
    "call": {
@@ -829,7 +1137,7 @@
      "share": 0.51479,
      "votes": 16098
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-GU-2026:1"
@@ -851,7 +1159,7 @@
      "share": 0.51479,
      "votes": 16098
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-GU-2026:1"
@@ -872,7 +1180,7 @@
     "title": "2026 Guamanian gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389630331"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -942,7 +1250,7 @@
      "share": 0.726392,
      "votes": 279445
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-HI-2026:2"
@@ -964,7 +1272,7 @@
      "share": 0.726392,
      "votes": 279445
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-HI-2026:2"
@@ -985,7 +1293,7 @@
     "title": "2026 Hawaii gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389859869"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -1014,6 +1322,58 @@
    }
   },
   "G-IA-2026": {
+   "call": {
+    "id": "G-IA-2026:2",
+    "name": "Rob Sand",
+    "of": 1369351,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.554693,
+    "votes": 759570
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Iowa | Rob Sand | D | Democratic flip (R → D)"
+     },
+     {
+      "kind": "office",
+      "source": "Iowa Secretary of State, election night reporting's summary file for the 2026 General Election, linked from https://electionresults.iowa.gov/IA/, opened 2026-12-07 as this project",
+      "url": "https://electionresults.iowa.gov/IA/127077/387428/json/en/summary.json",
+      "words": "\"C\": \"Governor and Lt. Governor\", \"VF\": 1, \"TP\": 99, \"PR\": 96, \"CH\": [\"Zach Lahn and Derek Wulf\", \"Rob Sand and Dave Muhlbauer\", \"Write-in\"], \"P\": [\"REP\", \"DEM\", \"\"], \"PCT\": [44.4024212930067, 55.4693427762495, 0.128235930743834], \"V\": [608025, 759570, 1756], \"T\": [1369351], \"W\": [0, 1, 0]; reports/detailtxt.zip detail.txt, 'Governor and Lt. Governor ( 1)': 'Totals: 2178374 438152 169873 608025 437340 322230 759570 1332 424 1756 1369351' Status: none: the summary states no status, and the election settings (https://electionresults.iowa.gov/IA/127077/387428/json/en/electionsettings.json) leave \"status\" and \"canvassed\" empty; \"websiteupdatedat\": \"11/24/2026 10:42:57 AM CST\""
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Rob Sand",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-IA-2026:2",
+     "name": "Rob Sand",
+     "of": 1369351,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.554693,
+     "votes": 759570
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-IA-2026:2"
+    ],
+    "names": [
+     "Rob Sand"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-IA-2026:2",
@@ -1025,7 +1385,7 @@
      "share": 0.554693,
      "votes": 759570
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-IA-2026:2"
@@ -1033,20 +1393,22 @@
     "names": [
      "Rob Sand"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Rob Sand (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1389769606,
-    "timestamp": "2026-12-05T15:34:15Z",
-    "title": "2026 Iowa gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389769606"
+   "listNames": {
+    "G-IA-2026:1": "Zach Lahn",
+    "G-IA-2026:2": "Rob Sand"
    },
-   "read": "2026-12-07",
+   "page": {
+    "revid": 1390402551,
+    "timestamp": "2026-12-09T06:11:37Z",
+    "title": "2026 Iowa gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390402551"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-IA-2026:2",
@@ -1066,9 +1428,65 @@
      "share": 44.4,
      "votes": 608025
     }
-   ]
+   ],
+   "status": {
+    "G-IA-2026:1": "defeated",
+    "G-IA-2026:2": "elected"
+   }
   },
   "G-ID-2026": {
+   "call": {
+    "id": "G-ID-2026:5",
+    "name": "Brad Little",
+    "of": 717758,
+    "party": "Republican",
+    "round": "general",
+    "route": "table",
+    "share": 0.569199,
+    "votes": 408547
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Idaho | Brad Little | R | Republican hold"
+     },
+     {
+      "kind": "office",
+      "source": "Idaho Secretary of State, the Statewide Results Page's data file for the General Election of November 3, 2026, linked from https://voteidaho.gov/election-results/, opened 2026-12-07 as this project",
+      "url": "https://results.voteidaho.gov/results/public/api/elections/id/nov2026/data",
+      "words": "'General Election - November 3, 2026' - 'Governor', 'Vote for 1', reportingUnits 44, totalUnits 44: Brad Little (Republican) 408547; Terri Pickens (Democratic) 231485; John R. Stegner (Independent) 54860; Paul Sand (Libertarian) 11568; Pro-Life (Constitution) 9508; Uncertified write-ins 1645; Jacob Burnett (Write-in) (Independent) 145; voteTotal 717758. Status: \"isOfficialResults\": false, which the app shows as 'UNOFFICIAL RESULTS'; the election's public message: 'Unofficial results will be posted after the polls close statewide, no earlier than 9 PM MT/8 PM PT.'; \"asOf\": \"2026-12-04T03:20:06.5916353Z\""
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Brad Little",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-ID-2026:5",
+     "name": "Brad Little",
+     "of": 717758,
+     "party": "Republican",
+     "round": "general",
+     "route": "table",
+     "share": 0.569199,
+     "votes": 408547
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-ID-2026:5"
+    ],
+    "names": [
+     "Brad Little"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-ID-2026:5",
@@ -1080,7 +1498,7 @@
      "share": 0.569199,
      "votes": 408547
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-ID-2026:5"
@@ -1088,20 +1506,25 @@
     "names": [
      "Brad Little"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Brad Little (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
+   "listNames": {
+    "G-ID-2026:1": "Pro-Life",
+    "G-ID-2026:2": "Terri Pickens",
+    "G-ID-2026:3": "John R. Stegner",
+    "G-ID-2026:4": "Paul Sand",
+    "G-ID-2026:5": "Brad Little"
+   },
    "page": {
     "revid": 1389326483,
     "timestamp": "2026-12-03T02:23:20Z",
     "title": "2026 Idaho gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389326483"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-ID-2026:5",
@@ -1148,9 +1571,68 @@
      "share": 1.32,
      "votes": 9508
     }
-   ]
+   ],
+   "status": {
+    "G-ID-2026:1": "defeated",
+    "G-ID-2026:2": "defeated",
+    "G-ID-2026:3": "defeated",
+    "G-ID-2026:4": "defeated",
+    "G-ID-2026:5": "elected"
+   }
   },
   "G-IL-2026": {
+   "call": {
+    "id": "G-IL-2026:1",
+    "name": "JB Pritzker",
+    "of": 4247575,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.607908,
+    "votes": 2582134
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Illinois | JB Pritzker | D | Democratic hold"
+     },
+     {
+      "kind": "office",
+      "source": "Illinois State Board of Elections, Election Vote Totals (2026 General Election), the Board's Election Results page, opened 2026-12-07 as this project",
+      "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+      "words": "Election Results 2026 GENERAL ELECTION ... GOVERNOR AND LIEUTENANT GOVERNOR | Candidate | Party | Total Votes | Percent of Total Vote | JB Pritzker | DEMOCRATIC | 2,582,134 | 60.79% | Darren Bailey | REPUBLICAN | 1,520,909 | 35.81% | Collin Corbett | INDEPENDENT | 143,014 | 3.37% | Griselda Romero | 862 | Mike Vick | 383 | Eyde Arndell | 93 | Gary Pierce | 49 | Misty Metroz | 48 | Patricia L. Tillman | 47 | Joseph L Mosley | 16 | Richard Benedict Mayers | 9 | Rafael Varela | 7 | Elizabeth Ann Sebesta | 4 | Vote Totals | 4,247,575 Status: the page states no status; the Board's release (Dec. 4, 2026): 'The Illinois State Board of Elections today certified the official results of the Nov. 3 General Election, in which 4,283,581 of the state’s 8,305,136 registered voters cast ballots, resulting in a statewide voter turnout of 51.58 percent.'"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "JB Pritzker",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-IL-2026:1",
+     "name": "JB Pritzker",
+     "of": 4247575,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.607908,
+     "votes": 2582134
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-IL-2026:1"
+    ],
+    "names": [
+     "JB Pritzker"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-IL-2026:1",
@@ -1162,7 +1644,7 @@
      "share": 0.607908,
      "votes": 2582134
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-IL-2026:1"
@@ -1170,20 +1652,23 @@
     "names": [
      "JB Pritzker"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls JB Pritzker (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
+   "listNames": {
+    "G-IL-2026:1": "JB Pritzker",
+    "G-IL-2026:2": "Darren Bailey",
+    "G-IL-2026:3": "Collin Corbett"
+   },
    "page": {
     "revid": 1389791577,
     "timestamp": "2026-12-05T18:50:06Z",
     "title": "2026 Illinois gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389791577"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-IL-2026:1",
@@ -1212,9 +1697,72 @@
      "share": 3.37,
      "votes": 143014
     }
-   ]
+   ],
+   "status": {
+    "G-IL-2026:1": "elected",
+    "G-IL-2026:2": "defeated",
+    "G-IL-2026:3": "defeated"
+   }
   },
   "G-KS-2026": {
+   "call": {
+    "id": "G-KS-2026:1",
+    "name": "Cindy Holscher",
+    "of": 1113592,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.505003,
+    "votes": 562367
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Kansas | Cindy Holscher | D | Democratic hold"
+     },
+     {
+      "kind": "news",
+      "source": "OPB, Larry Kaplow (NPR), \"Cindy Holscher wins in Kansas, holding governor's office for Democrats\", Nov. 13, 2026, opened 2026-11-29 as this project",
+      "url": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/",
+      "words": "State Sen. Cindy Holscher has won the race for Kansas governor, keeping the office for Democrats in a state that leans Republican."
+     },
+     {
+      "kind": "office",
+      "source": "Kansas Secretary of State, 2026 General Election Official Vote Totals (PDF), linked from https://sos.ks.gov/elections/election-results.html, opened 2026-12-07 as this project",
+      "url": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+      "words": "Race Candidate Votes Percent ... Governor / Lt. Governor D-Cindy Holscher / KC Ohaebosim 562,367 50.50% R-Ty Masterson / Jeffrey Klemp 551,225 49.50% Status: 'Kansas Secretary of State 2026 General Election Official Vote Totals' (each page's header)"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Cindy Holscher",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-KS-2026:1",
+     "name": "Cindy Holscher",
+     "of": 1113592,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.505003,
+     "votes": 562367
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-KS-2026:1"
+    ],
+    "names": [
+     "Cindy Holscher"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-KS-2026:1",
@@ -1226,7 +1774,7 @@
      "share": 0.505003,
      "votes": 562367
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-KS-2026:1"
@@ -1234,20 +1782,22 @@
     "names": [
      "Cindy Holscher"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Cindy Holscher (table, general round), and the reports recorded beside it (compilation, news) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1389861965,
-    "timestamp": "2026-12-06T03:48:19Z",
-    "title": "2026 Kansas gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389861965"
+   "listNames": {
+    "G-KS-2026:1": "Cindy Holscher",
+    "G-KS-2026:2": "Ty Masterson"
    },
-   "read": "2026-12-07",
+   "page": {
+    "revid": 1390313414,
+    "timestamp": "2026-12-08T19:29:19Z",
+    "title": "2026 Kansas gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390313414"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-KS-2026:1",
@@ -1267,7 +1817,11 @@
      "share": 49.5,
      "votes": 551225
     }
-   ]
+   ],
+   "status": {
+    "G-KS-2026:1": "elected",
+    "G-KS-2026:2": "defeated"
+   }
   },
   "G-MA-2026": {
    "call": {
@@ -1311,7 +1865,7 @@
      "share": 0.623098,
      "votes": 1691156
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MA-2026:1"
@@ -1333,7 +1887,7 @@
      "share": 0.623098,
      "votes": 1691156
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MA-2026:1"
@@ -1355,7 +1909,7 @@
     "title": "2026 Massachusetts gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389505840"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -1434,7 +1988,7 @@
      "share": 0.653755,
      "votes": 1477881
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MD-2026:1"
@@ -1456,7 +2010,7 @@
      "share": 0.653755,
      "votes": 1477881
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MD-2026:1"
@@ -1474,12 +2028,12 @@
     "G-MD-2026:4": "Cathy White"
    },
    "page": {
-    "revid": 1390034497,
-    "timestamp": "2026-12-07T03:55:07Z",
+    "revid": 1390171721,
+    "timestamp": "2026-12-07T23:06:08Z",
     "title": "2026 Maryland gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390034497"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390171721"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -1539,7 +2093,7 @@
      "share": 0.541737,
      "votes": 391364
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-ME-2026:3"
@@ -1547,7 +2101,7 @@
     "names": [
      "Hannah M. Pingree"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -1558,7 +2112,7 @@
     "title": "2026 Maine gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389329853"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -1603,7 +2157,7 @@
      "share": 0.54574,
      "votes": 2615251
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MI-2026:1"
@@ -1611,18 +2165,18 @@
     "names": [
      "Jocelyn Benson"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Jocelyn Benson (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1389335248,
-    "timestamp": "2026-12-03T03:20:45Z",
+    "revid": 1390354499,
+    "timestamp": "2026-12-09T00:58:59Z",
     "title": "2026 Michigan gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389335248"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390354499"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -1670,6 +2224,54 @@
      "party": "Green Party of Michigan",
      "share": 0.37,
      "votes": 17624
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "Kimberly Ruby-Ann Thomas",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 24
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "Evan Sebastian Space",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 13
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "Cecelia Lea Adkins",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 2
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "Joseph Michael Hunt",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 2
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "William James Stahl",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 2
+    },
+    {
+     "marked": false,
+     "mate": null,
+     "name": "Justin Paul Blackburn",
+     "party": "Independent",
+     "share": 0.0,
+     "votes": 1
     }
    ]
   },
@@ -1685,7 +2287,7 @@
      "share": 0.554759,
      "votes": 1570672
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-MN-2026:1"
@@ -1693,18 +2295,18 @@
     "names": [
      "Amy Klobuchar"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Amy Klobuchar (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1390063510,
-    "timestamp": "2026-12-07T07:18:07Z",
+    "revid": 1390338394,
+    "timestamp": "2026-12-08T22:57:37Z",
     "title": "2026 Minnesota gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390063510"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390338394"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -1747,7 +2349,7 @@
     "date": "November 20, 2026",
     "heading": "UNOFFICIAL RUN-OFF ELECTION RESULTS",
     "held": "the Commission's page reads 'UNOFFICIAL RUN-OFF ELECTION RESULTS' (GENERAL ELECTION RESULTS November 3, 2026 Certified on November 6, 2026 Governor/Lt.): unofficial",
-    "read": "2026-12-07",
+    "read": "2026-12-09",
     "runoff": null,
     "tickets": [
      {
@@ -1773,7 +2375,7 @@
     "title": "2026 Northern Mariana Islands gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389573779"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": "the Commission's page reads 'UNOFFICIAL RUN-OFF ELECTION RESULTS' (GENERAL ELECTION RESULTS November 3, 2026 Certified on November 6, 2026 Governor/Lt.): unofficial",
    "result": "held",
    "rows": []
@@ -1820,7 +2422,7 @@
      "share": 0.501781,
      "votes": 385502
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NE-2026:1"
@@ -1842,7 +2444,7 @@
      "share": 0.501781,
      "votes": 385502
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NE-2026:1"
@@ -1860,12 +2462,12 @@
     "G-NE-2026:4": "Brett Lindstrom"
    },
    "page": {
-    "revid": 1389458302,
-    "timestamp": "2026-12-03T21:04:15Z",
+    "revid": 1390223317,
+    "timestamp": "2026-12-08T04:03:05Z",
     "title": "2026 Nebraska gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389458302"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390223317"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -1925,7 +2527,7 @@
      "share": 0.513866,
      "votes": 324734
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NH-2026:2"
@@ -1933,7 +2535,7 @@
     "names": [
      "Kelly Ayotte"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -1944,7 +2546,7 @@
     "title": "2026 New Hampshire gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389653085"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -2019,7 +2621,7 @@
      "share": 0.573628,
      "votes": 416455
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NM-2026:2"
@@ -2041,7 +2643,7 @@
      "share": 0.573628,
      "votes": 416455
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NM-2026:2"
@@ -2057,12 +2659,12 @@
     "G-NM-2026:2": "Deb Haaland"
    },
    "page": {
-    "revid": 1389545940,
-    "timestamp": "2026-12-04T09:24:20Z",
+    "revid": 1390219762,
+    "timestamp": "2026-12-08T03:31:29Z",
     "title": "2026 New Mexico gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389545940"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390219762"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -2102,7 +2704,7 @@
      "share": 0.517221,
      "votes": 568433
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NV-2026:1"
@@ -2110,7 +2712,7 @@
     "names": [
      "Aaron D. Ford"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -2121,7 +2723,7 @@
     "title": "2026 Nevada gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390129894"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -2159,14 +2761,14 @@
     "call": {
      "id": "G-NY-2026:1",
      "name": "Kathy C. Hochul",
-     "of": 6145042,
+     "of": 6260408,
      "party": "Democratic; Working Families",
      "round": "general",
      "route": "table",
-     "share": 0.597739,
-     "votes": 3673133
+     "share": 0.601463,
+     "votes": 3765403
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-NY-2026:1"
@@ -2174,18 +2776,18 @@
     "names": [
      "Kathy C. Hochul"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Kathy C. Hochul (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1390117384,
-    "timestamp": "2026-12-07T16:35:12Z",
+    "revid": 1390388393,
+    "timestamp": "2026-12-09T05:15:15Z",
     "title": "2026 New York gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390117384"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390388393"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -2213,8 +2815,8 @@
      "mate": "Adrienne Adams",
      "name": "Kathy Hochul",
      "party": "Total",
-     "share": 59.77,
-     "votes": 3673133
+     "share": 60.15,
+     "votes": 3765403
     },
     {
      "id": "G-NY-2026:2",
@@ -2249,8 +2851,8 @@
      "mate": "Todd Hood",
      "name": "Bruce Blakeman",
      "party": "Total",
-     "share": 40.01,
-     "votes": 2458935
+     "share": 39.64,
+     "votes": 2481823
     }
    ]
   },
@@ -2266,7 +2868,7 @@
      "share": 0.525563,
      "votes": 2460474
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-OH-2026:1"
@@ -2274,18 +2876,18 @@
     "names": [
      "Amy Acton"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Amy Acton (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1390005295,
-    "timestamp": "2026-12-07T00:30:12Z",
+    "revid": 1390532957,
+    "timestamp": "2026-12-09T20:09:47Z",
     "title": "2026 Ohio gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390005295"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390532957"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -2330,7 +2932,7 @@
      "share": 0.519247,
      "votes": 582039
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-OK-2026:1"
@@ -2338,7 +2940,7 @@
     "names": [
      "Mike Mazzei"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -2349,7 +2951,7 @@
     "title": "2026 Oklahoma gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389543712"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -2442,7 +3044,7 @@
      "share": 0.533238,
      "votes": 1062797
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-OR-2026:2"
@@ -2464,7 +3066,7 @@
      "share": 0.533238,
      "votes": 1062797
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-OR-2026:2"
@@ -2486,7 +3088,7 @@
     "title": "2026 Oregon gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389465233"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -2525,18 +3127,48 @@
    }
   },
   "G-PA-2026": {
-   "decided": {
+   "call": {
+    "id": "G-PA-2026:1",
+    "name": "Josh Shapiro",
+    "of": 5019335,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.605626,
+    "votes": 3039839
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Pennsylvania | Josh Shapiro | D | Democratic hold"
+     },
+     {
+      "kind": "office",
+      "source": "Pennsylvania Department of State, Pennsylvania Elections - Summary Results' data for the 2026 General Election, on https://www.electionreturns.pa.gov/, opened 2026-12-07 as this project",
+      "url": "https://www.electionreturns.pa.gov/api/ElectionReturn/GET?methodName=GetSummaryData&electionid=117&electiontype=G&isactive=1",
+      "words": "\"OfficeName\": \"Governor\": \"CandidateName\": \"JOSH SHAPIRO\", \"PartyName\": \"DEM\", \"Votes\": \"3039839\", \"Percentage\": \"60.56\", \"RunningMateName\": \"DAVIS, AUSTIN \"; \"STACY GARRITY\", \"REP\", \"1914502\", \"38.14\", \"RICHEY, JASON L\"; \"KEN KRAWCHUK\", \"LIB\", \"64994\", \"1.29\", \"THOMAS, JOHN C\". Dashboard: \" 8,932 Out of 9,065 Districts (98.53%)  - IN PERSON BALLOT REPORTING ONLY\". Status: '2026 General Election,Unofficial' (the ElectionName in https://www.electionreturns.pa.gov/api/ElectionReturn/GetOfficeNames?countyName=&methodName=GetOfficeNames&electionid=117&electiontype=G&isactive=1, shown as 'Unofficial Results'); the page: 'Counties provide these unofficial results as they tally votes cast via in-person, mail, and provisional ballots. Official results will be clearly marked as such on the site after counties complete the certification process.'"
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Josh Shapiro",
+    "route": "table"
+   },
+   "confirmed": {
     "call": {
      "id": "G-PA-2026:1",
      "name": "Josh Shapiro",
-     "of": 5020411,
+     "of": 5019335,
      "party": "Democratic",
      "round": "general",
      "route": "table",
-     "share": 0.605682,
-     "votes": 3040772
+     "share": 0.605626,
+     "votes": 3039839
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-PA-2026:1"
@@ -2544,20 +3176,45 @@
     "names": [
      "Josh Shapiro"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Josh Shapiro (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1389859949,
-    "timestamp": "2026-12-06T03:28:59Z",
-    "title": "2026 Pennsylvania gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389859949"
+   "decided": {
+    "call": {
+     "id": "G-PA-2026:1",
+     "name": "Josh Shapiro",
+     "of": 5019335,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.605626,
+     "votes": 3039839
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-PA-2026:1"
+    ],
+    "names": [
+     "Josh Shapiro"
+    ],
+    "result": "called",
+    "round": "general"
    },
-   "read": "2026-12-07",
+   "listNames": {
+    "G-PA-2026:1": "Josh Shapiro",
+    "G-PA-2026:2": "Stacy Garrity",
+    "G-PA-2026:3": "Ken Krawchuk"
+   },
+   "page": {
+    "revid": 1390345258,
+    "timestamp": "2026-12-08T23:53:11Z",
+    "title": "2026 Pennsylvania gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390345258"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-PA-2026:1",
@@ -2565,8 +3222,8 @@
      "mate": "Austin Davis",
      "name": "Josh Shapiro",
      "party": "Democratic Party",
-     "share": 60.57,
-     "votes": 3040772
+     "share": 60.56,
+     "votes": 3039839
     },
     {
      "id": "G-PA-2026:2",
@@ -2575,7 +3232,7 @@
      "name": "Stacy Garrity",
      "party": "Republican Party",
      "share": 38.14,
-     "votes": 1914618
+     "votes": 1914502
     },
     {
      "id": "G-PA-2026:3",
@@ -2583,12 +3240,69 @@
      "mate": "John Thomas",
      "name": "Ken Krawchuk",
      "party": "Libertarian Party of Pennsylvania",
-     "share": 1.29,
-     "votes": 65021
+     "share": 1.3,
+     "votes": 64994
     }
-   ]
+   ],
+   "status": {
+    "G-PA-2026:1": "elected",
+    "G-PA-2026:2": "defeated",
+    "G-PA-2026:3": "defeated"
+   }
   },
   "G-RI-2026": {
+   "call": {
+    "id": "G-RI-2026:2",
+    "name": "Helena Buonanno Foulkes",
+    "of": 359709,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.577133,
+    "votes": 207600
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Rhode Island | Helena Foulkes | D | Democratic hold"
+     },
+     {
+      "kind": "office",
+      "source": "Rhode Island Board of Elections, election results' data file for the 2026 Statewide General Election, linked from https://elections.ri.gov/, opened 2026-12-07 as this project",
+      "url": "https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data",
+      "words": "'Statewide General Election' - 'Governor', 'Vote for 1', reportingUnits 39, totalUnits 39: Helena Buonanno Foulkes (DEM) 207600; Kenneth Block (Ind) 99835; Aaron C. Guckian (REP) 47402; C. D. Reynolds (Ind) 2050; Jasjit S. Gotra (Ind) 1674; Write-in 1148; voteTotal 359709. Status: \"isOfficialResults\": true, which the app shows as 'OFFICIAL RESULTS'; \"asOf\": \"2026-11-25T15:49:28.6342493Z\""
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Helena Buonanno Foulkes",
+    "route": "table"
+   },
+   "confirmed": {
+    "call": {
+     "id": "G-RI-2026:2",
+     "name": "Helena Buonanno Foulkes",
+     "of": 359709,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.577133,
+     "votes": 207600
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-RI-2026:2"
+    ],
+    "names": [
+     "Helena Buonanno Foulkes"
+    ],
+    "result": "called",
+    "round": "general"
+   },
    "decided": {
     "call": {
      "id": "G-RI-2026:2",
@@ -2600,7 +3314,7 @@
      "share": 0.577133,
      "votes": 207600
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-RI-2026:2"
@@ -2608,20 +3322,25 @@
     "names": [
      "Helena Buonanno Foulkes"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Helena Buonanno Foulkes (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
+   "listNames": {
+    "G-RI-2026:1": "Aaron Christopher Guckian",
+    "G-RI-2026:2": "Helena Buonanno Foulkes",
+    "G-RI-2026:3": "Kenneth J Block",
+    "G-RI-2026:4": "Jasjit S Gotra",
+    "G-RI-2026:5": "C D Reynolds"
+   },
    "page": {
     "revid": 1389632050,
     "timestamp": "2026-12-04T20:54:04Z",
     "title": "2026 Rhode Island gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389632050"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-RI-2026:2",
@@ -2668,7 +3387,14 @@
      "share": 0.47,
      "votes": 1674
     }
-   ]
+   ],
+   "status": {
+    "G-RI-2026:1": "defeated",
+    "G-RI-2026:2": "elected",
+    "G-RI-2026:3": "defeated",
+    "G-RI-2026:4": "defeated",
+    "G-RI-2026:5": "defeated"
+   }
   },
   "G-SC-2026": {
    "call": {
@@ -2712,7 +3438,7 @@
      "share": 0.515811,
      "votes": 1051334
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-SC-2026:1"
@@ -2734,7 +3460,7 @@
      "share": 0.515811,
      "votes": 1051334
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-SC-2026:1"
@@ -2752,12 +3478,12 @@
     "G-SC-2026:4": "Walid Hakim"
    },
    "page": {
-    "revid": 1390050183,
-    "timestamp": "2026-12-07T05:59:16Z",
+    "revid": 1390496367,
+    "timestamp": "2026-12-09T16:51:32Z",
     "title": "2026 South Carolina gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1390050183"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390496367"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -2847,7 +3573,7 @@
      "share": 0.634934,
      "votes": 193335
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-SD-2026:1"
@@ -2869,7 +3595,7 @@
      "share": 0.634934,
      "votes": 193335
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-SD-2026:1"
@@ -2890,7 +3616,7 @@
     "title": "2026 South Dakota gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389518386"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -2930,7 +3656,7 @@
      "share": 0.455243,
      "votes": 957136
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-TN-2026:1"
@@ -2938,18 +3664,18 @@
     "names": [
      "Marsha Blackburn"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
    "held": "not checked: the reader calls Marsha Blackburn (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
    "page": {
-    "revid": 1389518940,
-    "timestamp": "2026-12-04T04:41:18Z",
+    "revid": 1390492574,
+    "timestamp": "2026-12-09T16:26:58Z",
     "title": "2026 Tennessee gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389518940"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390492574"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -3091,18 +3817,48 @@
    ]
   },
   "G-TX-2026": {
-   "decided": {
+   "call": {
+    "id": "G-TX-2026:2",
+    "name": "Gina Hinojosa",
+    "of": 9946696,
+    "party": "Democratic",
+    "round": "general",
+    "route": "table",
+    "share": 0.528117,
+    "votes": 5253023
+   },
+   "checked": {
+    "against": [
+     {
+      "kind": "compilation",
+      "source": "MultiState, \"Governors: 2026 State Election Results\" (its page reads \"Last Updated November 19, 2026\"), read 2026-11-29",
+      "url": "https://www.multistate.us/resources/governors-2026-state-election-results",
+      "words": "Texas | Gina Hinojosa | D | Democratic flip (R → D)"
+     },
+     {
+      "kind": "office",
+      "source": "Texas Secretary of State, its election results application's data file for the 2026 November General Election, linked as \"Official election results\" from https://www.sos.texas.gov/elections/research-election-data, opened 2026-12-07 as this project",
+      "url": "https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815",
+      "words": "StateWide (base64 JSON, decoded) 'GOVERNOR': GREG ABBOTT (I) REP V 4524527 PE 45.67; PAT DIXON LIB 148078 1.49; EDWARD EARL GILES W 449 0.0; GINA HINOJOSA DEM 5230789 52.8; JENN MACK W 2198 0.02; JINGHPAW MAJOISHINGRA W 74 0.0; MIKE MILLER W 1266 0.01; T 9907381. Home: \"CountiesReporting\": {\"CR\": 254, \"CT\": 254}, \"PollingReporting\": {\"PLR\": 5303, \"PLT\": 5303}. Status: the election's constants entry reads \"O\": \"N\" (the 2026 primaries and primary runoffs read \"Y\"); the app shows its 'Official Results' label only where O is \"Y\", else 'UNOFFICIAL RESULTS' (assets/i18n/en-US.json); Home: \"LastUpdatedTime\": \"Nov 04, 2026 22:48:37\""
+     }
+    ],
+    "by": "this project's reader (an agent), not yet a person",
+    "checked": "2026-12-07",
+    "name": "Gina Hinojosa",
+    "route": "table"
+   },
+   "confirmed": {
     "call": {
      "id": "G-TX-2026:2",
      "name": "Gina Hinojosa",
-     "of": 9910807,
+     "of": 9946696,
      "party": "Democratic",
      "round": "general",
      "route": "table",
-     "share": 0.527978,
-     "votes": 5232690
+     "share": 0.528117,
+     "votes": 5253023
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-TX-2026:2"
@@ -3110,20 +3866,45 @@
     "names": [
      "Gina Hinojosa"
     ],
-    "noCheck": "2026-12-07",
     "result": "called",
     "round": "general"
    },
-   "held": "not checked: the reader calls Gina Hinojosa (table, general round), and the reports recorded beside it (compilation) are leads (rule 50): none is the jurisdiction's own results",
-   "page": {
-    "revid": 1389988116,
-    "timestamp": "2026-12-06T22:06:10Z",
-    "title": "2026 Texas gubernatorial election",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1389988116"
+   "decided": {
+    "call": {
+     "id": "G-TX-2026:2",
+     "name": "Gina Hinojosa",
+     "of": 9946696,
+     "party": "Democratic",
+     "round": "general",
+     "route": "table",
+     "share": 0.528117,
+     "votes": 5253023
+    },
+    "day": "2026-12-09",
+    "gated": true,
+    "ids": [
+     "G-TX-2026:2"
+    ],
+    "names": [
+     "Gina Hinojosa"
+    ],
+    "result": "called",
+    "round": "general"
    },
-   "read": "2026-12-07",
+   "listNames": {
+    "G-TX-2026:1": "Greg Abbott",
+    "G-TX-2026:2": "Gina Hinojosa",
+    "G-TX-2026:3": "Pat Dixon"
+   },
+   "page": {
+    "revid": 1390322786,
+    "timestamp": "2026-12-08T20:37:07Z",
+    "title": "2026 Texas gubernatorial election",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390322786"
+   },
+   "read": "2026-12-09",
    "readHeld": null,
-   "result": "held",
+   "result": "called",
    "rows": [
     {
      "id": "G-TX-2026:2",
@@ -3131,8 +3912,8 @@
      "mate": null,
      "name": "Gina Hinojosa",
      "party": "Democratic Party",
-     "share": 52.82,
-     "votes": 5232690
+     "share": 52.81,
+     "votes": 5253023
     },
     {
      "id": "G-TX-2026:1",
@@ -3140,8 +3921,8 @@
      "mate": null,
      "name": "Greg Abbott",
      "party": "Republican Party",
-     "share": 45.68,
-     "votes": 4525990
+     "share": 45.65,
+     "votes": 4540462
     },
     {
      "id": "G-TX-2026:3",
@@ -3149,10 +3930,15 @@
      "mate": null,
      "name": "Pat Dixon",
      "party": "Libertarian Party",
-     "share": 1.5,
-     "votes": 148140
+     "share": 1.49,
+     "votes": 148618
     }
-   ]
+   ],
+   "status": {
+    "G-TX-2026:1": "defeated",
+    "G-TX-2026:2": "elected",
+    "G-TX-2026:3": "defeated"
+   }
   },
   "G-VI-2026": {
    "call": {
@@ -3190,7 +3976,7 @@
      "share": 0.629693,
      "votes": 12427
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-VI-2026:3"
@@ -3212,7 +3998,7 @@
      "share": 0.629693,
      "votes": 12427
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-VI-2026:3"
@@ -3236,7 +4022,7 @@
     "title": "2026 United States Virgin Islands gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389521221"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -3336,7 +4122,7 @@
      "share": 0.524334,
      "votes": 162048
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-VT-2026:5"
@@ -3358,7 +4144,7 @@
      "share": 0.524334,
      "votes": 162048
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-VT-2026:5"
@@ -3382,7 +4168,7 @@
     "title": "2026 Vermont gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389522511"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
@@ -3452,7 +4238,7 @@
      "share": 0.538997,
      "votes": 1441175
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-WI-2026:2"
@@ -3460,7 +4246,7 @@
     "names": [
      "David Crowley"
     ],
-    "noCheck": "2026-12-07",
+    "noCheck": "2026-12-09",
     "result": "called",
     "round": "general"
    },
@@ -3471,7 +4257,7 @@
     "title": "2026 Wisconsin gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1390030448"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "held",
    "rows": [
@@ -3537,7 +4323,7 @@
      "share": 0.681228,
      "votes": 128496
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-WY-2026:1"
@@ -3559,7 +4345,7 @@
      "share": 0.681228,
      "votes": 128496
     },
-    "day": "2026-12-07",
+    "day": "2026-12-09",
     "gated": true,
     "ids": [
      "G-WY-2026:1"
@@ -3581,7 +4367,7 @@
     "title": "2026 Wyoming gubernatorial election",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389591944"
    },
-   "read": "2026-12-07",
+   "read": "2026-12-09",
    "readHeld": null,
    "result": "called",
    "rows": [
