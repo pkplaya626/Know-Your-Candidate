@@ -1924,26 +1924,49 @@ class TestRefreshWorkflow(unittest.TestCase):
         script = script.replace("${{ github.event_name }}", "schedule")
         script = script.replace(' >> "$GITHUB_OUTPUT"', "")
 
-        def due(day, weekday):
-            body = (script.replace("$(date -u +%Y-%m-%d)", day)
-                    .replace("$(date -u +%u)", weekday))
+        # The gate reads the day of the cron a run was scheduled for, from
+        # the time it starts: GNU date, as on the runner.
+        probe = subprocess.run([bash, "-c", "date -u -d '2026-01-01 00:00 UTC' +%F"],
+                               capture_output=True, text=True)
+        if probe.returncode or probe.stdout.strip() != "2026-01-01":
+            self.skipTest("no GNU date")
+        late = "-d '7 hours 20 minutes ago'"
+        self.assertIn(late, script)
+
+        def due(start):
+            """The gate's answer for a run that starts at *start* (UTC)."""
+            body = script.replace(late, f"-d '{start} UTC - 7 hours - 20 minutes'")
             # As Actions runs a step: -e, -o pipefail.
             return subprocess.run([bash, "-eo", "pipefail", "-c", body], capture_output=True,
                                   text=True, check=True).stdout.strip()
 
-        self.assertEqual(due("2026-10-12", "1"), "run=true")     # a Monday in October
-        self.assertEqual(due("2026-10-14", "3"), "run=false")    # a Wednesday before Q3 day
+        def on_time(day):
+            return due(day + " 07:20")
+
+        self.assertEqual(on_time("2026-10-12"), "run=true")     # a Monday in October
+        self.assertEqual(on_time("2026-10-14"), "run=false")    # a Wednesday before Q3 day
         # Daily from the Q3 deadline: a Thursday run read before the filings
         # left every nominee's money at June 30 for four days (2026-10-17).
-        self.assertEqual(due("2026-10-15", "4"), "run=true")
-        self.assertEqual(due("2026-10-17", "6"), "run=true")     # a Saturday
-        self.assertEqual(due("2026-10-21", "3"), "run=true")     # the day before pre-general reports
-        self.assertEqual(due("2026-11-02", "1"), "run=true")     # the eve
-        self.assertEqual(due("2026-11-03", "2"), "run=false")    # Election Day itself
-        self.assertEqual(due("2026-11-04", "3"), "run=true")     # the morning after
-        self.assertEqual(due("2026-12-13", "7"), "run=true")     # Louisiana's runoff
-        self.assertEqual(due("2026-12-16", "3"), "run=false")
-        self.assertEqual(due("2026-12-21", "1"), "run=true")
+        self.assertEqual(on_time("2026-10-15"), "run=true")
+        self.assertEqual(on_time("2026-10-17"), "run=true")     # a Saturday
+        self.assertEqual(on_time("2026-10-21"), "run=true")     # the day before pre-general reports
+        self.assertEqual(on_time("2026-11-02"), "run=true")     # the eve
+        self.assertEqual(on_time("2026-11-03"), "run=false")    # Election Day itself
+        self.assertEqual(on_time("2026-11-04"), "run=true")     # the morning after
+        self.assertEqual(on_time("2026-12-13"), "run=true")     # Louisiana's runoff
+        self.assertEqual(on_time("2026-12-16"), "run=false")
+        self.assertEqual(on_time("2026-12-21"), "run=true")
+        # GitHub started this schedule 15 to 17 hours late from 2026-12-09
+        # (Dec 11's run began at 00:35 on Dec 12). A run is its cron's day's,
+        # whenever within that day it starts: read by its start, Monday's
+        # run became Tuesday's and skipped itself, and Dec 15's the 16th's.
+        self.assertEqual(due("2026-12-16 00:35"), "run=true")    # Dec 15's, late
+        self.assertEqual(due("2026-12-17 00:35"), "run=false")   # Dec 16's, a Wednesday
+        self.assertEqual(due("2026-12-22 00:35"), "run=true")    # Monday Dec 21's, late
+        self.assertEqual(due("2026-12-22 07:19"), "run=true")    # still Monday's
+        self.assertEqual(due("2026-12-22 07:21"), "run=false")   # Tuesday's
+        self.assertEqual(due("2027-01-03 05:00"), "run=false")   # Jan 2's, a Saturday
+        self.assertEqual(due("2027-01-04 00:35"), "run=true")    # Jan 3's: the 120th
 
     def test_its_pull_request_gets_ci_without_a_person_approving_it(self):
         # #50 and #51 sat at "action_required" for days in October 2026.

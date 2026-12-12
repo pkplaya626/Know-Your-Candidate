@@ -14044,10 +14044,24 @@ async function testSearchAndFilters() {
   if (nvRow) typeInto(window, D, nvRow.printed);
   await settle(250);
   // After Election Day the search says it in the past tense, as the state
-  // page does; it names no winner (PR #109 review).
+  // page does; it names no winner but the race's result as this site has
+  // checked it (PR #109 review; rule 107). Which of the two it says is the
+  // day's data's: the refresh of 2026-12-09 confirmed Georgia's call, and
+  // this check, written while the race had no result, failed its CI. So it
+  // makes each state itself: the race with no result, then a result that
+  // names the candidate.
+  const governorRace = (window) =>
+    window.kycStateGov.states.GA.ballot2026.offices.governor;
+  const withoutResult = (window) => {
+    const item = governorRace(window);
+    delete item.result;
+    item.candidates.candidates.forEach((c) => { delete c.result; });
+    return item;
+  };
   const voted = await buildPage("index.html", { now: "2026-11-05T09:00:00" });
   await settle(50);
   loadOfficials(voted.window);
+  withoutResult(voted.window);
   typeInto(voted.window, voted.D, gaGov.name);
   await settle(250);
   suite("search after Election Day — a candidate who was on the ballot", () => {
@@ -14058,6 +14072,26 @@ async function testSearchAndFilters() {
       !!row && row.querySelector(".official-role").textContent ===
         "Was a candidate for Governor, Georgia, on the Nov 3, 2026 ballot", box.textContent);
     check("under a heading in the past tense",
+      /Statewide candidates who were on the Nov 3, 2026 ballot/.test(box.textContent));
+  });
+  const called = await buildPage("index.html", { now: "2026-11-20T09:00:00" });
+  await settle(50);
+  loadOfficials(called.window);
+  const calledRace = withoutResult(called.window);
+  calledRace.result = { kind: "called", round: "general", winner: gaGov.id, pair: [] };
+  calledRace.candidates.candidates.forEach((c) => {
+    if (!c.writeIn) c.result = c.name === gaGov.name ? "elected" : "defeated";
+  });
+  typeInto(called.window, called.D, gaGov.name);
+  await settle(250);
+  suite("search after Election Day — a candidate the checked result names", () => {
+    const box = called.D.getElementById("officialResults");
+    const row = [...box.querySelectorAll(".official-row")].find((li) =>
+      li.querySelector(".official-name").textContent === gaGov.name);
+    check("says the result in the card's words, never 'Was a candidate'",
+      !!row && row.querySelector(".official-role").textContent ===
+        "Elected Governor of Georgia on Nov 3, 2026", box.textContent);
+    check("still under the heading in the past tense",
       /Statewide candidates who were on the Nov 3, 2026 ballot/.test(box.textContent));
   });
   suite("search — a candidate by the list's own form of the name", () => {

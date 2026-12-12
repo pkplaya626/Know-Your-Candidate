@@ -66,8 +66,15 @@ jobs:
     steps:
       - id: due
         run: |
-          today="$(date -u +%Y-%m-%d)"
-          weekday="$(date -u +%u)"
+          # The day of the cron this run was scheduled for, not the day it
+          # started: GitHub starts this schedule late, by 15 to 17 hours
+          # from 2026-12-09 (Dec 11's 07:20 run began at 00:35 on Dec 12),
+          # and read by its start a Monday's run became a Tuesday's and
+          # skipped itself, and Dec 15's run would have been the 16th's.
+          # Any start within a day of 07:20 is that day's run.
+          cron_day="$(date -u -d '7 hours 20 minutes ago' +%Y-%m-%d)"
+          today="$cron_day"
+          weekday="$(date -u -d "$cron_day" +%u)"
           run=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
             if [ "$today" \> "2026-11-03" ] && [ ! "$today" \> "2026-12-15" ]; then

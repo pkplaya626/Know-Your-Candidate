@@ -9,12 +9,29 @@ whoever the rosters name today.
 """
 
 import copy
+import re
 import unittest
 from unittest import mock
 
 from kyc import ballot2026, share, stategov, statewide
 
 LIST = "https://sos.ga.gov/a-list.pdf"
+
+# The build's reminders that a page read by hand is old enough to be read
+# again ("NV sos: ... was confirmed by hand 47 days ago", "NV: the court's
+# roster was read by hand 55 days ago") are the calendar's, not a fault in a
+# state's list or its holder lines: they are tested where they are made
+# (test_officers' BY_HAND_STALE_DAYS checks), and the checks below ask for
+# everything else. Left in, the reminder for Nevada's secretary of state,
+# read by hand on 2026-10-26, failed every daily refresh from 2026-12-11,
+# the day it was 46 days old: a check of the rule, not the day's data.
+BY_HAND_REMINDER = re.compile(r"\b(?:confirmed|read) by hand \d+ days? ago\b")
+
+
+def state_problems(problems, prefix):
+    """The build's problems that begin with *prefix*, without the calendar's
+    reminders to read a page by hand again."""
+    return [p for p in problems if p.startswith(prefix) and not BY_HAND_REMINDER.search(p)]
 
 
 def office(**over):
@@ -335,7 +352,7 @@ class TestNevadasOwnList(unittest.TestCase):
         ag = offices["ag"]["holderStatus"]
         self.assertEqual(ag["why"], "not-listed")
         self.assertIn("Ford", ag["holder"])
-        self.assertFalse([p for p in self.problems if p.startswith("NV ")], self.problems)
+        self.assertFalse(state_problems(self.problems, "NV "), self.problems)
 
     def test_no_exception_stands_for_nevadas_own_office_or_its_county(self):
         from kyc import overrides
@@ -469,7 +486,7 @@ class TestArizonasOwnList(unittest.TestCase):
         lt = statewide.office(self.cache, "AZ", "lt")
         self.assertIsNone(lt["holderOnList"])
         self.assertFalse([p for p in lt["candidates"] if p["holder"]])
-        self.assertFalse([p for p in self.problems if p.startswith("AZ ")], self.problems)
+        self.assertFalse(state_problems(self.problems, "AZ "), self.problems)
 
     def test_no_other_body_is_cited_as_arizonas_source(self):
         # The Clean Elections guide stays in the notes, as what the listing
@@ -591,7 +608,7 @@ class TestTheNorthernMarianaIslandsAttorneyGeneral(unittest.TestCase):
         item = state["ballot2026"]["offices"]["ag"]
         self.assertNotIn("holderStatus", item)
         self.assertNotIn("outgoing", item)
-        self.assertFalse([p for p in self.problems if p.startswith("MP ag")], self.problems)
+        self.assertFalse(state_problems(self.problems, "MP ag"), self.problems)
 
     def test_the_new_term_begins_on_the_constitutions_day(self):
         from kyc import terms_begin
@@ -683,7 +700,7 @@ class TestGuamsAttorneyGeneral(unittest.TestCase):
         item = state["ballot2026"]["offices"]["ag"]
         self.assertNotIn("holderStatus", item)
         self.assertNotIn("outgoing", item)
-        self.assertFalse([p for p in self.problems if p.startswith("GU ag")], self.problems)
+        self.assertFalse(state_problems(self.problems, "GU ag"), self.problems)
 
     def test_the_new_term_begins_on_the_statutes_day(self):
         from kyc import terms_begin
@@ -749,7 +766,7 @@ class TestTheDistrictsAttorneyGeneral(unittest.TestCase):
         self.assertNotIn("holderStatus", item)
         self.assertNotIn("outgoing", item)
         self.assertFalse([c for c in item["candidates"]["candidates"] if c.get("holder")])
-        self.assertFalse([p for p in self.problems if p.startswith("DC ")], self.problems)
+        self.assertFalse(state_problems(self.problems, "DC "), self.problems)
         # The governors' count is the states' entries', and the District holds none.
         self.assertEqual(stategov.stats(self.payload)["governors"], len(self.payload["states"]))
 
